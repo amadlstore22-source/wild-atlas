@@ -47,9 +47,13 @@ const ROOT = join(__dirname, "..", "..");
 describe("Review schema attribution", () => {
   it("every review names a tour slug that exists", () => {
     const slugs = new Set(TOURS.map((t) => t.slug));
-    const orphans = REVIEWS.filter((r) => !slugs.has(r.tourSlug)).map(
-      (r) => `${r.name}: tourSlug "${r.tourSlug}"`,
-    );
+    // tourSlug null = a made-to-measure trip with no page (2026-11-28, Jennifer's
+    // custom 5-day Sahara trip). Allowed only when the source records that the
+    // owner confirmed it was custom; otherwise null would be an easy way to
+    // skip attribution and the misattribution this file guards against returns.
+    const orphans = REVIEWS.filter((r) =>
+      r.tourSlug === null ? !/custom .*confirmed by the owner/i.test(r.source) : !slugs.has(r.tourSlug),
+    ).map((r) => `${r.name}: tourSlug "${r.tourSlug}"`);
 
     expect(
       orphans,
@@ -89,8 +93,8 @@ describe("Review schema attribution", () => {
     const mismatches: string[] = [];
 
     for (const r of REVIEWS) {
-      const tour = bySlug.get(r.tourSlug);
-      if (!tour) continue; // covered by the previous test
+      const tour = r.tourSlug ? bySlug.get(r.tourSlug) : undefined;
+      if (!tour) continue; // covered by the previous test (custom trips have no tour)
       if (tour.origin !== r.origin) {
         mismatches.push(
           `${r.name} departed from ${r.origin} but tourSlug "${r.tourSlug}" ` +

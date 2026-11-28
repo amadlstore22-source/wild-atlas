@@ -42,8 +42,13 @@ export interface Review {
    * Review schema names a real person and a real rating, so it may only be
    * emitted on the one page describing the trip they went on. This field is
    * that page, stated explicitly rather than inferred.
+   *
+   * `null` means a made-to-measure trip with no page of its own (owner
+   * confirms it in `source`). Such a review appears only in the homepage
+   * testimonials: never in a tour's sidebar, never as Review schema, because
+   * there is no product page it truthfully describes.
    */
-  tourSlug: string;
+  tourSlug: string | null;
   /**
    * The city this traveller departed from, cross-checked against the tour's
    * own `origin`.
@@ -65,10 +70,12 @@ export interface Review {
   /** Where this review came from and how the guest agreed to its use. */
   source: string;
   /**
-   * Where the guest originally wrote it. "tripadvisor" reviews are shown on
-   * the page but never become Review structured data (see buildReviewNodes).
+   * Where the guest originally wrote it. "tripadvisor" and "google" reviews
+   * are shown on the page but never become Review structured data (see
+   * buildReviewNodes): Google forbids marking up reviews collected on another
+   * site, its own Maps reviews included.
    */
-  writtenOn: "tripadvisor" | "direct";
+  writtenOn: "tripadvisor" | "google" | "direct";
 }
 
 /**
@@ -79,6 +86,23 @@ export interface Review {
  * the reviewer gave none: the cards then show only the trip.
  */
 export const REVIEWS: Review[] = [
+  {
+    // 2026-11-28: Google review, quoted in full. She travelled from New York
+    // (her words), hence the country. Custom trip, so no tour page: homepage only.
+    name: "Jennifer",
+    country: "United States",
+    rating: 5,
+    tour: "Custom 5-day private tour, Marrakech to Merzouga",
+    tourSlug: null,
+    origin: "marrakech",
+    date: "November 2026",
+    text:
+      "I just completed a 5 day tour with this company. I traveled in from NYC and only speak English. I want to express how safe, respectful, welcoming and knowledgeable about Morocco this company is. The guide was so much fun! We traveled from Marrakech to the Golden sand dunes of Merzouga. Spent a few days in the Sahara and back to Marrakech. We stopped at so many monuments in between & every single hotel they booked for me was LUXURY. The camp we stayed at was amazing I will never forget this amazing experience. I highly recommend this company. They didn’t even ask me for a review but I found their Google and wanted to let other travelers know my real experience. Thanks again Mohammed x2 & Ismail !",
+    short: "I want to express how safe, respectful, welcoming and knowledgeable about Morocco this company is.",
+    color: "#B4472C",
+    source: "Guest's Google review of about 2026-11-07 (written in English), quoted with the guest's permission, confirmed by the owner 2026-11-28; custom 5-day private trip confirmed by the owner",
+    writtenOn: "google",
+  },
   {
     name: "Anja",
     country: "Germany",

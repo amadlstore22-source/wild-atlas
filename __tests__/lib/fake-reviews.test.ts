@@ -40,6 +40,13 @@ describe("reviews are real", () => {
         expect(r.writtenOn, `${r.name}: a Tripadvisor review must set writtenOn: "tripadvisor"`).toBe("tripadvisor");
         expect(r.source, `${r.name}: say how the guest agreed (e.g. "with the guest's permission given to the owner, <date>")`).toMatch(/permission/i);
       }
+      // Same rule for Google reviews (first one 2026-11-28): the words are the
+      // guest's, so quoting needs their permission, and Google forbids marking
+      // up reviews collected on another site, its own Maps reviews included.
+      if (/google/i.test(r.source)) {
+        expect(r.writtenOn, `${r.name}: a Google review must set writtenOn: "google"`).toBe("google");
+        expect(r.source, `${r.name}: say how the guest agreed (e.g. "with the guest's permission, confirmed by the owner <date>")`).toMatch(/permission/i);
+      }
     }
   });
 

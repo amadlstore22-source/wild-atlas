@@ -34,7 +34,8 @@ describe("review quotes are about the tour they appear on", () => {
   });
 
   it("every review is quoted on the page of the tour it describes", () => {
-    const lost = REVIEWS.filter((r) => !reviewsForTour(r.tourSlug, 99).includes(r)).map((r) => r.name);
+    // Custom trips (tourSlug null) have no tour page; they show on the homepage only.
+    const lost = REVIEWS.filter((r) => r.tourSlug !== null && !reviewsForTour(r.tourSlug, 99).includes(r)).map((r) => r.name);
     expect(lost, "these reviews appear on no tour page").toEqual([]);
   });
 

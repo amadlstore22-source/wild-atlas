@@ -275,11 +275,11 @@ export function buildAggregateOffer(opts: {
  * than emitting an empty `review: []` that says the product has no reviews.
  */
 export function buildReviewNodes(
-  reviews: { name: string; country: string; rating: number; tourSlug: string; date: string; text: string; writtenOn: "tripadvisor" | "direct" }[],
+  reviews: { name: string; country: string; rating: number; tourSlug: string | null; date: string; text: string; writtenOn: "tripadvisor" | "google" | "direct" }[],
   tourSlug: string,
 ) {
-  // Reviews first written on Tripadvisor are shown to visitors (with each
-  // guest's permission) but never marked up: Google forbids review markup
+  // Reviews first written on Tripadvisor or Google are shown to visitors (with
+  // each guest's permission) but never marked up: Google forbids review markup
   // for reviews collected on another site.
   const mine = reviews.filter((r) => r.tourSlug === tourSlug && r.writtenOn === "direct");
   if (!mine.length) return undefined;

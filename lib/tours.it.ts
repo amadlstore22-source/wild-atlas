@@ -3234,8 +3234,8 @@ export const TOURS: Tour[] = [
     brief: [
       "Questo è il classico circuito Marrakech–Erg Chebbi con i trasferimenti ristrutturati perché funzioni con i bambini. Il percorso è quello che fanno tutti: attraverso l'Atlante fino ad Aït Ben Haddou e al Dades il primo giorno, per le gole del Dades e del Todra fino alle dune il secondo, ritorno via Ouarzazate il terzo e il quarto. Ciò che cambia è la forma delle giornate: circa 5 ore di auto il primo giorno, poi 4, 4 e 4, suddivise in tappe più brevi con soste vere anziché in due lunghi trasferimenti.",
       "La cosa più utile da sapere è che il deserto è davvero lontano da Marrakech. L'Erg Chebbi dista circa 560 km per tratta e nessun itinerario può accorciare quella distanza. Quattro giorni sono ciò che rende il viaggio confortevole: tre notti, tre letti diversi e una notte tra le dune che non è incastrata tra due trasferimenti di otto ore. Le versioni di 2 giorni percorrono la stessa distanza in metà tempo, ed è esattamente ciò che rende i bambini infelici.",
-      "Le notti sono un hotel nel Dades con cena e colazione, il campo tendato per famiglie all'Erg Chebbi con cena e colazione e un hotel a Ouarzazate con colazione. Il campo è pensato per le famiglie e non gestito come un bivacco spartano: giri in cammello al tramonto e all'alba, sandboard sulle dune e spazio perché i bambini siano bambini. Aït Ben Haddou all'andata è la kasbah di Game of Thrones e del Gladiatore, cosa che di solito piace ai più grandi.",
-      "La scala parte da due persone perché questo viaggio non si vende in singolo: 526 € a persona in due, 399 € in tre, 346 € in quattro, 314 € in cinque, 270 € in sei, 252 € in sette, 245 € in dieci e 229 € in quattordici. Sono inclusi il veicolo climatizzato per tutto il percorso, un autista-guida bilingue inglese/francese, le tre notti descritte, entrambi i giri in cammello e tutti i trasferimenti e i diritti d'ingresso.",
+      "Le notti sono un hotel nel Dades con cena e colazione, il campo tendato per famiglie all'Erg Chebbi con cena e colazione e un hotel a Ouarzazate con colazione. Il campo è pensato per le famiglie e non gestito come un bivacco spartano: un giro in cammello al tramonto, sandboard sulle dune e spazio perché i bambini siano bambini. Aït Ben Haddou all'andata è la kasbah di Game of Thrones e del Gladiatore, cosa che di solito piace ai più grandi.",
+      "La scala parte da due persone perché questo viaggio non si vende in singolo: 526 € a persona in due, 399 € in tre, 346 € in quattro, 314 € in cinque, 270 € in sei, 252 € in sette, 245 € in dieci e 229 € in quattordici. Sono inclusi il veicolo climatizzato per tutto il percorso, un autista-guida bilingue inglese/francese, le tre notti descritte, il giro in cammello al tramonto e tutti i trasferimenti e i diritti d'ingresso.",
       "I pranzi non sono inclusi — calcolate circa 12-15 € a pasto — e il biglietto degli Atlas Film Studios è facoltativo, intorno ai 7 €. Assicurazione di viaggio e mance sono a parte. Il gruppo va da 2 a 12 persone e il viaggio è privato, il che in una vacanza in famiglia significa soprattutto che ci si può fermare quando qualcuno ne ha bisogno.",
     ],
     title: "Avventura nel deserto in famiglia — 4 giorni da Marrakech al Sahara",
@@ -3272,7 +3272,7 @@ export const TOURS: Tour[] = [
       "1 notte in hotel nella valle del Dades (cena + colazione)",
       "1 notte in campo nel deserto per famiglie all'Erg Chebbi (cena + colazione)",
       "1 notte in hotel a Ouarzazate (colazione)",
-      "Giri in cammello al tramonto e all'alba all'Erg Chebbi",
+      "Giro in cammello al tramonto all'Erg Chebbi",
       "Tutti i trasferimenti e le tasse di accesso",
     ],
     excludes: [

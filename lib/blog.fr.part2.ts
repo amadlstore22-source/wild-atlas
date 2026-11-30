@@ -3792,7 +3792,7 @@ chameliers. Réserver en direct garde cette somme chez les gens qui font tourner
       "Ce que coûte un circuit familial de 4 jours dans le désert marocain en 2026 : transport, camps, méharées et repas détaillés.",
     relatedTours: ["family-desert-4day-marrakech", "family-atlas-4day-trek", "desert-4day-marrakech"],
     faq: [
-      { q: "Combien coûte un circuit dans le désert en famille au Maroc ?", a: "Notre [circuit désert familial de 4 jours depuis Marrakech](/fr/tours/family-desert-4day-marrakech) est à 346 € par personne et comprend le transport privé climatisé, un chauffeur-guide bilingue, trois nuits d'hébergement avec dîners et petits-déjeuners, et les méharées au coucher et au lever du soleil à l'Erg Chebbi. Prévoyez environ 40 à 60 € par personne en plus pour les déjeuners." },
+      { q: "Combien coûte un circuit dans le désert en famille au Maroc ?", a: "Notre [circuit désert familial de 4 jours depuis Marrakech](/fr/tours/family-desert-4day-marrakech) est à 346 € par personne et comprend le transport privé climatisé, un chauffeur-guide bilingue, trois nuits d'hébergement avec dîners et petits-déjeuners, et la méharée au coucher du soleil à l'Erg Chebbi. Prévoyez environ 40 à 60 € par personne en plus pour les déjeuners." },
       { q: "Un circuit dans le désert convient-il aux jeunes enfants ?", a: "Les méharées et les dunes sont la partie facile — les enfants adorent généralement les deux. La partie exigeante, c'est la route : Merzouga est à environ 560 km de Marrakech, donc les jours un et quatre comportent de longues portions en véhicule. L'itinéraire de 4 jours la coupe par des étapes dans la vallée du Dadès et à Ouarzazate plutôt que de la faire d'une traite, ce qui le rend praticable avec des enfants." },
       { q: "Les enfants paient-ils plein tarif sur un circuit dans le désert ?", a: "Demandez-nous — cela dépend des âges et de la façon dont votre groupe remplit le véhicule. Comme le transport, le chauffeur-guide et le camp sont largement des coûts par voyage plutôt que par personne, une famille de quatre revient souvent nettement moins cher par tête que deux adultes seuls. Écrivez-nous avec les âges et les dates et nous chiffrerons précisément." },
       { q: "Que doivent prévoir les familles en plus du prix du circuit ?", a: "Les déjeuners à environ 12–15 € par personne et par repas, le billet optionnel des studios Atlas à environ 7 €, l'assurance voyage et les pourboires. Pour une famille de quatre sur quatre jours, cela représente réellement 150 à 250 € en plus du prix du circuit." },
@@ -3811,7 +3811,7 @@ non par ce qu'il visite, mais par le rythme des journées.
 - **1 nuit d'hôtel dans la vallée du Dadès** — dîner et petit-déjeuner
 - **1 nuit en camp familial à l'Erg Chebbi** — dîner et petit-déjeuner
 - **1 nuit d'hôtel à Ouarzazate** — petit-déjeuner
-- Méharées au coucher et au lever du soleil à l'Erg Chebbi
+- Méharée au coucher du soleil à l'Erg Chebbi
 - Tous les transferts et droits d'accès
 
 La structure en trois nuits est le point clé. Merzouga est à environ 560 km de Marrakech, et
@@ -3847,7 +3847,7 @@ précis, écrivez-nous et nous chiffrerons le montant réel.
 
 ## Ce que les enfants en retiennent
 
-Les méharées au coucher et au lever du soleil sont ce dont les enfants se souviennent, et
+La méharée au coucher du soleil est ce dont les enfants se souviennent, et
 les dunes de l'Erg Chebbi sont en pratique le plus grand bac à sable du monde. La nuit dans
 la vallée du Dadès coupe la route à un moment où les enfants en ont généralement assez de
 la voiture.

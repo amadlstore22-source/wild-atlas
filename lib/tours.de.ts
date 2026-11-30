@@ -3234,8 +3234,8 @@ export const TOURS: Tour[] = [
     brief: [
       "Dies ist die klassische Runde Marrakesch–Erg Chebbi, mit umstrukturierten Fahretappen, damit sie mit Kindern funktioniert. Die Route ist dieselbe, die alle fahren: über den Atlas nach Aït Ben Haddou und ins Dades-Tal am ersten Tag, durch die Dades- und Todra-Schlucht zu den Dünen am zweiten, zurück über Ouarzazate am dritten und vierten. Was sich ändert, ist der Zuschnitt der Tage — rund 5 Stunden Fahrt am ersten Tag, dann 4, 4 und 4, aufgeteilt in kürzere Etappen mit richtigen Pausen statt zwei langer Schläge.",
       "Das Nützlichste vorweg: Die Wüste ist wirklich weit von Marrakesch entfernt. Der Erg Chebbi liegt rund 560 km entfernt, in jede Richtung, und kein Reiseplan kann diese Strecke verkürzen. Vier Tage sind es, was die Reise angenehm macht: drei Nächte, drei verschiedene Betten und eine Dünennacht, die nicht von zwei Achtstundenfahrten eingerahmt wird. Die 2-Tages-Varianten legen dieselbe Strecke in der halben Zeit zurück — und genau das macht Kindern das Leben schwer.",
-      "Die Nächte sind ein Hotel im Dades-Tal mit Abendessen und Frühstück, das Familiencamp am Erg Chebbi mit Abendessen und Frühstück und ein Hotel in Ouarzazate mit Frühstück. Das Camp ist für Familien eingerichtet und wird nicht als spartanisches Biwak geführt — Kamelritte bei Sonnenuntergang und Sonnenaufgang, Sandboarding auf den Dünen und Platz, damit Kinder Kinder sein können. Aït Ben Haddou auf dem Hinweg ist die Kasbah aus Game of Thrones und Gladiator, was bei älteren Kindern meist gut ankommt.",
-      "Die Staffel beginnt bei zwei Personen, weil diese Reise nicht allein verkauft wird: 526 € pro Person zu zweit, 399 € zu dritt, 346 € zu viert, 314 € zu fünft, 270 € zu sechst, 252 € zu siebt, 245 € ab zehn und 229 € ab vierzehn. Enthalten sind das klimatisierte Fahrzeug auf der gesamten Strecke, ein zweisprachiger Fahrer-Guide (Englisch/Französisch), die drei beschriebenen Nächte, beide Kamelritte sowie alle Transfers und Eintrittsgebühren.",
+      "Die Nächte sind ein Hotel im Dades-Tal mit Abendessen und Frühstück, das Familiencamp am Erg Chebbi mit Abendessen und Frühstück und ein Hotel in Ouarzazate mit Frühstück. Das Camp ist für Familien eingerichtet und wird nicht als spartanisches Biwak geführt — ein Kamelritt bei Sonnenuntergang, Sandboarding auf den Dünen und Platz, damit Kinder Kinder sein können. Aït Ben Haddou auf dem Hinweg ist die Kasbah aus Game of Thrones und Gladiator, was bei älteren Kindern meist gut ankommt.",
+      "Die Staffel beginnt bei zwei Personen, weil diese Reise nicht allein verkauft wird: 526 € pro Person zu zweit, 399 € zu dritt, 346 € zu viert, 314 € zu fünft, 270 € zu sechst, 252 € zu siebt, 245 € ab zehn und 229 € ab vierzehn. Enthalten sind das klimatisierte Fahrzeug auf der gesamten Strecke, ein zweisprachiger Fahrer-Guide (Englisch/Französisch), die drei beschriebenen Nächte, der Kamelritt bei Sonnenuntergang sowie alle Transfers und Eintrittsgebühren.",
       "Mittagessen sind nicht enthalten — rechnen Sie mit etwa 12–15 € pro Mahlzeit — und das Ticket für die Atlas-Filmstudios ist optional und kostet rund 7 €. Reiseversicherung und Trinkgelder sind separat. Die Gruppengröße liegt bei 2 bis 12 Personen und die Reise ist privat, was im Familienurlaub vor allem heißt: Sie können anhalten, wenn jemand anhalten muss.",
     ],
     title: "Familien-Wüstenabenteuer — 4 Tage von Marrakesch in die Sahara",
@@ -3272,7 +3272,7 @@ export const TOURS: Tour[] = [
       "1 Nacht Hotel im Dades-Tal (Abendessen + Frühstück)",
       "1 Nacht Familien-Wüstencamp am Erg Chebbi (Abendessen + Frühstück)",
       "1 Nacht Hotel in Ouarzazate (Frühstück)",
-      "Kamelritte bei Sonnenuntergang und Sonnenaufgang am Erg Chebbi",
+      "Kamelritt bei Sonnenuntergang am Erg Chebbi",
       "Alle Transfers und Zugangsgebühren",
     ],
     excludes: [

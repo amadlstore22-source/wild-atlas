@@ -6166,7 +6166,7 @@ Moroccan operator keeps it with the people running the camp.
     seoDescription:
       "What a 4-day family desert tour in Morocco costs in 2026: transport, camps, camel rides and meals itemised.",
     faq: [
-      { q: "How much does a family desert tour in Morocco cost?", a: "Our [4-day family desert tour from Marrakech](/en/tours/family-desert-4day-marrakech) is €346 per person for a family of four — €1,384 for the four of you — and includes air-conditioned private transport, a bilingual driver-guide, three nights of accommodation with dinners and breakfasts, and sunset and sunrise camel rides at Erg Chebbi. A couple pays €526 each, because the vehicle and driver cost the same however many seats are filled. Two travellers is the minimum. Budget roughly €40–60 per person on top for lunches." },
+      { q: "How much does a family desert tour in Morocco cost?", a: "Our [4-day family desert tour from Marrakech](/en/tours/family-desert-4day-marrakech) is €346 per person for a family of four — €1,384 for the four of you — and includes air-conditioned private transport, a bilingual driver-guide, three nights of accommodation with dinners and breakfasts, and a sunset camel ride at Erg Chebbi. A couple pays €526 each, because the vehicle and driver cost the same however many seats are filled. Two travellers is the minimum. Budget roughly €40–60 per person on top for lunches." },
       { q: "Is a desert tour suitable for young children?", a: "The camel rides and the dunes themselves are the easy part — children generally love both. The demanding part is the driving: Merzouga is about 560 km from Marrakech, so days one and four involve long stretches in the vehicle. The 4-day itinerary breaks it with overnight stops in the Dades Valley and Ouarzazate rather than driving it in one push, which is what makes it workable with kids." },
       { q: "Do children pay full price on a desert tour?", a: "Ask us — it depends on ages and how your group fills the vehicle. Because the transport, the driver-guide and the camp are largely per-trip costs rather than per-person, a family of four often works out considerably cheaper per head than two adults travelling alone. Message us with your ages and dates and we will quote the actual number." },
       { q: "What should families budget on top of the tour price?", a: "Lunches at roughly €12–15 per person per meal, the optional Atlas Film Studios ticket at around €7, travel insurance, and tips. For a family of four over four days that is realistically €150–250 on top of the tour price." },
@@ -6185,7 +6185,7 @@ in what it visits, but in how the days are paced.
 - **1 night hotel in the Dades Valley** — dinner and breakfast
 - **1 night family desert camp at Erg Chebbi** — dinner and breakfast
 - **1 night hotel in Ouarzazate** — breakfast
-- Sunset and sunrise camel rides at Erg Chebbi
+- Sunset camel ride at Erg Chebbi
 - All transfers and access fees
 
 The three-night structure is the point. Merzouga is roughly 560 km from Marrakech, and the
@@ -6221,7 +6221,7 @@ we will quote the real number rather than a per-person estimate.
 
 ## What children actually make of it
 
-The camel rides at sunset and sunrise are the parts kids remember, and Erg Chebbi's dunes
+The sunset camel ride is the part kids remember, and Erg Chebbi's dunes
 are effectively the world's largest sandpit. The Dades Valley night breaks the drive at a
 point where children are usually done with the car.
 

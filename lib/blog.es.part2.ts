@@ -3778,7 +3778,7 @@ Reservar en directo mantiene esa cantidad con la gente que lleva el campamento.
       "Lo que cuesta un tour familiar de 4 días por el desierto marroquí en 2026: transporte, campamentos, paseos en camello y comidas desglosados.",
     relatedTours: ["family-desert-4day-marrakech", "family-atlas-4day-trek", "desert-4day-marrakech"],
     faq: [
-      { q: "¿Cuánto cuesta un tour por el desierto en familia en Marruecos?", a: "Nuestro [tour familiar de 4 días por el desierto desde Marrakech](/es/tours/family-desert-4day-marrakech) cuesta 346 € por persona e incluye transporte privado con aire acondicionado, conductor-guía bilingüe, tres noches de alojamiento con cenas y desayunos, y paseos en camello al atardecer y al amanecer en el Erg Chebbi. Calcula unos 40–60 € más por persona para las comidas." },
+      { q: "¿Cuánto cuesta un tour por el desierto en familia en Marruecos?", a: "Nuestro [tour familiar de 4 días por el desierto desde Marrakech](/es/tours/family-desert-4day-marrakech) cuesta 346 € por persona e incluye transporte privado con aire acondicionado, conductor-guía bilingüe, tres noches de alojamiento con cenas y desayunos, y un paseo en camello al atardecer en el Erg Chebbi. Calcula unos 40–60 € más por persona para las comidas." },
       { q: "¿Es adecuado un tour por el desierto para niños pequeños?", a: "Los paseos en camello y las dunas son la parte fácil: a los niños suelen encantarles ambos. La parte exigente es la carretera: Merzouga está a unos 560 km de Marrakech, así que los días uno y cuatro tienen tramos largos en vehículo. El itinerario de 4 días lo parte con noches en el valle del Dades y en Uarzazate en lugar de hacerlo del tirón, y eso es lo que lo hace viable con niños." },
       { q: "¿Los niños pagan precio completo en un tour por el desierto?", a: "Pregúntanos: depende de las edades y de cómo llene el vehículo vuestro grupo. Como el transporte, el conductor-guía y el campamento son en gran medida costes por viaje y no por persona, una familia de cuatro suele salir bastante más barata por cabeza que dos adultos solos. Escríbenos con las edades y las fechas y te damos la cifra real." },
       { q: "¿Qué deben presupuestar las familias además del precio del tour?", a: "Las comidas a unos 12–15 € por persona y comida, la entrada opcional a los Estudios Atlas a unos 7 €, el seguro de viaje y las propinas. Para una familia de cuatro en cuatro días eso son realmente 150–250 € además del precio del tour." },
@@ -3797,7 +3797,7 @@ para adultos: no en lo que visita, sino en el ritmo de los días.
 - **1 noche de hotel en el valle del Dades** — cena y desayuno
 - **1 noche en campamento familiar en el Erg Chebbi** — cena y desayuno
 - **1 noche de hotel en Uarzazate** — desayuno
-- Paseos en camello al atardecer y al amanecer en el Erg Chebbi
+- Paseo en camello al atardecer en el Erg Chebbi
 - Todos los traslados y tasas de acceso
 
 La estructura de tres noches es la clave. Merzouga está a unos 560 km de Marrakech, y la
@@ -3834,7 +3834,7 @@ damos la cifra real en lugar de una estimación por persona.
 
 ## Qué sacan realmente los niños
 
-Los paseos en camello al atardecer y al amanecer son lo que los niños recuerdan, y las dunas
+El paseo en camello al atardecer es lo que los niños recuerdan, y las dunas
 del Erg Chebbi son en la práctica el mayor arenero del mundo. La noche en el valle del Dades
 parte la carretera justo cuando los niños suelen estar hartos del coche.
 

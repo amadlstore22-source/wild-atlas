@@ -3780,7 +3780,7 @@ hält das bei den Menschen, die das Camp betreiben.
       "Was eine 4-tägige Familien-Wüstentour in Marokko 2026 kostet: Transport, Camps, Kamelritte und Mahlzeiten aufgeschlüsselt, plus die praktischen Extras.",
     relatedTours: ["family-desert-4day-marrakech", "family-atlas-4day-trek", "desert-4day-marrakech"],
     faq: [
-      { q: "Was kostet eine Familien-Wüstentour in Marokko?", a: "Unsere [4-tägige Familien-Wüstentour ab Marrakesch](/de/tours/family-desert-4day-marrakech) kostet 346 € pro Person und umfasst klimatisierten Privattransport, einen zweisprachigen Fahrer-Guide, drei Nächte Unterkunft mit Abendessen und Frühstück sowie Kamelritte bei Sonnenuntergang und Sonnenaufgang am Erg Chebbi. Rechnen Sie mit etwa 40–60 € pro Person zusätzlich für Mittagessen." },
+      { q: "Was kostet eine Familien-Wüstentour in Marokko?", a: "Unsere [4-tägige Familien-Wüstentour ab Marrakesch](/de/tours/family-desert-4day-marrakech) kostet 346 € pro Person und umfasst klimatisierten Privattransport, einen zweisprachigen Fahrer-Guide, drei Nächte Unterkunft mit Abendessen und Frühstück sowie einen Kamelritt bei Sonnenuntergang am Erg Chebbi. Rechnen Sie mit etwa 40–60 € pro Person zusätzlich für Mittagessen." },
       { q: "Ist eine Wüstentour für kleine Kinder geeignet?", a: "Die Kamelritte und die Dünen sind der einfache Teil — Kinder lieben beides meist. Anspruchsvoll ist die Fahrt: Merzouga liegt rund 560 km von Marrakesch entfernt, also haben Tag eins und vier lange Fahrzeugetappen. Die 4-Tages-Route bricht sie mit Übernachtungen im Dades-Tal und in Ouarzazate, statt sie am Stück zu fahren — das macht sie mit Kindern machbar." },
       { q: "Zahlen Kinder auf einer Wüstentour den vollen Preis?", a: "Fragen Sie uns — das hängt vom Alter ab und davon, wie Ihre Gruppe das Fahrzeug füllt. Da Transport, Fahrer-Guide und Camp weitgehend Kosten pro Reise und nicht pro Person sind, kommt eine vierköpfige Familie pro Kopf oft deutlich günstiger weg als zwei allein reisende Erwachsene. Schreiben Sie uns Alter und Daten, und wir nennen die tatsächliche Zahl." },
       { q: "Was sollten Familien zusätzlich zum Tourpreis einplanen?", a: "Mittagessen zu etwa 12–15 € pro Person und Mahlzeit, das optionale Ticket für die Atlas-Filmstudios für rund 7 €, Reiseversicherung und Trinkgeld. Für eine vierköpfige Familie über vier Tage sind das realistisch 150–250 € zusätzlich zum Tourpreis." },
@@ -3799,7 +3799,7 @@ nicht darin, was sie besucht, sondern im Tempo der Tage.
 - **1 Hotelnacht im Dades-Tal** — Abendessen und Frühstück
 - **1 Nacht im Familiencamp am Erg Chebbi** — Abendessen und Frühstück
 - **1 Hotelnacht in Ouarzazate** — Frühstück
-- Kamelritte bei Sonnenuntergang und Sonnenaufgang am Erg Chebbi
+- Kamelritt bei Sonnenuntergang am Erg Chebbi
 - Alle Transfers und Zugangsgebühren
 
 Die Struktur mit drei Nächten ist der Punkt. Merzouga liegt rund 560 km von Marrakesch
@@ -3836,7 +3836,7 @@ schreiben Sie uns, und wir nennen die tatsächliche Zahl statt einer Schätzung 
 
 ## Was Kinder davon mitnehmen
 
-Die Kamelritte bei Sonnenuntergang und Sonnenaufgang sind das, woran Kinder sich erinnern,
+Der Kamelritt bei Sonnenuntergang ist das, woran Kinder sich erinnern,
 und die Dünen des Erg Chebbi sind praktisch der größte Sandkasten der Welt. Die Nacht im
 Dades-Tal bricht die Fahrt genau dann, wenn Kinder das Auto satt haben.
 

@@ -573,7 +573,7 @@ export const TOURS: Tour[] = [
       "Sette giorni attraverso il massiccio del M'Goun, la parte dell'Alto Atlante che il traffico da trekking non raggiunge mai. Il primo giorno prevede 5 ore di strada fino ad Aït M'hamed e una notte presso una famiglia berbera. Il secondo attraversa gli Aït Bouguemez — la «valle felice» — fino al campo di Agouti, a 2.600 m. Il terzo valica il primo passo elevato, il Tizi n'Ait Imi a 3.650 m, con 1.050 m di dislivello. Il quarto parte prima dell'alba per la vetta del Jbel M'Goun a 4.068 m, la seconda cima del Marocco, e scende poi nella gola del Tessaoute.",
       "Il quinto e il sesto giorno sono la ragione per cui i trekker esperti scelgono questo itinerario anziché una via al Toubkal. Il quinto attraversa la gola del Tessaoute dalle pareti rosse, con bagno libero nel fiume; il sesto esce dalla gola verso Bou Tharar e una notte presso una famiglia del villaggio. Il settimo rientra a Marrakech per la valle delle rose, con arrivo verso le 16. Quattro notti in campo tendato, due presso famiglie.",
       "È classificato esperto, e la classificazione riguarda l'accumulo più che la tecnica. Nessuna singola giornata richiede capacità alpinistiche. Ma sono sette giorni consecutivi in quota in un territorio con pochi punti di uscita, e la squadra di muli trasporta il campo perché non c'è modo di rifornirsi. Chi ha portato a termine il Toubkal senza difficoltà e cerca il passo successivo scoprirà che questo è davvero il passo successivo.",
-      "A persona: 1.350 € da soli, 760 € in due, 710 € in tre, 680 € in quattro, 625 € in cinque e 596 € in sei, in un gruppo limitato a otto. Sono inclusi una guida di alta montagna abilitata ed esperta, tutti i pasti per sette giorni, la squadra di muli, i campi e i pernottamenti presso le famiglie, le tasse del parco nazionale e — cosa degna di nota in un trek così remoto — la comunicazione satellitare di emergenza.",
+      "A persona: 1.350 € da soli, 760 € in due, 710 € in tre, 680 € in quattro, 625 € in cinque e 596 € in sei, in un gruppo limitato a otto. Sono inclusi una guida di alta montagna abilitata ed esperta, tutti i pasti per sette giorni, la squadra di muli, i campi e i pernottamenti presso le famiglie e le tasse del parco nazionale.",
       "Qui l'assicurazione di viaggio e medica è obbligatoria anziché consigliata, e va letta alla lettera: dal terzo al sesto giorno siete molto lontani da una strada. L'attrezzatura alpinistica tecnica e le mance non sono incluse. Se state confrontando questo con il Toubkal, la distinzione onesta è che il Toubkal è una vetta che si può inserire in una vacanza, mentre il M'Goun è una spedizione che diventa la vacanza.",
     ],
     title: "Da Marrakech al Massiccio del M'Goun — Traversata di 7 Giorni",
@@ -609,7 +609,6 @@ export const TOURS: Tour[] = [
       "Tutti i pasti del tour",
       "Muli per il trasporto dell'attrezzatura",
       "2 notti presso famiglie berbere e 4 notti in campeggio",
-      "Comunicazione satellitare d'emergenza",
       "Tasse del parco nazionale",
     ],
     excludes: [

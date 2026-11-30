@@ -573,7 +573,7 @@ export const TOURS: Tour[] = [
       "Sieben Tage quer durch das Mgoun-Massiv — jenen Teil des Hohen Atlas, den der Trekkingverkehr nie erreicht. Tag eins bringt 5 Stunden Fahrt nach Aït M'hamed und eine Nacht bei einer Berberfamilie. Tag zwei führt durch das Aït Bouguemez — das „glückliche Tal“ — zum Lager in Agouti auf 2.600 m. Tag drei überquert den ersten hohen Pass, den Tizi n'Ait Imi auf 3.650 m, mit 1.050 Höhenmetern Aufstieg. Tag vier beginnt vor Sonnenaufgang mit dem 4.068 m hohen Gipfel des Jbel Mgoun, Marokkos zweithöchstem Berg, und führt danach hinunter in die Tessaoute-Schlucht.",
       "Tag fünf und sechs sind der Grund, warum erfahrene Trekker diese Route einem Toubkal-Weg vorziehen. Tag fünf durchquert die rotwandige Tessaoute-Schlucht mit Badegelegenheit im Fluss; Tag sechs verlässt die Schlucht Richtung Bou Tharar und endet mit einer Nacht bei einer Dorffamilie. Tag sieben führt durch das Rosental zurück nach Marrakesch, Ankunft gegen 16 Uhr. Vier Nächte im Zeltlager, zwei bei Familien.",
       "Die Einstufung lautet Experte, und sie bezieht sich auf die Summe, nicht auf die Technik. Kein einzelner Tag verlangt alpinistisches Können. Aber es sind sieben aufeinanderfolgende Tage in der Höhe, in einer Gegend mit wenigen Ausstiegspunkten, und das Maultierteam trägt das Lager, weil es nirgends Nachschub gibt. Wer den Toubkal problemlos bewältigt hat und den nächsten Schritt sucht, findet hier tatsächlich den nächsten Schritt.",
-      "Pro Person: 1.350 € allein, 760 € zu zweit, 710 € zu dritt, 680 € zu viert, 625 € zu fünft und 596 € ab sechs, in einer auf acht Personen begrenzten Gruppe. Enthalten sind ein staatlich geprüfter Hochgebirgsführer, alle Mahlzeiten über sieben Tage, das Maultierteam, die Lager und Übernachtungen bei Familien, die Nationalparkgebühren und — bei einem so abgelegenen Trek erwähnenswert — Satellitenkommunikation für den Notfall.",
+      "Pro Person: 1.350 € allein, 760 € zu zweit, 710 € zu dritt, 680 € zu viert, 625 € zu fünft und 596 € ab sechs, in einer auf acht Personen begrenzten Gruppe. Enthalten sind ein staatlich geprüfter Hochgebirgsführer, alle Mahlzeiten über sieben Tage, das Maultierteam, die Lager und Übernachtungen bei Familien sowie die Nationalparkgebühren.",
       "Reise- und Krankenversicherung ist hier verpflichtend statt empfohlen, und das ist wörtlich zu nehmen: An den Tagen drei bis sechs sind Sie weit von jeder Straße entfernt. Technische Bergsteigerausrüstung und Trinkgelder sind nicht enthalten. Wenn Sie diese Tour mit dem Toubkal vergleichen, lautet die ehrliche Unterscheidung: Der Toubkal ist ein Gipfel, der in einen Urlaub passt, und der Mgoun ist eine Expedition, die zum Urlaub wird.",
     ],
     title: "Von Marrakesch zum Mgoun-Massiv — 7-tägige Durchquerung",
@@ -609,7 +609,6 @@ export const TOURS: Tour[] = [
       "Alle Mahlzeiten während der Tour",
       "Maultiere für den Gepäcktransport",
       "2 Nächte bei Berberfamilien und 4 Nächte im Zelt",
-      "Satelliten-Notfallkommunikation",
       "Nationalpark-Gebühren",
     ],
     excludes: [

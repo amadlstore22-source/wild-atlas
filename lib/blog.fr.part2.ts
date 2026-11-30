@@ -3979,7 +3979,7 @@ réussite d'un sommet.
     seoDescription:
       "Ce que coûte une traversée du Mgoun en 7 jours en 2026 : guide expert, caravane de mules, hébergements chez l'habitant et bivouacs détaillés.",
     faq: [
-      { q: "Combien coûte un trek dans le massif du Mgoun ?", a: "Notre [traversée du Mgoun en 7 jours](/fr/tours/mgoun-massif-trek) est à 760 € par personne : guide de haute montagne expert, tous les repas, la caravane de mules, les nuits chez des familles berbères et sous tente, la communication satellite d'urgence et les frais de parc national. Organiser sept jours de la même logistique en autonomie descend difficilement sous ce prix, car la caravane et le cuisinier sont des coûts fixes quelle que soit la taille du groupe." },
+      { q: "Combien coûte un trek dans le massif du Mgoun ?", a: "Notre [traversée du Mgoun en 7 jours](/fr/tours/mgoun-massif-trek) est à 760 € par personne : guide de haute montagne expert, tous les repas, la caravane de mules, les nuits chez des familles berbères et sous tente, et les frais de parc national. Organiser sept jours de la même logistique en autonomie descend difficilement sous ce prix, car la caravane et le cuisinier sont des coûts fixes quelle que soit la taille du groupe." },
       { q: "Pourquoi le Mgoun coûte-t-il plus cher par jour que le Toubkal ?", a: "Le Toubkal dispose d'un système de refuges et d'une route jusqu'à Imlil. Le Mgoun n'a ni l'un ni l'autre sur l'essentiel du parcours — vous transportez votre hébergement, votre nourriture et votre cuisinier, ce qui suppose une caravane complète sur sept jours plutôt qu'une seule mule jusqu'à un refuge. L'isolement est le produit, et aussi le coût." },
       { q: "Quelle est la difficulté du trek du Mgoun ?", a: "Expert. Le Jbel Mgoun culmine à 4 068 m, l'itinéraire franchit de hauts cols et des gorges sur sept jours, et il n'existe pas de sortie facile à mi-parcours. Il s'adresse à des randonneurs ayant déjà fait des itinéraires de plusieurs jours en montagne, pas à un premier trek marocain — pour cela, voyez le [trek des villages du Haut Atlas en 3 jours](/fr/tours/atlas-mountains-3day-trek)." },
       { q: "Qu'est-ce qui n'est pas inclus ?", a: "L'assurance voyage et médicale, obligatoire ; le matériel technique d'alpinisme ; et les pourboires pour le guide, le cuisinier et les muletiers. Tout le reste, y compris tous les repas des sept jours et les frais de parc national, est couvert." },
@@ -4031,7 +4031,6 @@ répartit proprement.
 - **Tous les repas** — pas seulement la demi-pension
 - **Caravane de mules** pour le matériel et le campement
 - **Nuits chez des familles berbères et sous tente** dans des villages isolés
-- **Communication satellite d'urgence** — il n'y a pas de réseau sur une grande partie
 - **Frais de parc national**
 
 Non inclus : assurance voyage et médicale (obligatoire), matériel technique

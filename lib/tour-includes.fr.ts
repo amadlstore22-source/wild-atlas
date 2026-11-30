@@ -117,7 +117,6 @@ export const TOUR_INCLUDES: Record<string, { includes: string[]; excludes: strin
       "Tous les repas pendant le circuit",
       "Équipe de mulets pour le matériel",
       "Nuits chez l'habitant berbère et camping",
-      "Communication satellite d'urgence",
       "Frais d'entrée au parc national",
     ],
     excludes: [

@@ -6349,7 +6349,7 @@ factor in whether people actually reach a summit.
     seoDescription:
       "What a 7-day Mgoun Massif traverse costs in 2026: expert guide, mule team, homestays and camping itemised.",
     faq: [
-      { q: "How much does a Mgoun Massif trek cost?", a: "Our [7-day Mgoun traverse](/en/tours/mgoun-massif-trek) is €760 per person for two, €596 at six, or €1,350 solo, including the expert high-mountain guide, all meals, the mule team, Berber family homestays and camping, satellite communication and national park fees. Arranging seven days of the same support independently is difficult to price below it, because the mule team and cook are fixed costs whatever the group size." },
+      { q: "How much does a Mgoun Massif trek cost?", a: "Our [7-day Mgoun traverse](/en/tours/mgoun-massif-trek) is €760 per person for two, €596 at six, or €1,350 solo, including the expert high-mountain guide, all meals, the mule team, Berber family homestays and camping, and national park fees. Arranging seven days of the same support independently is difficult to price below it, because the mule team and cook are fixed costs whatever the group size." },
       { q: "Why is Mgoun more expensive per day than Toubkal?", a: "Toubkal has a refuge system and a road head at Imlil. Mgoun has neither for most of the route — you carry your accommodation, food and cook with you, which means a full mule team for seven days rather than a single mule to a refuge. The remoteness is the product and also the cost." },
       { q: "How hard is the Mgoun trek?", a: "Expert. Jbel Mgoun is 4,068 m, the route crosses high passes and gorges over seven days, and there is no easy exit partway. It suits trekkers who have done multi-day mountain routes before, not a first Moroccan trek — for that, see the [3-day High Atlas village trek](/en/tours/atlas-mountains-3day-trek)." },
       { q: "What is not included in the Mgoun trek price?", a: "Travel and medical insurance, which is mandatory; technical mountaineering equipment; and tips for the guide, cook and muleteers. Everything else, including all meals for seven days and the national park fees, is covered." },
@@ -6399,7 +6399,6 @@ scales cleanly.
 - **All meals throughout** — not just half board
 - **Mule team** for equipment and camp
 - **Berber family homestays and camping** in remote villages
-- **Emergency satellite communication** — there is no phone signal for much of it
 - **National park fees**
 
 Not included: travel and medical insurance (mandatory), technical mountaineering

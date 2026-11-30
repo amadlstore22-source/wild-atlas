@@ -582,7 +582,7 @@ export const TOURS: Tour[] = [
       "Sept jours à travers le massif du Mgoun, cette partie du Haut Atlas que la fréquentation touristique n'atteint jamais. Le premier jour, 5 heures de route jusqu'à Aït M'hamed et une nuit chez une famille berbère. Le deuxième traverse les Aït Bouguemez — la « vallée heureuse » — jusqu'au campement d'Agouti, à 2 600 m. Le troisième franchit le premier col élevé, le Tizi n'Ait Imi à 3 650 m, avec 1 050 m de dénivelé. Le quatrième commence avant l'aube pour le sommet du Jbel Mgoun à 4 068 m, deuxième plus haut sommet du Maroc, puis descend dans les gorges de la Tessaoute.",
       "Les cinquième et sixième jours sont la raison pour laquelle les trekkeurs expérimentés choisissent ce circuit plutôt qu'un itinéraire vers le Toubkal. Le cinquième traverse les gorges de la Tessaoute aux parois rouges, avec baignade sauvage dans la rivière ; le sixième sort des gorges vers Bou Tharar et une nuit chez une famille du village. Le septième rentre à Marrakech par la vallée des roses, avec une arrivée vers 16 h. Quatre nuits en bivouac, deux chez l'habitant.",
       "Le niveau est expert, et cette classification tient à l'accumulation plutôt qu'à la technique. Aucune journée ne demande de compétences d'alpinisme. Mais ce sont sept jours consécutifs en altitude dans un pays offrant peu de points de sortie, et l'équipe de mulets transporte le campement parce qu'il n'y a nulle part où se réapprovisionner. Quiconque a bouclé le Toubkal sans difficulté et cherche l'étape suivante trouvera ici, réellement, l'étape suivante.",
-      "Par personne : 1 350 € seul, 760 € à deux, 710 € à trois, 680 € à quatre, 625 € à cinq et 596 € à six, dans un groupe limité à huit. Sont inclus un guide de haute montagne diplômé et expert, tous les repas pendant sept jours, l'équipe de mulets, les campements et les nuits chez l'habitant, les frais du parc national et — ce qui mérite d'être souligné sur un trek aussi isolé — un moyen de communication satellite d'urgence.",
+      "Par personne : 1 350 € seul, 760 € à deux, 710 € à trois, 680 € à quatre, 625 € à cinq et 596 € à six, dans un groupe limité à huit. Sont inclus un guide de haute montagne diplômé et expert, tous les repas pendant sept jours, l'équipe de mulets, les campements et les nuits chez l'habitant, et les frais du parc national.",
       "L'assurance voyage et médicale est ici obligatoire et non recommandée, et il faut le lire au pied de la lettre : du troisième au sixième jour, vous êtes très loin d'une route. L'équipement technique d'alpinisme et les pourboires ne sont pas inclus. Si vous comparez ce circuit au Toubkal, la distinction honnête est la suivante : le Toubkal est un sommet que l'on peut insérer dans des vacances, le Mgoun est une expédition qui devient les vacances.",
     ],
     title: "Marrakech au massif du M'Goun — Traversée de 7 jours",
@@ -618,7 +618,6 @@ export const TOURS: Tour[] = [
       "Tous les repas du circuit",
       "Mules pour le portage du matériel",
       "2 nuits chez des familles berbères et 4 nuits en bivouac",
-      "Communication satellite d'urgence",
       "Droits d'entrée du parc national",
     ],
     excludes: [

@@ -1594,7 +1594,7 @@ Sé realista sobre la señal en cuanto dejas las carreteras asfaltadas. En treks
 
 Si tu viaje incluye cualquier trekking de varios días o un tour al desierto de más de un día, compra una SIM de Maroc Telecom; la ventaja de cobertura precisamente en esas situaciones es real y está bien documentada, y la diferencia de precio frente a Orange o Inwi es lo bastante pequeña como para no importar. Si tu viaje es genuinamente solo urbano —Marrakech, Fez, Casablanca, Essaouira, sin noches de montaña o desierto— cualquiera de las tres operadoras te servirá bien, y merece la pena comparar los precios actuales de los paquetes en el quiosco del aeropuerto o en tu primera tienda de teléfonos en lugar de asumir que una es siempre la más barata.
 
-Un apunte concreto: en nuestros [tours al desierto](/es/tours/tour-desierto-4-dias-marrakech) el campamento de Erg Chebbi tiene cobertura decente con Maroc Telecom y casi nula con las demás, mientras que en el [trek del Toubkal](/es/tours/trek-cumbre-toubkal-4-dias) la señal desaparece por encima de Imlil con cualquier operadora. En ambos casos el guía lleva teléfono satelital, así que la SIM es para ti, no para la seguridad del grupo.
+Un apunte concreto: en nuestros [tours al desierto](/es/tours/tour-desierto-4-dias-marrakech) el campamento de Erg Chebbi tiene cobertura decente con Maroc Telecom y casi nula con las demás, mientras que en el [trek del Toubkal](/es/tours/trek-cumbre-toubkal-4-dias) la señal desaparece por encima de Imlil con cualquier operadora.
 `,
   },
   {
@@ -3964,7 +3964,7 @@ llega de verdad a la cumbre.
     seoDescription:
       "Lo que cuesta una travesía del Mgoun de 7 días en 2026: guía experto, recua de mulas, alojamiento en casas bereberes y acampada.",
     faq: [
-      { q: "¿Cuánto cuesta un trek al macizo del Mgoun?", a: "Nuestra [travesía del Mgoun de 7 días](/es/tours/mgoun-massif-trek) cuesta 760 € por persona, e incluye el guía experto de alta montaña, todas las comidas, la recua de mulas, alojamiento en casas de familias bereberes y acampada, comunicación por satélite y las tasas del parque nacional. Organizar siete días con el mismo apoyo por tu cuenta es difícil que salga por menos, porque la recua y el cocinero son costes fijos sea cual sea el tamaño del grupo." },
+      { q: "¿Cuánto cuesta un trek al macizo del Mgoun?", a: "Nuestra [travesía del Mgoun de 7 días](/es/tours/mgoun-massif-trek) cuesta 760 € por persona, e incluye el guía experto de alta montaña, todas las comidas, la recua de mulas, alojamiento en casas de familias bereberes y acampada, y las tasas del parque nacional. Organizar siete días con el mismo apoyo por tu cuenta es difícil que salga por menos, porque la recua y el cocinero son costes fijos sea cual sea el tamaño del grupo." },
       { q: "¿Por qué el Mgoun cuesta más por día que el Toubkal?", a: "El Toubkal tiene sistema de refugios y una carretera hasta Imlil. El Mgoun no tiene ninguna de las dos cosas en la mayor parte de la ruta: llevas contigo el alojamiento, la comida y el cocinero, lo que implica una recua completa durante siete días en lugar de una sola mula hasta un refugio. El aislamiento es el producto y también el coste." },
       { q: "¿Qué dificultad tiene el trek del Mgoun?", a: "Experto. El Jbel Mgoun mide 4.068 m, la ruta cruza collados altos y gargantas durante siete días, y no hay salida fácil a mitad de camino. Es para quien ya ha hecho rutas de montaña de varios días, no para un primer trek marroquí: para eso está el [trek de 3 días por los pueblos del Alto Atlas](/es/tours/atlas-mountains-3day-trek)." },
       { q: "¿Qué no está incluido?", a: "El seguro de viaje y médico, que es obligatorio; el equipo técnico de alpinismo; y las propinas para el guía, el cocinero y los muleteros. Todo lo demás, incluidas todas las comidas de los siete días y las tasas del parque nacional, está cubierto." },
@@ -4013,7 +4013,6 @@ principal y se reparte con limpieza.
 - **Todas las comidas**, no solo media pensión
 - **Recua de mulas** para material y campamento
 - **Casas de familias bereberes y acampada** en pueblos remotos
-- **Comunicación por satélite de emergencia** — no hay cobertura en buena parte
 - **Tasas del parque nacional**
 
 No incluye: seguro de viaje y médico (obligatorio), equipo técnico de alpinismo y

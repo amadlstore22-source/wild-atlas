@@ -573,7 +573,7 @@ export const TOURS: Tour[] = [
       "Siete días cruzando el macizo del Mgoun, que es la parte del Alto Atlas a la que el tránsito de trekking nunca llega. El primer día son 5 horas de carretera hasta Aït M'hamed y una noche con una familia bereber. El segundo atraviesa el Aït Bouguemez —el «valle feliz»— hasta acampar en Agouti, a 2.600 m. El tercero cruza el primer puerto alto, el Tizi n'Ait Imi a 3.650 m, con 1.050 m de desnivel. El cuarto arranca antes del amanecer para coronar el Jbel Mgoun, de 4.068 m, la segunda cumbre más alta de Marruecos, y baja después a la garganta del Tessaoute.",
       "Los días quinto y sexto son la razón por la que los trekkers con experiencia eligen esto en lugar de una ruta al Toubkal. El quinto recorre la garganta del Tessaoute, de paredes rojas, con baño salvaje en el río; el sexto sale de la garganta hacia Bou Tharar y una noche con una familia de la aldea. El séptimo regresa a Marrakech por el valle de las rosas y termina hacia las 16:00. Cuatro noches de acampada y dos con familias.",
       "Está clasificado como experto, y la clasificación tiene que ver con la acumulación más que con la técnica. Ningún día exige conocimientos de alpinismo. Pero son siete días consecutivos en altura, en un territorio con pocos puntos de salida, y el equipo de mulas transporta el campamento porque no hay dónde reabastecerse. Quien haya hecho el Toubkal con comodidad y busque el siguiente paso encontrará que esto es, realmente, el siguiente paso.",
-      "Por persona: 1.350 € en solitario, 760 € para dos, 710 € para tres, 680 € para cuatro, 625 € para cinco y 596 € para seis, en un grupo limitado a ocho. Incluye un guía de alta montaña titulado y experto, todas las comidas durante siete días, el equipo de mulas, los campamentos y las estancias con familias, las tasas del parque nacional y —algo digno de mención en un trek tan remoto— comunicación por satélite de emergencia.",
+      "Por persona: 1.350 € en solitario, 760 € para dos, 710 € para tres, 680 € para cuatro, 625 € para cinco y 596 € para seis, en un grupo limitado a ocho. Incluye un guía de alta montaña titulado y experto, todas las comidas durante siete días, el equipo de mulas, los campamentos y las estancias con familias, y las tasas del parque nacional.",
       "Aquí el seguro de viaje y médico es obligatorio y no recomendable, y conviene leerlo tal cual: del tercer al sexto día se está muy lejos de una carretera. El equipo técnico de alpinismo y las propinas no están incluidos. Si compara esto con el Toubkal, la distinción honesta es que el Toubkal es una cima que cabe dentro de unas vacaciones y el Mgoun es una expedición que se convierte en las vacaciones.",
     ],
     title: "Marrakech al Macizo del M'Goun — Travesía de 7 Días",
@@ -609,7 +609,6 @@ export const TOURS: Tour[] = [
       "Todas las comidas del circuito",
       "Mulas para el transporte del equipaje",
       "2 noches con familias bereberes y 4 noches de acampada",
-      "Comunicación satelital de emergencia",
       "Tasas del parque nacional",
     ],
     excludes: [

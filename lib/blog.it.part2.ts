@@ -1588,7 +1588,7 @@ Sii realistico sul segnale una volta lasciate le strade asfaltate. Nei trekking 
 
 Se il tuo viaggio include qualsiasi trekking di più giorni o un tour desertico oltre un solo giorno, compra una SIM Maroc Telecom: il vantaggio di copertura esattamente in quelle situazioni è reale e ben documentato, e la differenza di prezzo rispetto a Orange o Inwi è abbastanza piccola da non contare. Se il tuo viaggio è genuinamente solo urbano, Marrakech, Fes, Casablanca, Essaouira, senza notti in montagna o nel deserto, uno qualsiasi dei tre operatori ti servirà bene, e vale la pena confrontare i prezzi attuali dei pacchetti al chiosco aeroportuale o al tuo primo negozio di telefonia piuttosto che presumere che uno sia sempre il più economico.
 
-Vale la pena dirlo: sui nostri [tour nel deserto](/it/tours/tour-deserto-4-giorni-marrakech) il campo a Erg Chebbi ha copertura Maroc Telecom discreta e praticamente nulla con gli altri, mentre sul [trek del Toubkal](/it/tours/trek-cima-toubkal-4-giorni) il segnale sparisce sopra Imlil con qualsiasi operatore. In entrambi i casi la guida ha un telefono satellitare, quindi la SIM serve a voi, non alla sicurezza del gruppo.
+Vale la pena dirlo: sui nostri [tour nel deserto](/it/tours/tour-deserto-4-giorni-marrakech) il campo a Erg Chebbi ha copertura Maroc Telecom discreta e praticamente nulla con gli altri, mentre sul [trek del Toubkal](/it/tours/trek-cima-toubkal-4-giorni) il segnale sparisce sopra Imlil con qualsiasi operatore.
 `,
   },
   {
@@ -3959,7 +3959,7 @@ determina se si arriva davvero in cima.
     seoDescription:
       "Quanto costa una traversata del Mgoun di 7 giorni nel 2026: guida esperta, carovana di muli, ospitalità berbera e campo, rispetto a un pacchetto da 760 €.",
     faq: [
-      { q: "Quanto costa un trek nel massiccio del Mgoun?", a: "La nostra [traversata del Mgoun di 7 giorni](/it/tours/mgoun-massif-trek) costa 760 € a persona, e comprende la guida esperta d'alta montagna, tutti i pasti, la carovana di muli, l'ospitalità presso famiglie berbere e il campo tendato, la comunicazione satellitare e le tasse del parco nazionale. Organizzare sette giorni con lo stesso supporto in autonomia difficilmente costa meno, perché carovana e cuoco sono costi fissi indipendenti dalla dimensione del gruppo." },
+      { q: "Quanto costa un trek nel massiccio del Mgoun?", a: "La nostra [traversata del Mgoun di 7 giorni](/it/tours/mgoun-massif-trek) costa 760 € a persona, e comprende la guida esperta d'alta montagna, tutti i pasti, la carovana di muli, l'ospitalità presso famiglie berbere e il campo tendato e le tasse del parco nazionale. Organizzare sette giorni con lo stesso supporto in autonomia difficilmente costa meno, perché carovana e cuoco sono costi fissi indipendenti dalla dimensione del gruppo." },
       { q: "Perché il Mgoun costa più al giorno del Toubkal?", a: "Il Toubkal ha un sistema di rifugi e una strada fino a Imlil. Il Mgoun non ha né l'uno né l'altra per gran parte del percorso: porti con te alloggio, cibo e cuoco, il che significa una carovana completa per sette giorni invece di un singolo mulo fino a un rifugio. L'isolamento è il prodotto ed è anche il costo." },
       { q: "Quanto è difficile il trek del Mgoun?", a: "Esperto. Il Jbel Mgoun è alto 4.068 m, il percorso attraversa alti valichi e gole in sette giorni, e non c'è una via d'uscita facile a metà strada. È adatto a chi ha già fatto itinerari di montagna di più giorni, non a un primo trek marocchino — per quello c'è il [trek dei villaggi dell'Alto Atlante di 3 giorni](/it/tours/atlas-mountains-3day-trek)." },
       { q: "Cosa non è incluso?", a: "L'assicurazione di viaggio e sanitaria, che è obbligatoria; l'attrezzatura alpinistica tecnica; e le mance per guida, cuoco e mulattieri. Tutto il resto, compresi tutti i pasti dei sette giorni e le tasse del parco nazionale, è coperto." },
@@ -4008,7 +4008,6 @@ in modo netto.
 - **Tutti i pasti** — non solo mezza pensione
 - **Carovana di muli** per attrezzatura e campo
 - **Ospitalità presso famiglie berbere e campo tendato** in villaggi remoti
-- **Comunicazione satellitare d'emergenza** — per gran parte del percorso non c'è segnale
 - **Tasse del parco nazionale**
 
 Non incluso: assicurazione di viaggio e sanitaria (obbligatoria), attrezzatura

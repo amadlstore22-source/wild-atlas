@@ -3966,7 +3966,7 @@ Einzelfaktor dafür, ob Menschen tatsächlich oben ankommen.
     seoDescription:
       "Was eine 7-tägige Mgoun-Durchquerung 2026 kostet: Expertenführer, Maultierkarawane, Übernachtungen bei Berberfamilien und Camping.",
     faq: [
-      { q: "Was kostet ein Trek im Mgoun-Massiv?", a: "Unsere [7-tägige Mgoun-Durchquerung](/de/tours/mgoun-massif-trek) kostet 760 € pro Person, inklusive erfahrenem Hochgebirgsführer, aller Mahlzeiten, der Maultierkarawane, Übernachtungen bei Berberfamilien und im Zelt, Satellitenkommunikation und Nationalparkgebühren. Sieben Tage mit derselben Unterstützung eigenständig zu organisieren wird kaum günstiger, weil Karawane und Koch Fixkosten sind, unabhängig von der Gruppengröße." },
+      { q: "Was kostet ein Trek im Mgoun-Massiv?", a: "Unsere [7-tägige Mgoun-Durchquerung](/de/tours/mgoun-massif-trek) kostet 760 € pro Person, inklusive erfahrenem Hochgebirgsführer, aller Mahlzeiten, der Maultierkarawane, Übernachtungen bei Berberfamilien und im Zelt sowie Nationalparkgebühren. Sieben Tage mit derselben Unterstützung eigenständig zu organisieren wird kaum günstiger, weil Karawane und Koch Fixkosten sind, unabhängig von der Gruppengröße." },
       { q: "Warum kostet der Mgoun pro Tag mehr als der Toubkal?", a: "Der Toubkal hat ein Hüttensystem und eine Straße bis Imlil. Der Mgoun hat auf dem größten Teil der Route beides nicht — Sie tragen Unterkunft, Verpflegung und Koch mit sich, was eine komplette Karawane über sieben Tage bedeutet statt eines einzelnen Maultiers zur Hütte. Die Abgeschiedenheit ist das Produkt und zugleich der Kostenfaktor." },
       { q: "Wie schwer ist der Mgoun-Trek?", a: "Experten-Niveau. Der Jbel Mgoun ist 4.068 m hoch, die Route überquert in sieben Tagen hohe Pässe und Schluchten, und es gibt unterwegs keinen einfachen Ausstieg. Er eignet sich für Trekker mit mehrtägiger Bergerfahrung, nicht für einen ersten Marokko-Trek — dafür siehe den [3-Tages-Dorftrek im Hohen Atlas](/de/tours/atlas-mountains-3day-trek)." },
       { q: "Was ist nicht enthalten?", a: "Reise- und Krankenversicherung, die verpflichtend ist; technische Bergsteigerausrüstung; und Trinkgelder für Führer, Koch und Maultiertreiber. Alles Übrige, einschließlich aller Mahlzeiten der sieben Tage und der Nationalparkgebühren, ist abgedeckt." },
@@ -4016,7 +4016,6 @@ sauber skaliert.
 - **Alle Mahlzeiten** — nicht nur Halbpension
 - **Maultierkarawane** für Ausrüstung und Lager
 - **Übernachtungen bei Berberfamilien und Camping** in abgelegenen Dörfern
-- **Satellitenkommunikation für Notfälle** — auf weiten Strecken gibt es kein Netz
 - **Nationalparkgebühren**
 
 Nicht enthalten: Reise- und Krankenversicherung (verpflichtend), technische

@@ -1298,14 +1298,19 @@ L'Anti-Atlas possède une avifaune exceptionnelle. Le **rougequeue de Moussier**
     heroImage:
       "/gallery/blog-fes-medina-travel-guide.jpg",
     category: "culture",
-    readTime: 9,
+    readTime: 11,
     publishedAt: "2025-12-15",
-    updatedAt: "2026-11-01",
+    updatedAt: "2026-12-01",
     tags: ["Fès", "médina marocaine", "tannerie Chouara", "villes impériales"],
     seoTitle: "Guide de voyage de la médina de Fès 2026",
     seoDescription:
       "Le guide de voyage complet de Fès el-Bali — les tanneries Chouara, Al-Qaraouiyine, la médersa Bou Inania.",
     relatedTours: ["marrakech-to-fes-3day", "agadir-to-fes-4day"],
+    faq: [
+      { q: "Combien de jours faut-il à Fès ?", a: "Deux jours pleins dans la médina : un avec un guide et un seul. Ajoutez un troisième jour pour une sortie à Meknès et Volubilis ou dans la forêt de cèdres du Moyen Atlas. Une journée suffit pour voir la médina, pas pour la connaître." },
+      { q: "Peut-on visiter Chefchaouen en excursion d'une journée depuis Fès ?", a: "C'est possible, mais Chefchaouen est à environ 190 km de Fès par la route, soit 3 heures à 3 h 30 dans chaque sens : six à sept heures de route pour quelques heures en ville. Mieux vaut y passer une nuit. Notre [circuit de 4 jours de Marrakech à Chefchaouen](/fr/tours/marrakech-chefchaouen-4-jours) procède ainsi, avec Volubilis sur la route depuis Fès." },
+      { q: "Volubilis est-elle une excursion facile depuis Fès ?", a: "Volubilis est à environ 68 km de Fès, soit une heure et demie de route, et demande deux heures sur place. La plupart des visiteurs y ajoutent Moulay Idriss et Meknès, ce qui fait une journée de 10 à 11 heures. Si votre itinéraire passe déjà entre Rabat ou Chefchaouen et Fès, visitez-la en chemin." },
+    ],
     content: `
 ## Pourquoi Fès est différente de Marrakech
 
@@ -1313,7 +1318,17 @@ Marrakech est spectaculaire. Fès est plus profonde. Là où Marrakech a absorb�
 
 Fès el-Bali (le vieux Fès) remonte à 789 apr. J.-C., lorsque Idriss Ier, fondateur de la première dynastie islamique du Maroc, établit une agglomération sur une rive du fleuve ici. La ville telle qu'on la comprend vraiment aujourd'hui vient toutefois de son fils : Idriss II fonda une seconde agglomération sur la rive opposée vers 808 apr. J.-C. et en fit sa capitale, et les deux villes fortifiées rivales — chacune avec sa propre mosquée, ses propres portes, sa propre identité — sont restées plus ou moins séparées pendant près de trois siècles jusqu'à ce que la dynastie almoravide les unifie finalement en une seule ville au XIe siècle. Cette origine à deux agglomérations explique en partie pourquoi la vieille médina se lit encore, pour un œil attentif, comme deux villes ayant grandi ensemble plutôt qu'une seule planifiée dès le départ. Fès a été désignée site du patrimoine mondial de l'UNESCO en 1981. C'est l'une des plus grandes zones urbaines sans voitures au monde, le siège de la plus ancienne université en activité continue (Al-Qaraouiyine, fondée en 859 apr. J.-C.), et le foyer d'artisanats — maroquinerie, métallurgie, poterie, tissage, sculpture sur bois — restés largement inchangés depuis la période médiévale.
 
-Prévoyez deux jours entiers minimum. Un seul ne suffit pas.
+## Combien de jours prévoir à Fès
+
+Deux jours pleins dans la médina, et un troisième si vous voulez voir ce qui l'entoure.
+
+| Temps à Fès | Ce que cela vous donne |
+|---|---|
+| 1 jour | La médina avec un guide : les tanneries Chouara, la Qaraouiyine depuis ses portes, la médersa Bou Inania et les souks, toujours organisés par métier. Vous voyez Fès, sans vraiment la connaître. |
+| 2 jours | La durée que nous conseillons. Le premier jour avec un guide, le second seul : le Mellah, le quartier andalou et les ruelles aperçues la veille, à votre rythme. |
+| 3 jours | Deux jours dans la médina et une journée dehors : Meknès et Volubilis, ou la forêt de cèdres du Moyen Atlas. Les excursions sont détaillées plus bas. |
+
+Arrivez la veille de votre premier jour de médina : la journée entière sera consacrée à marcher, pas à arriver.
 
 ## Les tanneries Chouara
 
@@ -1351,6 +1366,21 @@ Fès possède l'un des plus anciens quartiers juifs d'Afrique du Nord, établi e
 - **La meilleure heure est l'aube.** La médina s'éveille tôt — boulangers, bouchers et marchands d'épices commencent avant 6h00. Une promenade matinale, quand la lumière est basse et que la ville vaque à ses propres affaires plutôt que de se donner en spectacle pour les touristes, est extraordinaire.
 - **Logez à l'intérieur de la médina.** Un riad à l'intérieur des remparts de la médina — même modeste — vous donne accès à la ville à ses meilleures heures. Les riads en périphérie de Fès (Ville Nouvelle) passent à côté de l'essentiel.
 
+
+## Excursions depuis Fès : ce qui tient dans une journée
+
+Les distances sont calculées par la route depuis Bab Bou Jeloud, la porte principale de la vieille médina, et les temps de trajet s'entendent sans arrêt.
+
+| Excursion | Distance par la route | Trajet aller | Temps à prévoir sur place | Notre avis |
+|---|---|---|---|---|
+| Meknès | environ 73 km | environ 1 heure | de 1 h 30 à une demi-journée | Une demi-journée facile. Bab Mansour et les greniers royaux justifient le déplacement. |
+| Volubilis et Moulay Idriss | environ 68 km | environ 1 h 30 | 2 heures à Volubilis | Avec Meknès en plus, la journée dure 10 à 11 heures, surtout en voiture. |
+| Ifrane et la forêt de cèdres d'Azrou | 69 à 87 km | 1 h 15 à 1 h 35 | une demi-journée | Forêt de cèdres et magots sauvages. En hiver, la neige peut fermer ces routes pendant des heures. |
+| Chefchaouen | environ 190 km | 3 heures à 3 h 30 | au moins une demi-journée | Possible, mais six à sept heures de route pour quelques heures en ville. Mieux vaut y dormir. |
+
+Ce qui fait une longue excursion depuis Fès n'est souvent qu'un court arrêt sur une route qui va déjà dans cette direction. Volubilis et Meknès se trouvent entre Rabat et Fès, c'est ainsi que notre [circuit de 5 jours de Casablanca à Marrakech](/fr/tours/casablanca-fes-sahara-marrakech-5day) les visite, et entre Fès et Chefchaouen, au jour 3 de notre [circuit de 4 jours de Marrakech à Chefchaouen](/fr/tours/marrakech-chefchaouen-4-jours). Le [circuit des villes impériales](/fr/tours/villes-imperiales-marrakech-5-jours) y passe au jour 2, en remontant vers le nord. La forêt de cèdres d'Ifrane et d'Azrou se trouve sur la route entre Fès et le Sahara.
+
+Pour chaque lieu en détail : [Meknès et Moulay Idriss](/fr/blog/meknes-moulay-idriss-guide), [Volubilis](/fr/blog/volubilis-ruines-romaines) et [Chefchaouen](/fr/blog/chefchaouen-complete-travel-guide).
 
 ## Une journée guidée à Fès
 

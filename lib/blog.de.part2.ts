@@ -3197,9 +3197,9 @@ weil Akklimatisierung Sie nach oben bringt.
     heroImage: "/gallery/ifni-lake-from-the-pass.jpg",
     category: "trekking",
     region: "atlas-mountains",
-    readTime: 8,
+    readTime: 10,
     publishedAt: "2026-08-01",
-    updatedAt: "2026-08-01",
+    updatedAt: "2026-12-01",
     tags: ["Toubkal Runde Preis", "Ifni-See Trek", "Toubkal 6 Tage", "Trekking Hoher Atlas Preis", "Toubkal-Massiv"],
     seoTitle: "6-Tages-Toubkal-Runde: Kosten 2026",
     seoDescription:
@@ -3210,6 +3210,7 @@ weil Akklimatisierung Sie nach oben bringt.
       { q: "Warum kostet die Runde pro Tag mehr als der Gipfeltrek?", a: "Weil sie das Hüttennetz verlässt. Die Runde quert zum Ifni-See und in die Südtäler, wo es keine Hütten gibt, sodass die Nächte sich auf Berghütten, Dorf-Gîtes und Zeltlager verteilen — und Zelten bedeutet zusätzliche Maultiere, einen Koch und Material. Das sind echte Mehrkosten, kein Aufschlag." },
       { q: "Lohnt sich der Ifni-See als Ergänzung zu einer Toubkal-Reise?", a: "Wenn Sie die Tage haben, ja. Der Ifni-See ist der einzige permanente See im Hohen Atlas, in einem Kessel unterhalb der Südseite des Massivs, und ihn zu erreichen bedeutet, einen hohen Pass zu queren, den die meisten Toubkal-Besucher nie sehen. Die Gipfelrouten zeigen Ihnen den Berg; die Runde zeigt Ihnen das Gebirge ringsum." },
       { q: "Was ist im Preis der 6-Tages-Runde nicht enthalten?", a: "Reiseversicherung, persönliche Trekkingausrüstung einschließlich Schlafsack für die Zeltnächte, und Trinkgeld für Führer, Koch und Maultiertreiber — typischerweise 150–200 MAD pro Tag für den Bergführer und 70–100 MAD für den Maultiertreiber, von der Gruppe. Alles andere, einschließlich aller fünf Nächte, sämtlicher Mahlzeiten, der Maultiere und der Parkgebühren, ist enthalten." },
+      { q: "Wie verläuft die 6-tägige Toubkal-Runde?", a: "Von Imlil nach Tachedirt (2.300 m) an Tag 1; über den Tizi Likemt (3.555 m) nach Azib Likemt an Tag 2; über den Tizi n'Ourai ins Dorf Amsouzart (1.740 m) an Tag 3; hinauf zum Ifni-See (2.295 m) an Tag 4; über den Tizi n'Ouanoums (3.664 m) zur Toubkal-Hütte (3.207 m) an Tag 5; und an Tag 6 der Gipfel (4.167 m) mit dem Abstieg nach Imlil. Übernachtet wird abwechselnd in Dorf-Gîtes, im Zeltlager und in der Hütte." },
     ],
     content: `
 ## Die kurze Antwort
@@ -3256,6 +3257,31 @@ Verkehrs von Imlil sehen.
 Ifni liegt in einem Felskessel unter der Südwand, erreichbar über einen hohen Pass. Die
 meisten, die den Toubkal besteigen, sehen ihn nie, weil die Normalroute durch dasselbe Tal
 hinauf und wieder hinunter führt.
+
+## Die Route, Tag für Tag
+
+Die Runde verlässt Imlil nach Osten, zieht auf der Südseite des Massivs bis zum Ifni-See und kehrt über den Tizi n'Ouanoums zur Toubkal-Hütte zurück. Der Gipfel ist also das Letzte, was Sie besteigen.
+
+| Tag | Route | Höchster Punkt | Gehzeit | Auf / ab | Übernachtung |
+|---|---|---|---|---|---|
+| 1 | Marrakesch → Imlil → Tachedirt (2.300 m) | 2.300 m | 4–5 Std. | +560 m | Dorf-Gîte |
+| 2 | Tachedirt → Tizi Likemt → Azib Likemt (2.250 m) | 3.555 m | 6–7 Std. | +1.255 m / −1.305 m | Zeltlager |
+| 3 | Azib Likemt → Tizi n'Ourai → Amsouzart (1.740 m) | Tizi n'Ourai | etwa 6 Std., ≈14 km | netto −510 m, über einen Pass | Dorf-Gîte |
+| 4 | Amsouzart → Ifni-See (2.295 m) | 2.295 m | 4–5 Std. | +555 m | Zeltlager |
+| 5 | Ifni-See → Tizi n'Ouanoums → Toubkal-Hütte (3.207 m) | 3.664 m | 6–7 Std. | +1.370 m / −460 m | Berghütte |
+| 6 | Toubkal-Gipfel → Imlil → Marrakesch | 4.167 m | 7–8 Std. | +960 m / −2.430 m | Rückkehr |
+
+Tag 1 beginnt mit der anderthalbstündigen Fahrt von Marrakesch nach Imlil, Tag 6 endet mit derselben Fahrt zurück.
+
+Zwei Dinge fallen auf. Die beiden großen Pässe, der Tizi Likemt mit 3.555 m und der Tizi n'Ouanoums mit 3.664 m, bedeuten jeweils mehr als 1.200 Höhenmeter Aufstieg an einem Tag. Und die Übernachtungen wechseln ständig, Gîte, Zelt, Gîte, Zelt, Hütte, sodass die Wanderung durch Dörfer und Sommerweiden führt, statt dasselbe Tal hinauf und hinunter.
+
+## Warum der Gipfel am Ende der Runde leichter fällt
+
+Am Gipfelmorgen sind Sie fünf Tage lang zwischen 1.740 m und 3.664 m gewandert und haben tiefer geschlafen als die Pässe, die Sie überquert haben. Der Gipfel sind die letzten 960 Höhenmeter einer Woche, die Sie bereits in der Höhe verbracht haben. Bei der [2-tägigen Besteigung](/de/tours/toubkal-besteigung-2-tage) geht es in rund dreißig Stunden von Marrakesch auf 4.167 m. Erst der allmähliche Höhengewinn lässt den Körper sich anpassen; unser [Ratgeber zur Höhenkrankheit am Toubkal](/de/blog/hoehenkrankheit-toubkal) erklärt, warum.
+
+## Wann man sie geht
+
+Für die hier beschriebene Wanderrunde sind Mai bis Juni oder September bis Oktober ideal: lange Tage, weitgehend schneefreie Pässe und stabiles Wetter. Etwa von November bis April liegt auf beiden Pässen und am Gipfel Schnee. Dann brauchen Sie Steigeisen und Pickel, die sich in Imlil leihen lassen, und einen für Winterbedingungen qualifizierten Guide, und aus der Wanderung wird eine Hochtour. Monat für Monat: [das Wetter am Toubkal](/de/blog/toubkal-weather-by-month) und [der Toubkal im Winter](/de/blog/toubkal-in-winter-what-to-expect).
 
 ## Die Gruppengröße ist auch hier der Hebel
 

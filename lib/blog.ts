@@ -1420,14 +1420,19 @@ The Anti-Atlas has exceptional birdlife. **Moussier's Redstart** is endemic to M
     heroImage:
       "/gallery/blog-fes-medina-travel-guide.jpg",
     category: "culture",
-    readTime: 9,
+    readTime: 11,
     publishedAt: "2025-12-15",
-    updatedAt: "2026-11-01",
+    updatedAt: "2026-12-01",
     tags: ["Fes", "Fez", "Morocco medina", "Chouara tannery", "imperial cities"],
     seoTitle: "Fes Medina Travel Guide 2026",
     seoDescription:
       "The complete travel guide to Fes el-Bali — the Chouara tanneries, Al-Qarawiyyin, Medersa Bou Inania.",
     relatedTours: ["marrakech-to-fes-3day", "agadir-to-fes-4day"],
+    faq: [
+      { q: "How many days do you need in Fes?", a: "Two full days in the medina: one with a guide and one on your own. Add a third day for a trip out to Meknes and Volubilis or the Middle Atlas cedar forest. One day is enough to see the medina but not to get to know it." },
+      { q: "Can you visit Chefchaouen as a day trip from Fes?", a: "You can, but Chefchaouen is about 190 km from Fes by road, three to three and a half hours each way, so the day is six to seven hours of driving for a few hours in town. A night there is far better. Our [4-day Marrakech to Chefchaouen tour](/en/tours/marrakech-to-chefchaouen-4day) does it that way, with Volubilis on the road from Fes." },
+      { q: "Is Volubilis an easy day trip from Fes?", a: "Volubilis is about 68 km from Fes, around an hour and a half by road, and needs two hours on site. Most people add Moulay Idriss and Meknes, which makes a 10 to 11 hour day. If your route already runs between Rabat or Chefchaouen and Fes, see it on the way instead." },
+    ],
     content: `
 ## Why Fes Is Different from Marrakech
 
@@ -1435,7 +1440,17 @@ Marrakech is spectacular. Fes is deeper. Where Marrakech has absorbed centuries 
 
 Fes el-Bali (Old Fes) traces back to 789 AD, when Idris I, founder of Morocco's first Islamic dynasty, established a settlement on one bank of the river here. The city as it's really understood today, though, came from his son: Idris II founded a second settlement on the opposite bank around 808 AD and made it his capital, and the two rival walled towns — each with its own mosque, its own gates, its own identity — stood more or less separately for nearly three centuries until the Almoravid dynasty finally unified them into one city in the 11th century. That two-settlement origin is part of why the old medina still reads, to a careful eye, as two cities grown together rather than one planned from scratch. Fes was designated a UNESCO World Heritage Site in 1981. It is one of the world's largest car-free urban areas, the site of the oldest university in continuous operation (Al-Qarawiyyin, founded 859 AD), and home to crafts — leatherwork, metalwork, pottery, weaving, wood carving — that remain largely unchanged from the medieval period.
 
-Give it two full days minimum. One is not enough.
+## How many days Fes needs
+
+Two full days in the medina, and a third if you want to see something outside it.
+
+| Time in Fes | What it gives you |
+|---|---|
+| 1 day | The medina with a guide: the Chouara tanneries, the Al-Qarawiyyin from its doorways, the Medersa Bou Inania and the souks, still laid out by trade. You see Fes, but you do not get to know it. |
+| 2 days | The length we recommend. Day one with a guide, day two on your own: the Mellah, the Andalusian quarter and the lanes you passed the day before, at your own pace. |
+| 3 days | Two days in the medina and one day out: Meknes and Volubilis, or the cedar forest of the Middle Atlas. The day trips are below. |
+
+Arrive the evening before your first medina day, so that the whole day goes on walking rather than arriving.
 
 ## The Chouara Tanneries
 
@@ -1472,6 +1487,21 @@ Fes has one of the oldest Jewish quarters in North Africa, established in 1438. 
 - **Start at Bab Bou Jeloud.** The main gate into the medina. From here, the two main arteries — Talaa Kebira and Talaa Seghira — lead into the heart of the old city.
 - **The best time is dawn.** The medina wakes early — bakers, butchers, and spice merchants begin before 6:00 am. An early morning walk, when the light is low and the city is doing its own business rather than performing for tourists, is extraordinary.
 - **Stay inside the medina.** A riad within the medina walls — even a simple one — gives you access to the city at its best hours. Riads on the outer edge of Fes (Ville Nouvelle) miss the point.
+
+## Day trips from Fes: what fits in a day
+
+Distances are by road from Bab Bou Jeloud, the main gate of the old medina, and the drive times are without stops.
+
+| Day trip | Road distance | Drive each way | Time to allow there | Our view |
+|---|---|---|---|---|
+| Meknes | about 73 km | about 1 hour | 90 minutes to half a day | An easy half day. Bab Mansour and the royal granaries are the reason to go. |
+| Volubilis and Moulay Idriss | about 68 km | about 1 h 30 | 2 hours at Volubilis | With Meknes added it is a 10 to 11 hour day, most of it in the car. |
+| Ifrane and the Azrou cedar forest | 69 to 87 km | 1 h 15 to 1 h 35 | half a day | Cedar forest and wild Barbary macaques. In winter, snow can close these roads for hours. |
+| Chefchaouen | about 190 km | 3 to 3½ hours | at least half a day | Possible, but six to seven hours of driving for a few hours in town. Stay a night instead. |
+
+What is a long day trip from Fes is often a short stop on a road already going that way. Volubilis and Meknes sit between Rabat and Fes, which is how our [5-day Casablanca to Marrakech tour](/en/tours/casablanca-fes-sahara-marrakech-5day) takes them, and between Fes and Chefchaouen, on day 3 of our [4-day Marrakech to Chefchaouen tour](/en/tours/marrakech-to-chefchaouen-4day). The [imperial cities tour](/en/tours/marrakech-imperial-cities-5day) passes them on day 2, on the way north. The cedar forest around Ifrane and Azrou lies on the road between Fes and the Sahara.
+
+For each place in more detail: [Meknes and Moulay Idriss](/en/blog/meknes-moulay-idriss-guide), [Volubilis](/en/blog/volubilis-roman-ruins-guide) and [Chefchaouen](/en/blog/chefchaouen-complete-travel-guide).
 
 ## A guided day in Fes
 
@@ -5568,9 +5598,9 @@ and reaches the refuge from above -- harder, quieter, and better looking.
     heroImage: "/gallery/ifni-lake-from-the-pass.jpg",
     category: "trekking",
     region: "atlas-mountains",
-    readTime: 8,
+    readTime: 10,
     publishedAt: "2026-08-01",
-    updatedAt: "2026-08-09",
+    updatedAt: "2026-12-01",
     tags: ["Toubkal circuit cost", "Ifni Lake trek", "6 day Toubkal", "High Atlas trekking price", "Toubkal massif"],
     seoTitle: "6-Day Toubkal Circuit Cost 2026",
     seoDescription:
@@ -5580,6 +5610,7 @@ and reaches the refuge from above -- harder, quieter, and better looking.
       { q: "Why does the circuit cost more per day than the summit trek?", a: "Because it leaves the refuge network. The circuit crosses to Ifni Lake and the southern valleys where there are no refuges, so nights are split between mountain refuges, village gîtes and camping — and camping means extra mules, a cook, and equipment. That is real additional cost, not a markup." },
       { q: "Is Ifni Lake worth adding to a Toubkal trip?", a: "If you have the days, yes. Lac d'Ifni is the only permanent lake in the High Atlas, sitting in a bowl below the southern side of the massif, and reaching it means crossing a high pass most Toubkal visitors never see. The summit routes show you the mountain; the circuit shows you the range around it." },
       { q: "What is not included in the 6-day circuit price?", a: "Travel insurance, personal trekking equipment including a sleeping bag for the camping nights, and tips for the guide, cook and muleteers — typically 150–200 MAD a day for the guide, 100–150 for the cook and 70–100 per muleteer, from the group. Everything else, including all five nights, every meal, the mules and the park fees, is included." },
+      { q: "What is the route of the 6-day Toubkal circuit?", a: "Imlil to Tachedirt (2,300 m) on day 1; over the Tizi Likemt (3,555 m) to Azib Likemt on day 2; over the Tizi n'Ourai to the village of Amsouzart (1,740 m) on day 3; up to Lake Ifni (2,295 m) on day 4; over the Tizi n'Ouanoums (3,664 m) to the Toubkal Refuge (3,207 m) on day 5; and the summit (4,167 m) with the descent to Imlil on day 6. Nights alternate between village gîtes, camps and the refuge." },
     ],
     content: `
 ## The short answer
@@ -5626,6 +5657,31 @@ fraction of the traffic Imlil does.
 Ifni sits in a rock bowl below the southern face, reached over a pass at altitude. Most
 people who climb Toubkal never see it, because the standard route goes up and back down
 the same valley.
+
+## The route, day by day
+
+The circuit leaves Imlil eastwards, works round the south side of the massif to Lake Ifni, and comes back over the Tizi n'Ouanoums to the Toubkal Refuge, so the summit is the last thing you climb.
+
+| Day | Route | Highest point | Walking | Up / down | Night |
+|---|---|---|---|---|---|
+| 1 | Marrakech → Imlil → Tachedirt (2,300 m) | 2,300 m | 4–5 h | +560 m | Village gîte |
+| 2 | Tachedirt → Tizi Likemt → Azib Likemt (2,250 m) | 3,555 m | 6–7 h | +1,255 m / −1,305 m | Camp |
+| 3 | Azib Likemt → Tizi n'Ourai → Amsouzart (1,740 m) | Tizi n'Ourai | about 6 h, ≈14 km | net −510 m, over a pass | Village gîte |
+| 4 | Amsouzart → Lake Ifni (2,295 m) | 2,295 m | 4–5 h | +555 m | Camp |
+| 5 | Lake Ifni → Tizi n'Ouanoums → Toubkal Refuge (3,207 m) | 3,664 m | 6–7 h | +1,370 m / −460 m | Mountain refuge |
+| 6 | Summit of Toubkal → Imlil → Marrakech | 4,167 m | 7–8 h | +960 m / −2,430 m | Home |
+
+Day 1 starts with the hour-and-a-half drive from Marrakech to Imlil, and day 6 ends with the same drive back.
+
+Two things stand out. The two big passes, the Tizi Likemt at 3,555 m and the Tizi n'Ouanoums at 3,664 m, are each a climb of more than 1,200 m in a day. And the nights keep moving, gîte, camp, gîte, camp, refuge, so the walking passes through villages and summer grazing rather than going up and down the same valley.
+
+## Why the summit is easier at the end of the circuit
+
+By summit morning you have walked for five days between 1,740 m and 3,664 m and slept lower than the passes you crossed. The summit is the last 960 m of a week already spent at altitude. On the [2-day summit](/en/tours/toubkal-summit-2day-marrakech) you go from Marrakech to 4,167 m in about thirty hours. Gaining height gradually is what lets the body adjust; our [guide to altitude sickness on Toubkal](/en/blog/altitude-sickness-toubkal-guide) explains why.
+
+## When to walk it
+
+For the walking circuit described here, aim for May to June or September to October: long days, the passes largely clear of snow, and settled weather. From roughly November to April the two passes and the summit hold snow. You then need crampons and an ice axe, rentable in Imlil, and a guide qualified for winter conditions, and the trek becomes a mountaineering trip. Month by month: [Toubkal weather](/en/blog/toubkal-weather-by-month) and [Toubkal in winter](/en/blog/toubkal-in-winter-what-to-expect).
 
 ## Group size, again, is the lever
 

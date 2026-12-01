@@ -3193,9 +3193,9 @@ coûte plus cher, mais parce que l'acclimatation est ce qui vous mène au sommet
     heroImage: "/gallery/ifni-lake-from-the-pass.jpg",
     category: "trekking",
     region: "atlas-mountains",
-    readTime: 8,
+    readTime: 10,
     publishedAt: "2026-08-01",
-    updatedAt: "2026-08-01",
+    updatedAt: "2026-12-01",
     tags: ["prix circuit Toubkal", "trek lac d'Ifni", "Toubkal 6 jours", "prix trekking Haut Atlas", "massif du Toubkal"],
     seoTitle: "Prix du circuit du Toubkal en 6 jours 2026",
     seoDescription:
@@ -3206,6 +3206,7 @@ coûte plus cher, mais parce que l'acclimatation est ce qui vous mène au sommet
       { q: "Pourquoi le circuit coûte-t-il plus cher par jour que le trek du sommet ?", a: "Parce qu'il quitte le réseau des refuges. Le circuit traverse vers le lac d'Ifni et les vallées du sud où il n'y a pas de refuge, donc les nuits se répartissent entre refuges de montagne, gîtes de village et bivouac — et le bivouac implique des mules supplémentaires, un cuisinier et du matériel. C'est un vrai coût additionnel, pas une marge." },
       { q: "Le lac d'Ifni vaut-il la peine d'être ajouté à un séjour au Toubkal ?", a: "Si vous avez les jours, oui. Le lac d'Ifni est le seul lac permanent du Haut Atlas, dans une cuvette sous le versant sud du massif, et l'atteindre suppose de franchir un col que la plupart des visiteurs du Toubkal ne voient jamais. Les voies du sommet vous montrent la montagne ; le circuit vous montre la chaîne autour." },
       { q: "Qu'est-ce qui n'est pas inclus dans le prix du circuit de 6 jours ?", a: "L'assurance voyage, l'équipement personnel de randonnée y compris un sac de couchage pour les nuits de bivouac, et les pourboires pour le guide, le cuisinier et les muletiers — généralement 150 à 200 MAD par jour pour le guide, 100 à 150 pour le cuisinier et 70 à 100 par muletier, de la part du groupe. Tout le reste, y compris les cinq nuits, tous les repas, les mules et les frais de parc, est inclus." },
+      { q: "Quel est l'itinéraire du circuit du Toubkal en 6 jours ?", a: "D'Imlil à Tachedirt (2 300 m) le jour 1 ; par le Tizi Likemt (3 555 m) jusqu'à Azib Likemt le jour 2 ; par le Tizi n'Ourai jusqu'au village d'Amsouzart (1 740 m) le jour 3 ; montée au lac d'Ifni (2 295 m) le jour 4 ; par le Tizi n'Ouanoums (3 664 m) jusqu'au refuge du Toubkal (3 207 m) le jour 5 ; et le sommet (4 167 m) avec la descente vers Imlil le jour 6. Les nuits alternent entre gîtes de village, bivouacs et refuge." },
     ],
     content: `
 ## La réponse courte
@@ -3252,6 +3253,31 @@ fraction du passage d'Imlil.
 Ifni repose dans une cuvette rocheuse sous la face sud, atteinte par un col en altitude. La
 plupart des gens qui gravissent le Toubkal ne le voient jamais, car la voie normale monte
 et redescend par la même vallée.
+
+## L'itinéraire, jour par jour
+
+Le circuit quitte Imlil vers l'est, contourne le massif par le sud jusqu'au lac d'Ifni, puis revient par le Tizi n'Ouanoums jusqu'au refuge du Toubkal : le sommet est la dernière chose que vous gravissez.
+
+| Jour | Itinéraire | Point culminant | Marche | Montée / descente | Nuit |
+|---|---|---|---|---|---|
+| 1 | Marrakech → Imlil → Tachedirt (2 300 m) | 2 300 m | 4–5 h | +560 m | Gîte de village |
+| 2 | Tachedirt → Tizi Likemt → Azib Likemt (2 250 m) | 3 555 m | 6–7 h | +1 255 m / −1 305 m | Bivouac |
+| 3 | Azib Likemt → Tizi n'Ourai → Amsouzart (1 740 m) | Tizi n'Ourai | environ 6 h, ≈14 km | −510 m au total, par un col | Gîte de village |
+| 4 | Amsouzart → lac d'Ifni (2 295 m) | 2 295 m | 4–5 h | +555 m | Bivouac |
+| 5 | Lac d'Ifni → Tizi n'Ouanoums → refuge du Toubkal (3 207 m) | 3 664 m | 6–7 h | +1 370 m / −460 m | Refuge de montagne |
+| 6 | Sommet du Toubkal → Imlil → Marrakech | 4 167 m | 7–8 h | +960 m / −2 430 m | Retour |
+
+Le jour 1 commence par l'heure et demie de route de Marrakech à Imlil, et le jour 6 se termine par le même trajet en sens inverse.
+
+Deux choses ressortent. Les deux grands cols, le Tizi Likemt à 3 555 m et le Tizi n'Ouanoums à 3 664 m, représentent chacun plus de 1 200 m de montée dans la journée. Et les nuits changent sans cesse, gîte, bivouac, gîte, bivouac, refuge : la marche traverse des villages et des estives au lieu de monter et descendre la même vallée.
+
+## Pourquoi le sommet est plus facile à la fin du circuit
+
+Le matin du sommet, vous avez marché cinq jours entre 1 740 m et 3 664 m et dormi plus bas que les cols franchis. Le sommet n'est que les 960 derniers mètres d'une semaine déjà passée en altitude. Avec l'[ascension en 2 jours](/fr/tours/ascension-toubkal-2-jours), vous passez de Marrakech à 4 167 m en une trentaine d'heures. C'est en prenant de la hauteur progressivement que le corps s'adapte ; notre [guide du mal aigu des montagnes au Toubkal](/fr/blog/mal-aigu-des-montagnes-toubkal) explique pourquoi.
+
+## Quand le faire
+
+Pour le circuit à pied décrit ici, visez mai-juin ou septembre-octobre : de longues journées, des cols en grande partie déneigés et un temps stable. De novembre à avril environ, les deux cols et le sommet sont enneigés. Il faut alors des crampons et un piolet, à louer à Imlil, et un guide qualifié pour les conditions hivernales : le trek devient une course d'alpinisme. Mois par mois : [la météo du Toubkal](/fr/blog/toubkal-weather-by-month) et [le Toubkal en hiver](/fr/blog/toubkal-in-winter-what-to-expect).
 
 ## La taille du groupe, encore une fois, est le levier
 

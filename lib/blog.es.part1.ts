@@ -1298,14 +1298,19 @@ El Anti-Atlas tiene una avifauna excepcional. El **colirrojo de Moussier** es en
     heroImage:
       "/gallery/blog-fes-medina-travel-guide.jpg",
     category: "culture",
-    readTime: 9,
+    readTime: 11,
     publishedAt: "2025-12-15",
-    updatedAt: "2026-11-01",
+    updatedAt: "2026-12-01",
     tags: ["Fez", "medina de Marruecos", "curtiduría Chouara", "ciudades imperiales"],
     seoTitle: "Guía de viaje a la medina de Fez 2026",
     seoDescription:
       "La guía completa de Fez el-Bali: las curtidurías de Chouara, Al-Qarawiyyin, la Medersa Bou Inania y cómo recorrer la ciudad medieval más compleja.",
     relatedTours: ["marrakech-to-fes-3day", "agadir-to-fes-4day"],
+    faq: [
+      { q: "¿Cuántos días se necesitan en Fez?", a: "Dos días completos en la medina: uno con guía y otro por tu cuenta. Añade un tercer día para salir a Mequinez y Volubilis o al bosque de cedros del Atlas Medio. Un día basta para ver la medina, no para conocerla." },
+      { q: "¿Se puede visitar Chefchaouen en una excursión de un día desde Fez?", a: "Se puede, pero Chefchaouen está a unos 190 km de Fez por carretera, de tres horas a tres horas y media en cada sentido: seis o siete horas de coche para unas pocas horas en el pueblo. Es mucho mejor dormir allí. Nuestro [circuito de 4 días de Marrakech a Chefchaouen](/es/tours/marrakech-chefchaouen-4-dias) lo hace así, con Volubilis en la carretera desde Fez." },
+      { q: "¿Volubilis es una excursión fácil desde Fez?", a: "Volubilis está a unos 68 km de Fez, alrededor de una hora y media por carretera, y requiere dos horas de visita. La mayoría añade Moulay Idriss y Mequinez, lo que da un día de 10 a 11 horas. Si tu ruta ya pasa entre Rabat o Chefchaouen y Fez, visítalo de camino." },
+    ],
     content: `
 ## Por qué Fez es distinta de Marrakech
 
@@ -1313,7 +1318,17 @@ Marrakech es espectacular. Fez es más profunda. Mientras Marrakech ha absorbido
 
 Fez el-Bali (la Fez Antigua) se remonta al año 789, cuando Idris I, fundador de la primera dinastía islámica de Marruecos, estableció un asentamiento en una orilla del río de aquí. Pero la ciudad tal como se entiende hoy realmente viene de su hijo: Idris II fundó un segundo asentamiento en la orilla opuesta hacia el año 808 y lo convirtió en su capital, y las dos ciudades amuralladas rivales —cada una con su propia mezquita, sus propias puertas, su propia identidad— permanecieron más o menos separadas durante casi tres siglos hasta que la dinastía almorávide las unificó finalmente en una sola ciudad en el siglo XI. Ese origen de doble asentamiento es parte de la razón por la que la medina antigua todavía se lee, para un ojo atento, como dos ciudades crecidas juntas y no como una planificada desde cero. Fez fue declarada Patrimonio de la Humanidad por la UNESCO en 1981. Es una de las mayores zonas urbanas sin coches del mundo, sede de la universidad más antigua en funcionamiento continuo (Al-Qarawiyyin, fundada en el año 859) y hogar de oficios —marroquinería, metalistería, cerámica, tejeduría, talla de madera— que permanecen en gran medida sin cambios desde la época medieval.
 
-Dedícale dos días completos como mínimo. Uno no es suficiente.
+## Cuántos días necesita Fez
+
+Dos días completos en la medina, y un tercero si quieres ver algo de los alrededores.
+
+| Tiempo en Fez | Lo que te da |
+|---|---|
+| 1 día | La medina con guía: las curtidurías de Chouara, Al-Qarawiyyin desde sus puertas, la medersa Bou Inania y los zocos, todavía organizados por oficios. Ves Fez, pero no llegas a conocerla. |
+| 2 días | La duración que recomendamos. El primer día con guía, el segundo por tu cuenta: el Mellah, el barrio andalusí y los callejones que viste el día anterior, a tu ritmo. |
+| 3 días | Dos días en la medina y uno fuera: Mequinez y Volubilis, o el bosque de cedros del Atlas Medio. Las excursiones están más abajo. |
+
+Llega la tarde anterior a tu primer día en la medina, para que el día entero sea para caminar y no para llegar.
 
 ## Las curtidurías de Chouara
 
@@ -1351,6 +1366,21 @@ Fez tiene uno de los barrios judíos más antiguos del norte de África, estable
 - **La mejor hora es el amanecer.** La medina despierta temprano: panaderos, carniceros y comerciantes de especias empiezan antes de las 6:00. Un paseo de madrugada, cuando la luz es baja y la ciudad se ocupa de sus propios asuntos en lugar de actuar para los turistas, es extraordinario.
 - **Alójate dentro de la medina.** Un riad dentro de las murallas de la medina —incluso uno sencillo— te da acceso a la ciudad en sus mejores horas. Los riads en el extremo exterior de Fez (Ville Nouvelle) se pierden lo esencial.
 
+
+## Excursiones desde Fez: qué cabe en un día
+
+Las distancias son por carretera desde Bab Bou Jeloud, la puerta principal de la medina antigua, y los tiempos de viaje son sin paradas.
+
+| Excursión | Distancia por carretera | Trayecto de ida | Tiempo en destino | Nuestra opinión |
+|---|---|---|---|---|
+| Mequinez | unos 73 km | alrededor de 1 hora | de 90 minutos a media jornada | Media jornada fácil. Bab Mansour y los graneros reales son el motivo para ir. |
+| Volubilis y Moulay Idriss | unos 68 km | alrededor de 1 h 30 | 2 horas en Volubilis | Si añades Mequinez, es un día de 10 a 11 horas, casi todo en coche. |
+| Ifrane y el bosque de cedros de Azrou | de 69 a 87 km | de 1 h 15 a 1 h 35 | media jornada | Bosque de cedros y macacos de Berbería en libertad. En invierno la nieve puede cerrar estas carreteras durante horas. |
+| Chefchaouen | unos 190 km | de 3 a 3 h 30 | al menos media jornada | Es posible, pero son seis o siete horas de coche para unas pocas horas en el pueblo. Mejor dormir allí. |
+
+Lo que desde Fez es una excursión larga suele ser una parada corta en una ruta que ya va en esa dirección. Volubilis y Mequinez quedan entre Rabat y Fez, y así los visita nuestro [circuito de 5 días de Casablanca a Marrakech](/es/tours/casablanca-fes-sahara-marrakech-5day), y entre Fez y Chefchaouen, en el día 3 de nuestro [circuito de 4 días de Marrakech a Chefchaouen](/es/tours/marrakech-chefchaouen-4-dias). El [circuito de las ciudades imperiales](/es/tours/ciudades-imperiales-marrakech-5-dias) pasa por ellos el día 2, camino del norte. El bosque de cedros de Ifrane y Azrou está en la carretera entre Fez y el Sáhara.
+
+Cada lugar con más detalle: [Mequinez y Moulay Idriss](/es/blog/meknes-moulay-idriss-guia), [Volubilis](/es/blog/volubilis-ruinas-romanas) y [Chefchaouen](/es/blog/chefchaouen-complete-travel-guide).
 
 ## Un día con guía en Fez
 

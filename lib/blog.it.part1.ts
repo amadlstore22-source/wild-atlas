@@ -1291,14 +1291,19 @@ L'Anti-Atlante ha una avifauna eccezionale. Il **Codirosso di Moussier** è ende
     heroImage:
       "/gallery/blog-fes-medina-travel-guide.jpg",
     category: "culture",
-    readTime: 9,
+    readTime: 11,
     publishedAt: "2025-12-15",
-    updatedAt: "2026-11-01",
+    updatedAt: "2026-12-01",
     tags: ["Fes", "Fez", "medina in Marocco", "conceria Chouara", "città imperiali"],
     seoTitle: "Guida di viaggio alla medina di Fes 2026",
     seoDescription:
       "La guida a Fès el-Bali: le concerie Chouara, Al-Qaraouiyyin, la madrasa Bou Inania e come orientarsi nella medina.",
     relatedTours: ["marrakech-to-fes-3day", "agadir-to-fes-4day"],
+    faq: [
+      { q: "Quanti giorni servono a Fes?", a: "Due giorni pieni nella medina: uno con la guida e uno da soli. Aggiungete un terzo giorno per un'uscita a Meknes e Volubilis o nella foresta di cedri del Medio Atlante. Un giorno basta per vedere la medina, non per conoscerla." },
+      { q: "Si può visitare Chefchaouen in giornata da Fes?", a: "Si può, ma Chefchaouen è a circa 190 km da Fes su strada, da tre ore a tre ore e mezza per tratta: sei-sette ore di guida per poche ore in paese. Molto meglio passarci una notte. Il nostro [tour di 4 giorni da Marrakech a Chefchaouen](/it/tours/marrakech-chefchaouen-4-giorni) fa proprio così, con Volubilis sulla strada da Fes." },
+      { q: "Volubilis è un'escursione facile da Fes?", a: "Volubilis è a circa 68 km da Fes, circa un'ora e mezza di strada, e richiede due ore di visita. Quasi tutti aggiungono Moulay Idriss e Meknes, e la giornata diventa di 10-11 ore. Se il vostro itinerario passa già tra Rabat o Chefchaouen e Fes, visitatela lungo la strada." },
+    ],
     content: `
 ## Perché Fes è diversa da Marrakech
 
@@ -1306,7 +1311,17 @@ Marrakech è spettacolare. Fes è più profonda. Dove Marrakech ha assorbito sec
 
 Fes el-Bali (la vecchia Fes) risale al 789 d.C., quando Idris I, fondatore della prima dinastia islamica del Marocco, stabilì un insediamento su una sponda del fiume qui. La città come è davvero intesa oggi, però, viene da suo figlio: Idris II fondò un secondo insediamento sulla sponda opposta intorno all'808 d.C. e ne fece la sua capitale, e le due città rivali murate — ciascuna con la propria moschea, le proprie porte, la propria identità — rimasero più o meno separate per quasi tre secoli finché la dinastia almoravide non le unificò infine in un'unica città nell'XI secolo. Quell'origine da due insediamenti è parte del motivo per cui la vecchia medina si legge ancora, a un occhio attento, come due città cresciute insieme piuttosto che una pianificata da zero. Fes è stata dichiarata Patrimonio dell'Umanità UNESCO nel 1981. È una delle più grandi aree urbane al mondo prive di automobili, sede dell'università più antica in funzione ininterrotta (Al-Qarawiyyin, fondata nell'859 d.C.) e ospita mestieri artigianali — lavorazione della pelle, del metallo, ceramica, tessitura, intaglio del legno — rimasti in gran parte immutati dal periodo medievale.
 
-Concedetele almeno due giorni interi. Uno non basta.
+## Quanti giorni servono a Fes
+
+Due giorni pieni nella medina, e un terzo se volete vedere qualcosa dei dintorni.
+
+| Tempo a Fes | Cosa vi dà |
+|---|---|
+| 1 giorno | La medina con una guida: le concerie Chouara, Al-Qarawiyyin dalle sue porte, la medersa Bou Inania e i souk, ancora divisi per mestiere. Vedete Fes, ma non arrivate a conoscerla. |
+| 2 giorni | La durata che consigliamo. Il primo giorno con la guida, il secondo da soli: il Mellah, il quartiere andaluso e i vicoli visti il giorno prima, con i vostri tempi. |
+| 3 giorni | Due giorni nella medina e uno fuori: Meknes e Volubilis, oppure la foresta di cedri del Medio Atlante. Le escursioni sono qui sotto. |
+
+Arrivate la sera prima del vostro primo giorno nella medina, così l'intera giornata va a camminare e non ad arrivare.
 
 ## Le concerie Chouara
 
@@ -1344,6 +1359,21 @@ Fes ha uno dei quartieri ebraici più antichi del Nord Africa, istituito nel 143
 - **Il momento migliore è l'alba.** La medina si sveglia presto — fornai, macellai e commercianti di spezie iniziano prima delle 6:00. Una passeggiata mattutina presto, quando la luce è bassa e la città fa i propri affari invece di esibirsi per i turisti, è straordinaria.
 - **Alloggiate dentro la medina.** Un riad tra le mura della medina — anche uno semplice — vi dà accesso alla città nelle sue ore migliori. I riad ai margini esterni di Fes (Ville Nouvelle) perdono il senso della cosa.
 
+
+## Escursioni da Fes: cosa sta in una giornata
+
+Le distanze sono su strada da Bab Bou Jeloud, la porta principale della medina antica, e i tempi di guida sono senza soste.
+
+| Escursione | Distanza su strada | Viaggio di andata | Tempo sul posto | Il nostro parere |
+|---|---|---|---|---|
+| Meknes | circa 73 km | circa 1 ora | da 90 minuti a mezza giornata | Una mezza giornata facile. Bab Mansour e i granai reali sono il motivo per andarci. |
+| Volubilis e Moulay Idriss | circa 68 km | circa 1 h 30 | 2 ore a Volubilis | Aggiungendo Meknes diventa una giornata di 10-11 ore, quasi tutta in auto. |
+| Ifrane e la foresta di cedri di Azrou | da 69 a 87 km | da 1 h 15 a 1 h 35 | mezza giornata | Foresta di cedri e bertucce selvatiche. In inverno la neve può chiudere queste strade per ore. |
+| Chefchaouen | circa 190 km | da 3 a 3 h 30 | almeno mezza giornata | Si può, ma sono sei-sette ore di guida per poche ore in paese. Meglio dormirci. |
+
+Quella che da Fes è un'escursione lunga spesso è una breve sosta su una strada che va già in quella direzione. Volubilis e Meknes si trovano tra Rabat e Fes, ed è così che le visita il nostro [tour di 5 giorni da Casablanca a Marrakech](/it/tours/casablanca-fes-sahara-marrakech-5day), e tra Fes e Chefchaouen, al giorno 3 del nostro [tour di 4 giorni da Marrakech a Chefchaouen](/it/tours/marrakech-chefchaouen-4-giorni). Il [tour delle città imperiali](/it/tours/citta-imperiali-marrakech-5-giorni) ci passa il giorno 2, salendo verso nord. La foresta di cedri di Ifrane e Azrou si trova sulla strada tra Fes e il Sahara.
+
+Ogni luogo nel dettaglio: [Meknes e Moulay Idriss](/it/blog/meknes-moulay-idriss-guida), [Volubilis](/it/blog/volubilis-rovine-romane) e [Chefchaouen](/it/blog/chefchaouen-complete-travel-guide).
 
 ## Una giornata con la guida a Fès
 

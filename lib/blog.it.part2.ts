@@ -3191,9 +3191,9 @@ di più, ma perché è l'acclimatamento a portarti in cima.
     heroImage: "/gallery/ifni-lake-from-the-pass.jpg",
     category: "trekking",
     region: "atlas-mountains",
-    readTime: 8,
+    readTime: 10,
     publishedAt: "2026-08-01",
-    updatedAt: "2026-08-01",
+    updatedAt: "2026-12-01",
     tags: ["prezzo circuito Toubkal", "trek lago Ifni", "Toubkal 6 giorni", "prezzo trekking Alto Atlante", "massiccio del Toubkal"],
     seoTitle: "Prezzo circuito Toubkal 6 giorni 2026",
     seoDescription:
@@ -3204,6 +3204,7 @@ di più, ma perché è l'acclimatamento a portarti in cima.
       { q: "Perché il circuito costa più al giorno del trek di vetta?", a: "Perché esce dalla rete dei rifugi. Il circuito attraversa verso il lago Ifni e le valli meridionali dove non ci sono rifugi, quindi le notti si dividono tra rifugi di montagna, gîte di villaggio e campo tendato — e il campo comporta muli aggiuntivi, un cuoco e attrezzatura. È un costo reale in più, non un ricarico." },
       { q: "Vale la pena aggiungere il lago Ifni a un viaggio al Toubkal?", a: "Se hai i giorni, sì. Il lago Ifni è l'unico lago permanente dell'Alto Atlante, in una conca sotto il versante sud del massiccio, e raggiungerlo significa valicare un colle in quota che la maggior parte dei visitatori del Toubkal non vede mai. Le vie di vetta ti mostrano la montagna; il circuito ti mostra la catena intorno." },
       { q: "Cosa non è incluso nel prezzo del circuito di 6 giorni?", a: "L'assicurazione di viaggio, l'attrezzatura personale da trekking incluso un sacco a pelo per le notti in tenda, e le mance per guida, cuoco e mulattieri — in genere 150–200 MAD / giorno guida, 70–100 MAD / giorno mulattiere. Tutto il resto, comprese tutte e cinque le notti, tutti i pasti, i muli e le tasse del parco, è incluso." },
+      { q: "Qual è l'itinerario del circuito del Toubkal in 6 giorni?", a: "Da Imlil a Tachedirt (2.300 m) il giorno 1; per il Tizi Likemt (3.555 m) fino ad Azib Likemt il giorno 2; per il Tizi n'Ourai fino al villaggio di Amsouzart (1.740 m) il giorno 3; salita al lago Ifni (2.295 m) il giorno 4; per il Tizi n'Ouanoums (3.664 m) fino al rifugio del Toubkal (3.207 m) il giorno 5; e la vetta (4.167 m) con la discesa a Imlil il giorno 6. Le notti si alternano tra gîte di villaggio, campi e rifugio." },
     ],
     content: `
 ## La risposta breve
@@ -3250,6 +3251,31 @@ del passaggio di Imlil.
 Ifni sta in una conca rocciosa sotto la parete sud, raggiunta valicando un colle in quota. La
 maggior parte di chi sale sul Toubkal non lo vede mai, perché la via normale sale e ridiscende
 per la stessa valle.
+
+## L'itinerario, giorno per giorno
+
+Il circuito lascia Imlil verso est, gira attorno al massiccio dal lato sud fino al lago Ifni e torna per il Tizi n'Ouanoums al rifugio del Toubkal: la vetta è l'ultima cosa che sali.
+
+| Giorno | Percorso | Punto più alto | Cammino | Salita / discesa | Notte |
+|---|---|---|---|---|---|
+| 1 | Marrakech → Imlil → Tachedirt (2.300 m) | 2.300 m | 4–5 h | +560 m | Gîte di villaggio |
+| 2 | Tachedirt → Tizi Likemt → Azib Likemt (2.250 m) | 3.555 m | 6–7 h | +1.255 m / −1.305 m | Campo |
+| 3 | Azib Likemt → Tizi n'Ourai → Amsouzart (1.740 m) | Tizi n'Ourai | circa 6 h, ≈14 km | −510 m netti, passando un colle | Gîte di villaggio |
+| 4 | Amsouzart → lago Ifni (2.295 m) | 2.295 m | 4–5 h | +555 m | Campo |
+| 5 | Lago Ifni → Tizi n'Ouanoums → rifugio del Toubkal (3.207 m) | 3.664 m | 6–7 h | +1.370 m / −460 m | Rifugio di montagna |
+| 6 | Vetta del Toubkal → Imlil → Marrakech | 4.167 m | 7–8 h | +960 m / −2.430 m | Rientro |
+
+Il giorno 1 comincia con l'ora e mezza di strada da Marrakech a Imlil, e il giorno 6 finisce con lo stesso tragitto al ritorno.
+
+Spiccano due cose. I due grandi colli, il Tizi Likemt a 3.555 m e il Tizi n'Ouanoums a 3.664 m, sono ciascuno più di 1.200 m di salita in una giornata. E le notti cambiano sempre, gîte, campo, gîte, campo, rifugio, così il cammino attraversa villaggi e pascoli estivi invece di salire e scendere la stessa valle.
+
+## Perché la vetta è più facile alla fine del circuito
+
+La mattina della vetta hai camminato per cinque giorni tra 1.740 m e 3.664 m e hai dormito più in basso dei colli che hai valicato. La vetta sono gli ultimi 960 m di una settimana già passata in quota. Con la [salita in 2 giorni](/it/tours/salita-toubkal-2-giorni) passi da Marrakech a 4.167 m in circa trenta ore. È guadagnare quota gradualmente che permette al corpo di adattarsi; la nostra [guida al mal di montagna sul Toubkal](/it/blog/mal-di-montagna-toubkal) spiega perché.
+
+## Quando farlo
+
+Per il circuito a piedi descritto qui, punta a maggio-giugno o settembre-ottobre: giornate lunghe, colli quasi del tutto senza neve e tempo stabile. Più o meno da novembre ad aprile i due colli e la vetta sono innevati. Servono allora ramponi e piccozza, noleggiabili a Imlil, e una guida qualificata per le condizioni invernali, e il trekking diventa un'uscita alpinistica. Mese per mese: [il meteo del Toubkal](/it/blog/toubkal-weather-by-month) e [il Toubkal in inverno](/it/blog/toubkal-in-winter-what-to-expect).
 
 ## La dimensione del gruppo, di nuovo, è la leva
 

@@ -6687,15 +6687,15 @@ itinerary can.
     region: "atlas-mountains",
     readTime: 7,
     publishedAt: "2026-08-03",
-    updatedAt: "2026-08-09",
+    updatedAt: "2026-12-04",
     tags: ["High Atlas trek cost", "Atlas village trek price", "Imlil Azzaden", "Berber guesthouse", "3 day trek Marrakech", "no summit trek"],
     seoTitle: "3-Day High Atlas Village Trek Cost in 2026",
     seoDescription:
       "What a 3-day High Atlas village trek costs in 2026: guide, guesthouses, mule and transfers itemised, plus how self-organising compares with a €235 package.",
     faq: [
-      { q: "How much does a 3-day High Atlas village trek cost?", a: "Our [3-day village trek](/en/tours/atlas-mountains-3day-trek) is €235 per person for two (€416 solo), including the licensed mountain guide, two nights in Berber guesthouses, all meals, a mule for group luggage and the round-trip transfer from Marrakech. Arranging the same thing independently comes to roughly 2,600–3,900 MAD for two people." },
+      { q: "How much does a 3-day High Atlas village trek cost?", a: "Our [3-day village trek](/en/tours/atlas-mountains-3day-trek) is €235 per person for two (€416 solo), including the licensed mountain guide, two nights in Berber guesthouses, all meals, a mule for group luggage and the round-trip transfer from Marrakech. Arranging the same thing independently comes to roughly 3,650–5,500 MAD for two people." },
       { q: "Is it cheaper than a Toubkal trek?", a: "Yes. It is €235 per person for two against €313 for the [2-day Toubkal summit](/en/tours/toubkal-summit-2day-marrakech), even though it is three days rather than two. It also saves you the refuge: guesthouses are more comfortable than a bunk room at 3,207 m, and there is no altitude night at all." },
-      { q: "Do I need to be fit for this trek?", a: "It is graded moderate — steady walking over passes with no summit push and no high-altitude nights. The highest point is around 2,300 m at Tacheddirt. If you walk regularly you will be comfortable; it is the trek we suggest for a first time in the Atlas." },
+      { q: "Do I need to be fit for this trek?", a: "It is graded moderate — steady walking over passes with no summit push and no high-altitude nights. The highest point is about 2,490 m, on the Tizi Mzik pass on the last day, which is also the longest at 6–7 hours. If you walk regularly you will be comfortable; it is the trek we suggest for a first time in the Atlas." },
       { q: "Do I need a guide for a village trek?", a: "Not by law, unlike Toubkal, where a licensed guide is required and enforced at the Imlil checkpoint. But the route links three valleys over passes with no signage, and the guesthouses are family homes rather than listed businesses — the guide is what makes the route and the beds exist." },
     ],
     content: `
@@ -6703,16 +6703,17 @@ itinerary can.
 
 Our [3-day High Atlas village trek](/en/tours/atlas-mountains-3day-trek) is
 **€235 per person**. Two people organising the same route themselves typically
-spend **2,600–3,900 MAD in total** (roughly €240–360 for the pair).
+spend **3,650–5,500 MAD in total** (roughly €340–510 for the pair).
 
-For once the self-organised option genuinely is cheaper — and it is worth being
+At the low end the self-organised option genuinely is cheaper — and it is worth being
 honest about why, and about what you give up.
 
 ## What the trek involves
 
-Three valleys — **Imlil**, **Azzaden** and the **Ourika watershed** — linked over
-Berber passes, with two nights in different village guesthouses. No summit, no
-refuge, no altitude night. The highest point is about **2,300 m at Tacheddirt**.
+Three valleys — **Imlil**, **Imenane** and **Azzaden** — linked on a loop from Imlil
+over Berber passes, with two nights in different village guesthouses, in Tamguist and
+Matate. No summit, no refuge, no altitude night. The highest point is about
+**2,490 m on the Tizi Mzik**.
 
 | Item | Typical 2026 cost | Notes |
 |---|---|---|
@@ -6720,24 +6721,22 @@ refuge, no altitude night. The highest point is about **2,300 m at Tacheddirt**.
 | Village guesthouse (gîte) | 200–300 MAD / person / night | Dinner and breakfast included |
 | Mule + muleteer | 250–300 MAD / day | Carries group luggage between villages |
 | Transfer Marrakech ⇄ Imlil | 600–1,000 MAD return | Per vehicle, not per person |
-| Return from Ourika | 400–700 MAD | Different valley from the start |
 | Tips | 150–200 MAD / day guide, 70–100 MAD / day muleteer | From the group, not each walker. Customary, never compulsory |
 
 ## Why the gap is real but small
 
 Over three days the guide is 1,500–2,400 MAD, the mule 750–900, two guesthouse
-nights 800–1,200 for a pair, and the transfers 1,000–1,700 — because you finish in
-a **different valley from where you started**, which people routinely forget when
-budgeting.
+nights 800–1,200 for a pair, and the return transfer 600–1,000 — the loop finishes
+back in Imlil, so one vehicle there and back covers it.
 
 That is the honest arithmetic: at the bottom of every range, two people can do this
-for a little less than the package. At the top of the ranges, they cannot.
+for less than the package. At the top of the ranges, they cannot.
 
 ## What the package buys that the arithmetic hides
 
 The guesthouses on this route are **family homes**, not listed businesses. There is
-no booking page for the house in Tacheddirt. The route between Azzaden and the
-Ourika watershed has no signage and several plausible-looking wrong turns.
+no booking page for the houses in Tamguist or Matate. The paths between the Imenane,
+Imlil and Azzaden valleys have no signage and several plausible-looking wrong turns.
 
 So the guide is not an add-on to a trip you could otherwise assemble — for most
 visitors the guide *is* how the route and the beds come into existence. That is
@@ -6748,7 +6747,7 @@ different from Toubkal, where the refuge takes bookings and the trail is obvious
 | Trek | Price | Nights | Altitude |
 |---|---|---|---|
 | [2-day Azzaden valley](/en/tours/azzaden-valley-2day-trek) | €194 | 1 | Valley level |
-| **3-day villages** | **€235** | **2** | **~2,300 m** |
+| **3-day villages** | **€235** | **2** | **~2,490 m** |
 | [2-day Toubkal summit](/en/tours/toubkal-summit-2day-marrakech) | from €313 | 1 | 4,167 m |
 
 The Toubkal trek is cheaper than the village trek and goes far higher — but it is a
@@ -11463,7 +11462,7 @@ With small children, take a look round when you arrive: many village houses have
 | Trek | Village nights | Other nights | Grade | Price each, for two |
 |---|---|---|---|---|
 | [Azzaden Valley, 2 days](/en/tours/azzaden-valley-2day-trek) | 1, in Tizi Oussem | None | Moderate | €194 |
-| [High Atlas villages, 3 days](/en/tours/atlas-mountains-3day-trek) | 2, in the Azzaden valley and Tacheddirt | None | Moderate | €235 |
+| [High Atlas villages, 3 days](/en/tours/atlas-mountains-3day-trek) | 2, in Tamguist and Matate | None | Moderate | €235 |
 | [Family trek, 4 days](/en/tours/family-atlas-4day-trek) | 3 | None | Easy | €276 each from three people |
 | [Toubkal summit, 4 days](/en/tours/toubkal-summit-trek-4day) | 1, in Imlil | 2 at the refuge | Challenging | €586 |
 | [Toubkal circuit and Ifni Lake, 6 days](/en/tours/toubkal-circuit-ifni-lake-6day) | 2, in Tacheddirt and Amsouzart | 2 camps, 1 refuge | Challenging | €1007 |
@@ -11471,8 +11470,8 @@ With small children, take a look round when you arrive: many village houses have
 | [High Atlas grand traverse, 15 days](/en/tours/high-atlas-grand-traverse-15day) | 5 | 7 camps, 2 refuge | Expert | €2,158 |
 
 The first three are built around the villages: no summit, no refuge, no night at altitude. The
-Azzaden trek crosses the Tizi Mzik pass at 2,489 m to Tizi Oussem; the three-day trek links the
-Imlil, Azzaden and Ourika valleys with a different village each night; the family trek keeps the
+Azzaden trek crosses the Tizi Mzik pass at 2,489 m to Tizi Oussem; the three-day trek loops from
+Imlil through the Imenane and Azzaden valleys with a different village each night; the family trek keeps the
 days short and the ground easy, with mules that can carry a tired child as well as the bags.
 What each costs, item by item, is in [what a 3-day High Atlas village trek costs](/en/blog/high-atlas-village-trek-cost).
 

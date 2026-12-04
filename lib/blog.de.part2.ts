@@ -4268,15 +4268,15 @@ Weg, bei einem von beiden zu sparen.
     region: "atlas-mountains",
     readTime: 7,
     publishedAt: "2026-08-03",
-    updatedAt: "2026-08-03",
+    updatedAt: "2026-12-04",
     tags: ["Hoher Atlas Trek Kosten", "Dorftrek Atlas Preis", "Imlil Azzaden", "Berber Gästehaus", "3 Tage Trek Marrakesch", "Trek ohne Gipfel"],
     seoTitle: "3-Tages-Dorftrek im Hohen Atlas Kosten 2026",
     seoDescription:
       "Was ein 3-tägiger Dorftrek im Hohen Atlas 2026 kostet: Führer, Gästehäuser, Maultier und Transfers aufgeschlüsselt, verglichen mit einem 235-€-Paket.",
     faq: [
-      { q: "Was kostet ein 3-tägiger Dorftrek im Hohen Atlas?", a: "Unser [3-Tages-Dorftrek](/de/tours/atlas-mountains-3day-trek) kostet 235 € pro Person, inklusive lizenziertem Bergführer, zwei Nächten in Berber-Gästehäusern, allen Mahlzeiten, einem Maultier für das Gruppengepäck und dem Hin- und Rücktransfer ab Marrakesch. Dasselbe eigenständig zu organisieren kommt auf rund 2.600–3.900 MAD für zwei Personen." },
+      { q: "Was kostet ein 3-tägiger Dorftrek im Hohen Atlas?", a: "Unser [3-Tages-Dorftrek](/de/tours/atlas-mountains-3day-trek) kostet 235 € pro Person, inklusive lizenziertem Bergführer, zwei Nächten in Berber-Gästehäusern, allen Mahlzeiten, einem Maultier für das Gruppengepäck und dem Hin- und Rücktransfer ab Marrakesch. Dasselbe eigenständig zu organisieren kommt auf rund 3.650–5.500 MAD für zwei Personen." },
       { q: "Ist er günstiger als ein Toubkal-Trek?", a: "Ja. Es sind 235 € pro Person zu zweit gegenüber 313 € für den [2-Tages-Toubkal-Gipfel](/de/tours/toubkal-summit-2day-marrakech), obwohl es drei Tage statt zwei sind. Außerdem sparen Sie sich die Hütte: Gästehäuser sind bequemer als ein Matratzenlager auf 3.207 m, und es gibt überhaupt keine Höhennacht." },
-      { q: "Muss ich fit sein?", a: "Er ist als moderat eingestuft — gleichmäßiges Gehen über Pässe, ohne Gipfelanstieg und ohne Höhennächte. Der höchste Punkt liegt bei etwa 2.300 m in Tacheddirt. Wer regelmäßig wandert, kommt gut zurecht; es ist der Trek, den wir für eine erste Tour im Atlas empfehlen." },
+      { q: "Muss ich fit sein?", a: "Er ist als moderat eingestuft — gleichmäßiges Gehen über Pässe, ohne Gipfelanstieg und ohne Höhennächte. Der höchste Punkt ist der Pass Tizi Mzik auf etwa 2.490 m am letzten Tag, der mit 6–7 Stunden auch der längste ist. Wer regelmäßig wandert, kommt gut zurecht; es ist der Trek, den wir für eine erste Tour im Atlas empfehlen." },
       { q: "Brauche ich für einen Dorftrek einen Führer?", a: "Gesetzlich nicht, anders als am Toubkal, wo ein lizenzierter Führer vorgeschrieben und an der Kontrolle in Imlil durchgesetzt wird. Aber die Route verbindet drei Täler über unmarkierte Pässe, und die Gästehäuser sind Familienhäuser statt eingetragener Betriebe — der Führer ist das, was Route und Betten überhaupt entstehen lässt." },
     ],
     content: `
@@ -4284,17 +4284,17 @@ Weg, bei einem von beiden zu sparen.
 
 Unser [3-tägiger Dorftrek im Hohen Atlas](/de/tours/atlas-mountains-3day-trek) kostet
 **235 € pro Person**. Zwei Personen, die dieselbe Route selbst organisieren, geben
-typischerweise **2.600–3.900 MAD insgesamt** aus (etwa 240–360 € für beide).
+typischerweise **3.650–5.500 MAD insgesamt** aus (etwa 340–510 € für beide).
 
-Ausnahmsweise ist die selbst organisierte Variante tatsächlich günstiger — und es lohnt
+Am unteren Ende der Spanne ist die selbst organisierte Variante tatsächlich günstiger — und es lohnt
 sich, ehrlich zu sagen, warum, und worauf Sie dabei verzichten.
 
 ## Worum es bei dem Trek geht
 
-Drei Täler — **Imlil**, **Azzaden** und die Wasserscheide des **Ourika** — verbunden
-über Berberpässe, mit zwei Nächten in verschiedenen Dorf-Gästehäusern. Kein Gipfel,
-keine Hütte, keine Höhennacht. Der höchste Punkt liegt bei etwa **2.300 m in
-Tacheddirt**.
+Drei Täler — **Imlil**, **Imenane** und **Azzaden** — verbunden auf einer Runde ab Imlil
+über Berberpässe, mit zwei Nächten in verschiedenen Dorf-Gästehäusern, in Tamguist und
+Matate. Kein Gipfel, keine Hütte, keine Höhennacht. Der höchste Punkt liegt bei etwa
+**2.490 m am Tizi Mzik**.
 
 | Posten | Üblicher Preis 2026 | Anmerkungen |
 |---|---|---|
@@ -4302,25 +4302,23 @@ Tacheddirt**.
 | Dorf-Gästehaus | 200–300 MAD / Person / Nacht | Abendessen und Frühstück inklusive |
 | Maultier + Treiber | 250–300 MAD / Tag | Trägt das Gepäck zwischen den Dörfern |
 | Transfer Marrakesch ⇄ Imlil | 600–1.000 MAD hin und zurück | Pro Fahrzeug, nicht pro Person |
-| Rückfahrt aus dem Ourika | 400–700 MAD | Anderes Tal als der Start |
 | Trinkgeld | 150–200 MAD / Tag Bergführer, 70–100 MAD / Tag Maultiertreiber | Üblich, nie verpflichtend |
 
 ## Warum der Abstand real, aber klein ist
 
 Über drei Tage sind das 1.500–2.400 MAD für den Führer, 750–900 für das Maultier,
-800–1.200 für zwei Gästehausnächte zu zweit und 1.000–1.700 für die Transfers — weil Sie
-in einem **anderen Tal enden als Sie gestartet sind**, was beim Budgetieren regelmäßig
-vergessen wird.
+800–1.200 für zwei Gästehausnächte zu zweit und 600–1.000 für den Hin- und Rücktransfer — die Runde
+endet wieder in Imlil, also genügt ein Fahrzeug hin und zurück.
 
 Das ist die ehrliche Rechnung: am unteren Ende aller Spannen schaffen es zwei Personen
-für etwas weniger als das Paket. Am oberen Ende nicht.
+für weniger als das Paket. Am oberen Ende nicht.
 
 ## Was das Paket kauft und die Rechnung verbirgt
 
 Die Gästehäuser auf dieser Route sind **Familienhäuser**, keine eingetragenen Betriebe.
-Für das Haus in Tacheddirt gibt es keine Buchungsseite. Die Route zwischen Azzaden und
-der Ourika-Wasserscheide ist nicht markiert und hat mehrere plausibel aussehende falsche
-Abzweigungen.
+Für die Häuser in Tamguist und Matate gibt es keine Buchungsseite. Die Wege zwischen dem
+Imenane-, dem Imlil- und dem Azzaden-Tal sind nicht markiert und haben mehrere plausibel
+aussehende falsche Abzweigungen.
 
 Der Führer ist also kein Zusatz zu einer Reise, die Sie sonst selbst zusammenstellen
 könnten — für die meisten Besucher *ist* der Führer der Weg, auf dem Route und Betten
@@ -4332,7 +4330,7 @@ der Weg offensichtlich ist.
 | Trek | Preis | Nächte | Höhe |
 |---|---|---|---|
 | [Azzaden-Tal, 2 Tage](/de/tours/azzaden-valley-2day-trek) | 194 € | 1 | Talniveau |
-| **Dörfer, 3 Tage** | **235 €** | **2** | **~2.300 m** |
+| **Dörfer, 3 Tage** | **235 €** | **2** | **~2.490 m** |
 | [Toubkal-Gipfel, 2 Tage](/de/tours/toubkal-summit-2day-marrakech) | 313 € | 1 | 4.167 m |
 
 Der Toubkal-Trek ist günstiger als der Dorftrek und führt weit höher — aber er ist ein
@@ -9002,7 +9000,7 @@ Mit kleinen Kindern sollten Sie sich bei der Ankunft umsehen: Viele Dorfhäuser 
 | Trek | Dorfnächte | Andere Nächte | Schwierigkeit | Preis pro Person, zu zweit |
 |---|---|---|---|---|
 | [Azzaden-Tal, 2 Tage](/de/tours/azzaden-tal-trek-2-tage) | 1, in Tizi Oussem | Keine | Mittel | 194 € |
-| [Dörfer des Hohen Atlas, 3 Tage](/de/tours/hoher-atlas-dorftrek-3-tage) | 2, im Azzaden-Tal und in Tacheddirt | Keine | Mittel | 235 € |
+| [Dörfer des Hohen Atlas, 3 Tage](/de/tours/hoher-atlas-dorftrek-3-tage) | 2, in Tamguist und Matate | Keine | Mittel | 235 € |
 | [Familien-Trek, 4 Tage](/de/tours/familien-atlas-trek-4-tage) | 3 | Keine | Leicht | 276 € pro Person ab drei Personen |
 | [Toubkal-Gipfel, 4 Tage](/de/tours/toubkal-gipfel-trek-4-tage) | 1, in Imlil | 2 in der Hütte | Anspruchsvoll | 586 € |
 | [Toubkal-Runde und Ifni-See, 6 Tage](/de/tours/toubkal-runde-ifni-see-6-tage) | 2, in Tacheddirt und Amsouzart | 2 Zeltlager, 1 Hütte | Anspruchsvoll | 1007 € |
@@ -9011,7 +9009,7 @@ Mit kleinen Kindern sollten Sie sich bei der Ankunft umsehen: Viele Dorfhäuser 
 
 Die ersten drei sind um die Dörfer herum gebaut: kein Gipfel, keine Hütte, keine Nacht in der Höhe.
 Der Azzaden-Trek überquert den Tizi-Mzik-Pass auf 2.489 m bis Tizi Oussem; der Drei-Tages-Trek
-verbindet die Täler von Imlil, Azzaden und Ourika mit jeder Nacht einem anderen Dorf; der Familien-Trek
+führt als Runde ab Imlil durch das Imenane- und das Azzaden-Tal, mit jeder Nacht einem anderen Dorf; der Familien-Trek
 hält die Tage kurz und das Gelände leicht, mit Maultieren, die ein müdes Kind ebenso tragen können wie das Gepäck.
 Was jeder Posten kostet, steht in [was ein 3-tägiger Dorf-Trek im Hohen Atlas kostet](/de/blog/hoher-atlas-dorftrek-kosten).
 

@@ -4260,15 +4260,15 @@ modo per risparmiare su una delle due.
     region: "atlas-mountains",
     readTime: 7,
     publishedAt: "2026-08-03",
-    updatedAt: "2026-08-03",
+    updatedAt: "2026-12-04",
     tags: ["prezzo trek Alto Atlante", "costo trek villaggi Atlante", "Imlil Azzaden", "guesthouse berbera", "trek 3 giorni Marrakech", "trek senza vetta"],
     seoTitle: "Prezzo trek 3 giorni Alto Atlante",
     seoDescription:
       "Quanto costa un trek di 3 giorni fra i villaggi dell'Alto Atlante nel 2026: guida, guesthouse, mulo e transfer nel dettaglio, rispetto a un pacchetto da 235 €.",
     faq: [
-      { q: "Quanto costa un trek di 3 giorni fra i villaggi dell'Alto Atlante?", a: "Il nostro [trek dei villaggi di 3 giorni](/it/tours/atlas-mountains-3day-trek) costa 235 € a persona, con guida alpina autorizzata, due notti in guesthouse berbere, tutti i pasti, un mulo per i bagagli del gruppo e il transfer di andata e ritorno da Marrakech. Organizzare la stessa cosa in autonomia costa circa 2.600–3.900 MAD per due persone." },
+      { q: "Quanto costa un trek di 3 giorni fra i villaggi dell'Alto Atlante?", a: "Il nostro [trek dei villaggi di 3 giorni](/it/tours/atlas-mountains-3day-trek) costa 235 € a persona, con guida alpina autorizzata, due notti in guesthouse berbere, tutti i pasti, un mulo per i bagagli del gruppo e il transfer di andata e ritorno da Marrakech. Organizzare la stessa cosa in autonomia costa circa 3.650–5.500 MAD per due persone." },
       { q: "È più economico di un trek al Toubkal?", a: "Sì. Sono 235 € a persona in due contro 313 € della [vetta del Toubkal in 2 giorni](/it/tours/toubkal-summit-2day-marrakech), anche se sono tre giorni invece di due. In più risparmi il rifugio: le guesthouse sono più comode di una camerata a 3.207 m, e non c'è nessuna notte in quota." },
-      { q: "Bisogna essere allenati?", a: "È classificato moderato: cammino costante su valichi, senza attacco alla vetta né notti in alta quota. Il punto più alto è intorno ai 2.300 m a Tacheddirt. Se cammini regolarmente starai bene; è il trek che consigliamo per una prima volta sull'Atlante." },
+      { q: "Bisogna essere allenati?", a: "È classificato moderato: cammino costante su valichi, senza attacco alla vetta né notti in alta quota. Il punto più alto è il passo del Tizi Mzik, a circa 2.490 m, l'ultimo giorno, che è anche il più lungo (6-7 ore). Se cammini regolarmente starai bene; è il trek che consigliamo per una prima volta sull'Atlante." },
       { q: "Serve una guida per un trek fra villaggi?", a: "Non per legge, a differenza del Toubkal, dove la guida autorizzata è obbligatoria e viene controllata a Imlil. Ma il percorso collega tre valli attraverso valichi senza segnaletica, e le guesthouse sono case di famiglia e non attività registrate: la guida è ciò che fa esistere il percorso e i letti." },
     ],
     content: `
@@ -4276,16 +4276,17 @@ modo per risparmiare su una delle due.
 
 Il nostro [trek di 3 giorni fra i villaggi dell'Alto Atlante](/it/tours/atlas-mountains-3day-trek)
 costa **235 € a persona**. Due persone che organizzano lo stesso percorso da sole
-spendono di solito **2.600–3.900 MAD in totale** (circa 240–360 € in due).
+spendono di solito **3.650–5.500 MAD in totale** (circa 340–510 € in due).
 
-Per una volta l'opzione autonoma è davvero più economica — e vale la pena essere onesti
+Nella parte bassa della forbice l'opzione autonoma è davvero più economica — e vale la pena essere onesti
 sul perché, e su cosa ci si perde.
 
 ## In cosa consiste il trek
 
-Tre valli — **Imlil**, **Azzaden** e lo spartiacque dell'**Ourika** — collegate da
-valichi berberi, con due notti in guesthouse di villaggi diversi. Nessuna vetta, nessun
-rifugio, nessuna notte in quota. Il punto più alto è a circa **2.300 m a Tacheddirt**.
+Tre valli — **Imlil**, **Imenane** e **Azzaden** — collegate ad anello da Imlil da
+valichi berberi, con due notti in guesthouse di villaggi diversi, a Tamguist e a Matate.
+Nessuna vetta, nessun rifugio, nessuna notte in quota. Il punto più alto è a circa
+**2.490 m al Tizi Mzik**.
 
 | Voce | Costo tipico 2026 | Note |
 |---|---|---|
@@ -4293,24 +4294,22 @@ rifugio, nessuna notte in quota. Il punto più alto è a circa **2.300 m a Tache
 | Guesthouse di villaggio | 200–300 MAD / persona / notte | Cena e colazione incluse |
 | Mulo + mulattiere | 250–300 MAD / giorno | Porta i bagagli fra i villaggi |
 | Transfer Marrakech ⇄ Imlil | 600–1.000 MAD andata e ritorno | Per veicolo, non per persona |
-| Rientro dall'Ourika | 400–700 MAD | Valle diversa da quella di partenza |
 | Mance | 150–200 MAD / giorno guida, 70–100 MAD / giorno mulattiere | Consuetudine, mai obbligatorie |
 
 ## Perché il divario è reale ma piccolo
 
 Su tre giorni la guida è 1.500–2.400 MAD, il mulo 750–900, due notti in guesthouse
-800–1.200 in due, e i transfer 1.000–1.700 — perché si finisce in una **valle diversa da
-quella di partenza**, cosa che si dimentica regolarmente nel fare il preventivo.
+800–1.200 in due, e il transfer di andata e ritorno 600–1.000 — l'anello si
+chiude a Imlil, quindi basta un veicolo andata e ritorno.
 
 Questi sono i conti onesti: nella parte bassa di ogni fascia, due persone possono farlo
-per poco meno del pacchetto. Nella parte alta no.
+per meno del pacchetto. Nella parte alta no.
 
 ## Cosa compra il pacchetto che i conti nascondono
 
-Le guesthouse di questo percorso sono **case di famiglia**, non attività registrate. Non
-esiste una pagina di prenotazione per la casa di Tacheddirt. Il percorso fra l'Azzaden e
-lo spartiacque dell'Ourika non ha segnaletica e presenta diversi bivi plausibili ma
-sbagliati.
+Le guesthouse di questo percorso sono **case di famiglia**, non attività registrate. Non esiste una pagina di prenotazione per le case di Tamguist o di Matate. I sentieri fra
+le valli di Imenane, Imlil e Azzaden non hanno segnaletica e presentano diversi bivi
+plausibili ma sbagliati.
 
 Quindi la guida non è un extra su un viaggio che potresti comunque montare da solo: per
 la maggior parte dei visitatori, la guida *è* il modo in cui il percorso e i letti
@@ -4322,7 +4321,7 @@ sentiero è evidente.
 | Trek | Prezzo | Notti | Quota |
 |---|---|---|---|
 | [Valle dell'Azzaden, 2 giorni](/it/tours/azzaden-valley-2day-trek) | 194 € | 1 | Fondovalle |
-| **Villaggi, 3 giorni** | **235 €** | **2** | **~2.300 m** |
+| **Villaggi, 3 giorni** | **235 €** | **2** | **~2.490 m** |
 | [Vetta del Toubkal, 2 giorni](/it/tours/toubkal-summit-2day-marrakech) | 313 € | 1 | 4.167 m |
 
 Il trek del Toubkal costa meno di quello dei villaggi e sale molto più in alto — ma è un
@@ -8842,7 +8841,7 @@ Con bambini piccoli, dai un'occhiata in giro all'arrivo: molte case di villaggio
 | Trekking | Notti nei villaggi | Altre notti | Livello | Prezzo a persona, in due |
 |---|---|---|---|---|
 | [Valle di Azzaden, 2 giorni](/it/tours/trek-valle-azzaden-2-giorni) | 1, a Tizi Oussem | Nessuna | Moderato | 194 € |
-| [Villaggi dell'Alto Atlante, 3 giorni](/it/tours/trek-villaggi-alto-atlante-3-giorni) | 2, nella valle di Azzaden e a Tacheddirt | Nessuna | Moderato | 235 € |
+| [Villaggi dell'Alto Atlante, 3 giorni](/it/tours/trek-villaggi-alto-atlante-3-giorni) | 2, a Tamguist e a Matate | Nessuna | Moderato | 235 € |
 | [Trekking per famiglie, 4 giorni](/it/tours/trek-atlante-famiglia-4-giorni) | 3 | Nessuna | Facile | 276 € a testa da tre persone |
 | [Vetta del Toubkal, 4 giorni](/it/tours/trek-cima-toubkal-4-giorni) | 1, a Imlil | 2 al rifugio | Impegnativo | 586 € |
 | [Giro del Toubkal e lago Ifni, 6 giorni](/it/tours/circuito-toubkal-lago-ifni-6-giorni) | 2, a Tacheddirt e Amsouzart | 2 campi, 1 rifugio | Impegnativo | 1007 € |
@@ -8851,7 +8850,7 @@ Con bambini piccoli, dai un'occhiata in giro all'arrivo: molte case di villaggio
 
 I primi tre sono costruiti intorno ai villaggi: niente vetta, niente rifugio, nessuna notte in quota.
 Il trekking di Azzaden attraversa il passo del Tizi Mzik, a 2.489 m, fino a Tizi Oussem; quello di tre
-giorni collega le valli di Imlil, Azzaden e Ourika con un villaggio diverso ogni notte; quello per
+giorni fa un anello da Imlil attraverso le valli di Imenane e Azzaden con un villaggio diverso ogni notte; quello per
 famiglie tiene le giornate brevi e il terreno facile, con muli che possono portare un bambino stanco oltre ai bagagli.
 Quanto costa ogni voce è in [quanto costa un trekking di 3 giorni nei villaggi dell'Alto Atlante](/it/blog/prezzo-trek-villaggi-alto-atlante).
 

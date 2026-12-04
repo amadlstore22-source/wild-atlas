@@ -82,6 +82,11 @@ const P = {
   oulilimt: [-6.36, 31.5],
   tafraoute: [-8.9762, 29.7231],
   azzaden: [-7.9736, 31.11855], // the valley's main village, Tizi Oussem
+  // 3-day villages loop (owner, 2026-12-04): Imlil -> Tamguist -> Matate -> Imlil.
+  tamguist: [-7.86662, 31.15581],
+  ikkiss: [-7.88934, 31.16636],
+  tiziAguersioual: [-7.91257, 31.16552], // Tizi n'Aguersioual, ~2,050 m
+  matate: [-7.94367, 31.15729],
 };
 
 // Walking order per trek, in the day titles' own order. `region` names the OSM
@@ -95,7 +100,7 @@ const PLANS = {
   "toubkal-aguelzim-pass-3day": { region: "toubkal", walk: ["imlil", "tiziMzik", "azibTamsoult", "tiziAguelzim", "refuge", "summit", "refuge", "sidiChamharouch", "imlil"] },
   "toubkal-circuit-ifni-lake-6day": { region: "toubkal", walk: ["imlil", "tiziTamatert", "tachedirt", "tiziLikemt", "azibLikemt", "tiziOuouraine", "amsouzart", "lakeIfni", "tiziOuanoums", "refuge", "summit", "refuge", "sidiChamharouch", "imlil"] },
   "azzaden-valley-2day-trek": { region: "toubkal", walk: ["imlil", "tiziMzik", "tiziOussem", "tiziOudite", "aguersioual", "imlil"] },
-  "atlas-mountains-3day-trek": { region: "toubkal", walk: ["imlil", "azzaden", "imlil", "tiziTamatert", "tachedirt", "tiziTachedirt", "ourika"] },
+  "atlas-mountains-3day-trek": { region: "toubkal", walk: ["imlil", "tiziTamatert", "tamguist", "ikkiss", "tiziAguersioual", "aguersioual", "matate", "tiziOudite", "tiziOussem", "tiziMzik", "imlil"] },
   "family-atlas-4day-trek": { region: "toubkal", walk: ["imlil", "tiziTamatert", "tachedirt", "tiziTachedirt", "ourika"] },
   "mgoun-massif-trek": { region: "mgoun", walk: ["tabant", "aitImi", "tiziAitImi", "tarkeddit", "mgoun", "mgounGorge", "boutharar"] },
   // The traverse's middle days ("over the western passes", "remote valleys")

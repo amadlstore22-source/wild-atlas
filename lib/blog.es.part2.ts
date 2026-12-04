@@ -4265,15 +4265,15 @@ forma de ahorrar en cualquiera de ellas.
     region: "atlas-mountains",
     readTime: 7,
     publishedAt: "2026-08-03",
-    updatedAt: "2026-08-03",
+    updatedAt: "2026-12-04",
     tags: ["precio trek Alto Atlas", "coste trek pueblos Atlas", "Imlil Azzaden", "casa bereber", "trek 3 días Marrakech", "trek sin cumbre"],
     seoTitle: "Precio trek 3 días Alto Atlas 2026",
     seoDescription:
       "Lo que cuesta un trek de 3 días por los pueblos del Alto Atlas en 2026: guía, casas de huéspedes, mula y traslados desglosados, frente a un paquete de 235 €.",
     faq: [
-      { q: "¿Cuánto cuesta un trek de 3 días por los pueblos del Alto Atlas?", a: "Nuestro [trek de 3 días por los pueblos](/es/tours/atlas-mountains-3day-trek) cuesta 235 € por persona, con guía de montaña autorizado, dos noches en casas bereberes, todas las comidas, una mula para el equipaje del grupo y el traslado de ida y vuelta desde Marrakech. Organizar lo mismo por tu cuenta sale por unos 2.600–3.900 MAD para dos personas." },
+      { q: "¿Cuánto cuesta un trek de 3 días por los pueblos del Alto Atlas?", a: "Nuestro [trek de 3 días por los pueblos](/es/tours/atlas-mountains-3day-trek) cuesta 235 € por persona, con guía de montaña autorizado, dos noches en casas bereberes, todas las comidas, una mula para el equipaje del grupo y el traslado de ida y vuelta desde Marrakech. Organizar lo mismo por tu cuenta sale por unos 3.650–5.500 MAD para dos personas." },
       { q: "¿Es más barato que un trek al Toubkal?", a: "Sí. Son 235 € por persona para dos frente a 313 € de la [cumbre del Toubkal de 2 días](/es/tours/toubkal-summit-2day-marrakech), aunque son tres días en lugar de dos. Además te ahorra el refugio: las casas de huéspedes son más cómodas que una litera a 3.207 m, y no hay ninguna noche en altitud." },
-      { q: "¿Hay que estar en forma?", a: "Está clasificado como moderado: caminata sostenida por collados, sin asalto a cumbre ni noches en altitud. El punto más alto ronda los 2.300 m en Tacheddirt. Si caminas con regularidad estarás cómodo; es el trek que recomendamos para una primera vez en el Atlas." },
+      { q: "¿Hay que estar en forma?", a: "Está clasificado como moderado: caminata sostenida por collados, sin asalto a cumbre ni noches en altitud. El punto más alto es el puerto de Tizi Mzik, a unos 2.490 m, el último día, que es también el más largo (6 o 7 horas). Si caminas con regularidad estarás cómodo; es el trek que recomendamos para una primera vez en el Atlas." },
       { q: "¿Hace falta guía para un trek de pueblos?", a: "No por ley, a diferencia del Toubkal, donde el guía autorizado es obligatorio y se controla en Imlil. Pero la ruta enlaza tres valles por collados sin señalizar, y las casas de huéspedes son hogares familiares y no negocios registrados: el guía es lo que hace que la ruta y las camas existan." },
     ],
     content: `
@@ -4281,17 +4281,17 @@ forma de ahorrar en cualquiera de ellas.
 
 Nuestro [trek de 3 días por los pueblos del Alto Atlas](/es/tours/atlas-mountains-3day-trek)
 cuesta **235 € por persona**. Dos personas organizando la misma ruta por su cuenta
-suelen gastar **2.600–3.900 MAD en total** (unos 240–360 € la pareja).
+suelen gastar **3.650–5.500 MAD en total** (unos 340–510 € la pareja).
 
-Por una vez, la opción autónoma sí es más barata, y merece la pena ser honestos sobre
+En la parte baja de la horquilla, la opción autónoma sí es más barata, y merece la pena ser honestos sobre
 por qué, y sobre a qué renuncias.
 
 ## En qué consiste el trek
 
-Tres valles —**Imlil**, **Azzaden** y la divisoria del **Ourika**— enlazados por
-collados bereberes, con dos noches en casas de huéspedes de pueblos distintos. Sin
-cumbre, sin refugio, sin noches en altitud. El punto más alto está en torno a los
-**2.300 m en Tacheddirt**.
+Tres valles —**Imlil**, **Imenane** y **Azzaden**— enlazados en circuito desde Imlil
+por collados bereberes, con dos noches en casas de huéspedes de pueblos distintos, en
+Tamguist y Matate. Sin cumbre, sin refugio, sin noches en altitud. El punto más alto
+está en torno a los **2.490 m, en el Tizi Mzik**.
 
 | Concepto | Coste habitual 2026 | Notas |
 |---|---|---|
@@ -4299,25 +4299,23 @@ cumbre, sin refugio, sin noches en altitud. El punto más alto está en torno a 
 | Casa de huéspedes de pueblo | 200–300 MAD / persona / noche | Cena y desayuno incluidos |
 | Mula + muletero | 250–300 MAD / día | Lleva el equipaje entre pueblos |
 | Traslado Marrakech ⇄ Imlil | 600–1.000 MAD ida y vuelta | Por vehículo, no por persona |
-| Regreso desde el Ourika | 400–700 MAD | Valle distinto al de salida |
 | Propinas | 150–200 MAD / día guía, 70–100 MAD / día arriero | Habituales, nunca obligatorias |
 
 ## Por qué la diferencia es real pero pequeña
 
 En tres días el guía son 1.500–2.400 MAD, la mula 750–900, dos noches de casa de
-huéspedes 800–1.200 para una pareja, y los traslados 1.000–1.700, porque terminas en un
-**valle distinto del de salida**, algo que se olvida sistemáticamente al hacer el
-presupuesto.
+huéspedes 800–1.200 para una pareja, y el traslado de ida y vuelta 600–1.000: el circuito
+termina en Imlil, así que basta con un vehículo de ida y vuelta.
 
 Esa es la aritmética honesta: en la parte baja de cada horquilla, dos personas pueden
-hacerlo por algo menos que el paquete. En la parte alta, no.
+hacerlo por menos que el paquete. En la parte alta, no.
 
 ## Lo que compra el paquete y la aritmética esconde
 
 Las casas de huéspedes de esta ruta son **hogares familiares**, no negocios registrados.
-No hay una página de reservas para la casa de Tacheddirt. La ruta entre Azzaden y la
-divisoria del Ourika no tiene señalización y sí varios desvíos verosímiles pero
-equivocados.
+No hay una página de reservas para las casas de Tamguist o Matate. Los senderos entre
+los valles de Imenane, Imlil y Azzaden no tienen señalización y sí varios desvíos
+verosímiles pero equivocados.
 
 Así que el guía no es un extra sobre un viaje que podrías montar por otro lado: para la
 mayoría de los visitantes, el guía *es* la forma en que la ruta y las camas llegan a
@@ -4329,7 +4327,7 @@ evidente.
 | Trek | Precio | Noches | Altitud |
 |---|---|---|---|
 | [Valle de Azzaden, 2 días](/es/tours/azzaden-valley-2day-trek) | 194 € | 1 | Fondo de valle |
-| **Pueblos, 3 días** | **235 €** | **2** | **~2.300 m** |
+| **Pueblos, 3 días** | **235 €** | **2** | **~2.490 m** |
 | [Cumbre del Toubkal, 2 días](/es/tours/toubkal-summit-2day-marrakech) | 313 € | 1 | 4.167 m |
 
 El trek del Toubkal es más barato que el de pueblos y sube mucho más alto, pero es un
@@ -8981,7 +8979,7 @@ Con niños pequeños, échale un vistazo a la casa al llegar: muchas casas de pu
 | Trekking | Noches en pueblo | Otras noches | Nivel | Precio por persona, para dos |
 |---|---|---|---|---|
 | [Valle de Azzaden, 2 días](/es/tours/trek-valle-azzaden-2-dias) | 1, en Tizi Oussem | Ninguna | Moderado | 194 € |
-| [Pueblos del Alto Atlas, 3 días](/es/tours/trek-pueblos-alto-atlas-3-dias) | 2, en el valle de Azzaden y Tacheddirt | Ninguna | Moderado | 235 € |
+| [Pueblos del Alto Atlas, 3 días](/es/tours/trek-pueblos-alto-atlas-3-dias) | 2, en Tamguist y Matate | Ninguna | Moderado | 235 € |
 | [Trekking familiar, 4 días](/es/tours/trek-atlas-familia-4-dias) | 3 | Ninguna | Fácil | 276 € cada uno a partir de tres personas |
 | [Cumbre del Toubkal, 4 días](/es/tours/trek-cumbre-toubkal-4-dias) | 1, en Imlil | 2 en el refugio | Exigente | 586 € |
 | [Circuito del Toubkal y lago Ifni, 6 días](/es/tours/circuito-toubkal-lago-ifni-6-dias) | 2, en Tacheddirt y Amsouzart | 2 acampadas, 1 refugio | Exigente | 1007 € |
@@ -8990,7 +8988,7 @@ Con niños pequeños, échale un vistazo a la casa al llegar: muchas casas de pu
 
 Los tres primeros están construidos alrededor de los pueblos: sin cumbre, sin refugio, sin noche en
 altura. El trekking de Azzaden cruza el paso de Tizi Mzik, a 2.489 m, hasta Tizi Oussem; el de tres
-días une los valles de Imlil, Azzaden y Ourika con un pueblo distinto cada noche; el familiar mantiene
+días hace un circuito desde Imlil por los valles de Imenane y Azzaden con un pueblo distinto cada noche; el familiar mantiene
 los días cortos y el terreno fácil, con mulas que pueden llevar a un niño cansado además de las bolsas.
 Lo que cuesta cada cosa, partida por partida, está en [lo que cuesta un trekking de 3 días por los pueblos del Alto Atlas](/es/blog/precio-trek-pueblos-alto-atlas).
 

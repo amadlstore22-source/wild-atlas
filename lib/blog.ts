@@ -12252,7 +12252,7 @@ guide](/en/blog/morocco-imperial-cities-route-guide).
       { q: "Where is the Stairway to Heaven in Morocco?", a: "On the Marha plain between Erfoud and Goulmima, in the Tafilalet in south-east Morocco, at about 31°33′N 4°28′W. Visitors describe it as 30 to 40 minutes' drive from Erfoud, the last part on an off-road desert track." },
       { q: "Who built the Stairway to Heaven?", a: "The German artist Hannsjörg Voth, born in 1940. He built the Stairway to Heaven between 1980 and 1987, the Golden Spiral between 1993 and 1997 and the City of Orion between 1998 and 2003, all on the same plain." },
       { q: "Can you visit it, and is there a fee?", a: "Yes. The works are open to visitors by day and a guardian meets people on the site. Visitors in 2023 and 2025 reported a fee of 150 dirhams covering all three. Fees and rules can change, so we check them before your trip." },
-      { q: "Can I add the land art to a desert tour?", a: "Yes, on our private desert tours that drive between the Todra Gorge and Merzouga. It is not part of the standard itinerary: ask when you book, and we will tell you how it fits your route, how much time it adds and what it costs." },
+      { q: "Can I add the land art to a desert tour?", a: "Yes, on our private desert tours that drive between the Todra Gorge and Merzouga. It is not part of the standard itinerary: ask when you book, and we will tell you how it fits your route and how much time it adds. It costs €50 per person, site entry included." },
     ],
     content: `On a flat, stony plain between Erfoud and Goulmima, in the Tafilalet of south-east Morocco, stand three of the strangest structures in the country: a staircase that climbs to nowhere, a wall that coils into a well, and seven towers laid out like a constellation. They are the work of one man, the German artist Hannsjörg Voth, who spent more than twenty years on them, from 1980 to 2003.
 
@@ -12296,7 +12296,7 @@ The visit is not part of our standard itineraries, because it adds time to a day
 - [4-day desert tour from Agadir](/en/tours/desert-4day-agadir)
 - [Casablanca, Fes and the Sahara to Marrakech, 5 days](/en/tours/casablanca-fes-sahara-marrakech-5day)
 
-Tell us when you book. We will check the current fee and access, and tell you which day it fits, how much time it adds and what it costs. Shared tours keep to their fixed route, so the visit is only possible on a private tour.
+It costs €50 per person, site entry included. Tell us when you book: we will check access and tell you which day it fits and how much time it adds. Shared tours keep to their fixed route, so the visit is only possible on a private tour.
 
 For the rest of the drive, read our guide to the [Todra Gorge](/en/blog/todra-gorge-guide).
 `,

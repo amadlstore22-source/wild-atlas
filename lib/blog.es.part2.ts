@@ -9752,7 +9752,7 @@ ciudades imperiales](/es/blog/ciudades-imperiales-marruecos-ruta).
       { q: "¿Dónde está la Escalera Celeste en Marruecos?", a: "En la llanura de Marha, entre Erfoud y Goulmima, en el Tafilalet, al sureste de Marruecos, hacia 31°33′N 4°28′O. Los visitantes calculan de 30 a 40 minutos en coche desde Erfoud, el último tramo por una pista en el desierto." },
       { q: "¿Quién construyó la Escalera Celeste?", a: "El artista alemán Hannsjörg Voth, nacido en 1940. Construyó la Escalera Celeste entre 1980 y 1987, la Espiral Dorada entre 1993 y 1997 y la Ciudad de Orión entre 1998 y 2003, todas en la misma llanura." },
       { q: "¿Se puede visitar y hay que pagar?", a: "Sí. Las obras se visitan de día y un guarda recibe a los visitantes. Visitantes en 2023 y 2025 pagaron 150 dírhams por las tres. Las tarifas y las normas pueden cambiar, así que las comprobamos antes de tu viaje." },
-      { q: "¿Puedo añadir el land art a un tour por el desierto?", a: "Sí, en nuestros tours privados que van de la garganta del Todra a Merzouga. No está en el programa estándar: pídelo al reservar y te diremos cómo encaja en tu ruta, cuánto tiempo añade y cuánto cuesta." },
+      { q: "¿Puedo añadir el land art a un tour por el desierto?", a: "Sí, en nuestros tours privados que van de la garganta del Todra a Merzouga. No está en el programa estándar: pídelo al reservar y te diremos cómo encaja en tu ruta y cuánto tiempo añade. Cuesta 50 € por persona, con la entrada incluida." },
     ],
     content: `En una llanura plana y pedregosa entre Erfoud y Goulmima, en el Tafilalet del sureste de Marruecos, se levantan tres de las construcciones más extrañas del país: una escalera que no lleva a ninguna parte, un muro que se enrosca hasta un pozo y siete torres dispuestas como una constelación. Son obra de un solo hombre, el artista alemán Hannsjörg Voth, que les dedicó más de veinte años, de 1980 a 2003.
 
@@ -9796,7 +9796,7 @@ La visita no está en nuestros programas estándar porque alarga un día que ya 
 - [Tour del desierto de 4 días desde Agadir](/es/tours/tour-desierto-4-dias-agadir)
 - [Casablanca, Fez y el Sáhara hasta Marrakech en 5 días](/es/tours/casablanca-fez-sahara-marrakech-5-dias)
 
-Dínoslo al reservar. Comprobaremos la entrada y el acceso del momento, y te diremos en qué día encaja, cuánto tiempo añade y cuánto cuesta. Los tours compartidos siguen una ruta fija, así que la visita solo es posible en un tour privado.
+Cuesta 50 € por persona, con la entrada incluida. Dínoslo al reservar: comprobaremos el acceso y te diremos en qué día encaja y cuánto tiempo añade. Los tours compartidos siguen una ruta fija, así que la visita solo es posible en un tour privado.
 
 Para el resto del camino, lee nuestra guía de la [garganta del Todra](/es/blog/todra-gorge-guide).
 `,

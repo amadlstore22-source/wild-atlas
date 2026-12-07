@@ -9779,7 +9779,7 @@ Königsstädte](/de/blog/koenigsstaedte-marokko-route).
       { q: "Wo steht die Himmelstreppe in Marokko?", a: "Auf der Marha-Ebene zwischen Erfoud und Goulmima im Tafilalet im Südosten Marokkos, bei etwa 31°33′N 4°28′W. Besucher rechnen mit 30 bis 40 Minuten Fahrt ab Erfoud, das letzte Stück auf einer Wüstenpiste." },
       { q: "Wer hat die Himmelstreppe gebaut?", a: "Der deutsche Künstler Hannsjörg Voth, geboren 1940. Er baute die Himmelstreppe zwischen 1980 und 1987, die Goldene Spirale zwischen 1993 und 1997 und die Stadt des Orion zwischen 1998 und 2003, alle auf derselben Ebene." },
       { q: "Kann man sie besichtigen, und kostet es Eintritt?", a: "Ja. Die Werke sind tagsüber zugänglich, und ein Wächter empfängt die Besucher vor Ort. Besucher zahlten 2023 und 2025 150 Dirham für alle drei. Preise und Regeln können sich ändern, deshalb prüfen wir sie vor Ihrer Reise." },
-      { q: "Kann ich die Land Art in eine Wüstentour einbauen?", a: "Ja, bei unseren privaten Wüstentouren, die zwischen der Todra-Schlucht und Merzouga fahren. Sie ist nicht Teil des Standardprogramms: Fragen Sie bei der Buchung, und wir sagen Ihnen, wie sie in Ihre Route passt, wie viel Zeit sie kostet und was sie kostet." },
+      { q: "Kann ich die Land Art in eine Wüstentour einbauen?", a: "Ja, bei unseren privaten Wüstentouren, die zwischen der Todra-Schlucht und Merzouga fahren. Sie ist nicht Teil des Standardprogramms: Fragen Sie bei der Buchung, und wir sagen Ihnen, wie sie in Ihre Route passt und wie viel Zeit sie braucht. Sie kostet 50 € pro Person, Eintritt inklusive." },
     ],
     content: `Auf einer flachen, steinigen Ebene zwischen Erfoud und Goulmima im Tafilalet im Südosten Marokkos stehen drei der seltsamsten Bauwerke des Landes: eine Treppe, die ins Nichts führt, eine Mauer, die sich zu einem Brunnen einrollt, und sieben Türme, angeordnet wie ein Sternbild. Sie sind das Werk eines einzigen Mannes, des deutschen Künstlers Hannsjörg Voth, der von 1980 bis 2003 über zwanzig Jahre daran gearbeitet hat.
 
@@ -9823,7 +9823,7 @@ Der Besuch gehört nicht zu unseren Standardprogrammen, weil er einen ohnehin la
 - [4-tägige Wüstentour ab Agadir](/de/tours/wuestentour-4-tage-agadir)
 - [Casablanca, Fès und die Sahara bis Marrakesch in 5 Tagen](/de/tours/casablanca-fes-sahara-marrakesch-5-tage)
 
-Sagen Sie es uns bei der Buchung. Wir prüfen den aktuellen Eintritt und den Zugang und sagen Ihnen, an welchem Tag er passt, wie viel Zeit er kostet und was er kostet. Gruppentouren folgen einer festen Route, deshalb ist der Besuch nur bei einer privaten Tour möglich.
+Er kostet 50 € pro Person, Eintritt inklusive. Sagen Sie es uns bei der Buchung: Wir prüfen den Zugang und sagen Ihnen, an welchem Tag er passt und wie viel Zeit er braucht. Gruppentouren folgen einer festen Route, deshalb ist der Besuch nur bei einer privaten Tour möglich.
 
 Für den Rest der Strecke lesen Sie unseren Guide zur [Todra-Schlucht](/de/blog/todra-gorge-guide).
 `,

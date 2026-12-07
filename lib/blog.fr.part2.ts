@@ -9845,7 +9845,7 @@ l'itinéraire des villes impériales](/fr/blog/villes-imperiales-maroc-itinerair
       { q: "Où se trouve l'Escalier céleste au Maroc ?", a: "Sur la plaine de Marha, entre Erfoud et Goulmima, dans le Tafilalet au sud-est du Maroc, vers 31°33′N 4°28′O. Les visiteurs comptent 30 à 40 minutes de route depuis Erfoud, la fin sur une piste dans le désert." },
       { q: "Qui a construit l'Escalier céleste ?", a: "L'artiste allemand Hannsjörg Voth, né en 1940. Il a construit l'Escalier céleste entre 1980 et 1987, la Spirale d'or entre 1993 et 1997 et la Cité d'Orion entre 1998 et 2003, toutes sur la même plaine." },
       { q: "Peut-on le visiter, et faut-il payer ?", a: "Oui. Les œuvres se visitent de jour et un gardien accueille les visiteurs sur place. Des visiteurs en 2023 et en 2025 ont payé 150 dirhams pour les trois. Tarifs et règles peuvent changer : nous les vérifions avant votre voyage." },
-      { q: "Peut-on ajouter le land art à un circuit dans le désert ?", a: "Oui, sur nos circuits privés qui relient les gorges du Todra à Merzouga. Ce n'est pas dans le programme standard : demandez-le à la réservation et nous vous dirons comment il s'intègre à votre itinéraire, le temps qu'il ajoute et ce qu'il coûte." },
+      { q: "Peut-on ajouter le land art à un circuit dans le désert ?", a: "Oui, sur nos circuits privés qui relient les gorges du Todra à Merzouga. Ce n'est pas dans le programme standard : demandez-le à la réservation et nous vous dirons comment il s'intègre à votre itinéraire et le temps qu'il ajoute. Il coûte 50 € par personne, entrée du site comprise." },
     ],
     content: `Sur une plaine plate et caillouteuse entre Erfoud et Goulmima, dans le Tafilalet au sud-est du Maroc, se dressent trois des constructions les plus étranges du pays : un escalier qui ne mène nulle part, un mur qui s'enroule jusqu'à un puits et sept tours disposées comme une constellation. Elles sont l'œuvre d'un seul homme, l'artiste allemand Hannsjörg Voth, qui y a consacré plus de vingt ans, de 1980 à 2003.
 
@@ -9889,7 +9889,7 @@ La visite ne fait pas partie de nos programmes standard, car elle allonge une jo
 - [Circuit désert de 4 jours depuis Agadir](/fr/tours/circuit-desert-4-jours-agadir)
 - [Casablanca, Fès et le Sahara jusqu'à Marrakech en 5 jours](/fr/tours/casablanca-fes-sahara-marrakech-5-jours)
 
-Dites-le-nous à la réservation. Nous vérifierons le tarif et l'accès du moment, et vous dirons quel jour elle s'intègre, le temps qu'elle ajoute et ce qu'elle coûte. Les circuits partagés suivent un itinéraire fixe : la visite n'est possible qu'en circuit privé.
+Elle coûte 50 € par personne, entrée du site comprise. Dites-le-nous à la réservation : nous vérifierons l'accès et vous dirons quel jour elle s'intègre et le temps qu'elle ajoute. Les circuits partagés suivent un itinéraire fixe : la visite n'est possible qu'en circuit privé.
 
 Pour le reste de la route, lisez notre guide des [gorges du Todra](/fr/blog/todra-gorge-guide).
 `,

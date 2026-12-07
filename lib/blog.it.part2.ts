@@ -9612,7 +9612,7 @@ all'itinerario delle città imperiali](/it/blog/citta-imperiali-marocco-itinerar
       { q: "Dove si trova la Scala Celeste in Marocco?", a: "Sulla piana di Marha, tra Erfoud e Goulmima, nel Tafilalet nel sud-est del Marocco, verso 31°33′N 4°28′O. I visitatori calcolano da 30 a 40 minuti di strada da Erfoud, l'ultimo tratto su una pista nel deserto." },
       { q: "Chi ha costruito la Scala Celeste?", a: "L'artista tedesco Hannsjörg Voth, nato nel 1940. Costruì la Scala Celeste tra il 1980 e il 1987, la Spirale d'Oro tra il 1993 e il 1997 e la Città di Orione tra il 1998 e il 2003, tutte sulla stessa piana." },
       { q: "Si può visitare, e si paga?", a: "Sì. Le opere si visitano di giorno e un guardiano accoglie i visitatori sul posto. Visitatori nel 2023 e nel 2025 hanno pagato 150 dirham per tutte e tre. Prezzi e regole possono cambiare, quindi li verifichiamo prima del vostro viaggio." },
-      { q: "Posso aggiungere la land art a un tour nel deserto?", a: "Sì, nei nostri tour privati che vanno dalla gola del Todra a Merzouga. Non fa parte del programma standard: chiedetelo alla prenotazione e vi diremo come si inserisce nel vostro percorso, quanto tempo aggiunge e quanto costa." },
+      { q: "Posso aggiungere la land art a un tour nel deserto?", a: "Sì, nei nostri tour privati che vanno dalla gola del Todra a Merzouga. Non fa parte del programma standard: chiedetelo alla prenotazione e vi diremo come si inserisce nel vostro percorso e quanto tempo aggiunge. Costa 50 € a persona, ingresso incluso." },
     ],
     content: `Su una piana piatta e sassosa tra Erfoud e Goulmima, nel Tafilalet del sud-est del Marocco, si ergono tre delle costruzioni più strane del paese: una scala che non porta da nessuna parte, un muro che si avvolge fino a un pozzo e sette torri disposte come una costellazione. Sono l'opera di un solo uomo, l'artista tedesco Hannsjörg Voth, che vi ha dedicato più di vent'anni, dal 1980 al 2003.
 
@@ -9656,7 +9656,7 @@ La visita non fa parte dei nostri programmi standard, perché allunga una giorna
 - [Tour del deserto di 4 giorni da Agadir](/it/tours/tour-deserto-4-giorni-agadir)
 - [Casablanca, Fes e il Sahara fino a Marrakech in 5 giorni](/it/tours/casablanca-fes-sahara-marrakech-5-giorni)
 
-Ditecelo alla prenotazione. Verificheremo l'ingresso e l'accesso del momento, e vi diremo in quale giorno si inserisce, quanto tempo aggiunge e quanto costa. I tour condivisi seguono un percorso fisso, quindi la visita è possibile solo con un tour privato.
+Costa 50 € a persona, ingresso incluso. Ditecelo alla prenotazione: verificheremo l'accesso e vi diremo in quale giorno si inserisce e quanto tempo aggiunge. I tour condivisi seguono un percorso fisso, quindi la visita è possibile solo con un tour privato.
 
 Per il resto del percorso, leggete la nostra guida alla [gola del Todra](/it/blog/todra-gorge-guide).
 `,

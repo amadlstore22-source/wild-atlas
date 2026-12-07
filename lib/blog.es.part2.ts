@@ -1655,6 +1655,8 @@ La luz del desierto es genuinamente espectacular a ambos extremos del día, y mu
 
 **Invierno (diciembre-febrero):** La advertencia de frío nocturno de esta guía es más literal aquí. Las noches del desierto en estos meses pueden acercarse o bajar del punto de congelación, y la chaqueta aislada, el gorro y los guantes dejan de ser extras opcionales y pasan a ser la diferencia entre una noche realmente cómoda y una miserable.
 
+Esos tres meses, en detalle, en [el Sáhara en invierno](/es/blog/desierto-marruecos-en-invierno).
+
 **Primavera y otoño (marzo-mayo, octubre-noviembre):** Las estaciones más indulgentes y la razón por la que la mayoría de los tours funcionan a pleno rendimiento entonces: días cálidos y agradables y noches frescas pero no extremas, así que la lista estándar de capas te cubre sin mucho ajuste en ninguna dirección.
 
 ## Si tu viaje combina desierto y montañas
@@ -5384,6 +5386,8 @@ Segundo, la mejora se cobra **por persona y por noche**, así que crece con el v
 
 **De diciembre a febrero.** Las noches del desierto bajan de verdad casi hasta cero. Una jaima con calefacción en enero no es una compra de confort, es la diferencia entre dormir y no dormir.
 
+Esos tres meses, en detalle, en [el Sáhara en invierno](/es/blog/desierto-marruecos-en-invierno).
+
 **Si una mala noche te estropearía el viaje.** Hay gente que duerme en cualquier sitio. Si tú no eres de esos, y esta es la única noche de desierto de unas vacaciones de dos semanas, compra el sueño.
 
 **Problemas de movilidad o necesidades médicas.** Caminar hasta un bloque compartido sobre arena blanda de noche es más difícil de lo que parece.
@@ -6266,7 +6270,7 @@ castigadoras. Es cuando más salidas hacemos y cuando los campamentos están má
 llenos: reserva antes de lo que crees.
 
 **De diciembre a febrero.** Noches frías, pero los cielos más limpios, las
-dunas más vacías y la luz más nítida para fotografiar.
+dunas más vacías y la luz más nítida para fotografiar. Esos tres meses, en detalle, en [el Sáhara en invierno](/es/blog/desierto-marruecos-en-invierno).
 
 **Mayo y septiembre.** Meses intermedios. Calor al mediodía, perfectos por la
 mañana y por la tarde.
@@ -8849,7 +8853,7 @@ Marrakech. En el campamento, los dos usan jaimas con baño propio, ducha y WC, y
 Los dos primeros días son el mismo viaje. El primero cruza el Alto Atlas por el puerto del
 Tizi n'Tichka, a 2.260 m, y para en el [ksar de Aït Ben Haddou, patrimonio de la UNESCO](/es/blog/ait-benhaddou-guide).
 El segundo entra a pie en la [garganta del Todra](/es/blog/todra-gorge-guide) y llega a Merzouga por
-la tarde, a tiempo de salir hacia el campamento mientras se pone el sol.
+la tarde, a tiempo de salir hacia el campamento mientras se pone el sol. Entre la garganta y las dunas, la carretera pasa junto a la llanura de [la Escalera Celeste](/es/blog/escalera-celeste-erfoud), un conjunto de land art que podemos añadir a un tour privado si lo pides.
 
 Los dos tours vuelven además por una carretera distinta a la de ida, por Tazarine, así que no
 repites el mismo tramo.
@@ -9424,7 +9428,7 @@ aprovecha nuestra
 buena capa de abrigo, una chaqueta cortavientos, un gorro y unos guantes finos.
 Nuestro artículo sobre [cuánto frío hace de noche en el
 Sáhara](/es/blog/clima-desierto-sahara-marruecos) cuenta en detalle la noche, los
-campamentos y el equipaje.
+campamentos y el equipaje. Esos tres meses, en detalle, en [el Sáhara en invierno](/es/blog/desierto-marruecos-en-invierno).
 
 ## Primavera: de marzo a mayo
 
@@ -9722,6 +9726,79 @@ privado de cuatro horas con tu propio guía.
 
 Para ver el conjunto de las cuatro capitales, lee nuestra [guía de la ruta de las
 ciudades imperiales](/es/blog/ciudades-imperiales-marruecos-ruta).
+`,
+  },
+  {
+    slug: "stairway-to-heaven-land-art-erfoud",
+    localizedSlug: "escalera-celeste-erfoud",
+    answer: { text: "La Escalera Celeste (Himmelstreppe) es una torre triangular de unos 16 m de altura cuya escalera sube hasta una rendija estrecha abierta al cielo. El artista alemán Hannsjörg Voth la construyó entre 1980 y 1987 en la llanura de Marha, entre Erfoud y Goulmima, en el sureste de Marruecos. A pocos kilómetros hay otras dos obras suyas: la Espiral Dorada, un muro de unos 260 m que se enrosca subiendo hasta 6 m alrededor de un pozo (1993–1997), y la Ciudad de Orión, siete torres de tierra dispuestas como las estrellas de Orión (1998–2003). Se llega por una pista, a unos 30 o 40 minutos de Erfoud. Visitantes en 2023 y 2025 pagaron una entrada de 150 dírhams para las tres.", source: "Senses Atlas (2020), Yabiladi (2018), Blondie in Morocco (2025) y la entrada de Wikipedia del artista; la tarifa según lo contado por visitantes." },
+    author: MET_TEAM,
+    title: "La Escalera Celeste cerca de Erfoud: land art en el Sáhara marroquí",
+    excerpt:
+      "En una llanura pedregosa entre Erfoud y Goulmima, el artista alemán Hannsjörg Voth pasó más de veinte años construyendo tres obras monumentales: la Escalera Celeste, la Espiral Dorada y la Ciudad de Orión. Qué son, cómo llegar y cómo añadirlas a un tour por el desierto.",
+    heroImage: "/gallery/desert-group-rest-acacia-hamada.jpg",
+    heroAlt: "Senderistas y dos dromedarios descansando bajo una acacia en una llanura desértica pedregosa del sur de Marruecos",
+    category: "culture",
+    region: "sahara-south",
+    readTime: 6,
+    publishedAt: "2026-12-07",
+    updatedAt: "2026-12-07",
+    tags: ["Escalera Celeste Marruecos", "Hannsjörg Voth", "land art Marruecos", "Erfoud", "Espiral Dorada", "Ciudad de Orión"],
+    seoTitle: "La Escalera Celeste de Erfoud: land art",
+    seoDescription:
+      "La Escalera Celeste, la Espiral Dorada y la Ciudad de Orión de Hannsjörg Voth, en la llanura de Marha junto a Erfoud: qué son, cómo llegar y cómo visitarlas.",
+    relatedTours: ["sahara-3day-marrakech", "desert-4day-marrakech", "family-desert-4day-marrakech", "casablanca-fes-sahara-marrakech-5day"],
+    faq: [
+      { q: "¿Dónde está la Escalera Celeste en Marruecos?", a: "En la llanura de Marha, entre Erfoud y Goulmima, en el Tafilalet, al sureste de Marruecos, hacia 31°33′N 4°28′O. Los visitantes calculan de 30 a 40 minutos en coche desde Erfoud, el último tramo por una pista en el desierto." },
+      { q: "¿Quién construyó la Escalera Celeste?", a: "El artista alemán Hannsjörg Voth, nacido en 1940. Construyó la Escalera Celeste entre 1980 y 1987, la Espiral Dorada entre 1993 y 1997 y la Ciudad de Orión entre 1998 y 2003, todas en la misma llanura." },
+      { q: "¿Se puede visitar y hay que pagar?", a: "Sí. Las obras se visitan de día y un guarda recibe a los visitantes. Visitantes en 2023 y 2025 pagaron 150 dírhams por las tres. Las tarifas y las normas pueden cambiar, así que las comprobamos antes de tu viaje." },
+      { q: "¿Puedo añadir el land art a un tour por el desierto?", a: "Sí, en nuestros tours privados que van de la garganta del Todra a Merzouga. No está en el programa estándar: pídelo al reservar y te diremos cómo encaja en tu ruta, cuánto tiempo añade y cuánto cuesta." },
+    ],
+    content: `En una llanura plana y pedregosa entre Erfoud y Goulmima, en el Tafilalet del sureste de Marruecos, se levantan tres de las construcciones más extrañas del país: una escalera que no lleva a ninguna parte, un muro que se enrosca hasta un pozo y siete torres dispuestas como una constelación. Son obra de un solo hombre, el artista alemán Hannsjörg Voth, que les dedicó más de veinte años, de 1980 a 2003.
+
+La mayoría de los viajeros pasa de largo sin saberlo. La carretera de la garganta del Todra a Merzouga pasa a pocos kilómetros, y ninguna de las tres se ve desde ella.
+
+## Quién las construyó
+
+Hannsjörg Voth nació en Alemania en 1940. Estudió arte en Bremen y también se formó como carpintero, y desde los años setenta hizo grandes obras en paisajes abiertos. La llanura de Marha se convirtió en su lugar principal. Allí construyó las tres obras una tras otra, cada una ligada al cielo y a las estrellas, y pagó la primera de su bolsillo.
+
+## La Escalera Celeste (Himmelstreppe), 1980–1987
+
+La primera y la más conocida es una torre triangular de unos 16 metros de altura; una fuente da 19. Un solo tramo de más de cincuenta peldaños sube por su cara inclinada, y cerca de lo alto los muros laterales se estrechan hasta dejar solo una rendija vertical, abierta al cielo. Voth, apasionado de la astronomía, la concibió como un lugar desde el que observar el cielo. Los visitantes describen salas construidas en su interior.
+
+De lejos parece una ruina; de cerca, la geometría es exacta. Luce mejor a primera y última hora, cuando el sol bajo proyecta la sombra de los peldaños sobre la llanura.
+
+## La Espiral Dorada (Goldene Spirale), 1993–1997
+
+A pocos kilómetros, un muro de unos 260 metros se enrosca hacia dentro en espiral, subiendo desde el nivel del suelo hasta unos 6 metros. Por encima corre una rampa de piedra, y en el centro unos peldaños bajan a un pozo; los visitantes cuentan alrededor de un centenar. Vista desde arriba, la planta parece una concha de caracol o de nautilo, y una fuente dice que su curva sigue la proporción áurea.
+
+## La Ciudad de Orión (Stadt des Orion), 1998–2003
+
+La última obra son siete torres rectangulares de tierra dispuestas como las siete estrellas más brillantes de la constelación de Orión, cada una de un tamaño proporcional al brillo de su estrella. Como en la espiral, aquí se excavó un pozo, y una de las torres más altas guarda unos peldaños que bajan hasta él.
+
+## Visitar el land art
+
+- **Cómo llegar.** Las obras están apartadas de la carretera asfaltada, al final de una pista. Los visitantes calculan de 30 a 40 minutos desde Erfoud, y las tres obras están a pocos kilómetros entre sí. Para la pista, lo seguro es un 4x4.
+- **En el lugar.** Las obras se visitan de día. Un guarda vigila la llanura, sale al encuentro de los visitantes y entrega un folleto sobre las obras.
+- **La entrada.** Visitantes en 2023 y 2025 pagaron 150 dírhams por las tres. Se paga allí; los importes cambian, así que compruébalo antes de ir.
+- **Cuándo ir.** La llanura no tiene sombra. A primera hora de la mañana o al final de la tarde hace más fresco, y la luz sobre los muros de tierra es mucho mejor.
+- **Lleva** agua, sombrero y buen calzado: las rampas y los peldaños son irregulares.
+
+## Añadirlo a un tour por el desierto con nosotros
+
+La visita no está en nuestros programas estándar porque alarga un día que ya es largo. En nuestros tours privados que van de la garganta del Todra a Merzouga podemos añadirla si lo pides:
+
+- [Tour del Sáhara de 3 días desde Marrakech](/es/tours/tour-desierto-3-dias-marrakech)
+- [Tour del desierto de 4 días desde Marrakech](/es/tours/tour-desierto-4-dias-marrakech)
+- [Tour del desierto en familia de 4 días desde Marrakech](/es/tours/tour-desierto-familia-4-dias)
+- [Cumbre del Toubkal y Sáhara en 5 días](/es/tours/toubkal-sahara-5-dias)
+- [Merzouga en 3 días desde Agadir](/es/tours/merzouga-3-dias-agadir)
+- [Tour del desierto de 4 días desde Agadir](/es/tours/tour-desierto-4-dias-agadir)
+- [Casablanca, Fez y el Sáhara hasta Marrakech en 5 días](/es/tours/casablanca-fez-sahara-marrakech-5-dias)
+
+Dínoslo al reservar. Comprobaremos la entrada y el acceso del momento, y te diremos en qué día encaja, cuánto tiempo añade y cuánto cuesta. Los tours compartidos siguen una ruta fija, así que la visita solo es posible en un tour privado.
+
+Para el resto del camino, lee nuestra guía de la [garganta del Todra](/es/blog/todra-gorge-guide).
 `,
   },
 ];

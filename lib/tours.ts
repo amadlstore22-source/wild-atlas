@@ -317,7 +317,7 @@ export const TOURS: Tour[] = [
   {
     id: "2",
     slug: "sahara-3day-marrakech",
-    relatedPosts: ["3-day-sahara-tour-cost-marrakech", "3-day-vs-4-day-sahara-tour-marrakech", "agafay-vs-merzouga-vs-zagora", "what-to-pack-desert-tour-morocco", "sahara-desert-morocco-what-to-expect", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide", "morocco-desert-tour-older-travellers", "morocco-film-locations-tour"],
+    relatedPosts: ["3-day-sahara-tour-cost-marrakech", "3-day-vs-4-day-sahara-tour-marrakech", "agafay-vs-merzouga-vs-zagora", "stairway-to-heaven-land-art-erfoud", "what-to-pack-desert-tour-morocco", "sahara-desert-morocco-what-to-expect", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide", "morocco-desert-tour-older-travellers", "morocco-film-locations-tour"],
     title: "Marrakech to Merzouga — 3-Day Desert Tour",
     category: "desert",
     origin: "marrakech",
@@ -2082,7 +2082,7 @@ export const TOURS: Tour[] = [
   {
     id: "25",
     slug: "desert-4day-marrakech",
-    relatedPosts: ["how-much-does-a-morocco-desert-tour-cost", "3-day-vs-4-day-sahara-tour-marrakech", "ait-benhaddou-guide", "todra-gorge-guide", "dades-valley-gorges-guide", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide", "morocco-desert-tour-older-travellers", "morocco-film-locations-tour"],
+    relatedPosts: ["how-much-does-a-morocco-desert-tour-cost", "3-day-vs-4-day-sahara-tour-marrakech", "ait-benhaddou-guide", "stairway-to-heaven-land-art-erfoud", "todra-gorge-guide", "dades-valley-gorges-guide", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide", "morocco-desert-tour-older-travellers", "morocco-film-locations-tour"],
     title: "Marrakech Desert Grand Tour — 4 Days",
     category: "desert",
     origin: "marrakech",
@@ -2230,7 +2230,7 @@ export const TOURS: Tour[] = [
   {
     id: "26",
     slug: "merzouga-3day-agadir",
-    relatedPosts: ["sahara-tour-from-agadir-cost", "sahara-desert-from-agadir", "merzouga-travel-guide", "merzouga-3-day-tour-cost", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide"],
+    relatedPosts: ["sahara-tour-from-agadir-cost", "sahara-desert-from-agadir", "merzouga-travel-guide", "stairway-to-heaven-land-art-erfoud", "merzouga-3-day-tour-cost", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide"],
     title: "Agadir to Merzouga — 3-Day Sahara Desert Tour",
     category: "desert",
     origin: "agadir",
@@ -2536,7 +2536,7 @@ export const TOURS: Tour[] = [
   {
     id: "29",
     slug: "desert-4day-agadir",
-    relatedPosts: ["sahara-tour-from-agadir-cost", "sahara-desert-from-agadir", "best-day-trips-from-agadir", "what-to-pack-desert-tour-morocco", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide", "morocco-desert-tour-older-travellers"],
+    relatedPosts: ["sahara-tour-from-agadir-cost", "sahara-desert-from-agadir", "best-day-trips-from-agadir", "stairway-to-heaven-land-art-erfoud", "what-to-pack-desert-tour-morocco", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide", "morocco-desert-tour-older-travellers"],
     title: "Agadir Desert Grand Tour — 4 Days",
     category: "desert",
     origin: "agadir",
@@ -4021,7 +4021,7 @@ export const TOURS: Tour[] = [
   {
     id: "39",
     slug: "family-desert-4day-marrakech",
-    relatedPosts: ["family-desert-tour-morocco-cost", "sahara-desert-morocco-what-to-expect", "what-to-pack-desert-tour-morocco", "agafay-vs-merzouga-vs-zagora", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide"],
+    relatedPosts: ["family-desert-tour-morocco-cost", "sahara-desert-morocco-what-to-expect", "what-to-pack-desert-tour-morocco", "stairway-to-heaven-land-art-erfoud", "agafay-vs-merzouga-vs-zagora", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide"],
     brief: [
       "This is the standard Marrakech–Erg Chebbi circuit with the driving restructured so it works with children. The route is the same one everyone runs: over the Atlas to Aït Ben Haddou and the Dades on day one, through the Dades and Todra gorges to the dunes on day two, back via Ouarzazate on days three and four. What changes is the shape of the days — roughly 5 hours driving on day one, then 4, 4 and 4, broken into shorter stages with proper stops rather than two long hauls.",
       "The single most useful thing to know is that the desert is genuinely far from Marrakech. Erg Chebbi is around 560 km each way and no itinerary can shorten that. Four days is what makes it comfortable: three nights, three different beds, and a dune night that is not bracketed by two eight-hour drives. The 2-day versions of this trip do the same distance in half the time, which is exactly the thing that makes children miserable.",
@@ -4243,7 +4243,7 @@ export const TOURS: Tour[] = [
   {
     id: "41",
     slug: "toubkal-summit-sahara-5day",
-    relatedPosts: ["toubkal-sahara-5day-cost", "how-to-climb-toubkal-complete-guide", "altitude-sickness-toubkal-guide"],
+    relatedPosts: ["toubkal-sahara-5day-cost", "how-to-climb-toubkal-complete-guide", "altitude-sickness-toubkal-guide", "stairway-to-heaven-land-art-erfoud"],
     title: "Toubkal & Sahara from Marrakech — 5-Day Mountain-to-Desert Tour",
     category: "trekking",
     origin: "marrakech",
@@ -5091,13 +5091,7 @@ export const TOURS: Tour[] = [
   {
     id: "49",
     slug: "casablanca-fes-sahara-marrakech-5day",
-    relatedPosts: [
-      "morocco-imperial-cities-route-guide",
-      "morocco-desert-camp-what-its-really-like",
-      "how-booking-a-morocco-tour-works",
-      "fes-medina-travel-guide",
-      "morocco-unesco-sites-film-locations",
-    ],
+    relatedPosts: ["morocco-imperial-cities-route-guide", "morocco-desert-camp-what-its-really-like", "how-booking-a-morocco-tour-works", "stairway-to-heaven-land-art-erfoud", "fes-medina-travel-guide", "morocco-unesco-sites-film-locations"],
     title: "Casablanca to Marrakech — 5-Day Imperial Cities & Sahara",
     category: "cultural",
     origin: "casablanca",

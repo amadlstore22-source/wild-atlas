@@ -48,6 +48,9 @@ export interface BlogPost {
   excerpt: string;
   content: string;
   heroImage: string;
+  /** What the hero photo actually shows, when that is not the post's subject
+   *  (e.g. no photo of the place exists yet). Defaults to the title. */
+  heroAlt?: string;
   category: "trekking" | "desert" | "culture" | "tips" | "wildlife";
   region?: BlogRegion;
   author?: BlogAuthor;
@@ -2016,8 +2019,9 @@ If you want to talk through which itinerary fits your fitness and your dates, [g
   },
   {
     slug: "toubkal-in-winter-what-to-expect",
+    answer: { text: "Toubkal (4,167 m) can be climbed in winter by fit walkers with no mountaineering experience, but from November to April it is a winter mountain: firm snow and ice on the summit cone make crampons and an ice axe necessary, and you learn to use them on the trip. The average night-time low on the summit is about −12 °C in January and February, and from December to February it stays below freezing all day on 22 to 24 days a month. Summit day takes 8 to 12 hours in snow, against 6 to 8 in summer. January and February have the most reliable snow; November and April can go either way. Our 4-day trek spends a night in Imlil and two at the refuge, and crampons and an ice axe are rented in Imlil.", source: "ERA5 reanalysis via Open-Meteo, monthly averages 2016–2025 (table below); timings from our 4-day itinerary." },
     author: MET_TEAM,
-    title: "Climbing Toubkal in Winter: What It Actually Takes",
+    title: "Climbing Mount Toubkal in Winter: What It Actually Takes",
     excerpt:
       "Snow turns Toubkal from a walk-up into a proper winter mountain: crampons, an ice axe, and a steeper set of consequences. Whether a fit beginner can do it, and what changes between November and April.",
     heroImage:
@@ -2026,11 +2030,11 @@ If you want to talk through which itinerary fits your fitness and your dates, [g
     region: "atlas-mountains",
     readTime: 9,
     publishedAt: "2026-07-15",
-    updatedAt: "2026-11-07",
+    updatedAt: "2026-12-07",
     tags: ["Toubkal winter", "winter trekking", "crampons", "ice axe", "High Atlas", "Morocco winter"],
-    seoTitle: "Toubkal in Winter",
+    seoTitle: "Mount Toubkal in Winter, Month by Month",
     seoDescription:
-      "What climbing Jbel Toubkal in winter really involves — when snow arrives, why crampons and an ice axe are required, whether beginners can do it.",
+      "Climbing Mount Toubkal in winter: snow from November to April, summit nights near −12 °C, crampons and an ice axe, month-by-month conditions and a 4-day plan.",
     relatedTours: ["toubkal-summit-trek-4day", "toubkal-summit-2day-marrakech"],
     faq: [
       {
@@ -2051,7 +2055,15 @@ If you want to talk through which itinerary fits your fitness and your dates, [g
       },
       {
         q: "How cold does it get on Toubkal in winter?",
-        a: "Expect summit temperatures around minus 10 to minus 15 Celsius before windchill, and appreciably colder in a strong wind on the exposed summit ridge. The refuge at 3,207 m is heated but not warm, so a proper sleeping bag and insulated layers matter.",
+        a: "The average night-time low on the summit is about −12 °C in January and February and −10 °C in December and March, and a strong wind on the exposed summit ridge makes it feel far colder. At the refuge (3,207 m) winter nights average −4 to −6 °C; it is heated but not warm, so a proper sleeping bag and insulated layers matter.",
+      },
+      {
+        q: "What is the best month to climb Toubkal in winter?",
+        a: "For snow, January and February: they have the most reliable cover and the clearest air, and they are also the coldest, with an average summit low of about −12 °C. March is milder and has almost 12 hours of daylight against about 10 in December, but the snow is often softer and the weather changes from week to week. November and April can go either way, so check conditions close to the date.",
+      },
+      {
+        q: "What should I wear to climb Toubkal in winter?",
+        a: "Layers you can add and take off: a thermal base layer, a fleece, an insulated down or synthetic jacket and a waterproof, windproof shell, with warm trekking trousers under waterproof overtrousers. Add a warm hat, a buff, insulated gloves with a spare pair, goggles or good sunglasses, gaiters, and stiff insulated boots that take a crampon. At the refuge you need a four-season sleeping bag.",
       },
     ],
     content: `
@@ -2070,7 +2082,7 @@ That distinction is the whole point of this article. Plenty of people book winte
 | Skills | Walking on rough, loose ground | Walking in crampons, and stopping a slide with the ice axe (self-arrest) |
 | Boots | Broken-in walking boots | Stiff boots that take a crampon |
 | Summit day | 6 to 8 hours | 8 to 12 hours: snow is slow |
-| Summit at dawn | Cold, often around freezing | About −10 to −15 °C before wind chill |
+| Summit at dawn | Cold, often around freezing | About −10 to −12 °C on average, colder in the wind |
 | Refuge night | Cold | Heated but cold, water freezes: bring a four-season sleeping bag |
 | Suits | Fit walkers, including first-timers at altitude | Fit hillwalkers ready to learn winter skills |
 
@@ -2083,6 +2095,26 @@ Snow generally lies on the summit cone from **November to April**, with the most
 - Late-season snow in March and April is often softer, which is pleasant to walk on and more prone to sliding.
 
 Nobody can tell you in October what February will look like. Any guide who gives you a confident forecast that far out is guessing.
+
+## Toubkal in winter, month by month
+
+Average daytime high and night-time low for each month from 2016 to 2025, from the ERA5 reanalysis via Open-Meteo: the same figures as our [Toubkal weather by month](/en/blog/toubkal-weather-by-month) guide, which covers the whole year. Daylight is sunrise to sunset on the 15th of the month. Wind on the summit ridge makes every temperature feel lower.
+
+| Month | Summit, day / night | Refuge night | Summit days below 0 °C all day | Daylight |
+|---|---|---|---|---|
+| November | 0 / −7 °C | −1 °C | 13 | 10 h 36 |
+| December | −3 / −10 °C | −4 °C | 24 | 10 h 09 |
+| January | −4 / −12 °C | −5 °C | 24 | 10 h 20 |
+| February | −4 / −12 °C | −6 °C | 22 | 11 h 04 |
+| March | −2 / −10 °C | −5 °C | 20 | 11 h 56 |
+| April | 3 / −6 °C | −1 °C | 7 | 12 h 54 |
+
+- **November:** Winter arrives. Some years the summit cone is still bare: check conditions close to the date.
+- **December:** Snow on the summit cone in most years, and the shortest days.
+- **January:** The coldest month, with the most reliable snow.
+- **February:** Reliable snow, clear air and a quiet mountain.
+- **March:** Longer days. Snow often softer, and the weather swings from week to week.
+- **April:** Snow melting lower down. Winter kit is often still needed up high.
 
 ## What actually changes
 
@@ -2119,6 +2151,17 @@ If you are a regular hillwalker who has never touched an ice axe, winter Toubkal
 Toubkal is 4,167 m — high enough to feel, well below the altitudes where things get dangerous fast. Serious altitude sickness is uncommon here. Mild headaches and poor sleep at the refuge are normal and not a cause for alarm.
 
 The main mitigation is pace, which is one more argument for a guide: a good one walks slower than you want to, on purpose.
+
+## A winter ascent, day by day
+
+This is how our 4-day trek runs in winter. The route is the same as in summer; the snow changes the timing.
+
+1. **Day 1: Marrakech to Imlil (1,740 m).** About an hour and a half by road, then a short walk to a guesthouse in the village. This is where you rent crampons and an ice axe.
+2. **Day 2: Imlil to the refuge (3,207 m).** About 5 hours and 1,470 m of ascent up the Aït Mizane valley. In deep winter the snow often starts below the refuge.
+3. **Day 3: summit day (4,167 m).** A start before dawn, up the South Cirque to the summit, and back down to the refuge. In summer this takes 6 to 7 hours; in snow, allow 8 to 12.
+4. **Day 4: refuge to Imlil and Marrakech.** About 5 to 6 hours down to Imlil, then the drive back.
+
+The 2-day version spends one night at the refuge: up from Imlil on day 1, then the summit and the whole 2,430 m descent to Imlil on day 2. In winter that second day is long, so it suits people already used to long winter days in the hills.
 
 ## What to bring that summer does not need
 
@@ -4045,6 +4088,8 @@ Desert light is genuinely spectacular at both ends of the day, and a lot of gues
 **Summer (June–September):** Daytime heat is the dominant concern, not the cold — temperatures at Merzouga regularly exceed 40°C by early afternoon. Prioritise sun protection and hydration over the warm layers; nights are still cooler than the day but rarely approach the near-freezing conditions of deep winter.
 
 **Winter (December–February):** The cold-night warning in this guide is most literal here. Desert nights in these months can approach or dip below freezing, and the insulated jacket, hat and gloves stop being optional extras and become the difference between an actually comfortable night and a miserable one.
+
+More on those three months in [the Sahara in winter](/en/blog/morocco-desert-in-winter-guide).
 
 **Spring and autumn (March–May, October–November):** The most forgiving seasons and the reason most tours run heaviest then — warm, comfortable days and cool but not extreme nights, so the standard layered packing list covers you without much adjustment either direction.
 
@@ -7820,7 +7865,7 @@ this reason, and [what a family desert tour costs](/en/blog/family-desert-tour-m
 sets out the per-person price at each group size.
 
 **December to February.** Desert nights genuinely drop near freezing. A heated tent is
-not a comfort purchase in January, it is the difference between sleeping and not.
+not a comfort purchase in January, it is the difference between sleeping and not. More on those three months in [the Sahara in winter](/en/blog/morocco-desert-in-winter-guide).
 
 **If a bad night would spoil the trip.** Some people can sleep anywhere. If you are not
 one of them, and this is the one desert night of a two-week holiday, buy the sleep.
@@ -8738,7 +8783,7 @@ fullest — book earlier than you think.
 
 **December to February.** Cold nights, but the clearest skies, the emptiest
 dunes and the sharpest light for photography. Entirely worth it if you bring
-the right layers.
+the right layers. More on those three months in [the Sahara in winter](/en/blog/morocco-desert-in-winter-guide).
 
 **May and September.** Shoulder months. Hot at midday, fine morning and
 evening.
@@ -9914,7 +9959,7 @@ If an operator does all five, you are almost certainly fine. If they resist any 
     publishedAt: "2026-09-02",
     updatedAt: "2026-11-28",
     tags: ["Morocco winter", "Sahara winter", "desert in December", "Morocco in January", "Morocco in February", "winter desert tour"],
-    seoTitle: "Morocco's Sahara in Winter",
+    seoTitle: "Morocco's Sahara Desert in Winter",
     seoDescription:
       "Winter is the best light and the smallest crowds in the Moroccan Sahara, and the coldest nights. Real temperatures, what to pack, and Atlas pass closures.",
     relatedTours: ["sahara-3day-marrakech", "desert-4day-marrakech", "shared-merzouga-3day-marrakech"],
@@ -11333,7 +11378,7 @@ At the camp, both use tents with their own bathroom, shower and WC, and air cond
 The first two days are the same trip. Day one crosses the High Atlas by the Tizi n'Tichka pass
 at 2,260 m and stops at the [UNESCO ksar of Aït Ben Haddou](/en/blog/ait-benhaddou-guide).
 Day two walks into the [Todra Gorge](/en/blog/todra-gorge-guide) and reaches Merzouga in the
-afternoon, in time to ride out to camp as the sun goes down.
+afternoon, in time to ride out to camp as the sun goes down. Between the gorge and the dunes, the road passes the plain of the [Stairway to Heaven](/en/blog/stairway-to-heaven-land-art-erfoud), a land-art site we can add to a private tour on request.
 
 Both tours also come home by a different road from the one they went out on, through Tazarine,
 so you do not drive the same stretch twice.
@@ -11897,7 +11942,7 @@ our [Merzouga stargazing tour](/en/tours/merzouga-stargazing-desert-tour) makes
 the most of. Bring a proper insulating layer, a windproof jacket, a hat and thin
 gloves. Our guide to [how cold the Sahara gets at
 night](/en/blog/sahara-desert-weather-what-to-expect) covers the night, the camps
-and the packing in detail.
+and the packing in detail. More on those three months in [the Sahara in winter](/en/blog/morocco-desert-in-winter-guide).
 
 ## Spring: March to May
 
@@ -12182,6 +12227,78 @@ walk with your own guide.
 
 For the full picture of the four capitals, read our [imperial cities route
 guide](/en/blog/morocco-imperial-cities-route-guide).
+`,
+  },
+  {
+    slug: "stairway-to-heaven-land-art-erfoud",
+    answer: { text: "The Stairway to Heaven (Himmelstreppe) is a triangular tower about 16 m high whose staircase climbs to a narrow slit open to the sky. The German artist Hannsjörg Voth built it between 1980 and 1987 on the Marha plain, between Erfoud and Goulmima in south-east Morocco. Two more of his works stand a few kilometres away: the Golden Spiral, a wall about 260 m long that winds up to 6 m around a well (1993–1997), and the City of Orion, seven earthen towers laid out like the stars of Orion (1998–2003). The works are reached by a desert track about 30 to 40 minutes from Erfoud. Visitors in 2023 and 2025 reported a fee of 150 dirhams covering all three.", source: "Senses Atlas (2020), Yabiladi (2018), Blondie in Morocco (2025) and the artist's Wikipedia entry; the fee as reported by visitors." },
+    author: MET_TEAM,
+    title: "The Stairway to Heaven near Erfoud: Land Art in the Moroccan Sahara",
+    excerpt:
+      "On a stony plain between Erfoud and Goulmima, the German artist Hannsjörg Voth spent more than twenty years building three monumental works: the Stairway to Heaven, the Golden Spiral and the City of Orion. What they are, how to reach them, and how to add them to a desert tour.",
+    heroImage: "/gallery/desert-group-rest-acacia-hamada.jpg",
+    heroAlt: "Trekkers and two camels resting under an acacia on a stony desert plain in southern Morocco",
+    category: "culture",
+    region: "sahara-south",
+    readTime: 6,
+    publishedAt: "2026-12-07",
+    updatedAt: "2026-12-07",
+    tags: ["Stairway to Heaven Morocco", "Celestial Staircase", "Hannsjörg Voth", "land art Morocco", "Erfoud", "Golden Spiral"],
+    seoTitle: "Stairway to Heaven near Erfoud: Land Art",
+    seoDescription:
+      "Hannsjörg Voth's Stairway to Heaven, Golden Spiral and City of Orion on the Marha plain near Erfoud: what they are, how to reach them, and how to visit.",
+    relatedTours: ["sahara-3day-marrakech", "desert-4day-marrakech", "family-desert-4day-marrakech", "casablanca-fes-sahara-marrakech-5day"],
+    faq: [
+      { q: "Where is the Stairway to Heaven in Morocco?", a: "On the Marha plain between Erfoud and Goulmima, in the Tafilalet in south-east Morocco, at about 31°33′N 4°28′W. Visitors describe it as 30 to 40 minutes' drive from Erfoud, the last part on an off-road desert track." },
+      { q: "Who built the Stairway to Heaven?", a: "The German artist Hannsjörg Voth, born in 1940. He built the Stairway to Heaven between 1980 and 1987, the Golden Spiral between 1993 and 1997 and the City of Orion between 1998 and 2003, all on the same plain." },
+      { q: "Can you visit it, and is there a fee?", a: "Yes. The works are open to visitors by day and a guardian meets people on the site. Visitors in 2023 and 2025 reported a fee of 150 dirhams covering all three. Fees and rules can change, so we check them before your trip." },
+      { q: "Can I add the land art to a desert tour?", a: "Yes, on our private desert tours that drive between the Todra Gorge and Merzouga. It is not part of the standard itinerary: ask when you book, and we will tell you how it fits your route, how much time it adds and what it costs." },
+    ],
+    content: `On a flat, stony plain between Erfoud and Goulmima, in the Tafilalet of south-east Morocco, stand three of the strangest structures in the country: a staircase that climbs to nowhere, a wall that coils into a well, and seven towers laid out like a constellation. They are the work of one man, the German artist Hannsjörg Voth, who spent more than twenty years on them, from 1980 to 2003.
+
+Most travellers drive past without knowing they are there. The road from the Todra Gorge to Merzouga runs a few kilometres away, and none of the three can be seen from it.
+
+## Who built them
+
+Hannsjörg Voth was born in Germany in 1940. He studied art in Bremen and also trained as a carpenter, and from the 1970s he made large works in open landscapes. The plain of Marha became his main site. He built the three works there one after another, each linked to the sky and the stars, and paid for the first himself.
+
+## The Stairway to Heaven (Himmelstreppe), 1980–1987
+
+The first and best known is a triangular tower about 16 metres high; one source gives 19. A single flight of more than fifty steps climbs its sloping face, and near the top the side walls close in until only a vertical slit is left, open to the sky. Voth was fascinated by astronomy and conceived it as a place from which to watch the sky. Visitors describe rooms built inside the structure.
+
+From a distance it looks like a ruin; up close the geometry is exact. It is at its best early and late in the day, when the low sun throws the shadow of the steps across the plain.
+
+## The Golden Spiral (Goldene Spirale), 1993–1997
+
+A few kilometres away, a wall about 260 metres long winds inwards in a spiral, rising from ground level to about 6 metres. A stone ramp runs along its top, and at the centre steps lead down into a well; visitors count about a hundred of them. From above, the plan looks like a snail or nautilus shell, and one source says its curve follows the golden ratio.
+
+## The City of Orion (Stadt des Orion), 1998–2003
+
+The last work is seven rectangular earthen towers set out like the seven brightest stars of the constellation Orion, each tower sized in proportion to the brightness of its star. As at the spiral, a well is dug here, and one of the tallest towers holds steps that lead down into it.
+
+## Visiting the land art
+
+- **Getting there.** The works stand off the paved road, reached by a desert track. Visitors describe the drive as 30 to 40 minutes from Erfoud, and the three works are a few kilometres apart. A 4x4 is the safe choice for the track.
+- **On the site.** The works are open to visitors by day. A guardian watches the plain, comes to meet visitors and hands out a leaflet about the works.
+- **The fee.** Visitors in 2023 and 2025 reported paying 150 dirhams for all three. It is paid on the site; amounts change, so check before you go.
+- **When to go.** The plain has no shade. Early morning or late afternoon is cooler, and the light on the earthen walls is far better then.
+- **Bring** water, a hat and good shoes: the ramps and steps are uneven.
+
+## Adding it to a desert tour with us
+
+The visit is not part of our standard itineraries, because it adds time to a day that is already long. On our private desert tours that drive between the Todra Gorge and Merzouga, we can add it on request:
+
+- [3-day Sahara tour from Marrakech](/en/tours/sahara-3day-marrakech)
+- [4-day desert tour from Marrakech](/en/tours/desert-4day-marrakech)
+- [4-day family desert tour from Marrakech](/en/tours/family-desert-4day-marrakech)
+- [Toubkal summit and Sahara, 5 days](/en/tours/toubkal-summit-sahara-5day)
+- [3-day Merzouga tour from Agadir](/en/tours/merzouga-3day-agadir)
+- [4-day desert tour from Agadir](/en/tours/desert-4day-agadir)
+- [Casablanca, Fes and the Sahara to Marrakech, 5 days](/en/tours/casablanca-fes-sahara-marrakech-5day)
+
+Tell us when you book. We will check the current fee and access, and tell you which day it fits, how much time it adds and what it costs. Shared tours keep to their fixed route, so the visit is only possible on a private tour.
+
+For the rest of the drive, read our guide to the [Todra Gorge](/en/blog/todra-gorge-guide).
 `,
   },
 ];

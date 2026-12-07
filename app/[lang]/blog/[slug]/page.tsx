@@ -417,7 +417,7 @@ export default async function BlogPostPage({ params }: BlogParams) {
         <div className="relative h-[55vh] min-h-[360px] overflow-hidden">
           <Image
             src={post.heroImage}
-            alt={post.title}
+            alt={post.heroAlt ?? post.title}
             fill
             sizes="100vw"
             className="object-cover"

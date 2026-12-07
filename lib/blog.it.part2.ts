@@ -1649,6 +1649,8 @@ La luce del deserto è genuinamente spettacolare a entrambe le estremità della 
 
 **Inverno (dicembre-febbraio):** L'avvertimento sul freddo notturno di questa guida è più letterale qui. Le notti nel deserto in questi mesi possono avvicinarsi o scendere sotto lo zero, e la giacca isolata, il cappello e i guanti smettono di essere extra opzionali e diventano la differenza tra una notte davvero comoda e una miserabile.
 
+Questi tre mesi sono descritti nel dettaglio in [Il Sahara in inverno](/it/blog/deserto-marocco-in-inverno).
+
 **Primavera e autunno (marzo-maggio, ottobre-novembre):** Le stagioni più clementi e la ragione per cui la maggior parte dei tour è più frequente allora: giornate calde e piacevoli e notti fresche ma non estreme, quindi la lista standard a strati ti copre senza molti aggiustamenti in un senso o nell'altro.
 
 ## Se il Tuo Viaggio Combina Deserto e Montagne
@@ -5385,6 +5387,8 @@ Secondo, l'upgrade si paga **a persona e a notte**, quindi cresce con il viaggio
 
 **Da dicembre a febbraio.** Le notti nel deserto scendono davvero vicino allo zero. Una tenda riscaldata a gennaio non è un acquisto di comodità, è la differenza tra dormire e non dormire.
 
+Questi tre mesi sono descritti nel dettaglio in [Il Sahara in inverno](/it/blog/deserto-marocco-in-inverno).
+
 **Se una notte storta ti rovinerebbe il viaggio.** C'è chi dorme ovunque. Se non sei tra questi, e questa è l'unica notte nel deserto di una vacanza di due settimane, comprati il sonno.
 
 **Problemi di mobilità o esigenze mediche.** Camminare fino a un blocco condiviso sulla sabbia molle di notte è più difficile di quanto sembri.
@@ -6263,7 +6267,7 @@ punitive. È quando facciamo più partenze e i campi sono più pieni: prenota pr
 di quanto pensi.
 
 **Da dicembre a febbraio.** Notti fredde, ma i cieli più limpidi, le dune più
-vuote e la luce più nitida per fotografare.
+vuote e la luce più nitida per fotografare. Questi tre mesi sono descritti nel dettaglio in [Il Sahara in inverno](/it/blog/deserto-marocco-in-inverno).
 
 **Maggio e settembre.** Mesi di passaggio. Caldi a mezzogiorno, perfetti mattina
 e sera.
@@ -8711,7 +8715,7 @@ Marrakech. Al campo, entrambi usano tende con bagno privato, doccia e WC, e aria
 I primi due giorni sono lo stesso viaggio. Il primo attraversa l'Alto Atlante dal passo del
 Tizi n'Tichka, a 2.260 m, e si ferma allo [ksar di Aït Ben Haddou, patrimonio UNESCO](/it/blog/ait-benhaddou-guide).
 Il secondo entra a piedi nelle [gole del Todra](/it/blog/todra-gorge-guide) e arriva a Merzouga nel
-pomeriggio, in tempo per raggiungere il campo al tramonto.
+pomeriggio, in tempo per raggiungere il campo al tramonto. Tra la gola e le dune, la strada passa accanto alla piana della [Scala Celeste](/it/blog/scala-celeste-erfoud), un sito di land art che possiamo aggiungere a un tour privato su richiesta.
 
 Entrambi i tour rientrano inoltre da una strada diversa da quella dell'andata, per Tazarine, così
 non rifate due volte lo stesso tratto.
@@ -9285,7 +9289,7 @@ quello che sfrutta la nostra
 strato isolante, una giacca antivento, un berretto e guanti sottili. Il nostro
 articolo su [quanto fa freddo di notte nel
 Sahara](/it/blog/clima-deserto-sahara-marocco) racconta nel dettaglio la notte, i
-campi e i bagagli.
+campi e i bagagli. Questi tre mesi sono descritti nel dettaglio in [Il Sahara in inverno](/it/blog/deserto-marocco-in-inverno).
 
 ## Primavera: da marzo a maggio
 
@@ -9582,6 +9586,79 @@ passeggiata privata di quattro ore con la tua guida.
 
 Per il quadro completo delle quattro capitali, leggi la nostra [guida
 all'itinerario delle città imperiali](/it/blog/citta-imperiali-marocco-itinerario).
+`,
+  },
+  {
+    slug: "stairway-to-heaven-land-art-erfoud",
+    localizedSlug: "scala-celeste-erfoud",
+    answer: { text: "La Scala Celeste (Himmelstreppe) è una torre triangolare alta circa 16 m, la cui scala sale fino a una stretta fessura aperta sul cielo. L'artista tedesco Hannsjörg Voth la costruì tra il 1980 e il 1987 sulla piana di Marha, tra Erfoud e Goulmima, nel sud-est del Marocco. A pochi chilometri sorgono altre due sue opere: la Spirale d'Oro, un muro lungo circa 260 m che si avvolge salendo fino a 6 m attorno a un pozzo (1993–1997), e la Città di Orione, sette torri di terra disposte come le stelle di Orione (1998–2003). Si raggiungono con una pista, a circa 30-40 minuti da Erfoud. Visitatori nel 2023 e nel 2025 hanno pagato un ingresso di 150 dirham per tutte e tre.", source: "Senses Atlas (2020), Yabiladi (2018), Blondie in Morocco (2025) e la voce Wikipedia dell'artista; l'ingresso secondo quanto riferito dai visitatori." },
+    author: MET_TEAM,
+    title: "La Scala Celeste vicino a Erfoud: land art nel Sahara marocchino",
+    excerpt:
+      "Su una piana sassosa tra Erfoud e Goulmima, l'artista tedesco Hannsjörg Voth ha passato più di vent'anni a costruire tre opere monumentali: la Scala Celeste, la Spirale d'Oro e la Città di Orione. Cosa sono, come arrivarci e come aggiungerle a un tour nel deserto.",
+    heroImage: "/gallery/desert-group-rest-acacia-hamada.jpg",
+    heroAlt: "Escursionisti e due dromedari a riposo sotto un'acacia su una piana desertica sassosa del sud del Marocco",
+    category: "culture",
+    region: "sahara-south",
+    readTime: 6,
+    publishedAt: "2026-12-07",
+    updatedAt: "2026-12-07",
+    tags: ["Scala Celeste Marocco", "Hannsjörg Voth", "land art Marocco", "Erfoud", "Spirale d'Oro", "Città di Orione"],
+    seoTitle: "La Scala Celeste di Erfoud: land art",
+    seoDescription:
+      "La Scala Celeste, la Spirale d'Oro e la Città di Orione di Hannsjörg Voth, sulla piana di Marha vicino a Erfoud: cosa sono, come arrivarci e come visitarle.",
+    relatedTours: ["sahara-3day-marrakech", "desert-4day-marrakech", "family-desert-4day-marrakech", "casablanca-fes-sahara-marrakech-5day"],
+    faq: [
+      { q: "Dove si trova la Scala Celeste in Marocco?", a: "Sulla piana di Marha, tra Erfoud e Goulmima, nel Tafilalet nel sud-est del Marocco, verso 31°33′N 4°28′O. I visitatori calcolano da 30 a 40 minuti di strada da Erfoud, l'ultimo tratto su una pista nel deserto." },
+      { q: "Chi ha costruito la Scala Celeste?", a: "L'artista tedesco Hannsjörg Voth, nato nel 1940. Costruì la Scala Celeste tra il 1980 e il 1987, la Spirale d'Oro tra il 1993 e il 1997 e la Città di Orione tra il 1998 e il 2003, tutte sulla stessa piana." },
+      { q: "Si può visitare, e si paga?", a: "Sì. Le opere si visitano di giorno e un guardiano accoglie i visitatori sul posto. Visitatori nel 2023 e nel 2025 hanno pagato 150 dirham per tutte e tre. Prezzi e regole possono cambiare, quindi li verifichiamo prima del vostro viaggio." },
+      { q: "Posso aggiungere la land art a un tour nel deserto?", a: "Sì, nei nostri tour privati che vanno dalla gola del Todra a Merzouga. Non fa parte del programma standard: chiedetelo alla prenotazione e vi diremo come si inserisce nel vostro percorso, quanto tempo aggiunge e quanto costa." },
+    ],
+    content: `Su una piana piatta e sassosa tra Erfoud e Goulmima, nel Tafilalet del sud-est del Marocco, si ergono tre delle costruzioni più strane del paese: una scala che non porta da nessuna parte, un muro che si avvolge fino a un pozzo e sette torri disposte come una costellazione. Sono l'opera di un solo uomo, l'artista tedesco Hannsjörg Voth, che vi ha dedicato più di vent'anni, dal 1980 al 2003.
+
+La maggior parte dei viaggiatori ci passa accanto senza saperlo. La strada dalla gola del Todra a Merzouga corre a pochi chilometri, e nessuna delle tre opere si vede dalla strada.
+
+## Chi le ha costruite
+
+Hannsjörg Voth è nato in Germania nel 1940. Ha studiato arte a Brema e si è formato anche come carpentiere, e dagli anni Settanta ha realizzato grandi opere in paesaggi aperti. La piana di Marha è diventata il suo luogo principale. Lì ha costruito le tre opere una dopo l'altra, ciascuna legata al cielo e alle stelle, e ha finanziato da sé la prima.
+
+## La Scala Celeste (Himmelstreppe), 1980–1987
+
+La prima e la più nota è una torre triangolare alta circa 16 metri; una fonte indica 19. Un'unica rampa di più di cinquanta gradini sale lungo la sua faccia inclinata, e vicino alla cima i muri laterali si stringono fino a lasciare solo una fessura verticale, aperta sul cielo. Appassionato di astronomia, Voth la pensò come un luogo da cui osservare il cielo. I visitatori descrivono stanze costruite al suo interno.
+
+Da lontano sembra una rovina; da vicino la geometria è esatta. Dà il meglio al mattino presto e nel tardo pomeriggio, quando il sole basso proietta l'ombra dei gradini sulla piana.
+
+## La Spirale d'Oro (Goldene Spirale), 1993–1997
+
+A pochi chilometri, un muro lungo circa 260 metri si avvolge a spirale verso l'interno, salendo dal livello del suolo fino a circa 6 metri. In cima corre una rampa di pietra, e al centro alcuni gradini scendono in un pozzo; i visitatori ne contano un centinaio. Vista dall'alto, la pianta ricorda il guscio di una chiocciola o di un nautilo, e una fonte dice che la sua curva segue la sezione aurea.
+
+## La Città di Orione (Stadt des Orion), 1998–2003
+
+L'ultima opera sono sette torri rettangolari di terra disposte come le sette stelle più luminose della costellazione di Orione, ciascuna dimensionata in proporzione alla luminosità della sua stella. Come nella spirale, qui è scavato un pozzo, e una delle torri più alte custodisce gradini che vi scendono.
+
+## Visitare la land art
+
+- **Come arrivare.** Le opere sono lontane dalla strada asfaltata, alla fine di una pista. I visitatori calcolano da 30 a 40 minuti da Erfoud, e le tre opere distano pochi chilometri l'una dall'altra. Per la pista la scelta sicura è un 4x4.
+- **Sul posto.** Le opere si visitano di giorno. Un guardiano sorveglia la piana, va incontro ai visitatori e consegna un opuscolo sulle opere.
+- **L'ingresso.** Visitatori nel 2023 e nel 2025 hanno pagato 150 dirham per tutte e tre. Si paga sul posto; gli importi cambiano, quindi verificate prima di andare.
+- **Quando andare.** La piana non ha ombra. Al mattino presto o nel tardo pomeriggio fa più fresco e la luce sui muri di terra è molto più bella.
+- **Portate** acqua, un cappello e buone scarpe: rampe e gradini sono irregolari.
+
+## Aggiungerla a un tour nel deserto con noi
+
+La visita non fa parte dei nostri programmi standard, perché allunga una giornata già lunga. Nei nostri tour privati che vanno dalla gola del Todra a Merzouga possiamo aggiungerla su richiesta:
+
+- [Tour del Sahara di 3 giorni da Marrakech](/it/tours/tour-deserto-3-giorni-marrakech)
+- [Tour del deserto di 4 giorni da Marrakech](/it/tours/tour-deserto-4-giorni-marrakech)
+- [Tour del deserto in famiglia di 4 giorni da Marrakech](/it/tours/tour-deserto-famiglia-4-giorni)
+- [Vetta del Toubkal e Sahara in 5 giorni](/it/tours/toubkal-sahara-5-giorni)
+- [Merzouga in 3 giorni da Agadir](/it/tours/merzouga-3-giorni-agadir)
+- [Tour del deserto di 4 giorni da Agadir](/it/tours/tour-deserto-4-giorni-agadir)
+- [Casablanca, Fes e il Sahara fino a Marrakech in 5 giorni](/it/tours/casablanca-fes-sahara-marrakech-5-giorni)
+
+Ditecelo alla prenotazione. Verificheremo l'ingresso e l'accesso del momento, e vi diremo in quale giorno si inserisce, quanto tempo aggiunge e quanto costa. I tour condivisi seguono un percorso fisso, quindi la visita è possibile solo con un tour privato.
+
+Per il resto del percorso, leggete la nostra guida alla [gola del Todra](/it/blog/todra-gorge-guide).
 `,
   },
 ];

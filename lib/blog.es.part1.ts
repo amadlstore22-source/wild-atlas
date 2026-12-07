@@ -1893,6 +1893,7 @@ Si quieres hablar sobre qué itinerario se ajusta a tu forma física y tus fecha
   },
   {
     slug: "toubkal-in-winter-what-to-expect",
+    answer: { text: "El Toubkal (4.167 m) se puede subir en invierno sin experiencia de alpinismo si se está en buena forma, pero de noviembre a abril es una montaña invernal: la nieve dura y el hielo del cono de la cumbre hacen imprescindibles los crampones y el piolet, y se aprende a usarlos durante el viaje. La mínima nocturna media en la cumbre ronda los −12 °C en enero y febrero, y de diciembre a febrero la cumbre no pasa de cero en todo el día entre 22 y 24 días al mes. En nieve, el día de cumbre dura de 8 a 12 horas, frente a 6 a 8 en verano. Enero y febrero tienen la nieve más fiable; noviembre y abril pueden ir en un sentido o en otro. Nuestro trekking de 4 días pasa una noche en Imlil y dos en el refugio, y los crampones y el piolet se alquilan en Imlil.", source: "Reanálisis ERA5 vía Open-Meteo, medias mensuales 2016–2025 (tabla de abajo); tiempos según nuestro programa de 4 días." },
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
     title: "Escalar el Toubkal en invierno: lo que realmente conlleva",
     excerpt:
@@ -1903,10 +1904,10 @@ Si quieres hablar sobre qué itinerario se ajusta a tu forma física y tus fecha
     region: "atlas-mountains",
     readTime: 9,
     publishedAt: "2026-07-15",
-    updatedAt: "2026-11-07",
+    updatedAt: "2026-12-07",
     tags: ["Toubkal en invierno", "trekking de invierno", "crampones", "piolet", "Alto Atlas", "invierno en Marruecos"],
-    seoTitle: "El Toubkal en invierno",
-    seoDescription: "Lo que realmente implica escalar el Jbel Toubkal en invierno: cuándo llega la nieve, por qué se necesitan crampones y piolet.",
+    seoTitle: "El Toubkal en invierno, mes a mes",
+    seoDescription: "Subir el Toubkal en invierno: nieve de noviembre a abril, noches de unos −12 °C en la cumbre, crampones y piolet, condiciones mes a mes y un plan de 4 días.",
     relatedTours: ["toubkal-summit-trek-4day", "toubkal-summit-2day-marrakech"],
     faq: [
       {
@@ -1927,7 +1928,15 @@ Si quieres hablar sobre qué itinerario se ajusta a tu forma física y tus fecha
       },
       {
         q: "¿Cuánto frío hace en el Toubkal en invierno?",
-        a: "Espera temperaturas en la cumbre de entre -10 y -15 °C antes de la sensación térmica, y notablemente más frío con viento fuerte en la cresta expuesta de la cumbre. El refugio, a 3.207 m, tiene calefacción pero no calor, así que un buen saco de dormir y capas aislantes importan.",
+        a: "La mínima nocturna media en la cumbre es de unos −12 °C en enero y febrero y de −10 °C en diciembre y marzo, y con viento fuerte en la cresta expuesta de la cumbre la sensación es mucho más fría. En el refugio (3.207 m) las noches de invierno rondan los −4 a −6 °C; tiene calefacción pero no calor, así que un buen saco de dormir y capas aislantes importan.",
+      },
+      {
+        q: "¿Cuál es el mejor mes para subir el Toubkal en invierno?",
+        a: "Para la nieve, enero y febrero: tienen la capa más fiable y el aire más limpio, y también son los más fríos, con una mínima media de unos −12 °C en la cumbre. Marzo es más suave y tiene casi 12 horas de luz frente a unas 10 en diciembre, pero la nieve suele estar más blanda y el tiempo cambia de una semana a otra. Noviembre y abril pueden ir en un sentido o en otro: comprueba las condiciones poco antes de la fecha.",
+      },
+      {
+        q: "¿Qué ropa llevar para subir el Toubkal en invierno?",
+        a: "Capas que puedas poner y quitar: una primera capa térmica, un forro polar, una chaqueta aislante de plumas o sintética y una chaqueta impermeable y cortavientos, con pantalón de trekking cálido bajo un cubrepantalón impermeable. Añade un gorro cálido, un braga de cuello, guantes aislantes y un par de repuesto, gafas de ventisca o unas buenas gafas de sol, polainas y botas aislantes lo bastante rígidas para llevar crampón. En el refugio necesitas un saco de dormir de cuatro estaciones.",
       },
     ],
     content: `
@@ -1946,7 +1955,7 @@ Esa distinción es todo el sentido de este artículo. Mucha gente reserva el Tou
 | Habilidades | Caminar por terreno irregular y suelto | Caminar con crampones y frenar un resbalón con el piolet (autodetención) |
 | Calzado | Botas de montaña ya domadas | Botas rígidas que admitan crampones |
 | Día de cumbre | De 6 a 8 horas | De 8 a 12 horas: la nieve es lenta |
-| En la cumbre al amanecer | Frío, a menudo en torno a cero | Unos −10 a −15 °C antes de la sensación térmica |
+| En la cumbre al amanecer | Frío, a menudo en torno a cero | Unos −10 a −12 °C de media, más frío con viento |
 | Noche en el refugio | Fría | Con calefacción pero frío, el agua se congela: lleva un saco de cuatro estaciones |
 | Para quién | Caminantes en forma, también la primera vez en altura | Montañeros en forma dispuestos a aprender técnicas de invierno |
 
@@ -1959,6 +1968,26 @@ La nieve generalmente cubre el cono de la cumbre de **noviembre a abril**, con l
 - La nieve de temporada tardía en marzo y abril suele ser más blanda, lo cual es agradable para caminar pero más propensa a deslizarse.
 
 Nadie puede decirte en octubre cómo será febrero. Cualquier guía que te dé una previsión segura con tanta antelación está adivinando.
+
+## El Toubkal en invierno, mes a mes
+
+Máxima media del día y mínima media de la noche de cada mes entre 2016 y 2025, según el reanálisis ERA5 a través de Open-Meteo: son las mismas cifras de nuestra guía [el tiempo en el Toubkal mes a mes](/es/blog/toubkal-weather-by-month), que cubre todo el año. Las horas de luz van del amanecer al atardecer el día 15 de cada mes. El viento en la cresta de la cumbre hace que cada temperatura se sienta más baja.
+
+| Mes | Cumbre, día / noche | Noche en el refugio | Días bajo 0 °C todo el día en la cumbre | Horas de luz |
+|---|---|---|---|---|
+| Noviembre | 0 / −7 °C | −1 °C | 13 | 10 h 36 |
+| Diciembre | −3 / −10 °C | −4 °C | 24 | 10 h 09 |
+| Enero | −4 / −12 °C | −5 °C | 24 | 10 h 20 |
+| Febrero | −4 / −12 °C | −6 °C | 22 | 11 h 04 |
+| Marzo | −2 / −10 °C | −5 °C | 20 | 11 h 56 |
+| Abril | 3 / −6 °C | −1 °C | 7 | 12 h 54 |
+
+- **Noviembre:** Llega el invierno. Algunos años el cono de la cumbre sigue sin nieve: comprueba las condiciones poco antes de la fecha.
+- **Diciembre:** Nieve en el cono de la cumbre casi todos los años, y los días más cortos.
+- **Enero:** El mes más frío, con la nieve más fiable.
+- **Febrero:** Nieve fiable, aire limpio y una montaña tranquila.
+- **Marzo:** Días más largos. Nieve a menudo más blanda y un tiempo que cambia de una semana a otra.
+- **Abril:** La nieve se funde más abajo. Arriba a menudo sigue haciendo falta el equipo de invierno.
 
 ## Lo que realmente cambia
 
@@ -1995,6 +2024,17 @@ Si eres un excursionista habitual que nunca ha tocado un piolet, el Toubkal inve
 El Toubkal está a 4.167 m: lo bastante alto para notarse, bastante por debajo de las altitudes donde las cosas se vuelven peligrosas rápido. El mal de altura serio no es común aquí. Los dolores de cabeza leves y el sueño deficiente en el refugio son normales y no motivo de alarma.
 
 La mitigación principal es el ritmo, que es un argumento más a favor de un guía: uno bueno camina más despacio de lo que querrías, a propósito.
+
+## Una ascensión invernal, día a día
+
+Así funciona nuestro trekking de 4 días en invierno. La ruta es la misma que en verano; la nieve cambia los tiempos.
+
+1. **Día 1: de Marrakech a Imlil (1.740 m).** Alrededor de una hora y media por carretera y un paseo corto hasta una casa de huéspedes del pueblo. Aquí se alquilan los crampones y el piolet.
+2. **Día 2: de Imlil al refugio (3.207 m).** Unas 5 horas y 1.470 m de desnivel positivo por el valle de Aït Mizane. En pleno invierno la nieve suele empezar por debajo del refugio.
+3. **Día 3: día de cumbre (4.167 m).** Salida antes del amanecer, subida por el circo sur hasta la cumbre y vuelta al refugio. En verano son de 6 a 7 horas; con nieve, calcula de 8 a 12.
+4. **Día 4: del refugio a Imlil y Marrakech.** Unas 5 a 6 horas de bajada hasta Imlil y luego la carretera de vuelta.
+
+La versión de 2 días pasa una sola noche en el refugio: subida desde Imlil el día 1 y, el día 2, la cumbre y toda la bajada de 2.430 m hasta Imlil. En invierno ese segundo día es largo, así que conviene a quien ya está acostumbrado a jornadas largas de invierno en la montaña.
 
 ## Qué llevar que el verano no necesita
 

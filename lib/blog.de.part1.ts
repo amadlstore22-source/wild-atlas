@@ -1889,6 +1889,7 @@ Wenn Sie besprechen möchten, welches Itinerar zu Ihrer Fitness und Ihren Termin
   },
   {
     slug: "toubkal-in-winter-what-to-expect",
+    answer: { text: "Den Toubkal (4.167 m) können fitte Wanderer auch ohne Hochtourenerfahrung im Winter besteigen, aber von November bis April ist er ein Winterberg: Harter Schnee und Eis am Gipfelaufbau machen Steigeisen und Pickel nötig, und den Umgang damit lernen Sie unterwegs. Der mittlere nächtliche Tiefstwert am Gipfel liegt im Januar und Februar bei etwa −12 °C, und von Dezember bis Februar bleibt der Gipfel an 22 bis 24 Tagen im Monat den ganzen Tag unter null. Der Gipfeltag dauert im Schnee 8 bis 12 Stunden, im Sommer 6 bis 8. Januar und Februar haben den verlässlichsten Schnee; November und April können so oder so ausfallen. Unser 4-Tage-Trek verbringt eine Nacht in Imlil und zwei an der Hütte, Steigeisen und Pickel leihen Sie in Imlil.", source: "ERA5-Reanalyse über Open-Meteo, Monatsmittel 2016–2025 (Tabelle unten); Zeiten aus unserem 4-Tage-Programm." },
     author: MET_TEAM,
     title: "Den Toubkal im Winter besteigen: Was es tatsächlich erfordert",
     excerpt:
@@ -1899,11 +1900,11 @@ Wenn Sie besprechen möchten, welches Itinerar zu Ihrer Fitness und Ihren Termin
     region: "atlas-mountains",
     readTime: 9,
     publishedAt: "2026-07-15",
-    updatedAt: "2026-11-07",
+    updatedAt: "2026-12-07",
     tags: ["Toubkal Winter", "Wintertrekking", "Steigeisen", "Eispickel", "Hoher Atlas", "Marokko Winter"],
-    seoTitle: "Toubkal im Winter",
+    seoTitle: "Toubkal im Winter, Monat für Monat",
     seoDescription:
-      "Was die Besteigung des Jbel Toubkal im Winter wirklich bedeutet – wann Schnee eintrifft, warum Steigeisen und ein Eispickel erforderlich sind.",
+      "Den Toubkal im Winter besteigen: Schnee von November bis April, Gipfelnächte um −12 °C, Steigeisen und Pickel, Bedingungen Monat für Monat und ein 4-Tage-Plan.",
     relatedTours: ["toubkal-summit-trek-4day", "toubkal-summit-2day-marrakech"],
     faq: [
       {
@@ -1924,7 +1925,15 @@ Wenn Sie besprechen möchten, welches Itinerar zu Ihrer Fitness und Ihren Termin
       },
       {
         q: "Wie kalt wird es am Toubkal im Winter?",
-        a: "Rechnen Sie mit Gipfeltemperaturen um -10 bis -15 °C vor Windchill, und bei starkem Wind auf dem ausgesetzten Gipfelgrat deutlich kälter. Die Hütte auf 3.207 m ist beheizt, aber nicht warm, weshalb ein richtiger Schlafsack und isolierende Schichten zählen.",
+        a: "Der mittlere nächtliche Tiefstwert am Gipfel liegt im Januar und Februar bei etwa −12 °C und im Dezember und März bei −10 °C, und starker Wind auf dem ausgesetzten Gipfelgrat lässt es noch viel kälter wirken. An der Hütte (3.207 m) liegen Winternächte im Mittel bei −4 bis −6 °C; sie ist beheizt, aber nicht warm, weshalb ein richtiger Schlafsack und isolierende Schichten zählen.",
+      },
+      {
+        q: "Welcher Monat ist am besten für den Toubkal im Winter?",
+        a: "Für Schnee Januar und Februar: Dann ist die Schneedecke am verlässlichsten und die Luft am klarsten, es sind aber auch die kältesten Monate, mit einem mittleren Tiefstwert von etwa −12 °C am Gipfel. Der März ist milder und hat fast 12 Stunden Tageslicht gegenüber etwa 10 im Dezember, doch der Schnee ist oft weicher und das Wetter wechselt von Woche zu Woche. November und April können so oder so ausfallen: Prüfen Sie die Bedingungen kurz vor dem Termin.",
+      },
+      {
+        q: "Was ziehe ich für den Toubkal im Winter an?",
+        a: "Schichten, die Sie an- und ausziehen können: eine Funktionsunterwäsche, eine Fleecejacke, eine Isolationsjacke mit Daune oder Kunstfaser und eine wasser- und winddichte Hardshelljacke, dazu eine warme Trekkinghose unter einer wasserdichten Überhose. Dazu eine warme Mütze, ein Schlauchtuch, isolierte Handschuhe mit einem Ersatzpaar, Skibrille oder gute Sonnenbrille, Gamaschen und isolierte Stiefel, die steif genug für Steigeisen sind. Für die Hütte brauchen Sie einen Vier-Jahreszeiten-Schlafsack.",
       },
     ],
     content: `
@@ -1943,7 +1952,7 @@ Diese Unterscheidung ist der ganze Sinn dieses Artikels. Viele Menschen buchen d
 | Können | Gehen auf rauem, losem Gelände | Gehen mit Steigeisen und einen Rutsch mit dem Pickel stoppen (Selbstsicherung) |
 | Schuhe | Eingelaufene Wanderschuhe | Steife, steigeisenfeste Schuhe |
 | Gipfeltag | 6 bis 8 Stunden | 8 bis 12 Stunden: Schnee macht langsam |
-| Am Gipfel bei Tagesanbruch | Kalt, oft um den Gefrierpunkt | Etwa −10 bis −15 °C vor Windchill |
+| Am Gipfel bei Tagesanbruch | Kalt, oft um den Gefrierpunkt | Im Mittel etwa −10 bis −12 °C, bei Wind kälter |
 | Nacht in der Hütte | Kalt | Beheizt, aber kalt, Wasser gefriert: ein Vier-Jahreszeiten-Schlafsack gehört dazu |
 | Für wen | Fitte Wanderer, auch zum ersten Mal in der Höhe | Fitte Bergwanderer, die Wintertechnik lernen wollen |
 
@@ -1956,6 +1965,26 @@ Schnee liegt im Allgemeinen von **November bis April** auf dem Gipfelkegel, mit 
 - Spätwinterlicher Schnee im März und April ist oft weicher, was angenehm zu begehen, aber rutschanfälliger ist.
 
 Niemand kann Ihnen im Oktober sagen, wie der Februar aussehen wird. Jeder Führer, der Ihnen so weit im Voraus eine sichere Vorhersage gibt, rät.
+
+## Der Toubkal im Winter, Monat für Monat
+
+Mittlerer Tageshöchst- und Nachttiefstwert für jeden Monat von 2016 bis 2025, aus der ERA5-Reanalyse über Open-Meteo: dieselben Zahlen wie in unserem Guide [Toubkal-Wetter nach Monat](/de/blog/toubkal-weather-by-month), der das ganze Jahr abdeckt. Tageslicht bedeutet Sonnenaufgang bis Sonnenuntergang am 15. des Monats. Der Wind auf dem Gipfelgrat lässt jede Temperatur kälter wirken.
+
+| Monat | Gipfel, Tag / Nacht | Nacht an der Hütte | Gipfeltage ganztägig unter 0 °C | Tageslicht |
+|---|---|---|---|---|
+| November | 0 / −7 °C | −1 °C | 13 | 10 h 36 |
+| Dezember | −3 / −10 °C | −4 °C | 24 | 10 h 09 |
+| Januar | −4 / −12 °C | −5 °C | 24 | 10 h 20 |
+| Februar | −4 / −12 °C | −6 °C | 22 | 11 h 04 |
+| März | −2 / −10 °C | −5 °C | 20 | 11 h 56 |
+| April | 3 / −6 °C | −1 °C | 7 | 12 h 54 |
+
+- **November:** Der Winter kommt. In manchen Jahren ist der Gipfelaufbau noch schneefrei: Bedingungen kurz vor dem Termin prüfen.
+- **Dezember:** In den meisten Jahren Schnee am Gipfelaufbau, und die kürzesten Tage.
+- **Januar:** Der kälteste Monat, mit dem verlässlichsten Schnee.
+- **Februar:** Verlässlicher Schnee, klare Luft und ein ruhiger Berg.
+- **März:** Längere Tage. Der Schnee ist oft weicher, das Wetter wechselt von Woche zu Woche.
+- **April:** Weiter unten schmilzt der Schnee. Oben ist Winterausrüstung oft noch nötig.
 
 ## Was sich tatsächlich ändert
 
@@ -1992,6 +2021,17 @@ Wenn Sie ein regelmäßiger Bergwanderer sind, der noch nie einen Eispickel ange
 Der Toubkal liegt auf 4.167 m – hoch genug, um spürbar zu sein, deutlich unter den Höhen, in denen es schnell gefährlich wird. Ernsthafte Höhenkrankheit ist hier selten. Leichte Kopfschmerzen und schlechter Schlaf in der Hütte sind normal und kein Grund zur Sorge.
 
 Das Haupt-Gegenmittel ist Tempo, was ein weiteres Argument für einen Führer ist: Ein guter geht absichtlich langsamer, als Sie möchten.
+
+## Eine Winterbesteigung, Tag für Tag
+
+So läuft unser 4-Tage-Trek im Winter. Die Route ist dieselbe wie im Sommer; der Schnee verändert die Zeiten.
+
+1. **Tag 1: Marrakesch nach Imlil (1.740 m).** Etwa anderthalb Stunden Fahrt, dann ein kurzer Fußweg zu einem Gästehaus im Dorf. Hier leihen Sie Steigeisen und Pickel.
+2. **Tag 2: Imlil zur Hütte (3.207 m).** Etwa 5 Stunden und 1.470 m Aufstieg durch das Aït-Mizane-Tal. Im Hochwinter beginnt der Schnee oft schon unterhalb der Hütte.
+3. **Tag 3: Gipfeltag (4.167 m).** Aufbruch vor der Morgendämmerung, durch das Südkar zum Gipfel und zurück zur Hütte. Im Sommer dauert das 6 bis 7 Stunden; im Schnee sollten Sie 8 bis 12 einplanen.
+4. **Tag 4: Hütte nach Imlil und Marrakesch.** Etwa 5 bis 6 Stunden Abstieg nach Imlil, dann die Rückfahrt.
+
+Die 2-Tage-Variante verbringt nur eine Nacht an der Hütte: Aufstieg von Imlil an Tag 1, an Tag 2 der Gipfel und der ganze Abstieg von 2.430 m bis Imlil. Im Winter ist dieser zweite Tag lang, deshalb passt er für Leute, die lange Wintertage in den Bergen schon gewohnt sind.
 
 ## Was Sie mitbringen sollten, das der Sommer nicht braucht
 

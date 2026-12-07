@@ -1645,6 +1645,8 @@ La lumière du désert est véritablement spectaculaire aux deux extrémités de
 
 **Hiver (décembre-février) :** l'avertissement sur le froid nocturne de ce guide est ici le plus littéral. Les nuits désertiques durant ces mois peuvent approcher ou passer sous le point de congélation, et la veste isolante, le bonnet et les gants cessent d'être des extras facultatifs pour devenir la différence entre une nuit réellement confortable et une nuit misérable.
 
+Ces trois mois sont détaillés dans [le Sahara en hiver](/fr/blog/desert-maroc-en-hiver).
+
 **Printemps et automne (mars-mai, octobre-novembre) :** les saisons les plus clémentes et la raison pour laquelle la plupart des circuits fonctionnent le plus intensément à ces périodes — des journées chaudes et agréables et des nuits fraîches mais pas extrêmes, si bien que la liste de bagages en couches standard vous couvre sans grand ajustement dans un sens ou dans l'autre.
 
 ## Si votre voyage combine désert et montagnes
@@ -5429,6 +5431,8 @@ Ensuite, le surclassement se facture **par personne et par nuit**, il augmente d
 
 **De décembre à février.** Les nuits sahariennes descendent réellement près de zéro. Une tente chauffée en janvier n'est pas un achat de confort, c'est la différence entre dormir et ne pas dormir.
 
+Ces trois mois sont détaillés dans [le Sahara en hiver](/fr/blog/desert-maroc-en-hiver).
+
 **Si une mauvaise nuit gâchait le voyage.** Certains dorment n'importe où. Si ce n'est pas votre cas, et qu'il s'agit de l'unique nuit dans le désert de quinze jours de vacances, achetez le sommeil.
 
 **Mobilité réduite ou besoins médicaux.** Marcher jusqu'à un bloc partagé sur du sable mou, la nuit, est plus difficile qu'il n'y paraît.
@@ -6315,7 +6319,7 @@ existe pour cette raison.
 campements sont les plus pleins — réservez plus tôt que vous ne le pensez.
 
 **Décembre à février.** Nuits froides, mais le ciel le plus pur, les dunes les
-plus vides et la lumière la plus nette pour la photo.
+plus vides et la lumière la plus nette pour la photo. Ces trois mois sont détaillés dans [le Sahara en hiver](/fr/blog/desert-maroc-en-hiver).
 
 **Mai et septembre.** Intermédiaires. Chaud à midi, très bien matin et soir.
 
@@ -8928,7 +8932,7 @@ bain, douche et WC, et la climatisation.
 Les deux premiers jours sont le même voyage. Le premier jour franchit le Haut Atlas par le col du
 Tizi n'Tichka, à 2 260 m, et s'arrête au [ksar d'Aït Ben Haddou, classé par l'UNESCO](/fr/blog/ait-benhaddou-guide).
 Le deuxième jour entre à pied dans les [gorges du Todra](/fr/blog/todra-gorge-guide) et arrive à
-Merzouga dans l'après-midi, à temps pour rejoindre le campement au coucher du soleil.
+Merzouga dans l'après-midi, à temps pour rejoindre le campement au coucher du soleil. Entre les gorges et les dunes, la route longe la plaine de [l'Escalier céleste](/fr/blog/escalier-celeste-erfoud), un site de land art que nous pouvons ajouter à un circuit privé sur demande.
 
 Les deux circuits rentrent aussi par une autre route que celle de l'aller, par Tazarine : vous ne
 refaites pas deux fois le même trajet.
@@ -9509,7 +9513,7 @@ c'est ce dont profite notre
 [nuit étoilée à Merzouga](/fr/tours/nuit-etoilee-merzouga). Emportez une vraie
 couche isolante, une veste coupe-vent, un bonnet et des gants fins. Notre article
 sur [le froid des nuits dans le Sahara](/fr/blog/meteo-desert-sahara-maroc)
-détaille la nuit, les bivouacs et les bagages.
+détaille la nuit, les bivouacs et les bagages. Ces trois mois sont détaillés dans [le Sahara en hiver](/fr/blog/desert-maroc-en-hiver).
 
 ## Le printemps : de mars à mai
 
@@ -9815,6 +9819,79 @@ est une balade privée de quatre heures avec votre propre guide.
 
 Pour avoir une vue d'ensemble des quatre capitales, lisez notre [guide de
 l'itinéraire des villes impériales](/fr/blog/villes-imperiales-maroc-itineraire).
+`,
+  },
+  {
+    slug: "stairway-to-heaven-land-art-erfoud",
+    localizedSlug: "escalier-celeste-erfoud",
+    answer: { text: "L'Escalier céleste (Himmelstreppe) est une tour triangulaire d'environ 16 m de haut dont l'escalier monte jusqu'à une fente étroite ouverte sur le ciel. L'artiste allemand Hannsjörg Voth l'a construit entre 1980 et 1987 sur la plaine de Marha, entre Erfoud et Goulmima, dans le sud-est du Maroc. Deux autres de ses œuvres se trouvent à quelques kilomètres : la Spirale d'or, un mur d'environ 260 m qui s'enroule en montant jusqu'à 6 m autour d'un puits (1993–1997), et la Cité d'Orion, sept tours de terre disposées comme les étoiles d'Orion (1998–2003). On y accède par une piste, à 30 à 40 minutes d'Erfoud. Des visiteurs en 2023 et en 2025 ont payé un droit d'entrée de 150 dirhams pour les trois.", source: "Senses Atlas (2020), Yabiladi (2018), Blondie in Morocco (2025) et la notice Wikipédia de l'artiste ; le tarif tel que rapporté par des visiteurs." },
+    author: MET_TEAM,
+    title: "L'Escalier céleste près d'Erfoud : du land art dans le Sahara marocain",
+    excerpt:
+      "Sur une plaine caillouteuse entre Erfoud et Goulmima, l'artiste allemand Hannsjörg Voth a passé plus de vingt ans à bâtir trois œuvres monumentales : l'Escalier céleste, la Spirale d'or et la Cité d'Orion. Ce qu'elles sont, comment y aller et comment les ajouter à un circuit dans le désert.",
+    heroImage: "/gallery/desert-group-rest-acacia-hamada.jpg",
+    heroAlt: "Randonneurs et deux dromadaires au repos sous un acacia sur une plaine désertique caillouteuse du sud du Maroc",
+    category: "culture",
+    region: "sahara-south",
+    readTime: 6,
+    publishedAt: "2026-12-07",
+    updatedAt: "2026-12-07",
+    tags: ["Escalier céleste", "Hannsjörg Voth", "land art Maroc", "Erfoud", "Spirale d'or", "Cité d'Orion"],
+    seoTitle: "L'Escalier céleste d'Erfoud : land art",
+    seoDescription:
+      "L'Escalier céleste, la Spirale d'or et la Cité d'Orion de Hannsjörg Voth, près d'Erfoud : ce qu'ils sont, comment y aller et comment les visiter.",
+    relatedTours: ["sahara-3day-marrakech", "desert-4day-marrakech", "family-desert-4day-marrakech", "casablanca-fes-sahara-marrakech-5day"],
+    faq: [
+      { q: "Où se trouve l'Escalier céleste au Maroc ?", a: "Sur la plaine de Marha, entre Erfoud et Goulmima, dans le Tafilalet au sud-est du Maroc, vers 31°33′N 4°28′O. Les visiteurs comptent 30 à 40 minutes de route depuis Erfoud, la fin sur une piste dans le désert." },
+      { q: "Qui a construit l'Escalier céleste ?", a: "L'artiste allemand Hannsjörg Voth, né en 1940. Il a construit l'Escalier céleste entre 1980 et 1987, la Spirale d'or entre 1993 et 1997 et la Cité d'Orion entre 1998 et 2003, toutes sur la même plaine." },
+      { q: "Peut-on le visiter, et faut-il payer ?", a: "Oui. Les œuvres se visitent de jour et un gardien accueille les visiteurs sur place. Des visiteurs en 2023 et en 2025 ont payé 150 dirhams pour les trois. Tarifs et règles peuvent changer : nous les vérifions avant votre voyage." },
+      { q: "Peut-on ajouter le land art à un circuit dans le désert ?", a: "Oui, sur nos circuits privés qui relient les gorges du Todra à Merzouga. Ce n'est pas dans le programme standard : demandez-le à la réservation et nous vous dirons comment il s'intègre à votre itinéraire, le temps qu'il ajoute et ce qu'il coûte." },
+    ],
+    content: `Sur une plaine plate et caillouteuse entre Erfoud et Goulmima, dans le Tafilalet au sud-est du Maroc, se dressent trois des constructions les plus étranges du pays : un escalier qui ne mène nulle part, un mur qui s'enroule jusqu'à un puits et sept tours disposées comme une constellation. Elles sont l'œuvre d'un seul homme, l'artiste allemand Hannsjörg Voth, qui y a consacré plus de vingt ans, de 1980 à 2003.
+
+La plupart des voyageurs passent à côté sans le savoir. La route des gorges du Todra à Merzouga passe à quelques kilomètres, et aucune des trois œuvres ne se voit depuis la route.
+
+## Qui les a construites
+
+Hannsjörg Voth est né en Allemagne en 1940. Il a étudié l'art à Brême et s'est aussi formé comme charpentier, et depuis les années 1970 il réalise de grandes œuvres en pleine nature. La plaine de Marha est devenue son site principal. Il y a construit les trois œuvres l'une après l'autre, chacune liée au ciel et aux étoiles, et a financé lui-même la première.
+
+## L'Escalier céleste (Himmelstreppe), 1980–1987
+
+La première et la plus connue est une tour triangulaire d'environ 16 mètres de haut ; une source indique 19. Une seule volée de plus de cinquante marches gravit sa face inclinée, et près du sommet les murs latéraux se resserrent jusqu'à ne laisser qu'une fente verticale, ouverte sur le ciel. Passionné d'astronomie, Voth l'a conçue comme un lieu d'où observer le ciel. Les visiteurs décrivent des pièces aménagées à l'intérieur.
+
+De loin, on dirait une ruine ; de près, la géométrie est exacte. C'est tôt le matin et en fin de journée qu'elle est la plus belle, quand le soleil bas projette l'ombre des marches sur la plaine.
+
+## La Spirale d'or (Goldene Spirale), 1993–1997
+
+À quelques kilomètres, un mur d'environ 260 mètres s'enroule en spirale vers l'intérieur, en montant du niveau du sol jusqu'à environ 6 mètres. Une rampe de pierre court à son sommet, et au centre des marches descendent dans un puits ; les visiteurs en comptent une centaine. Vu d'en haut, le plan ressemble à une coquille d'escargot ou de nautile, et une source indique que sa courbe suit le nombre d'or.
+
+## La Cité d'Orion (Stadt des Orion), 1998–2003
+
+La dernière œuvre réunit sept tours rectangulaires en terre, disposées comme les sept étoiles les plus brillantes de la constellation d'Orion, chaque tour dimensionnée selon l'éclat de son étoile. Comme pour la spirale, un puits y est creusé, et l'une des plus hautes tours abrite des marches qui y descendent.
+
+## Visiter le land art
+
+- **Y aller.** Les œuvres se trouvent à l'écart de la route goudronnée, au bout d'une piste. Les visiteurs comptent 30 à 40 minutes depuis Erfoud, et les trois œuvres sont à quelques kilomètres l'une de l'autre. Un 4x4 est le choix sûr pour la piste.
+- **Sur place.** Les œuvres se visitent de jour. Un gardien surveille la plaine, vient à la rencontre des visiteurs et remet un dépliant sur les œuvres.
+- **Le tarif.** Des visiteurs en 2023 et en 2025 ont payé 150 dirhams pour les trois. Il se paie sur place ; les montants changent, vérifiez avant de partir.
+- **Quand y aller.** La plaine n'offre aucune ombre. Tôt le matin ou en fin d'après-midi, il fait plus frais et la lumière sur les murs de terre est bien plus belle.
+- **À prévoir :** de l'eau, un chapeau et de bonnes chaussures, car les rampes et les marches sont irrégulières.
+
+## L'ajouter à un circuit dans le désert avec nous
+
+La visite ne fait pas partie de nos programmes standard, car elle allonge une journée déjà longue. Sur nos circuits privés qui relient les gorges du Todra à Merzouga, nous pouvons l'ajouter sur demande :
+
+- [Circuit Sahara de 3 jours depuis Marrakech](/fr/tours/circuit-desert-3-jours-marrakech)
+- [Circuit désert de 4 jours depuis Marrakech](/fr/tours/circuit-desert-4-jours-marrakech)
+- [Circuit désert en famille de 4 jours depuis Marrakech](/fr/tours/circuit-desert-famille-4-jours)
+- [Sommet du Toubkal et Sahara en 5 jours](/fr/tours/toubkal-sahara-5-jours)
+- [Merzouga en 3 jours depuis Agadir](/fr/tours/merzouga-3-jours-agadir)
+- [Circuit désert de 4 jours depuis Agadir](/fr/tours/circuit-desert-4-jours-agadir)
+- [Casablanca, Fès et le Sahara jusqu'à Marrakech en 5 jours](/fr/tours/casablanca-fes-sahara-marrakech-5-jours)
+
+Dites-le-nous à la réservation. Nous vérifierons le tarif et l'accès du moment, et vous dirons quel jour elle s'intègre, le temps qu'elle ajoute et ce qu'elle coûte. Les circuits partagés suivent un itinéraire fixe : la visite n'est possible qu'en circuit privé.
+
+Pour le reste de la route, lisez notre guide des [gorges du Todra](/fr/blog/todra-gorge-guide).
 `,
   },
 ];

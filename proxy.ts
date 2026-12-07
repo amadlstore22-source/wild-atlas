@@ -62,6 +62,7 @@ const BLOG_SLUGS_FR: Record<string, string> = {
   "erg-chebbi-weather-by-month": "meteo-erg-chebbi-par-mois",
   "toubkal-treks-compared-which-route": "comparatif-treks-toubkal",
   "fes-or-marrakech-which-to-visit": "fes-ou-marrakech",
+  "stairway-to-heaven-land-art-erfoud": "escalier-celeste-erfoud",
 };
 
 const BLOG_SLUGS_ES: Record<string, string> = {
@@ -117,6 +118,7 @@ const BLOG_SLUGS_ES: Record<string, string> = {
   "erg-chebbi-weather-by-month": "clima-erg-chebbi-por-meses",
   "toubkal-treks-compared-which-route": "comparativa-treks-toubkal",
   "fes-or-marrakech-which-to-visit": "fez-o-marrakech",
+  "stairway-to-heaven-land-art-erfoud": "escalera-celeste-erfoud",
 };
 
 const BLOG_SLUGS_DE: Record<string, string> = {
@@ -172,6 +174,7 @@ const BLOG_SLUGS_DE: Record<string, string> = {
   "erg-chebbi-weather-by-month": "wetter-erg-chebbi-merzouga",
   "toubkal-treks-compared-which-route": "toubkal-touren-vergleich",
   "fes-or-marrakech-which-to-visit": "fes-oder-marrakesch",
+  "stairway-to-heaven-land-art-erfoud": "himmelstreppe-erfoud",
 };
 
 const BLOG_SLUGS_IT: Record<string, string> = {
@@ -226,6 +229,7 @@ const BLOG_SLUGS_IT: Record<string, string> = {
   "erg-chebbi-weather-by-month": "meteo-erg-chebbi-mese-per-mese",
   "toubkal-treks-compared-which-route": "confronto-trek-toubkal",
   "fes-or-marrakech-which-to-visit": "fes-o-marrakech",
+  "stairway-to-heaven-land-art-erfoud": "scala-celeste-erfoud",
 };
 
 /* Localised tour URL segments, English slug -> locale segment.

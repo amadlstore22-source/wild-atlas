@@ -1651,6 +1651,8 @@ Das Wüstenlicht ist an beiden Enden des Tages wirklich spektakulär, und viele 
 
 **Winter (Dezember–Februar):** Die Warnung vor kalten Nächten in diesem Guide ist hier am wörtlichsten zu nehmen. Wüstennächte können sich in diesen Monaten dem Gefrierpunkt nähern oder darunter fallen, und die isolierte Jacke, Mütze und Handschuhe hören auf, optionale Extras zu sein, und werden zum Unterschied zwischen einer wirklich angenehmen und einer miserablen Nacht.
 
+Mehr zu diesen drei Monaten: [Die Sahara im Winter](/de/blog/marokko-wueste-im-winter).
+
 **Frühling und Herbst (März–Mai, Oktober–November):** Die nachsichtigsten Jahreszeiten, und der Grund, warum die meisten Touren dann am dichtesten laufen – warme, angenehme Tage und kühle, aber nicht extreme Nächte, sodass die Standard-Lagen-Packliste Sie ohne große Anpassung in beide Richtungen abdeckt.
 
 ## Wenn Ihre Reise Wüste und Berge kombiniert
@@ -5397,6 +5399,8 @@ Zweitens wird das Upgrade **pro Person und Nacht** berechnet, es wächst also mi
 
 **Dezember bis Februar.** Wüstennächte fallen tatsächlich fast auf null. Ein beheiztes Zelt im Januar ist kein Komfortkauf, sondern der Unterschied zwischen Schlafen und Nichtschlafen.
 
+Mehr zu diesen drei Monaten: [Die Sahara im Winter](/de/blog/marokko-wueste-im-winter).
+
 **Wenn eine schlechte Nacht die Reise verderben würde.** Manche schlafen überall. Wenn Sie nicht dazugehören und dies die eine Wüstennacht eines zweiwöchigen Urlaubs ist, kaufen Sie sich den Schlaf.
 
 **Eingeschränkte Mobilität oder medizinische Bedürfnisse.** Nachts über weichen Sand zu einem Gemeinschaftsblock zu laufen ist schwerer, als es klingt.
@@ -6278,7 +6282,7 @@ strafende Nächte. Dann fahren wir die meisten Termine und die Camps sind am
 vollsten — buchen Sie früher, als Sie denken.
 
 **Dezember bis Februar.** Kalte Nächte, dafür der klarste Himmel, die leersten
-Dünen und das schärfste Licht zum Fotografieren.
+Dünen und das schärfste Licht zum Fotografieren. Mehr zu diesen drei Monaten: [Die Sahara im Winter](/de/blog/marokko-wueste-im-winter).
 
 **Mai und September.** Übergangsmonate. Mittags heiß, morgens und abends
 bestens.
@@ -8870,7 +8874,7 @@ Marrakesch. Im Camp haben bei beiden die Zelte ein eigenes Bad mit Dusche und WC
 Die ersten beiden Tage sind dieselbe Reise. Der erste Tag überquert den Hohen Atlas über den
 Tizi-n'Tichka-Pass auf 2.260 m und hält am [UNESCO-Ksar Aït Ben Haddou](/de/blog/ait-benhaddou-guide).
 Am zweiten Tag gehen Sie in die [Todra-Schlucht](/de/blog/todra-gorge-guide) und erreichen Merzouga
-am Nachmittag, rechtzeitig, um bei Sonnenuntergang zum Camp hinauszureiten.
+am Nachmittag, rechtzeitig, um bei Sonnenuntergang zum Camp hinauszureiten. Zwischen Schlucht und Dünen führt die Straße an der Ebene der [Himmelstreppe](/de/blog/himmelstreppe-erfoud) vorbei, einem Land-Art-Ort, den wir auf Wunsch in eine private Tour einbauen.
 
 Beide Touren kehren außerdem auf einer anderen Straße zurück als der Hinweg, über Tazarine, sodass
 Sie keine Strecke zweimal fahren.
@@ -9450,7 +9454,7 @@ Jahres, und genau den nutzt unsere
 richtige Isolationsschicht ein, eine winddichte Jacke, eine Mütze und dünne
 Handschuhe. Unser Beitrag [wie kalt die Sahara nachts
 wird](/de/blog/wetter-sahara-wueste-marokko) behandelt die Nacht, die Camps und die
-Packliste ausführlich.
+Packliste ausführlich. Mehr zu diesen drei Monaten: [Die Sahara im Winter](/de/blog/marokko-wueste-im-winter).
 
 ## Frühling: März bis Mai
 
@@ -9749,6 +9753,79 @@ privater, vierstündiger Rundgang mit Ihrem eigenen Guide.
 
 Das ganze Bild der vier Hauptstädte gibt unser [Routenführer durch die
 Königsstädte](/de/blog/koenigsstaedte-marokko-route).
+`,
+  },
+  {
+    slug: "stairway-to-heaven-land-art-erfoud",
+    localizedSlug: "himmelstreppe-erfoud",
+    answer: { text: "Die Himmelstreppe ist ein dreieckiger Turm von etwa 16 m Höhe, dessen Treppe zu einem schmalen, zum Himmel offenen Spalt hinaufführt. Der deutsche Künstler Hannsjörg Voth baute ihn zwischen 1980 und 1987 auf der Marha-Ebene zwischen Erfoud und Goulmima im Südosten Marokkos. Wenige Kilometer entfernt stehen zwei weitere seiner Werke: die Goldene Spirale, eine etwa 260 m lange Mauer, die sich bis auf 6 m um einen Brunnen windet (1993–1997), und die Stadt des Orion, sieben Lehmtürme, angeordnet wie die Sterne des Orion (1998–2003). Man erreicht sie über eine Piste, etwa 30 bis 40 Minuten von Erfoud. Besucher zahlten 2023 und 2025 einen Eintritt von 150 Dirham für alle drei.", source: "Senses Atlas (2020), Yabiladi (2018), Blondie in Morocco (2025) und der Wikipedia-Eintrag zum Künstler; der Eintritt nach Angaben von Besuchern." },
+    author: MET_TEAM,
+    title: "Die Himmelstreppe bei Erfoud: Land Art in der marokkanischen Sahara",
+    excerpt:
+      "Auf einer steinigen Ebene zwischen Erfoud und Goulmima hat der deutsche Künstler Hannsjörg Voth über zwanzig Jahre lang drei monumentale Werke gebaut: die Himmelstreppe, die Goldene Spirale und die Stadt des Orion. Was sie sind, wie man hinkommt und wie man sie in eine Wüstentour einbaut.",
+    heroImage: "/gallery/desert-group-rest-acacia-hamada.jpg",
+    heroAlt: "Wanderer und zwei Dromedare rasten unter einer Akazie auf einer steinigen Wüstenebene in Südmarokko",
+    category: "culture",
+    region: "sahara-south",
+    readTime: 6,
+    publishedAt: "2026-12-07",
+    updatedAt: "2026-12-07",
+    tags: ["Himmelstreppe Marokko", "Hannsjörg Voth", "Land Art Marokko", "Erfoud", "Goldene Spirale", "Stadt des Orion"],
+    seoTitle: "Himmelstreppe bei Erfoud: Voths Land Art",
+    seoDescription:
+      "Hannsjörg Voths Himmelstreppe, Goldene Spirale und Stadt des Orion auf der Marha-Ebene bei Erfoud: was sie sind, wie man hinkommt und wie man sie besucht.",
+    relatedTours: ["sahara-3day-marrakech", "desert-4day-marrakech", "family-desert-4day-marrakech", "casablanca-fes-sahara-marrakech-5day"],
+    faq: [
+      { q: "Wo steht die Himmelstreppe in Marokko?", a: "Auf der Marha-Ebene zwischen Erfoud und Goulmima im Tafilalet im Südosten Marokkos, bei etwa 31°33′N 4°28′W. Besucher rechnen mit 30 bis 40 Minuten Fahrt ab Erfoud, das letzte Stück auf einer Wüstenpiste." },
+      { q: "Wer hat die Himmelstreppe gebaut?", a: "Der deutsche Künstler Hannsjörg Voth, geboren 1940. Er baute die Himmelstreppe zwischen 1980 und 1987, die Goldene Spirale zwischen 1993 und 1997 und die Stadt des Orion zwischen 1998 und 2003, alle auf derselben Ebene." },
+      { q: "Kann man sie besichtigen, und kostet es Eintritt?", a: "Ja. Die Werke sind tagsüber zugänglich, und ein Wächter empfängt die Besucher vor Ort. Besucher zahlten 2023 und 2025 150 Dirham für alle drei. Preise und Regeln können sich ändern, deshalb prüfen wir sie vor Ihrer Reise." },
+      { q: "Kann ich die Land Art in eine Wüstentour einbauen?", a: "Ja, bei unseren privaten Wüstentouren, die zwischen der Todra-Schlucht und Merzouga fahren. Sie ist nicht Teil des Standardprogramms: Fragen Sie bei der Buchung, und wir sagen Ihnen, wie sie in Ihre Route passt, wie viel Zeit sie kostet und was sie kostet." },
+    ],
+    content: `Auf einer flachen, steinigen Ebene zwischen Erfoud und Goulmima im Tafilalet im Südosten Marokkos stehen drei der seltsamsten Bauwerke des Landes: eine Treppe, die ins Nichts führt, eine Mauer, die sich zu einem Brunnen einrollt, und sieben Türme, angeordnet wie ein Sternbild. Sie sind das Werk eines einzigen Mannes, des deutschen Künstlers Hannsjörg Voth, der von 1980 bis 2003 über zwanzig Jahre daran gearbeitet hat.
+
+Die meisten Reisenden fahren daran vorbei, ohne es zu wissen. Die Straße von der Todra-Schlucht nach Merzouga verläuft wenige Kilometer entfernt, und keines der drei Werke ist von dort zu sehen.
+
+## Wer sie gebaut hat
+
+Hannsjörg Voth wurde 1940 in Deutschland geboren. Er studierte Kunst in Bremen und lernte auch das Zimmererhandwerk, und seit den 1970er-Jahren schuf er große Werke in offener Landschaft. Die Marha-Ebene wurde sein wichtigster Ort. Dort baute er die drei Werke nacheinander, jedes auf den Himmel und die Sterne bezogen, und finanzierte das erste selbst.
+
+## Die Himmelstreppe, 1980–1987
+
+Das erste und bekannteste Werk ist ein dreieckiger Turm von etwa 16 Metern Höhe; eine Quelle nennt 19. Ein einziger Lauf von mehr als fünfzig Stufen steigt seine schräge Seite hinauf, und kurz vor der Spitze rücken die Seitenwände zusammen, bis nur ein senkrechter Spalt bleibt, offen zum Himmel. Voth war von der Astronomie fasziniert und dachte ihn als Ort, von dem aus man den Himmel beobachtet. Besucher beschreiben Räume im Inneren des Bauwerks.
+
+Aus der Ferne wirkt er wie eine Ruine, aus der Nähe ist die Geometrie exakt. Am schönsten ist er früh am Morgen und am späten Nachmittag, wenn die tiefe Sonne den Schatten der Stufen über die Ebene wirft.
+
+## Die Goldene Spirale, 1993–1997
+
+Wenige Kilometer entfernt windet sich eine etwa 260 Meter lange Mauer spiralförmig nach innen und steigt dabei vom Boden auf etwa 6 Meter an. Oben verläuft eine Steinrampe, und in der Mitte führen Stufen hinab in einen Brunnen; Besucher zählen etwa hundert. Von oben gleicht der Grundriss einem Schnecken- oder Nautilusgehäuse, und eine Quelle schreibt, die Kurve folge dem Goldenen Schnitt.
+
+## Die Stadt des Orion, 1998–2003
+
+Das letzte Werk sind sieben rechteckige Lehmtürme, angeordnet wie die sieben hellsten Sterne des Sternbilds Orion, jeder Turm in seiner Größe der Helligkeit seines Sterns nachempfunden. Wie bei der Spirale ist hier ein Brunnen gegraben, und einer der höchsten Türme birgt Stufen, die zu ihm hinabführen.
+
+## Die Land Art besuchen
+
+- **Anfahrt.** Die Werke liegen abseits der Asphaltstraße am Ende einer Piste. Besucher rechnen mit 30 bis 40 Minuten ab Erfoud, und die drei Werke liegen wenige Kilometer auseinander. Für die Piste ist ein 4x4 die sichere Wahl.
+- **Vor Ort.** Die Werke sind tagsüber zugänglich. Ein Wächter behält die Ebene im Blick, kommt den Besuchern entgegen und gibt ein Faltblatt zu den Werken aus.
+- **Eintritt.** Besucher zahlten 2023 und 2025 150 Dirham für alle drei. Bezahlt wird vor Ort; die Beträge ändern sich, prüfen Sie es vor der Fahrt.
+- **Wann.** Die Ebene bietet keinen Schatten. Früh am Morgen oder am späten Nachmittag ist es kühler, und das Licht auf den Lehmwänden ist dann viel schöner.
+- **Mitnehmen:** Wasser, einen Hut und festes Schuhwerk, denn Rampen und Stufen sind uneben.
+
+## Mit uns in eine Wüstentour einbauen
+
+Der Besuch gehört nicht zu unseren Standardprogrammen, weil er einen ohnehin langen Tag verlängert. Bei unseren privaten Wüstentouren, die zwischen der Todra-Schlucht und Merzouga fahren, bauen wir ihn auf Wunsch ein:
+
+- [3-tägige Sahara-Tour ab Marrakesch](/de/tours/wuestentour-3-tage-marrakesch)
+- [4-tägige Wüstentour ab Marrakesch](/de/tours/wuestentour-4-tage-marrakesch)
+- [4-tägige Familien-Wüstentour ab Marrakesch](/de/tours/familien-wuestentour-4-tage)
+- [Toubkal-Gipfel und Sahara in 5 Tagen](/de/tours/toubkal-sahara-5-tage)
+- [Merzouga in 3 Tagen ab Agadir](/de/tours/merzouga-3-tage-agadir)
+- [4-tägige Wüstentour ab Agadir](/de/tours/wuestentour-4-tage-agadir)
+- [Casablanca, Fès und die Sahara bis Marrakesch in 5 Tagen](/de/tours/casablanca-fes-sahara-marrakesch-5-tage)
+
+Sagen Sie es uns bei der Buchung. Wir prüfen den aktuellen Eintritt und den Zugang und sagen Ihnen, an welchem Tag er passt, wie viel Zeit er kostet und was er kostet. Gruppentouren folgen einer festen Route, deshalb ist der Besuch nur bei einer privaten Tour möglich.
+
+Für den Rest der Strecke lesen Sie unseren Guide zur [Todra-Schlucht](/de/blog/todra-gorge-guide).
 `,
   },
 ];

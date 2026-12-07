@@ -4428,7 +4428,7 @@ export const TOURS: Tour[] = [
       "A different wild camp every night, with no fixed site and no other groups",
       "The Draa Valley palm belt, the Abbes pass and the Oued Naam dunes",
       "Berber guide and cook travelling with you for the whole crossing",
-      "Some of the darkest night skies in Morocco, seven nights running",
+      "Some of the darkest night skies in Morocco, five nights running",
     ],
     includes: [
       "Private transfers Marrakech ↔ the desert at both ends",
@@ -4436,26 +4436,26 @@ export const TOURS: Tour[] = [
       "Camels and camel handlers to carry all luggage and equipment",
       "Cook, kitchen crew and all camp equipment",
       "All meals from dinner on day 1 to lunch on day 8",
-      "Seven nights: hotel in Marrakech and mobile desert camps",
+      "Five nights in mobile desert camps",
       "Drinking water throughout the trek",
     ],
     excludes: [
       "International flights",
+      "Accommodation in Marrakech (nights of day 1 and day 7)",
       "Travel insurance — required for this trek",
       "Sleeping bag (rental available on request)",
-      "A camel to ride rather than walk beside (€20 per camel per day)",
+      "A camel to ride rather than walk beside (€30 per camel per day)",
       "Soft drinks and bottled beverages",
       "Tips for the guide, cook and camel handlers",
     ],
     itinerary: [
       {
         day: 1,
+        meals: "D",
         title: "Marrakech — arrival and briefing",
         description:
-          "Arrive in Marrakech and settle into the hotel. Your guide meets you in the evening to run through the route, check kit and answer the questions everyone has before a first desert crossing. If you land early there is time for the medina.",
+          "Arrive in Marrakech and settle into your own hotel or riad (not included). Your guide meets you in the evening to run through the route, check kit and answer the questions everyone has before a first desert crossing. If you land early there is time for the medina.",
         stop: { name: "Marrakech", lat: 31.6295, lng: -7.9811 },
-        meals: "D",
-        stay: "Hotel in Marrakech",
       },
       {
         day: 2,
@@ -4515,17 +4515,16 @@ export const TOURS: Tour[] = [
           "A last shorter walk through Regaga to M’hamid el Ghizlane, where the road restarts and the caravan ends. Say goodbye to the camel crew, then drive back up the Draa Valley to Marrakech for a bed, a shower and a tap.",
         stop: { name: "M’hamid el Ghizlane", lat: 29.8264, lng: -5.7222 },
         meals: "B,L,D",
-        stay: "Hotel in Marrakech",
         walking: "3 h",
         driving: "7–8 h",
       },
       {
         day: 8,
+        meals: "B",
         title: "Marrakech — departure",
         description:
-          "Breakfast, and time in the city if your flight allows, before the airport transfer.",
+          "Breakfast, and time in the city if your flight allows, before you head to the airport.",
         stop: { name: "Marrakech", lat: 31.6295, lng: -7.9811 },
-        meals: "B",
       },
     ],
     meetingPoint: { lat: 31.6295, lng: -7.9811, name: "Marrakech — your hotel or riad" },
@@ -4536,7 +4535,7 @@ export const TOURS: Tour[] = [
     faq: [
       {
         q: "Do I ride the camel or walk?",
-        a: "You walk. The camels carry the tents, food, water and your luggage — you carry only a day pack. That is what makes this a trek rather than a camel ride. If you would rather ride part of the way, a riding camel can be added for about €20 per camel per day, arranged before departure.",
+        a: "You walk. The camels carry the tents, food, water and your luggage — you carry only a day pack. That is what makes this a trek rather than a camel ride. If you would rather ride part of the way, a riding camel can be added for about €30 per camel per day, arranged before departure.",
       },
       {
         q: "How hard is it, really?",

@@ -124,6 +124,7 @@ Fragen zu einer bestimmten Route oder einer bestimmten Sorge? [Sprechen Sie dire
   },
   {
     slug: "how-many-days-do-you-need-in-morocco",
+    answer: { text: "Sieben Tage reichen für eine gute erste Reise, wenn Sie sich für eine Route entscheiden und dabei bleiben: zwei Tage Marrakesch, drei über den Atlas, vorbei an Aït Benhaddou und den Schluchten, bis in die Sahara bei Merzouga, dann nach Norden nach Fès für einen ganzen Tag in der Medina und Rückflug ab Fès. Mit 5 Tagen wählen Sie Marrakesch und die Sahara oder die Königsstädte, nicht beides: Allein Merzouga liegt etwa 560 km und 9 Stunden Fahrt von Marrakesch entfernt, pro Strecke. Mit 10 Tagen kommen Chefchaouen oder Essaouira dazu, oder ein Trek im Hohen Atlas. Drei oder vier Tage reichen für Marrakesch mit Agafay oder Zagora, aber nicht für die großen Dünen. Der übliche Fehler ist, fünf Orte in eine Woche zu packen und 40 Stunden im Auto zu verbringen." },
     author: MET_TEAM,
     title: "Wie viele Tage braucht man für Marokko?",
     excerpt:
@@ -134,7 +135,7 @@ Fragen zu einer bestimmten Route oder einer bestimmten Sorge? [Sprechen Sie dire
     region: "root",
     readTime: 9,
     publishedAt: "2026-07-15",
-    updatedAt: "2026-11-15",
+    updatedAt: "2026-12-09",
     tags: ["Marokko Reiseroute", "7 Tage Marokko", "Marokko Reiseplanung", "erste Marokkoreise", "wie lange Marokko"],
     seoTitle: "Wie viele Tage braucht man für Marokko?",
     seoDescription:
@@ -479,6 +480,7 @@ Genau dafür ist unser [4-tägiger Toubkal-Gipfeltrek](/de/tours/toubkal-gipfel-
   },
   {
     slug: "toubkal-2-day-vs-4-day-which-trek",
+    answer: { text: "Alle erreichen denselben Gipfel auf 4.167 m; der Unterschied ist, wie viel Zeit Ihr Körper hat, sich an die Höhe anzupassen. Der 2-Tage-Trek führt in etwa dreißig Stunden von Marrakesch auf den Gipfel, mit einer Nacht in der Hütte (3.207 m), und passt zu fitten Bergwanderern, die wissen, wie sie die Höhe vertragen. Unsere beiden 3-Tage-Routen, über den Aguelzim-Pass oder die Drei-Gipfel-Tour, fügen vor dem Gipfel eine zweite Nacht in den Bergen hinzu. Der 4-Tage-Trek, den wir den meisten Erstbesteigern empfehlen, übernachtet in Imlil und dann zweimal in der Hütte und steigt nach dem Gipfel nur 960 m zum Schlafen ab, statt am selben Tag rund 2.430 m bis Imlil. Zu zweit kostet er 586 € pro Person, gegenüber 313 € für den 2-Tage-Trek." },
     author: MET_TEAM,
     title: "Toubkal in 2, 3 oder 4 Tagen: Welchen Trek sollten Sie buchen?",
     excerpt: "Beide Routen erreichen denselben 4.167-Meter-Gipfel. Der Unterschied ist, wie viel Zeit Ihr Körper zur Anpassung bekommt – und das verändert Ihre Chancen mehr als die Fitness.",
@@ -487,9 +489,9 @@ Genau dafür ist unser [4-tägiger Toubkal-Gipfeltrek](/de/tours/toubkal-gipfel-
     region: "atlas-mountains",
     readTime: 8,
     publishedAt: "2026-07-18",
-    updatedAt: "2026-11-07",
+    updatedAt: "2026-12-09",
     tags: ["Toubkal Route", "2 Tage Toubkal", "4 Tage Toubkal", "wie viele Tage Toubkal", "Hoher Atlas"],
-    seoTitle: "Toubkal in 2, 3 oder 4 Tagen",
+    seoTitle: "Toubkal in 2, 3 oder 4 Tagen: Was passt?",
     seoDescription: "Die Toubkal-Treks mit 2, 3 und 4 Tagen im Vergleich: Nächte vor dem Gipfel, Abstieg am Gipfeltag, für wen sie passen und der Preis zu zweit.",
     relatedTours: ["toubkal-summit-2day-marrakech", "toubkal-summit-trek-4day", "toubkal-aguelzim-pass-3day", "toubkal-circuit-ifni-lake-6day"],
     faq: [
@@ -563,7 +565,7 @@ Wir führen zwei Drei-Tages-Routen zum Gipfel, und jede liegt auf andere Weise z
 | Nach dem Gipfel | Am selben Tag hinunter nach Imlil und Marrakesch | Ebenso | Ebenso | Zurück zur Hütte; Abstieg an Tag 4 |
 | Maultier für das Gruppengepäck | Nein | Ja | Ja | Ja |
 | Schwierigkeit | Anspruchsvoll | Anspruchsvoll | Experte | Anspruchsvoll |
-| Preis pro Person, zu zweit | 254 € | 393 € | 393 € | 468 € |
+| Preis pro Person, zu zweit | [313 €](/de/tours/toubkal-summit-2day-marrakech) | [452 €](/de/tours/toubkal-aguelzim-pass-3day) | [511 €](/de/tours/toubkal-three-peaks-4000m-3day) | [586 €](/de/tours/toubkal-summit-trek-4day) |
 
 Was den 4-Tages-Trek von allen anderen unterscheidet, ist der Abstieg. Beim 2-Tages-Trek und bei beiden 3-Tages-Routen starten Sie vor der Morgendämmerung, stehen auf dem Gipfel und steigen dann am selben Tag rund 2.430 m nach Imlil ab. Beim 4-Tages-Trek steigen Sie 960 m zur Hütte ab, übernachten dort und gehen den Rest am nächsten Morgen.
 
@@ -586,6 +588,7 @@ Was der Trek körperlich verlangt, lesen Sie in [Wie schwer ist der Toubkal wirk
   },
   {
     slug: "agafay-vs-merzouga-vs-zagora",
+    answer: { text: "Es sind drei verschiedene Wüsten. Agafay ist eine Steinwüste etwa 40 Minuten von Marrakesch, ohne Dünen: ein Nachmittag und Abend, ideal für ein Abendessen bei Sonnenuntergang, ab 94 € pro Person zu zweit. Zagora hat bescheidene Dünen im Draa-Tal, etwa 7–8 Stunden Fahrt pro Strecke, und funktioniert als 2-Tage-Ausflug mit einer Nacht in der Wüste, ab 195 € pro Person zu zweit privat oder 85 € als Gruppentour. Merzouga hat die hohen Dünen des Erg Chebbi, die Sie von Fotos kennen; es liegt jenseits des Atlas und braucht deshalb 3 Tage und 2 Nächte, ab 380 € pro Person zu zweit. Wenn die großen Dünen der Grund für die Reise sind, geben Sie Merzouga die drei Tage; mit zwei Tagen ist Zagora der ehrliche Kompromiss, mit einem Abend Agafay." },
     author: MET_TEAM,
     title: "Agafay vs. Merzouga vs. Zagora: Welche Wüste ab Marrakech?",
     excerpt: "Drei sehr unterschiedliche Wüsten, verkauft unter einem Wort. Was jede tatsächlich ist, wie viel Zeit jede braucht, und welche zu dem Bild passt, das Sie im Kopf haben.",
@@ -594,9 +597,9 @@ Was der Trek körperlich verlangt, lesen Sie in [Wie schwer ist der Toubkal wirk
     region: "sahara-south",
     readTime: 9,
     publishedAt: "2026-07-18",
-    updatedAt: "2026-10-31",
+    updatedAt: "2026-12-09",
     tags: ["Agafay", "Merzouga", "Zagora", "Marokko Wüste", "Sahara ab Marrakech", "Wüstenvergleich"],
-    seoTitle: "Agafay vs. Merzouga vs. Zagora",
+    seoTitle: "Agafay, Merzouga oder Zagora: Welche Wüste?",
     seoDescription: "Ein ehrlicher Vergleich der drei Wüstenoptionen ab Marrakech – Steinwüste versus echte Dünen, wie viele Tage jede braucht, und welche zu Ihrer Reise passt.",
     relatedTours: ["agafay-desert-sunset", "zagora-2day-marrakech", "sahara-3day-marrakech"],
     faq: [
@@ -1595,6 +1598,7 @@ Wenn Ihre Reise mehrtägiges Trekking oder eine Wüstentour über einen einzelne
   },
   {
     slug: "what-to-pack-desert-tour-morocco",
+    answer: { text: "Packen Sie für zwei Klimazonen an einem Tag. Die Nachmittage in der Wüste sind heiß, die Nächte aber wirklich kalt, und im Dezember und Januar können sie sich dem Gefrierpunkt nähern. Nehmen Sie Schichten statt einer dicken Jacke mit: ein leichtes Langarmshirt für den Tag, ein Fleece für den Abend und eine richtig wärmende Jacke für die Nacht im Camp, im Winter dazu Mütze und Handschuhe. Dazu lange, weite Kleidung gegen Sonne und Sand, ein Tuch oder Schesch gegen den Wind, geschlossene Schuhe statt Sandalen, Sonnenbrille und Sonnencreme, eine Stirnlampe für das Camp nach Einbruch der Dunkelheit, eine nachfüllbare Flasche und einen dichten Beutel für Handy und Kamera. Wanderschuhe oder Campingausrüstung brauchen Sie nicht: Das Camp stellt Zelt, Matratze und Bettzeug." },
     author: MET_TEAM,
     title: "Was Sie für eine Marokko-Wüstentour packen sollten",
     excerpt:
@@ -1604,7 +1608,7 @@ Wenn Ihre Reise mehrtägiges Trekking oder eine Wüstentour über einen einzelne
     region: "sahara-south",
     readTime: 6,
     publishedAt: "2026-07-20",
-    updatedAt: "2026-07-20",
+    updatedAt: "2026-12-09",
     tags: ["Wüsten-Packliste", "Sahara packen", "was packen Marokko Wüste", "Merzouga Ausrüstung", "Wüstencamp Nacht"],
     seoTitle: "Packliste Marokko-Wüstentour",
     seoDescription:
@@ -3192,6 +3196,7 @@ weil Akklimatisierung Sie nach oben bringt.
   {
     slug: "toubkal-circuit-ifni-lake-cost",
     localizedSlug: "toubkal-runde-ifni-see-kosten",
+    answer: { text: "Die 6-tägige Toubkal-Runde über den Ifni-See kostet bei uns ab 1.007 € pro Person zu zweit, mit fünf Nächten, allen Mahlzeiten, Maultieren und Parkgebühren. Selbst organisiert geben zwei Personen meist 6.000–9.000 MAD insgesamt aus (etwa 560–840 € für beide). Pro Tag ist sie teurer als die Gipfelrouten, weil sie das Hüttennetz verlässt: Die Nächte verteilen sich auf Dorf-Gîtes, Camps und die Toubkal-Hütte, sodass ein Koch und zusätzliche Maultiere zum Team gehören. Die Route überquert den Tizi Likemt (3.555 m) und den Tizi n'Ouanoums (3.664 m), erreicht den Ifni-See, den einzigen ganzjährigen See im Hohen Atlas, und besteigt am letzten Morgen den Toubkal (4.167 m), nach fünf Tagen in der Höhe." },
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
     title: "Was kostet die 6-Tages-Toubkal-Runde? (Aufstellung 2026)",
     excerpt:
@@ -3201,7 +3206,7 @@ weil Akklimatisierung Sie nach oben bringt.
     region: "atlas-mountains",
     readTime: 10,
     publishedAt: "2026-08-01",
-    updatedAt: "2026-12-01",
+    updatedAt: "2026-12-09",
     tags: ["Toubkal Runde Preis", "Ifni-See Trek", "Toubkal 6 Tage", "Trekking Hoher Atlas Preis", "Toubkal-Massiv"],
     seoTitle: "6-Tages-Toubkal-Runde: Kosten 2026",
     seoDescription:
@@ -5293,6 +5298,7 @@ für das mitgebrachte Alter nicht passt.
   {
     slug: "luxury-vs-standard-desert-camp-morocco",
     localizedSlug: "wuestencamp-luxus-oder-standard",
+    answer: { text: "Fast der ganze Unterschied ist das Bad. Ein Standard-Wüstencamp bietet ein richtiges Bett mit Laken und Decken in einem Zelt aus Segeltuch oder Wolle, mit gemeinsamen Spültoiletten und heißen Duschen in einem Sanitärblock wenige Schritte entfernt. Ein Luxuszelt hat ein eigenes Bad mit Spültoilette und heißer Dusche, dazu größere Betten, Teppiche und meist eine Heizung. Auf dem Markt kostet ein Standardcamp etwa 40–100 € pro Nacht, ein Luxuscamp 150–500 €. Auf unseren Privattouren kostet das Upgrade in denselben Camps 40 € pro Person und Nacht: auf der 3-tägigen Sahara-Tour 80 € pro Person für beide Nächte. Am meisten lohnt es sich im Winter, wenn die Nächte kalt sind, und mit kleinen Kindern, für die der Weg über den Sand im Dunkeln zu einer gemeinsamen Toilette der Moment ist, in dem Wüstennächte schiefgehen." },
     author: MET_TEAM,
     title: "Luxus- oder Standardcamp in Marokko: Was Sie wirklich bekommen",
     excerpt:
@@ -5302,7 +5308,7 @@ für das mitgebrachte Alter nicht passt.
     region: "sahara-south",
     readTime: 9,
     publishedAt: "2026-08-11",
-    updatedAt: "2026-10-31",
+    updatedAt: "2026-12-09",
     tags: [
       "Luxuscamp Marokko",
       "Standardcamp Wüste",
@@ -5310,7 +5316,7 @@ für das mitgebrachte Alter nicht passt.
       "Unterkunft Erg Chebbi",
       "Sahara Camp Vergleich",
     ],
-    seoTitle: "Wüstencamp Marokko",
+    seoTitle: "Luxus- oder Standard-Wüstencamp in Marokko?",
     seoDescription:
       "Was ein Luxuscamp in der Sahara wirklich von einem Standardcamp trennt, was das Upgrade kostet und wann sich das Geld lohnt.",
     relatedTours: [
@@ -8812,6 +8818,7 @@ dort draußen nichts gibt, das die Wärme hält.
   {
     slug: "3-day-vs-4-day-sahara-tour-marrakech",
     localizedSlug: "sahara-tour-3-oder-4-tage-marrakesch",
+    answer: { text: "Beide Touren führen an denselben Ort. Sie überqueren den Tizi-n'Tichka-Pass, halten in Aït Ben Haddou, übernachten im Dadès, gehen durch die Todra-Schlucht und verbringen eine Nacht im selben Wüstencamp im Erg Chebbi, mit Kamelritt zum Sonnenuntergang und Sonnenaufgang über den Dünen. Der vierte Tag bringt keine zusätzliche Zeit in der Wüste: Er teilt die Rückfahrt. Von Merzouga nach Marrakesch sind es etwa 560 km, die die 3-Tage-Tour an einem Tag mit rund 9 Stunden fährt, während die 4-Tage-Tour nach etwa 5 Stunden in Ouarzazate übernachtet. Zu zweit kostet die 3-Tage-Tour 380 € pro Person, die 4-Tage-Tour 526 €. Wählen Sie 3 Tage bei knappem Budget oder wenig Zeit, und 4 Tage mit Kindern, älteren Reisenden oder wenn Ihnen lange Fahrtage schwerfallen." },
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
     title: "Sahara-Tour ab Marrakesch: 3 oder 4 Tage?",
     excerpt:
@@ -8821,7 +8828,7 @@ dort draußen nichts gibt, das die Wärme hält.
     region: "sahara-south",
     readTime: 7,
     publishedAt: "2026-11-07",
-    updatedAt: "2026-11-07",
+    updatedAt: "2026-12-09",
     tags: ["Sahara-Tour 3 Tage", "Sahara-Tour 4 Tage", "Marrakesch nach Merzouga", "Erg Chebbi", "Marokko Wüstentour Route"],
     seoTitle: "Sahara ab Marrakesch: 3 oder 4 Tage?",
     seoDescription:
@@ -8947,6 +8954,7 @@ Die vollständige Kostenaufstellung finden Sie unter [was eine 3-Tage-Sahara-Tou
   {
     slug: "berber-village-guesthouse-atlas-trek",
     localizedSlug: "berber-gaestehaus-dorf-atlas-trekking",
+    answer: { text: "Auf unseren Dorftreks schlafen Sie im Haus einer Familie in einem Bergdorf, nicht im Hotel und nicht in der gemeinsamen Toubkal-Hütte. Die Familie kocht Abendessen und Frühstück, die Zimmer sind einfach und jedes hat ein eigenes Bad, und ein Maultier trägt das Gepäck der Gruppe ins nächste Dorf, sodass Sie nur mit einem Tagesrucksack gehen. Die Dörfer liegen an der Route, etwa Tizi Oussem (1.850 m) oder Tacheddirt (2.300 m), und nach Einbruch der Dunkelheit wird das Tal still. Alle Nächte des 2-tägigen Azzaden-Treks, des 3-tägigen Dörfertreks im Hohen Atlas und des 4-tägigen Familientreks verbringen Sie in Gästehäusern, während die Toubkal-Gipfeltreks in der Hütte auf 3.207 m in Gemeinschaftsschlafsälen übernachten. Ein lizenzierter Bergführer aus unserem Familienteam geht mit Ihnen." },
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
     title: "Übernachten in Berber-Gästehäusern im Dorf auf einem Atlas-Trek",
     excerpt:
@@ -8956,7 +8964,7 @@ Die vollständige Kostenaufstellung finden Sie unter [was eine 3-Tage-Sahara-Tou
     region: "atlas-mountains",
     readTime: 7,
     publishedAt: "2026-11-07",
-    updatedAt: "2026-11-07",
+    updatedAt: "2026-12-09",
     tags: ["Berber-Gästehaus", "Dorf-Trek Atlas", "Übernachtung bei Familien Hoher Atlas", "Imlil", "Azzaden-Tal"],
     seoTitle: "Berber-Gästehäuser auf Atlas-Treks",
     seoDescription:
@@ -9050,6 +9058,7 @@ Mehr über die Familien, bei denen Sie wohnen, ihre Sprache und ihr Neujahr lese
   {
     slug: "morocco-imperial-cities-route-guide",
     localizedSlug: "koenigsstaedte-marokko-route",
+    answer: { text: "Marokkos vier Königsstädte sind Fès, Marrakesch, Meknès und Rabat, jede zu einer anderen Zeit Hauptstadt und jede UNESCO-Welterbe. Fès hat die tiefste Medina, rund neuntausend autofreie Gassen, und braucht einen vollen Tag mit Führer; Marrakesch ein bis zwei Tage; Meknès, die Stadt der Tore und Speicher von Moulay Ismail, einen halben Tag; Rabat einen ganzen Tag. Fünf Tage reichen für alle vier ab Marrakesch, mit je einer Nacht in Meknès, Fès und Rabat, ab 575 € pro Person zu zweit. Wer eine Nacht in der Sahara möchte, reist in eine Richtung: Casablanca, Rabat, Meknès und Fès, dann über den Mittleren Atlas zum Erg Chebbi und hinunter nach Marrakesch, in 5 Tagen ab 825 € pro Person zu zweit. Marrakesch–Fès ist die langsamste Etappe, etwa 7 Stunden auf der Straße." },
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
     title: "Marokkos vier Königsstädte: was sie unterscheidet und wie man sie verbindet",
     excerpt:
@@ -9059,7 +9068,7 @@ Mehr über die Familien, bei denen Sie wohnen, ihre Sprache und ihr Neujahr lese
     region: "imperial-cities",
     readTime: 10,
     publishedAt: "2026-11-07",
-    updatedAt: "2026-11-24",
+    updatedAt: "2026-12-09",
     tags: ["Königsstädte", "Fès", "Meknes", "Rabat", "Marrakesch", "Marokko Reiseroute"],
     seoTitle: "Marokkos Königsstädte: Routen & Tage",
     seoDescription:

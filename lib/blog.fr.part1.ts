@@ -1030,6 +1030,7 @@ Si Agafay vous donne envie d'aller plus loin, le Haut Atlas offre encore plus. O
   {
     slug: "marrakech-medina-complete-guide",
     region: "imperial-cities",
+    answer: { text: "Vous pouvez explorer la médina de Marrakech seul, et lors d'une deuxième visite, c'est ce qu'il faut faire. La première fois, un guide change ce que vous voyez : les souks sont organisés par métier, beaucoup de portes donnent sur des ateliers où l'on peut entrer, et les bâtiments qui comptent ressemblent à des murs aveugles depuis la ruelle. Si vous en voulez un, réservez un guide agréé par votre riad ou une agence, jamais quelqu'un qui vous aborde dans la rue ; notre visite privée de quatre heures coûte 41 € par personne à deux. Partez avant 9 h, quand la médina est calme, et comptez 8 à 12 km de marche sur une journée. Les incontournables : Jemaa el-Fna, les souks, le palais de la Bahia (100 dirhams) et les tombeaux saadiens (100 MAD). La médersa Ben Youssef coûte environ 70 MAD." },
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
     title: "La médina de Marrakech : le guide complet de l'initié",
     excerpt:
@@ -1039,7 +1040,7 @@ Si Agafay vous donne envie d'aller plus loin, le Haut Atlas offre encore plus. O
     category: "culture",
     readTime: 9,
     publishedAt: "2025-11-10",
-    updatedAt: "2026-11-15",
+    updatedAt: "2026-12-09",
     tags: ["Marrakech", "médina", "Djemaa el-Fna", "souks", "guide de la ville marocaine"],
     seoTitle: "Guide de la médina de Marrakech 2026",
     seoDescription:
@@ -1291,6 +1292,7 @@ L'Anti-Atlas possède une avifaune exceptionnelle. Le **rougequeue de Moussier**
   {
     slug: "fes-medina-travel-guide",
     region: "imperial-cities",
+    answer: { text: "Accordez deux jours à la médina de Fès : un avec un guide agréé et un seul. Fès el-Bali, fondée en 789 et inscrite au patrimoine mondial de l'UNESCO depuis 1981, compte plus de 9 000 ruelles sans voitures, et lors d'une première visite c'est le guide qui vous y fait entrer et ressortir. La journée guidée comprend les tanneries Chouara, à voir le matin entre 9 h et 11 h, la Quaraouiyine, fondée en 859, vue depuis ses portes, la médersa Bou Inania (entrée autour de 70 MAD) et les souks, toujours organisés par métier. Passez le deuxième jour dans le Mellah et le quartier andalou, à votre rythme. Un troisième jour permet Meknès et Volubilis, ou la forêt de cèdres du Moyen Atlas." },
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
     title: "La médina de Fès : comment explorer l'une des plus grandes villes sans voitures au monde",
     excerpt:
@@ -1300,7 +1302,7 @@ L'Anti-Atlas possède une avifaune exceptionnelle. Le **rougequeue de Moussier**
     category: "culture",
     readTime: 11,
     publishedAt: "2025-12-15",
-    updatedAt: "2026-12-01",
+    updatedAt: "2026-12-09",
     tags: ["Fès", "médina marocaine", "tannerie Chouara", "villes impériales"],
     seoTitle: "Guide de voyage de la médina de Fès 2026",
     seoDescription:
@@ -1672,6 +1674,7 @@ Le Haut Atlas, géologiquement parlant, est encore jeune et continue de s'éleve
   },
   {
     slug: "what-to-pack-high-atlas-trek-morocco",
+    answer: { text: "Le Toubkal (4 167 m) est une vraie montagne mais pas une ascension technique : en été et en automne, aucun matériel d'alpinisme n'est nécessaire. Il vous faut des chaussures de randonnée rodées avec maintien de la cheville ; des couches plutôt que du volume, soit deux sous-couches synthétiques ou en mérinos, une polaire ou une doudoune légère et une veste imperméable ; un pantalon qui sèche vite et un chapeau ; un sac de jour de 20 à 30 litres et 2 litres d'eau ; une crème SPF 50 et des lunettes UV400 ; et de quoi soigner les ampoules. Comptez de 30 °C dans la vallée à −5 °C ou moins au sommet, même en été. De novembre à avril, neige et glace couvrent la montagne au-dessus de 2 500 m : il faut alors aussi des crampons et un piolet, non compris dans nos treks et loués à Imlil." },
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
     title: "Que mettre dans son sac pour un trek dans le Haut Atlas : la liste complète (par nos guides)",
     excerpt:
@@ -1681,9 +1684,9 @@ Le Haut Atlas, géologiquement parlant, est encore jeune et continue de s'éleve
     region: "atlas-mountains",
     readTime: 9,
     publishedAt: "2025-02-18",
-    updatedAt: "2026-11-07",
+    updatedAt: "2026-12-09",
     tags: ["liste d'équipement Haut Atlas", "équipement Toubkal", "matériel de trekking au Maroc", "quoi emporter au Maroc", "équipement Atlas", "sac pour le Toubkal"],
-    seoTitle: "Équipement trek Haut Atlas",
+    seoTitle: "Que prendre pour le Toubkal et l'Atlas ?",
     seoDescription:
       "La liste d'équipement pour le Haut Atlas et le Toubkal, par des guides berbères : l'essentiel, le facultatif, et ce qu'il faut laisser chez soi.",
     relatedTours: ["toubkal-summit-trek-4day", "toubkal-summit-2day-marrakech"],

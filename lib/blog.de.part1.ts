@@ -1023,6 +1023,7 @@ Wenn Agafay Sie nach mehr verlangen lässt, geht der Hohe Atlas noch weiter. Ouk
   {
     slug: "marrakech-medina-complete-guide",
     region: "imperial-cities",
+    answer: { text: "Sie können die Medina von Marrakesch allein erkunden, und beim zweiten Besuch sollten Sie das auch. Beim ersten Besuch verändert ein Führer, was Sie sehen: Die Souks sind nach Handwerken geordnet, viele Türen führen in Werkstätten, die man betreten kann, und die wichtigen Gebäude sehen von der Gasse aus wie fensterlose Mauern. Wenn Sie einen möchten, buchen Sie einen lizenzierten Führer über Ihr Riad oder einen Veranstalter, nie jemanden, der Sie auf der Straße anspricht; unser privater Rundgang von vier Stunden kostet zu zweit 41 € pro Person. Beginnen Sie vor 9 Uhr, wenn die Medina noch ruhig ist, und rechnen Sie mit 8–12 km zu Fuß an einem ganzen Tag. Die wichtigsten Orte: Djemaa el-Fna, die Souks, der Bahia-Palast (100 Dirham) und die Saadiergräber (100 MAD). Die Medersa Ben Youssef kostet etwa 70 MAD." },
     author: MET_TEAM,
     title: "Die Medina von Marrakesch: Der komplette Insider-Leitfaden",
     excerpt:
@@ -1032,7 +1033,7 @@ Wenn Agafay Sie nach mehr verlangen lässt, geht der Hohe Atlas noch weiter. Ouk
     category: "culture",
     readTime: 9,
     publishedAt: "2025-11-10",
-    updatedAt: "2026-11-15",
+    updatedAt: "2026-12-09",
     tags: ["Marrakesch", "Medina", "Djemaa el-Fna", "Souks", "Marokko Stadtführer"],
     seoTitle: "Medina Marrakesch Leitfaden 2026",
     seoDescription:
@@ -1284,6 +1285,7 @@ Der Anti-Atlas besitzt eine außergewöhnliche Vogelwelt. Der **Diademrötel** i
   {
     slug: "fes-medina-travel-guide",
     region: "imperial-cities",
+    answer: { text: "Geben Sie der Medina von Fès zwei Tage: einen mit einem lizenzierten Führer und einen allein. Fès el-Bali, gegründet 789 und seit 1981 UNESCO-Welterbe, hat mehr als 9.000 Gassen und keine Autos, und beim ersten Besuch ist es der Führer, der Sie hinein- und wieder herausbringt. Der geführte Tag umfasst die Chouara-Gerbereien, am besten morgens zwischen 9 und 11 Uhr, die Al-Qarawiyyin, gegründet 859, von ihren Toren aus, die Medersa Bou Inania (Eintritt etwa 70 MAD) und die Souks, noch immer nach Handwerken geordnet. Den zweiten Tag verbringen Sie im Mellah und im andalusischen Viertel, in Ihrem eigenen Tempo. Ein dritter Tag reicht für Meknès und Volubilis oder den Zedernwald im Mittleren Atlas." },
     author: MET_TEAM,
     title: "Die Medina von Fès: Wie Sie eine der größten autofreien Städte der Welt erkunden",
     excerpt:
@@ -1293,7 +1295,7 @@ Der Anti-Atlas besitzt eine außergewöhnliche Vogelwelt. Der **Diademrötel** i
     category: "culture",
     readTime: 11,
     publishedAt: "2025-12-15",
-    updatedAt: "2026-12-01",
+    updatedAt: "2026-12-09",
     tags: ["Fès", "Fez", "Marokko Medina", "Chouara-Gerberei", "Königsstädte"],
     seoTitle: "Reiseführer Medina Fès 2026",
     seoDescription:
@@ -1665,6 +1667,7 @@ Der Hohe Atlas ist, geologisch betrachtet, noch jung und wächst noch immer – 
   },
   {
     slug: "what-to-pack-high-atlas-trek-morocco",
+    answer: { text: "Der Toubkal (4.167 m) ist ein ernstzunehmender Berg, aber keine technische Kletterei: Im Sommer und Herbst brauchen Sie keine Hochtourenausrüstung. Sie brauchen eingelaufene Wanderschuhe mit Knöchelhalt; Schichten statt Masse, also zwei Funktionsshirts aus Kunstfaser oder Merino, ein Fleece oder eine leichte Daunenjacke und eine wasserdichte Jacke; eine schnell trocknende Hose und einen Sonnenhut; einen Tagesrucksack mit 20–30 Litern und 2 Liter Wasser; Sonnencreme mit LSF 50 und eine Sonnenbrille mit UV400; und etwas gegen Blasen. Rechnen Sie mit 30 °C im Tal bis −5 °C oder weniger am Gipfel, auch im Sommer. Von November bis April liegen über 2.500 m Schnee und Eis, und Sie brauchen zusätzlich Steigeisen und Eispickel, die bei unseren Treks nicht inbegriffen sind und in Imlil ausgeliehen werden." },
     author: MET_TEAM,
     title: "Was Sie für einen Trek im Hohen Atlas mitnehmen sollten: Die komplette Ausrüstungsliste (von unseren Führern)",
     excerpt:
@@ -1674,9 +1677,9 @@ Der Hohe Atlas ist, geologisch betrachtet, noch jung und wächst noch immer – 
     region: "atlas-mountains",
     readTime: 9,
     publishedAt: "2025-02-18",
-    updatedAt: "2026-11-07",
+    updatedAt: "2026-12-09",
     tags: ["Packliste Hoher Atlas", "Toubkal Ausrüstungsliste", "Marokko Trekking-Ausrüstung", "was mitnehmen Marokko", "Ausrüstung Atlasgebirge", "Toubkal Packen"],
-    seoTitle: "Packliste für den Hohen-Atlas-Trek",
+    seoTitle: "Packliste für Toubkal und Hohen Atlas",
     seoDescription:
       "Die definitive Packliste für Trekking im Hohen Atlas und am Toubkal, zusammengestellt von Berberführern, die Tausende Trekker geleitet haben.",
     relatedTours: ["toubkal-summit-trek-4day", "toubkal-summit-2day-marrakech"],

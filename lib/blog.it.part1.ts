@@ -1023,6 +1023,7 @@ Se Agafay vi lascia con la voglia di di più, l'Alto Atlante va anche oltre. Ouk
   {
     slug: "marrakech-medina-complete-guide",
     region: "imperial-cities",
+    answer: { text: "La medina di Marrakech si può esplorare da soli, e alla seconda visita conviene farlo. La prima volta una guida cambia ciò che si vede: i suk sono organizzati per mestiere, molte porte sono botteghe in cui si può entrare e gli edifici importanti sembrano muri ciechi dal vicolo. Se la si vuole, va prenotata una guida autorizzata tramite il riad o un'agenzia, mai qualcuno che vi avvicina per strada; la nostra passeggiata privata di quattro ore costa 41 € a persona in due. Conviene partire prima delle 9:00, quando la medina è tranquilla, e mettere in conto 8–12 km a piedi in una giornata intera. Da non perdere: Jemaa el-Fna, i suk, il palazzo della Bahia (100 dirham) e le tombe saadiane (100 MAD). La medersa Ben Youssef costa circa 70 MAD." },
     author: MET_TEAM,
     title: "La medina di Marrakech: la guida completa degli esperti",
     excerpt:
@@ -1032,7 +1033,7 @@ Se Agafay vi lascia con la voglia di di più, l'Alto Atlante va anche oltre. Ouk
     category: "culture",
     readTime: 9,
     publishedAt: "2025-11-10",
-    updatedAt: "2026-11-15",
+    updatedAt: "2026-12-09",
     tags: ["Marrakech", "medina", "Djemaa el-Fna", "souk", "guida città Marocco"],
     seoTitle: "Guida alla medina di Marrakech 2026",
     seoDescription:
@@ -1284,6 +1285,7 @@ L'Anti-Atlante ha una avifauna eccezionale. Il **Codirosso di Moussier** è ende
   {
     slug: "fes-medina-travel-guide",
     region: "imperial-cities",
+    answer: { text: "Alla medina di Fès vanno dati due giorni: uno con una guida autorizzata e uno da soli. Fès el-Bali, fondata nel 789 e Patrimonio mondiale dell'UNESCO dal 1981, ha più di 9.000 vicoli e nessuna auto, e alla prima visita è la guida a farvi entrare e uscire. La giornata guidata comprende le concerie Chouara, da vedere al mattino tra le 9:00 e le 11:00, la Qarawiyyin, fondata nell'859, vista dalle sue porte, la medersa Bou Inania (ingresso circa 70 MAD) e i suk, ancora organizzati per mestiere. Il secondo giorno si passa nel Mellah e nel quartiere andaluso, con calma. Un terzo giorno basta per Meknès e Volubilis, o per la foresta di cedri del Medio Atlante." },
     author: MET_TEAM,
     title: "La medina di Fes: come esplorare una delle più grandi città al mondo senza automobili",
     excerpt:
@@ -1293,7 +1295,7 @@ L'Anti-Atlante ha una avifauna eccezionale. Il **Codirosso di Moussier** è ende
     category: "culture",
     readTime: 11,
     publishedAt: "2025-12-15",
-    updatedAt: "2026-12-01",
+    updatedAt: "2026-12-09",
     tags: ["Fes", "Fez", "medina in Marocco", "conceria Chouara", "città imperiali"],
     seoTitle: "Guida di viaggio alla medina di Fes 2026",
     seoDescription:
@@ -1663,6 +1665,7 @@ L'Alto Atlante, geologicamente parlando, è ancora giovane e in fase di sollevam
   },
   {
     slug: "what-to-pack-high-atlas-trek-morocco",
+    answer: { text: "Il Toubkal (4.167 m) è una montagna seria ma non un'arrampicata tecnica: in estate e in autunno non serve attrezzatura alpinistica. Servono scarponi da trekking già rodati con supporto alla caviglia; strati invece di volume, cioè due maglie tecniche sintetiche o in merino, un pile o un piumino leggero e una giacca impermeabile; pantaloni ad asciugatura rapida e un cappello per il sole; uno zaino da giornata da 20–30 litri e 2 litri d'acqua; crema SPF 50 e occhiali UV400; e qualcosa per le vesciche. Si va dai 30 °C in valle ai −5 °C o meno in vetta, anche d'estate. Da novembre ad aprile neve e ghiaccio coprono la montagna sopra i 2.500 m e servono anche ramponi e piccozza, che non sono inclusi nei nostri trek e si noleggiano a Imlil." },
     author: MET_TEAM,
     title: "Cosa portare per un trekking nell'Alto Atlante: la lista completa dell'attrezzatura (dalle nostre guide)",
     excerpt:
@@ -1672,9 +1675,9 @@ L'Alto Atlante, geologicamente parlando, è ancora giovane e in fase di sollevam
     region: "atlas-mountains",
     readTime: 9,
     publishedAt: "2025-02-18",
-    updatedAt: "2026-11-07",
+    updatedAt: "2026-12-09",
     tags: ["lista attrezzatura Alto Atlante", "lista attrezzatura Toubkal", "attrezzatura trekking Marocco", "cosa portare in Marocco", "equipaggiamento Alto Atlante", "bagaglio Toubkal"],
-    seoTitle: "Attrezzatura trekking Alto Atlante",
+    seoTitle: "Cosa portare per il Toubkal e l'Atlante",
     seoDescription:
       "La lista dell'attrezzatura per l'Alto Atlante e il Toubkal, da guide berbere: cosa è essenziale, cosa è facoltativo e cosa lasciare a casa.",
     relatedTours: ["toubkal-summit-trek-4day", "toubkal-summit-2day-marrakech"],

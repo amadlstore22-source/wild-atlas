@@ -1155,6 +1155,7 @@ For what an evening out there actually runs to, see
   {
     slug: "marrakech-medina-complete-guide",
     region: "imperial-cities",
+    answer: { text: "You can explore the Marrakech medina on your own, and on a second visit you should. On a first visit a guide changes what you see: the souks are laid out by trade, many doorways are workshops you can step into, and the buildings that matter look like blank walls from the lane. If you want one, book a licensed guide through your riad or a tour operator, never someone who approaches you in the street; our private four-hour walk costs €41 each for two. Start before 9:00 am, when the medina is quiet, and expect to walk 8–12 km in a full day. The key sights are Djemaa el-Fna, the souks, the Bahia Palace (100 dirhams) and the Saadian Tombs (100 MAD). The Ben Youssef Medersa costs around 70 MAD." },
     author: MET_TEAM,
     title: "Marrakech Medina: The Insider's Complete Guide",
     excerpt:
@@ -1164,7 +1165,7 @@ For what an evening out there actually runs to, see
     category: "culture",
     readTime: 9,
     publishedAt: "2025-11-10",
-    updatedAt: "2026-11-15",
+    updatedAt: "2026-12-09",
     tags: ["Marrakech", "medina", "Djemaa el-Fna", "souks", "Morocco city guide"],
     seoTitle: "Marrakech Medina Guide 2026",
     seoDescription:
@@ -1416,6 +1417,7 @@ The Anti-Atlas has exceptional birdlife. **Moussier's Redstart** is endemic to M
   {
     slug: "fes-medina-travel-guide",
     region: "imperial-cities",
+    answer: { text: "Give the Fes medina two days: one with a licensed guide and one on your own. Fes el-Bali, founded in 789 and a UNESCO World Heritage Site since 1981, has more than 9,000 lanes and no cars, and on a first visit a guide is what gets you through it and back out. The guided day takes in the Chouara tanneries, best in the morning between 9:00 and 11:00, the Al-Qarawiyyin, founded in 859, seen from its doorways, the Medersa Bou Inania (entry around 70 MAD) and the souks, still laid out by trade. Spend the second day in the Mellah and the Andalusian quarter at your own pace. A third day fits Meknes and Volubilis, or the cedar forest of the Middle Atlas." },
     author: MET_TEAM,
     title: "Fes Medina: How to Explore One of the World's Largest Car-Free Cities",
     excerpt:
@@ -1425,7 +1427,7 @@ The Anti-Atlas has exceptional birdlife. **Moussier's Redstart** is endemic to M
     category: "culture",
     readTime: 11,
     publishedAt: "2025-12-15",
-    updatedAt: "2026-12-01",
+    updatedAt: "2026-12-09",
     tags: ["Fes", "Fez", "Morocco medina", "Chouara tannery", "imperial cities"],
     seoTitle: "Fes Medina Travel Guide 2026",
     seoDescription:
@@ -1798,6 +1800,7 @@ The High Atlas is, geologically speaking, still young and still rising — it wa
   },
   {
     slug: "what-to-pack-high-atlas-trek-morocco",
+    answer: { text: "Toubkal (4,167 m) is a serious mountain but not a technical climb, so in summer and autumn you need no mountaineering equipment. You need broken-in trail boots with ankle support; layers rather than bulk, meaning two synthetic or merino base layers, a fleece or light down jacket and a waterproof shell; fast-drying trousers and a sun hat; a 20–30 litre day pack and 2 litres of water; SPF 50 sunscreen and UV400 sunglasses; and something for blisters. Expect anything from 30 °C in the valley to −5 °C or below at the summit, even in summer. From November to April, snow and ice cover the mountain above 2,500 m, and you also need crampons and an ice axe, which are not included in our treks and are rented in Imlil." },
     author: MET_TEAM,
     title: "What to Pack for a High Atlas Trek: The Complete Gear List (From Our Guides)",
     excerpt:
@@ -1807,9 +1810,9 @@ The High Atlas is, geologically speaking, still young and still rising — it wa
     region: "atlas-mountains",
     readTime: 9,
     publishedAt: "2025-02-18",
-    updatedAt: "2026-11-07",
+    updatedAt: "2026-12-09",
     tags: ["High Atlas packing list", "Toubkal gear list", "Morocco trekking gear", "what to pack Morocco", "Atlas Mountains equipment", "Toubkal packing"],
-    seoTitle: "High Atlas Trek Packing List",
+    seoTitle: "What to Pack for Toubkal & Atlas Treks",
     seoDescription:
       "The definitive packing list for High Atlas and Toubkal trekking, compiled by Berber guides who have led thousands of trekkers.",
     relatedTours: ["toubkal-summit-trek-4day", "toubkal-summit-2day-marrakech"],
@@ -2542,6 +2545,7 @@ Questions about a specific itinerary or a specific worry? [Ask us directly](/en/
   },
   {
     slug: "how-many-days-do-you-need-in-morocco",
+    answer: { text: "Seven days is enough for a good first trip if you pick one route and keep to it: two days in Marrakech, three crossing the Atlas past Aït Benhaddou and the gorges to the Sahara at Merzouga, then north to Fes for a full day in the medina, flying home from Fes. With 5 days, choose Marrakech and the Sahara or the imperial cities, not both: Merzouga alone is about 560 km and 9 hours' drive from Marrakech each way. With 10 days you can add Chefchaouen or Essaouira, or a trek in the High Atlas. Three or four days fits Marrakech with Agafay or Zagora, but not the big dunes. The usual mistake is planning five places in a week and spending 40 hours in a vehicle." },
     author: MET_TEAM,
     title: "How Many Days Do You Need in Morocco?",
     excerpt:
@@ -2552,9 +2556,9 @@ Questions about a specific itinerary or a specific worry? [Ask us directly](/en/
     region: "root",
     readTime: 9,
     publishedAt: "2026-07-15",
-    updatedAt: "2026-08-07",
+    updatedAt: "2026-12-09",
     tags: ["Morocco itinerary", "7 days Morocco", "Morocco trip planning", "first time Morocco", "how long in Morocco"],
-    seoTitle: "How Many Days Do You Need in Morocco? 5",
+    seoTitle: "How Many Days in Morocco? 5, 7 or 10 Days",
     seoDescription:
       "Is 7 days enough for Morocco? Honest itineraries for 5, 7, and 10 days — what fits, what does not.",
     relatedTours: ["marrakech-to-fes-3day", "sahara-3day-marrakech", "marrakech-imperial-cities-5day"],
@@ -2908,6 +2912,7 @@ Give it the longer itinerary if your schedule allows, walk slower than feels nec
   },
   {
     slug: "toubkal-2-day-vs-4-day-which-trek",
+    answer: { text: "All of them reach the same 4,167 m summit; the difference is how much time your body gets to adjust to the altitude. The 2-day trek goes from Marrakech to the summit in about thirty hours, with one night at the refuge (3,207 m), and suits fit hillwalkers who know how they handle altitude. Our two 3-day routes, via the Aguelzim Pass or the three-peaks challenge, add a second night in the mountains before the summit. The 4-day trek, which we recommend for most first-timers, sleeps in Imlil and then twice at the refuge, and after the summit comes down only 960 m to sleep, rather than about 2,430 m to Imlil the same day. For two people it costs €586 each, against €313 for the 2-day." },
     author: MET_TEAM,
     title: "Toubkal in 2, 3 or 4 Days: Which Trek Should You Book?",
     excerpt: "Both itineraries reach the same 4,167 m summit. The difference is how much time your body gets to adjust — and that changes your odds more than fitness does.",
@@ -2916,9 +2921,9 @@ Give it the longer itinerary if your schedule allows, walk slower than feels nec
     region: "atlas-mountains",
     readTime: 8,
     publishedAt: "2026-07-18",
-    updatedAt: "2026-11-17",
+    updatedAt: "2026-12-09",
     tags: ["Toubkal itinerary", "2 day Toubkal", "4 day Toubkal", "how many days Toubkal", "High Atlas"],
-    seoTitle: "Toubkal in 2, 3 or 4 Days",
+    seoTitle: "Toubkal in 2, 3 or 4 Days: Which to Book?",
     seoDescription: "The 2-, 3- and 4-day Toubkal treks compared: nights before the summit, summit-day descent, who each suits and the price for two.",
     relatedTours: ["toubkal-summit-2day-marrakech", "toubkal-summit-trek-4day", "toubkal-aguelzim-pass-3day", "morocco-highlights-toubkal-sahara-8day"],
     faq: [
@@ -2992,7 +2997,7 @@ We run two three-day routes to the summit, and each sits between the 2-day and t
 | After the summit | Down to Imlil and Marrakech the same day | The same | The same | Back to the refuge; walk out on day 4 |
 | Mule for group gear | No | Yes | Yes | Yes |
 | Grade | Challenging | Challenging | Expert | Challenging |
-| Price each, for two | €254 | €393 | €393 | €468 |
+| Price each, for two | [€313](/en/tours/toubkal-summit-2day-marrakech) | [€452](/en/tours/toubkal-aguelzim-pass-3day) | [€511](/en/tours/toubkal-three-peaks-4000m-3day) | [€586](/en/tours/toubkal-summit-trek-4day) |
 
 The row that separates the 4-day from everything else is the descent. On the 2-day and both 3-day routes you start before dawn, stand on the summit, and then walk about 2,430 m down to Imlil the same day. On the 4-day you come down 960 m to the refuge, sleep, and do the rest the next morning.
 
@@ -3015,6 +3020,7 @@ For more on what the trek demands physically, see [How Hard Is Toubkal, Really?]
   },
   {
     slug: "agafay-vs-merzouga-vs-zagora",
+    answer: { text: "They are three different deserts. Agafay is a stone desert about 40 minutes from Marrakech, with no dunes: an afternoon and evening, best for a sunset dinner, from €94 each for two. Zagora has modest dunes in the Draa Valley, about 7–8 hours' drive each way, and works as a 2-day trip with one night in the desert, from €195 each for two on a private tour or €85 on a shared one. Merzouga has the tall Erg Chebbi dunes you see in photographs; it lies on the far side of the Atlas, so it needs 3 days and 2 nights, from €380 each for two. If the big dunes are why you are going, give Merzouga the three days; with two days, Zagora is the honest compromise; with one evening, Agafay." },
     author: MET_TEAM,
     title: "Agafay vs Merzouga vs Zagora: Which Desert From Marrakech?",
     excerpt: "Three very different deserts sold under one word. What each actually is, how long each needs, and which one matches the picture in your head.",
@@ -3023,9 +3029,9 @@ For more on what the trek demands physically, see [How Hard Is Toubkal, Really?]
     region: "sahara-south",
     readTime: 9,
     publishedAt: "2026-07-18",
-    updatedAt: "2026-10-31",
+    updatedAt: "2026-12-09",
     tags: ["Agafay", "Merzouga", "Zagora", "Morocco desert", "Sahara from Marrakech", "desert comparison"],
-    seoTitle: "Agafay vs Merzouga vs Zagora",
+    seoTitle: "Agafay vs Merzouga vs Zagora: Which Desert?",
     seoDescription: "An honest comparison of Morocco's three desert options from Marrakech — stone desert versus real dunes, how many days each needs, and which suits your trip.",
     relatedTours: ["agafay-desert-sunset", "zagora-2day-marrakech", "sahara-3day-marrakech"],
     faq: [
@@ -4033,6 +4039,7 @@ If your trip includes any multi-day trekking or a desert tour beyond a single da
   },
   {
     slug: "what-to-pack-desert-tour-morocco",
+    answer: { text: "Pack for two climates in one day. Desert afternoons can reach the mid-30s °C while the nights fall to single figures, and in December and January they can approach freezing. Bring layers rather than one heavy coat: a light long-sleeved top for the day, a fleece for the evening and a proper insulated jacket for the camp at night, with a warm hat and gloves in winter. Add long, loose clothing against sun and sand, a scarf or shesh for the wind, closed shoes rather than sandals, sunglasses and sunscreen, a headlamp for the camp after dark, a refillable bottle and a sealed bag for your phone and camera. You do not need hiking boots or camping gear: the camp provides the tent, mattress and bedding." },
     author: MET_TEAM,
     title: "What to Pack for a Morocco Desert Tour",
     excerpt:
@@ -4042,7 +4049,7 @@ If your trip includes any multi-day trekking or a desert tour beyond a single da
     region: "sahara-south",
     readTime: 6,
     publishedAt: "2026-07-20",
-    updatedAt: "2026-08-07",
+    updatedAt: "2026-12-09",
     tags: ["desert packing list", "Sahara packing", "what to pack Morocco desert", "Merzouga gear", "desert camp night"],
     seoTitle: "What to Pack for a Morocco Desert Tour",
     seoDescription:
@@ -5636,6 +5643,7 @@ and reaches the refuge from above -- harder, quieter, and better looking.
   {
     slug: "toubkal-circuit-ifni-lake-cost",
     relatedTours: ["toubkal-circuit-ifni-lake-6day", "toubkal-summit-trek-4day", "mgoun-massif-trek"],
+    answer: { text: "The 6-day Toubkal circuit via Ifni Lake costs from €1,007 per person with us, for two people, with five nights, all meals, mules and park fees included. Arranged yourself, two people typically spend 6,000–9,000 MAD in total (about €560–840 for the pair). It costs more per day than the summit routes because it leaves the refuge network: nights are split between village gîtes, camps and the Toubkal refuge, so a cook and extra mules join the team. The route crosses the Tizi Likemt (3,555 m) and the Tizi n'Ouanoums (3,664 m), reaches Lake Ifni, the only permanent lake in the High Atlas, and climbs Toubkal (4,167 m) on the last morning, after five days at altitude." },
     author: MET_TEAM,
     title: "What Does the 6-Day Toubkal Circuit Cost? (2026 Breakdown)",
     excerpt:
@@ -5645,7 +5653,7 @@ and reaches the refuge from above -- harder, quieter, and better looking.
     region: "atlas-mountains",
     readTime: 10,
     publishedAt: "2026-08-01",
-    updatedAt: "2026-12-01",
+    updatedAt: "2026-12-09",
     tags: ["Toubkal circuit cost", "Ifni Lake trek", "6 day Toubkal", "High Atlas trekking price", "Toubkal massif"],
     seoTitle: "6-Day Toubkal Circuit Cost 2026",
     seoDescription:
@@ -7745,6 +7753,7 @@ right for the age you are bringing.
       "shared-merzouga-3day-marrakech",
       "family-desert-4day-marrakech",
     ],
+    answer: { text: "Nearly all of the difference is the bathroom. A standard desert camp gives you a proper bed with sheets and blankets in a canvas or wool tent, with shared flush toilets and hot showers in a block a short walk away. A luxury tent adds your own bathroom with a flush toilet and hot shower, plus bigger beds, rugs and, usually, heating. Across the market, standard camps cost about €40–€100 a night and luxury camps €150–€500. On our private tours, the upgrade at the same camps is €40 per person per night: on the 3-day Sahara tour, €80 each for both nights. It is most worth paying for in winter, when the nights are cold, and with young children, for whom a walk across the sand to a shared toilet in the dark is where desert nights go wrong." },
     author: MET_TEAM,
     title: "Luxury vs Standard Desert Camps in Morocco: What You Actually Get",
     excerpt:
@@ -7754,7 +7763,7 @@ right for the age you are bringing.
     region: "sahara-south",
     readTime: 9,
     publishedAt: "2026-08-11",
-    updatedAt: "2026-10-31",
+    updatedAt: "2026-12-09",
     tags: [
       "luxury desert camp Morocco",
       "standard desert camp",
@@ -7762,7 +7771,7 @@ right for the age you are bringing.
       "Erg Chebbi accommodation",
       "Sahara camp comparison",
     ],
-    seoTitle: "Luxury vs Standard Desert Camps Morocco",
+    seoTitle: "Luxury Desert Camps in Morocco: Worth It?",
     seoDescription:
       "What separates a luxury Sahara camp from a standard one, what the upgrade costs, and when the extra money is worth it. Written by an operator who books both.",
     faq: [
@@ -11316,6 +11325,7 @@ For the rest of the trip, from car seats to picky eaters, see our guide to [Moro
   },
   {
     slug: "3-day-vs-4-day-sahara-tour-marrakech",
+    answer: { text: "Both tours reach the same place. They cross the Tizi n'Tichka pass, stop at Aït Ben Haddou, sleep in the Dades, walk the Todra Gorge and spend one night at the same desert camp in Erg Chebbi, with a camel ride in at sunset and sunrise on the dunes. The fourth day does not add time in the desert: it splits the drive home. Merzouga to Marrakech is about 560 km, which the 3-day tour drives in one day of about 9 hours, while the 4-day tour stops for a night in Ouarzazate after about 5. For two people the 3-day tour costs €380 each and the 4-day €526 each. Choose the 3-day on a tighter budget or schedule, and the 4-day with children, older travellers or anyone who dislikes long days in a vehicle." },
     author: MET_TEAM,
     title: "3-Day or 4-Day Sahara Tour from Marrakech?",
     excerpt:
@@ -11325,7 +11335,7 @@ For the rest of the trip, from car seats to picky eaters, see our guide to [Moro
     region: "sahara-south",
     readTime: 7,
     publishedAt: "2026-11-07",
-    updatedAt: "2026-11-07",
+    updatedAt: "2026-12-09",
     tags: ["3-day Sahara tour", "4-day Sahara tour", "Marrakech to Merzouga", "Erg Chebbi", "Morocco desert tour itinerary"],
     seoTitle: "3-Day vs 4-Day Sahara Tour from Marrakech",
     seoDescription:
@@ -11450,6 +11460,7 @@ The full cost breakdown is in [what a 3-day Sahara tour from Marrakech costs](/e
   },
   {
     slug: "berber-village-guesthouse-atlas-trek",
+    answer: { text: "On our village treks you sleep in a family's home in a mountain village, not in a hotel or the shared Toubkal refuge. The family cooks dinner and breakfast, the rooms are simple and each has its own bathroom, and a mule carries the group's luggage to the next village, so you walk with a day pack. The villages are on the walking route, such as Tizi Oussem (1,850 m) or Tacheddirt (2,300 m), and the valley goes quiet after dark. All the nights on the 2-day Azzaden Valley trek, the 3-day High Atlas villages trek and the 4-day family trek are spent in guesthouses, while the Toubkal summit treks sleep at the refuge at 3,207 m, in shared dormitories. A licensed mountain guide from our family team walks with you." },
     author: MET_TEAM,
     title: "Sleeping in Berber Village Guesthouses on an Atlas Trek",
     excerpt:
@@ -11459,7 +11470,7 @@ The full cost breakdown is in [what a 3-day Sahara tour from Marrakech costs](/e
     region: "atlas-mountains",
     readTime: 7,
     publishedAt: "2026-11-07",
-    updatedAt: "2026-11-07",
+    updatedAt: "2026-12-09",
     tags: ["Berber guesthouse", "Atlas village trek", "High Atlas homestay", "Imlil", "Azzaden Valley"],
     seoTitle: "Berber Village Guesthouses on Atlas Treks",
     seoDescription:
@@ -11551,6 +11562,7 @@ For the people whose homes you stay in, their language and their new year, see
   },
   {
     slug: "morocco-imperial-cities-route-guide",
+    answer: { text: "Morocco's four imperial cities are Fes, Marrakech, Meknes and Rabat, each a capital at a different time and each a UNESCO World Heritage Site. Fes has the deepest medina, around nine thousand car-free lanes, and needs a full guided day; Marrakech needs one to two days; Meknes, Moulay Ismail's city of gates and granaries, half a day; Rabat one full day. Five days covers all four from Marrakech, with a night in Meknes, Fes and Rabat, from €575 each for two. To add a night in the Sahara, travel one way: Casablanca, Rabat, Meknes and Fes, then across the Middle Atlas to Erg Chebbi and down to Marrakech, in 5 days from €825 each for two. Marrakech to Fes is the slowest leg, about 7 hours by road." },
     author: MET_TEAM,
     title: "Morocco's Four Imperial Cities: How They Differ and How to Route Them",
     excerpt:
@@ -11560,7 +11572,7 @@ For the people whose homes you stay in, their language and their new year, see
     region: "imperial-cities",
     readTime: 10,
     publishedAt: "2026-11-07",
-    updatedAt: "2026-11-24",
+    updatedAt: "2026-12-09",
     tags: ["imperial cities", "Fes", "Meknes", "Rabat", "Marrakech", "Morocco itinerary"],
     seoTitle: "Morocco's 4 Imperial Cities: Routes & Days",
     seoDescription:

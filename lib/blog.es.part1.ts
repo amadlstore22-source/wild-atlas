@@ -1030,6 +1030,7 @@ Si Agafay te deja con ganas de más, el Alto Atlas va todavía más lejos. Oukai
   {
     slug: "marrakech-medina-complete-guide",
     region: "imperial-cities",
+    answer: { text: "Puedes recorrer la medina de Marrakech por tu cuenta, y en una segunda visita deberías hacerlo. La primera vez, un guía cambia lo que ves: los zocos están organizados por oficios, muchas puertas son talleres en los que se puede entrar y los edificios importantes parecen muros ciegos desde el callejón. Si quieres uno, resérvalo con licencia a través de tu riad o de una agencia, nunca a alguien que te aborde en la calle; nuestro paseo privado de cuatro horas cuesta 41 € por persona para dos. Empieza antes de las 9:00, cuando la medina está tranquila, y cuenta con caminar 8–12 km en un día completo. Lo esencial: Jemaa el-Fna, los zocos, el palacio de la Bahía (100 dírhams) y las tumbas saadíes (100 MAD). La medersa Ben Youssef cuesta unos 70 MAD." },
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
     title: "La medina de Marrakech: la guía completa de un iniciado",
     excerpt:
@@ -1039,7 +1040,7 @@ Si Agafay te deja con ganas de más, el Alto Atlas va todavía más lejos. Oukai
     category: "culture",
     readTime: 9,
     publishedAt: "2025-11-10",
-    updatedAt: "2026-11-15",
+    updatedAt: "2026-12-09",
     tags: ["Marrakech", "medina", "Djemaa el-Fna", "zocos", "guía urbana de Marruecos"],
     seoTitle: "Guía de la medina de Marrakech 2026",
     seoDescription:
@@ -1291,6 +1292,7 @@ El Anti-Atlas tiene una avifauna excepcional. El **colirrojo de Moussier** es en
   {
     slug: "fes-medina-travel-guide",
     region: "imperial-cities",
+    answer: { text: "Dale a la medina de Fez dos días: uno con un guía con licencia y otro por tu cuenta. Fez el-Bali, fundada en el 789 y Patrimonio de la Humanidad de la UNESCO desde 1981, tiene más de 9.000 callejuelas y ningún coche, y en una primera visita es el guía quien te hace entrar y salir de ella. El día guiado incluye las curtidurías Chouara, mejor por la mañana entre las 9:00 y las 11:00, la Qarawiyyin, fundada en el 859, vista desde sus puertas, la medersa Bou Inania (entrada de unos 70 MAD) y los zocos, todavía organizados por oficios. Dedica el segundo día al Mellah y al barrio andalusí, a tu ritmo. Un tercer día da para Mequinez y Volubilis, o para el bosque de cedros del Atlas Medio." },
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
     title: "La medina de Fez: cómo explorar una de las mayores ciudades sin coches del mundo",
     excerpt:
@@ -1300,7 +1302,7 @@ El Anti-Atlas tiene una avifauna excepcional. El **colirrojo de Moussier** es en
     category: "culture",
     readTime: 11,
     publishedAt: "2025-12-15",
-    updatedAt: "2026-12-01",
+    updatedAt: "2026-12-09",
     tags: ["Fez", "medina de Marruecos", "curtiduría Chouara", "ciudades imperiales"],
     seoTitle: "Guía de viaje a la medina de Fez 2026",
     seoDescription:
@@ -1672,6 +1674,7 @@ El Alto Atlas es, geológicamente hablando, todavía joven y sigue elevándose: 
   },
   {
     slug: "what-to-pack-high-atlas-trek-morocco",
+    answer: { text: "El Toubkal (4.167 m) es una montaña seria pero no una escalada técnica, así que en verano y otoño no necesitas material de alpinismo. Necesitas botas de trekking ya domadas con sujeción de tobillo; capas en vez de volumen, es decir, dos camisetas técnicas sintéticas o de merino, un forro polar o un plumífero ligero y una chaqueta impermeable; pantalón de secado rápido y gorra o sombrero; una mochila de día de 20–30 litros y 2 litros de agua; protector SPF 50 y gafas UV400; y algo para las ampollas. Cuenta con 30 °C en el valle y −5 °C o menos en la cumbre, incluso en verano. De noviembre a abril, la nieve y el hielo cubren la montaña por encima de 2.500 m y necesitas además crampones y piolet, que no están incluidos en nuestros treks y se alquilan en Imlil." },
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
     title: "Qué llevar en un trekking por el Alto Atlas: la lista de equipo completa (de nuestros guías)",
     excerpt:
@@ -1681,9 +1684,9 @@ El Alto Atlas es, geológicamente hablando, todavía joven y sigue elevándose: 
     region: "atlas-mountains",
     readTime: 9,
     publishedAt: "2025-02-18",
-    updatedAt: "2026-11-07",
+    updatedAt: "2026-12-09",
     tags: ["lista de equipo Alto Atlas", "equipo para el Toubkal", "equipo de trekking en Marruecos", "qué llevar a Marruecos", "equipamiento del Atlas", "equipo para el Toubkal"],
-    seoTitle: "Equipo trekking Alto Atlas",
+    seoTitle: "Qué llevar al Toubkal y al Alto Atlas",
     seoDescription:
       "La lista de equipo definitiva para el trekking por el Alto Atlas y el Toubkal, elaborada por guías bereberes que han llevado a miles de excursionistas.",
     relatedTours: ["toubkal-summit-trek-4day", "toubkal-summit-2day-marrakech"],

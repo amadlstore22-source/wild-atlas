@@ -1706,7 +1706,7 @@ export const TOURS: Tour[] = [
   {
     id: "18",
     slug: "marrakech-imperial-cities-5day",
-    relatedPosts: ["morocco-imperial-cities-route-guide", "fes-medina-travel-guide", "how-many-days-do-you-need-in-morocco", "morocco-unesco-sites-film-locations", "how-booking-a-morocco-tour-works"],
+    relatedPosts: ["morocco-imperial-cities-route-guide", "5-days-in-morocco-itinerary", "fes-medina-travel-guide", "how-many-days-do-you-need-in-morocco", "morocco-unesco-sites-film-locations", "how-booking-a-morocco-tour-works"],
     title: "Marrakech — All 4 Imperial Cities — 5-Day Grand Tour",
     category: "cultural",
     origin: "marrakech",
@@ -4243,7 +4243,7 @@ export const TOURS: Tour[] = [
   {
     id: "41",
     slug: "toubkal-summit-sahara-5day",
-    relatedPosts: ["toubkal-sahara-5day-cost", "how-to-climb-toubkal-complete-guide", "altitude-sickness-toubkal-guide", "stairway-to-heaven-land-art-erfoud"],
+    relatedPosts: ["toubkal-sahara-5day-cost", "5-days-in-morocco-itinerary", "how-to-climb-toubkal-complete-guide", "altitude-sickness-toubkal-guide", "stairway-to-heaven-land-art-erfoud"],
     title: "Toubkal & Sahara from Marrakech — 5-Day Mountain-to-Desert Tour",
     category: "trekking",
     origin: "marrakech",
@@ -5090,7 +5090,7 @@ export const TOURS: Tour[] = [
   {
     id: "49",
     slug: "casablanca-fes-sahara-marrakech-5day",
-    relatedPosts: ["morocco-imperial-cities-route-guide", "morocco-desert-camp-what-its-really-like", "how-booking-a-morocco-tour-works", "stairway-to-heaven-land-art-erfoud", "fes-medina-travel-guide", "morocco-unesco-sites-film-locations"],
+    relatedPosts: ["morocco-imperial-cities-route-guide", "5-days-in-morocco-itinerary", "morocco-desert-camp-what-its-really-like", "how-booking-a-morocco-tour-works", "stairway-to-heaven-land-art-erfoud", "fes-medina-travel-guide", "morocco-unesco-sites-film-locations"],
     title: "Casablanca to Marrakech — 5-Day Imperial Cities & Sahara",
     category: "cultural",
     origin: "casablanca",

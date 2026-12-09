@@ -225,6 +225,8 @@ Choisissez l'un ou l'autre :
 
 Ce qui ne fonctionne pas en 5 jours : Marrakech, Merzouga, **et** Fès. Cela représente plus de 20 heures en véhicule. Certains le font. Ils reviennent fatigués et vaguement déçus, et en blâment le Maroc.
 
+Chacun de ces itinéraires, et deux autres, est détaillé jour par jour dans [5 jours au Maroc : quatre itinéraires](/fr/blog/5-jours-au-maroc-itineraire).
+
 ## Si vous avez 10 jours
 
 Là, tout s'ouvre. Ajoutez :
@@ -10186,6 +10188,126 @@ chauffeur-guide qui s'arrête où vous voulez : le [circuit de 3 jours](/fr/tour
 à partir de 380 € par personne à deux, le [circuit de 4 jours](/fr/tours/circuit-desert-4-jours-marrakech)
 à partir de 526 € par personne à deux, ou le [circuit partagé de 3 jours](/fr/tours/desert-merzouga-3-jours-partage)
 à partir de 120 € par personne à deux.
+`,
+  },
+  {
+    slug: "5-days-in-morocco-itinerary",
+    localizedSlug: "5-jours-au-maroc-itineraire",
+    answer: { text: "Cinq jours suffisent pour bien voir une partie du Maroc, pas tout le pays. Quatre itinéraires fonctionnent. La boucle des villes impériales depuis Marrakech passe par Midelt, Volubilis, Meknès, Fès et Rabat, avec environ 19 heures de route. De Casablanca à Marrakech par Fès et une nuit dans les dunes de l'Erg Chebbi, c'est la seule façon de faire tenir Fès et le Sahara en cinq jours, au prix de plus de 23 heures de route. Toubkal et Sahara gravit le plus haut sommet d'Afrique du Nord, 4 167 m, puis rejoint les dunes. Ou bien deux jours à Marrakech et un circuit de 3 jours à Merzouga. Ce qui ne fonctionne pas, c'est de passer vraiment du temps à Marrakech, à Fès et au Sahara dans les mêmes cinq jours." },
+    author: MET_TEAM,
+    title: "5 jours au Maroc : quatre itinéraires qui fonctionnent",
+    excerpt:
+      "Cinq jours suffisent pour bien voir une partie du Maroc. Quatre itinéraires jour par jour : les villes impériales, Fès et le Sahara, le Toubkal et le Sahara, ou Marrakech et les dunes.",
+    heroImage: "/gallery/rabat-hassan-esplanade-columns-walker.jpg",
+    heroAlt: "Un visiteur marche entre les tronçons de colonnes de l'esplanade Hassan à Rabat, avec le mur de la kasbah et la ville au loin",
+    category: "tips",
+    region: "root",
+    readTime: 8,
+    publishedAt: "2026-12-10",
+    updatedAt: "2026-12-10",
+    tags: ["5 jours au Maroc", "itinéraire Maroc 5 jours", "villes impériales", "Fès et Sahara", "Toubkal et Sahara", "Marrakech et Sahara"],
+    seoTitle: "5 jours au Maroc : 4 itinéraires",
+    seoDescription:
+      "Quatre itinéraires de 5 jours au Maroc, jour par jour : villes impériales, Fès et Sahara, Toubkal et Sahara, ou Marrakech et les dunes, avec heures et prix.",
+    relatedTours: ["marrakech-imperial-cities-5day", "casablanca-fes-sahara-marrakech-5day", "toubkal-summit-sahara-5day", "sahara-3day-marrakech"],
+    faq: [
+      { q: "Cinq jours suffisent-ils pour le Maroc ?", a: "Ils suffisent pour bien voir une partie du Maroc : les villes impériales, le Sahara avec Marrakech, Fès avec le Sahara, ou le Toubkal avec le Sahara. Ils ne suffisent pas pour passer vraiment du temps à Marrakech, à Fès et au Sahara dans le même voyage, ce qui ferait plus de 20 heures en véhicule." },
+      { q: "Peut-on voir le Sahara en 5 jours ?", a: "Oui, avec trois des quatre itinéraires : deux jours à Marrakech et un circuit de 3 jours à Merzouga, la route de Casablanca à Marrakech par Fès, ou le Toubkal suivi du désert. Chacun comprend une nuit dans un campement des dunes de l'Erg Chebbi." },
+      { q: "Peut-on faire Fès et le Sahara en 5 jours ?", a: "Oui, dans un seul sens : de Casablanca par Rabat, Volubilis, Meknès et Fès jusqu'aux dunes de l'Erg Chebbi, pour finir à Marrakech, avec notre [circuit de 5 jours de Casablanca à Marrakech](/fr/tours/casablanca-fes-sahara-marrakech-5-jours). Cela fait plus de 23 heures de route et ne laisse pas de temps à Marrakech même." },
+      { q: "Quel est le meilleur itinéraire de 5 jours depuis Marrakech ?", a: "Pour un premier voyage, deux jours à Marrakech et le [circuit désert de 3 jours](/fr/tours/circuit-desert-3-jours-marrakech) à Merzouga. Si vous préférez les villes aux dunes, la boucle des villes impériales par Meknès, Fès et Rabat ; si vous voulez un sommet, le Toubkal suivi du Sahara." },
+    ],
+    content: `
+Cinq jours au Maroc obligent à choisir. Les grands sites du pays sont éloignés les uns
+des autres : Fès est au nord, les dunes du Sahara de l'autre côté de l'Atlas, et
+Marrakech entre les deux. Vouloir passer vraiment du temps dans les trois en cinq
+jours, c'est passer l'essentiel du voyage en voiture. Ces quatre itinéraires
+choisissent chacun une partie du pays et la font bien. Chacun est un voyage que nous
+organisons : les jours, les heures et les prix ci-dessous sont les vrais.
+
+## Les quatre itinéraires côte à côte
+
+Les prix sont par personne quand deux personnes voyagent ensemble.
+
+| Itinéraire | Départ et arrivée | Distance | Heures de route | Nuits | Par personne, à deux |
+|---|---|---|---|---|---|
+| [Boucle des villes impériales](/fr/tours/villes-imperiales-marrakech-5-jours) | Marrakech – Marrakech | Environ 1 260 km | Environ 19 h | Midelt, Meknès, Fès, Rabat | [575 €](/fr/tours/villes-imperiales-marrakech-5-jours) |
+| [Fès et le Sahara](/fr/tours/casablanca-fes-sahara-marrakech-5-jours) | Casablanca – Marrakech | Environ 1 450 km | Environ 23 h 30 | Fès (2), campement, Dadès | [825 €](/fr/tours/casablanca-fes-sahara-marrakech-5-jours) |
+| [Toubkal et Sahara](/fr/tours/toubkal-sahara-5-jours) | Marrakech – Marrakech | Environ 1 300 km | Environ 18 h 30, plus deux jours à pied | Refuge du Toubkal, Imlil, Dadès, campement | [832 €](/fr/tours/toubkal-sahara-5-jours) |
+| [Marrakech et le Sahara](/fr/tours/circuit-desert-3-jours-marrakech) | Marrakech – Marrakech | Environ 1 180 km | Environ 21 h | Marrakech (2), Dadès, campement | [380 €](/fr/tours/circuit-desert-3-jours-marrakech) pour le circuit désert |
+
+## 1. La boucle des villes impériales, depuis Marrakech
+
+Quatre anciennes capitales du Maroc en une seule boucle privée, sans désert et avec
+moins de route que les autres itinéraires.
+
+- **Jour 1, de Marrakech à Midelt (environ 410 km, 7 h) :** vers le nord-est au pied de l'Atlas, par Beni Mellal, puis à travers le Moyen Atlas jusqu'à Midelt, sur les hauts plateaux entre les deux Atlas.
+- **Jour 2, de Midelt à Meknès (environ 300 km, 5 h) :** les ruines romaines de Volubilis le matin, puis Meknès : la porte Bab Mansour, les greniers royaux et les souks.
+- **Jour 3, Fès :** une journée entière à Fès el-Bali avec un guide : les tanneries Chouara, la Qaraouiyine, la médersa Bou Inania et le souk des bijoutiers.
+- **Jour 4, de Fès à Rabat (environ 200 km, 3 h) :** la tour Hassan et le mausolée Mohammed V, la kasbah des Oudayas et la médina fortifiée.
+- **Jour 5, de Rabat à Marrakech (environ 325 km, 4 h) :** arrêt facultatif devant la mosquée Hassan II à Casablanca, dont le minaret mesure 210 m, puis cap au sud jusqu'à Marrakech le soir.
+
+Le petit-déjeuner et le dîner sont compris chaque jour, ainsi que les entrées des
+monuments. C'est le plus facile des quatre itinéraires. Notre
+[guide de la route des villes impériales](/fr/blog/villes-imperiales-maroc-itineraire)
+présente les villes elles-mêmes.
+
+## 2. Fès et le Sahara, de Casablanca à Marrakech
+
+La seule façon de faire tenir Fès et les dunes du Sahara en cinq jours. Il se fait
+dans un seul sens, ce qui convient à une arrivée à Casablanca et un départ de
+Marrakech, et il ne repasse jamais par la même route.
+
+- **Jour 1, de Casablanca à Fès (environ 6 h) :** Rabat pour la tour Hassan et la kasbah des Oudayas, la cité romaine de Volubilis, Meknès pour Bab Mansour, et Fès le soir. Nuit dans un riad de la médina.
+- **Jour 2, Fès :** une journée entière dans la médina avec un guide agréé de Fès : les tanneries Chouara, les médersas Al-Attarine et Bou Inania, la Qaraouiyine et les souks. Deuxième nuit dans le même riad.
+- **Jour 3, de Fès à l'Erg Chebbi (environ 460 km, 7 h 30) :** à travers les cèdres du Moyen Atlas jusqu'à Ifrane, à 1 665 m, puis la vallée du Ziz jusqu'à Erfoud et l'entrée dans les dunes à dos de dromadaire au coucher du soleil. Nuit au campement.
+- **Jour 4, de l'Erg Chebbi au Dadès (environ 4 h 30) :** lever du soleil sur les dunes, puis Tinghir et les gorges du Todra jusqu'à la vallée du Dadès.
+- **Jour 5, du Dadès à Marrakech (environ 5 h 30) :** Kalaat M'Gouna, Ouarzazate et déjeuner à Aït Ben Haddou, puis le col du Tizi n'Tichka à 2 260 m et Marrakech en fin d'après-midi.
+
+Soyez honnête avec vous-même sur la route : plus de 23 heures en cinq jours, et pas
+de temps à Marrakech, à ajouter à la fin. Cinq des étapes sont inscrites au
+patrimoine mondial de l'UNESCO. Le petit-déjeuner est compris chaque jour, et le
+dîner au campement ; les entrées des sites ne le sont pas.
+
+## 3. Toubkal et Sahara
+
+Pour les marcheurs qui veulent les deux grands sites du Maroc : le sommet du Jbel
+Toubkal, à 4 167 m le point culminant de l'Afrique du Nord, et les dunes de l'Erg
+Chebbi.
+
+- **Jour 1, de Marrakech au refuge du Toubkal :** environ 90 minutes jusqu'à Imlil, à 1 740 m, puis environ 5 heures de marche et 1 470 m de montée jusqu'au refuge, à 3 207 m, avec une mule pour les bagages.
+- **Jour 2, le sommet :** départ avant l'aube pour être au sommet au lever du soleil, puis 960 m de montée et 2 430 m de descente jusqu'à Imlil, 6 à 7 heures en tout. Nuit dans un gîte d'Imlil.
+- **Jour 3, d'Imlil au Dadès (environ 380 km, 5 h) :** le col du Tizi n'Tichka et Aït Ben Haddou.
+- **Jour 4, du Dadès à l'Erg Chebbi (environ 300 km, 4 h) :** les gorges du Todra, puis Merzouga et l'entrée dans les dunes à dos de dromadaire au coucher du soleil. Nuit au campement.
+- **Jour 5, retour à Marrakech (environ 560 km, 8 h) :** lever du soleil sur les dunes, puis la longue route du retour par Ouarzazate.
+
+Le trek est la partie difficile, et la descente du deuxième jour est ce que la
+plupart des gens sentent le lendemain. De novembre à avril, le sommet demande des
+crampons et un piolet, qui se louent à Imlil et ne sont pas compris.
+
+## 4. Marrakech et le Sahara
+
+Le plus simple des quatre, et celui que nous conseillons le plus souvent pour un
+premier voyage : deux jours à Marrakech, puis notre
+[circuit désert de 3 jours](/fr/tours/circuit-desert-3-jours-marrakech) aller-retour.
+
+- **Jours 1 et 2, Marrakech :** la médina, les palais et la place Jemaa el-Fna. [Trois jours à Marrakech](/fr/blog/3-jours-a-marrakech) propose un programme que l'on peut ramener à deux.
+- **Jour 3, de Marrakech aux gorges du Dadès (environ 7 h) :** le col du Tizi n'Tichka, Aït Ben Haddou et Ouarzazate.
+- **Jour 4, du Dadès à Merzouga (environ 5 h) :** les gorges du Todra, puis l'entrée dans l'Erg Chebbi à dos de dromadaire au coucher du soleil et une nuit au campement.
+- **Jour 5, retour à Marrakech (environ 9 h) :** lever du soleil sur les dunes et la route du sud par Alnif et Tazarine.
+
+[La route de Marrakech à Merzouga](/fr/blog/route-marrakech-merzouga)
+décrit chaque étape. Vous voyez les dunes, pas Fès.
+
+## Comment choisir
+
+- **Villes, histoire et médinas, sans longues routes vers le désert :** la [boucle des villes impériales](/fr/tours/villes-imperiales-marrakech-5-jours).
+- **Vous arrivez à Casablanca et voulez Fès et les dunes :** [Fès et le Sahara](/fr/tours/casablanca-fes-sahara-marrakech-5-jours).
+- **Vous voulez gravir un sommet, puis voir le désert :** [Toubkal et Sahara](/fr/tours/toubkal-sahara-5-jours).
+- **Un premier voyage, avec du temps à Marrakech :** deux jours en ville et le [circuit désert de 3 jours](/fr/tours/circuit-desert-3-jours-marrakech).
+
+Si vous avez une semaine ou plus, [combien de jours au Maroc](/fr/blog/how-many-days-do-you-need-in-morocco)
+montre ce qu'apportent les voyages plus longs. Envoyez-nous vos dates et le nombre de
+voyageurs : nous vous répondons avec le prix pour votre groupe.
 `,
   },
 ];

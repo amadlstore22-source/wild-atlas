@@ -57,5 +57,7 @@ describe("tour itineraries in the server HTML", () => {
     ).toEqual([]);
     expect(wrongVisibility, "Only day 1 should be open on first render:\n  " + wrongVisibility.slice(0, 40).join("\n  ")).toEqual([]);
     expect(days, "No itinerary days found: the tour catalogue failed to load").toBeGreaterThan(100);
-  });
+    // Renders every tour in six locales (~290 pages): about 2 s alone, but past
+    // the 5 s default when the whole suite runs in parallel.
+  }, 30_000);
 });

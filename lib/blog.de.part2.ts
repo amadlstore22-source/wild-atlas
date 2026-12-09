@@ -225,6 +225,8 @@ Wählen Sie eines:
 
 Was in 5 Tagen nicht funktioniert: Marrakech, Merzouga **und** Fes. Das sind 20+ Stunden im Fahrzeug. Manche Leute machen es trotzdem. Sie kommen müde und leicht enttäuscht zurück und geben Marokko die Schuld.
 
+Beide Varianten und zwei weitere stehen Tag für Tag in [5 Tage Marokko: vier Reiserouten](/de/blog/5-tage-marokko-reiseroute).
+
 ## Wenn Sie 10 Tage haben
 
 Jetzt öffnet sich einiges. Fügen Sie hinzu:
@@ -10116,6 +10118,124 @@ einem Fahrer-Guide, der hält, wo Sie möchten: die [3-Tage-Tour](/de/tours/wues
 ab 380 € pro Person zu zweit, die [4-Tage-Tour](/de/tours/wuestentour-4-tage-marrakesch)
 ab 526 € pro Person zu zweit oder die [geteilte 3-Tage-Tour](/de/tours/merzouga-wueste-3-tage-geteilt)
 ab 120 € pro Person zu zweit.
+`,
+  },
+  {
+    slug: "5-days-in-morocco-itinerary",
+    localizedSlug: "5-tage-marokko-reiseroute",
+    answer: { text: "Fünf Tage reichen, um einen Teil Marokkos richtig zu sehen, nicht das ganze Land. Vier Routen funktionieren. Die Königsstädte-Runde ab Marrakesch führt über Midelt, Volubilis, Meknès, Fes und Rabat, mit etwa 19 Stunden Fahrzeit. Von Casablanca nach Marrakesch über Fes und eine Nacht in den Dünen des Erg Chebbi ist der einzige Weg, Fes und die Sahara in fünf Tagen unterzubringen, mit über 23 Stunden auf der Straße. Toubkal und Sahara besteigt den höchsten Gipfel Nordafrikas, 4.167 m, und fährt dann zu den Dünen. Oder zwei Tage Marrakesch und eine 3-Tage-Reise nach Merzouga. Was nicht funktioniert: echte Zeit in Marrakesch, Fes und der Sahara in denselben fünf Tagen." },
+    author: MET_TEAM,
+    title: "5 Tage Marokko: vier Reiserouten, die funktionieren",
+    excerpt:
+      "Fünf Tage reichen, um einen Teil Marokkos richtig zu sehen. Vier Routen, Tag für Tag: die Königsstädte, Fes und die Sahara, Toubkal und die Sahara, oder Marrakesch und die Dünen.",
+    heroImage: "/gallery/rabat-hassan-esplanade-columns-walker.jpg",
+    heroAlt: "Ein Besucher geht zwischen den Säulenstümpfen der Hassan-Esplanade in Rabat, dahinter die Kasbah-Mauer und die Stadt",
+    category: "tips",
+    region: "root",
+    readTime: 8,
+    publishedAt: "2026-12-10",
+    updatedAt: "2026-12-10",
+    tags: ["5 Tage Marokko", "Marokko Reiseroute 5 Tage", "Königsstädte", "Fes und Sahara", "Toubkal und Sahara", "Marrakesch und Sahara"],
+    seoTitle: "5 Tage Marokko: 4 Reiserouten",
+    seoDescription:
+      "Vier 5-Tage-Routen durch Marokko, Tag für Tag: Königsstädte, Fes und Sahara, Toubkal und Sahara oder Marrakesch und die Dünen, mit Fahrzeiten und Preisen.",
+    relatedTours: ["marrakech-imperial-cities-5day", "casablanca-fes-sahara-marrakech-5day", "toubkal-summit-sahara-5day", "sahara-3day-marrakech"],
+    faq: [
+      { q: "Reichen 5 Tage für Marokko?", a: "Sie reichen, um einen Teil Marokkos richtig zu sehen: die Königsstädte, die Sahara mit Marrakesch, Fes mit der Sahara oder den Toubkal mit der Sahara. Sie reichen nicht, um auf derselben Reise echte Zeit in Marrakesch, Fes und der Sahara zu verbringen, das wären über 20 Stunden im Fahrzeug." },
+      { q: "Kann man die Sahara in 5 Tagen sehen?", a: "Ja, mit drei der vier Routen: zwei Tage Marrakesch und eine 3-Tage-Reise nach Merzouga, die Route von Casablanca nach Marrakesch über Fes oder der Toubkal mit anschließender Wüste. Jede enthält eine Nacht in einem Camp in den Dünen des Erg Chebbi." },
+      { q: "Kann man Fes und die Sahara in 5 Tagen machen?", a: "Ja, in eine Richtung: von Casablanca über Rabat, Volubilis, Meknès und Fes zu den Dünen des Erg Chebbi und weiter nach Marrakesch, mit unserer [5-Tage-Reise von Casablanca nach Marrakesch](/de/tours/casablanca-fes-sahara-marrakesch-5-tage). Das sind über 23 Stunden auf der Straße, und für Marrakesch selbst bleibt keine Zeit." },
+      { q: "Was ist die beste 5-Tage-Route ab Marrakesch?", a: "Für eine erste Reise zwei Tage Marrakesch und die [3-Tage-Wüstenreise](/de/tours/wuestentour-3-tage-marrakesch) nach Merzouga. Wer Städte lieber mag als Dünen, nimmt die Königsstädte-Runde über Meknès, Fes und Rabat; wer einen Gipfel will, den Toubkal mit anschließender Sahara." },
+    ],
+    content: `
+Fünf Tage Marokko zwingen zu einer Entscheidung. Die großen Sehenswürdigkeiten liegen
+weit auseinander: Fes im Norden, die Saharadünen auf der anderen Seite des Atlas und
+Marrakesch dazwischen. Wer in fünf Tagen allen dreien echte Zeit geben will, sitzt den
+größten Teil der Reise im Auto. Jede dieser vier Routen wählt einen Teil des Landes
+und macht ihn richtig. Alle sind Reisen, die wir durchführen, die Tage, Stunden und
+Preise unten sind also die echten.
+
+## Die vier Routen im Vergleich
+
+Die Preise gelten pro Person, wenn zwei Personen zusammen reisen.
+
+| Reiseroute | Start und Ende | Strecke | Stunden auf der Straße | Nächte | Pro Person, zu zweit |
+|---|---|---|---|---|---|
+| [Königsstädte-Runde](/de/tours/koenigsstaedte-marrakesch-5-tage) | Marrakesch – Marrakesch | Etwa 1.260 km | Etwa 19 Std. | Midelt, Meknès, Fes, Rabat | [575 €](/de/tours/koenigsstaedte-marrakesch-5-tage) |
+| [Fes und die Sahara](/de/tours/casablanca-fes-sahara-marrakesch-5-tage) | Casablanca – Marrakesch | Etwa 1.450 km | Etwa 23½ Std. | Fes (2), Wüstencamp, Dadès | [825 €](/de/tours/casablanca-fes-sahara-marrakesch-5-tage) |
+| [Toubkal und Sahara](/de/tours/toubkal-sahara-5-tage) | Marrakesch – Marrakesch | Etwa 1.300 km | Etwa 18½ Std., dazu zwei Tage zu Fuß | Toubkal-Hütte, Imlil, Dadès, Wüstencamp | [832 €](/de/tours/toubkal-sahara-5-tage) |
+| [Marrakesch und die Sahara](/de/tours/wuestentour-3-tage-marrakesch) | Marrakesch – Marrakesch | Etwa 1.180 km | Etwa 21 Std. | Marrakesch (2), Dadès, Wüstencamp | [380 €](/de/tours/wuestentour-3-tage-marrakesch) für die Wüstenreise |
+
+## 1. Die Königsstädte-Runde ab Marrakesch
+
+Vier historische Hauptstädte Marokkos in einer privaten Runde, ohne Wüste und mit
+weniger Fahrzeit als die anderen Routen.
+
+- **Tag 1, Marrakesch nach Midelt (etwa 410 km, 7 Std.):** nach Nordosten am Fuß des Atlas entlang, vorbei an Beni Mellal, dann durch den Mittleren Atlas nach Midelt, auf die Hochebene zwischen den beiden Atlasketten.
+- **Tag 2, Midelt nach Meknès (etwa 300 km, 5 Std.):** vormittags die römischen Ruinen von Volubilis, nachmittags Meknès: das Tor Bab Mansour, die königlichen Speicher und die Souks.
+- **Tag 3, Fes:** ein ganzer Tag in Fes el-Bali mit Guide: die Gerbereien Chouara, die Al-Qarawiyyin, die Medersa Bou Inania und der Souk der Juweliere.
+- **Tag 4, Fes nach Rabat (etwa 200 km, 3 Std.):** der Hassan-Turm und das Mausoleum Mohammed V., die Kasbah der Oudayas und die ummauerte Medina.
+- **Tag 5, Rabat nach Marrakesch (etwa 325 km, 4 Std.):** auf Wunsch ein Halt vor der Hassan-II.-Moschee in Casablanca, deren Minarett 210 m hoch ist, dann nach Süden bis Marrakesch am Abend.
+
+Frühstück und Abendessen sind jeden Tag inbegriffen, ebenso die Eintritte. Es ist die
+leichteste der vier Routen. Unser [Führer zur Route der Königsstädte](/de/blog/koenigsstaedte-marokko-route)
+stellt die Städte selbst vor.
+
+## 2. Fes und die Sahara, Casablanca nach Marrakesch
+
+Der einzige Weg, Fes und die Saharadünen in fünf Tagen unterzubringen. Die Route
+führt nur in eine Richtung, passt also zu einem Flug nach Casablanca und zurück ab
+Marrakesch, und fährt nie zweimal dieselbe Straße.
+
+- **Tag 1, Casablanca nach Fes (etwa 6 Std.):** Rabat mit dem Hassan-Turm und der Kasbah der Oudayas, die Römerstadt Volubilis, Meknès mit Bab Mansour und am Abend Fes. Nacht in einem Riad in der Medina.
+- **Tag 2, Fes:** ein ganzer Tag in der Medina mit einem lizenzierten Fes-Guide: die Gerbereien Chouara, die Medersen Al-Attarine und Bou Inania, die Al-Qarawiyyin und die Souks. Zweite Nacht im selben Riad.
+- **Tag 3, Fes zum Erg Chebbi (etwa 460 km, 7½ Std.):** durch die Zedernwälder des Mittleren Atlas nach Ifrane auf 1.665 m, dann das Ziz-Tal hinunter nach Erfoud und bei Sonnenuntergang auf dem Kamel in die Dünen. Nacht im Wüstencamp.
+- **Tag 4, Erg Chebbi ins Dadès (etwa 4½ Std.):** Sonnenaufgang auf den Dünen, dann Tinghir und die Todra-Schlucht bis ins Dadès-Tal.
+- **Tag 5, Dadès nach Marrakesch (etwa 5½ Std.):** Kalaat M'Gouna, Ouarzazate und Mittagessen in Aït Ben Haddou, dann über den Pass Tizi n'Tichka auf 2.260 m nach Marrakesch am späten Nachmittag.
+
+Seien Sie ehrlich zu sich, was das Fahren angeht: über 23 Stunden in fünf Tagen und
+keine Zeit in Marrakesch selbst, die Sie am Ende anhängen müssten. Fünf der Stationen
+sind UNESCO-Welterbe. Frühstück ist täglich inbegriffen, Abendessen im Camp;
+Eintritte nicht.
+
+## 3. Toubkal und Sahara
+
+Für Wanderer, die beide großen Wahrzeichen Marokkos wollen: den Gipfel des Jbel
+Toubkal, mit 4.167 m der höchste Punkt Nordafrikas, und die Dünen des Erg Chebbi.
+
+- **Tag 1, Marrakesch zur Toubkal-Hütte:** etwa 90 Minuten nach Imlil auf 1.740 m, dann etwa 5 Stunden zu Fuß und 1.470 m Aufstieg zur Hütte auf 3.207 m, ein Maultier trägt das Gepäck.
+- **Tag 2, der Gipfel:** Start vor der Dämmerung, um zum Sonnenaufgang oben zu sein, dann 960 m hinauf und 2.430 m hinunter nach Imlil, 6 bis 7 Stunden insgesamt. Nacht in einem Gästehaus in Imlil.
+- **Tag 3, Imlil ins Dadès (etwa 380 km, 5 Std.):** über den Pass Tizi n'Tichka und an Aït Ben Haddou vorbei.
+- **Tag 4, Dadès zum Erg Chebbi (etwa 300 km, 4 Std.):** die Todra-Schlucht, dann Merzouga und bei Sonnenuntergang auf dem Kamel in die Dünen. Nacht im Wüstencamp.
+- **Tag 5, zurück nach Marrakesch (etwa 560 km, 8 Std.):** Sonnenaufgang auf den Dünen, dann die lange Rückfahrt über Ouarzazate.
+
+Die Tour ist die harte Hälfte, und den Abstieg am zweiten Tag spüren die meisten noch
+am nächsten Tag. Von November bis April braucht der Gipfel Steigeisen und Pickel, die
+in Imlil gemietet werden und nicht inbegriffen sind.
+
+## 4. Marrakesch und die Sahara
+
+Die einfachste der vier und die, die wir für eine erste Reise am häufigsten
+empfehlen: zwei Tage Marrakesch, dann unsere [3-Tage-Wüstenreise](/de/tours/wuestentour-3-tage-marrakesch)
+hin und zurück.
+
+- **Tag 1 und 2, Marrakesch:** die Medina, die Paläste und der Djemaa el-Fna. [Drei Tage in Marrakesch](/de/blog/3-tage-in-marrakesch) hat einen Plan, den Sie auf zwei kürzen können.
+- **Tag 3, Marrakesch in die Dadès-Schlucht (etwa 7 Std.):** der Pass Tizi n'Tichka, Aït Ben Haddou und Ouarzazate.
+- **Tag 4, Dadès nach Merzouga (etwa 5 Std.):** die Todra-Schlucht, dann bei Sonnenuntergang auf dem Kamel in den Erg Chebbi und eine Nacht im Camp.
+- **Tag 5, zurück nach Marrakesch (etwa 9 Std.):** Sonnenaufgang auf den Dünen und die Südroute über Alnif und Tazarine.
+
+[Die Route von Marrakesch nach Merzouga](/de/blog/route-marrakesch-merzouga)
+beschreibt jeden Halt. Sie sehen die Dünen und lassen Fes aus.
+
+## So entscheiden Sie
+
+- **Städte, Geschichte und Medinas, ohne lange Wüstenfahrten:** die [Königsstädte-Runde](/de/tours/koenigsstaedte-marrakesch-5-tage).
+- **Sie landen in Casablanca und wollen Fes und die Dünen:** [Fes und die Sahara](/de/tours/casablanca-fes-sahara-marrakesch-5-tage).
+- **Sie wollen einen Gipfel besteigen und danach die Wüste sehen:** [Toubkal und Sahara](/de/tours/toubkal-sahara-5-tage).
+- **Eine erste Reise, mit Zeit in Marrakesch:** zwei Tage in der Stadt und die [3-Tage-Wüstenreise](/de/tours/wuestentour-3-tage-marrakesch).
+
+Wenn Sie eine Woche oder mehr haben, zeigt [wie viele Tage man für Marokko braucht](/de/blog/how-many-days-do-you-need-in-morocco),
+was längere Reisen bringen. Schicken Sie uns Ihre Daten und die Zahl der Reisenden,
+und wir antworten mit dem Preis für Ihre Gruppe.
 `,
   },
 ];

@@ -2581,6 +2581,7 @@ export const TOURS: Tour[] = [
       "Équipement de trek personnel",
       "Pourboires pour le guide",
       "Crampons et piolet en hiver (location possible)",
+      "Sac de couchage (location à Imlil, 50 à 100 dirhams par jour)",
     ],
     itinerary: [
       {
@@ -2612,6 +2613,12 @@ export const TOURS: Tour[] = [
       { q: "Que comporte la première journée ?", a: "Un transfert matinal de Marrakech à Imlil, environ une heure et demie, puis quatre à cinq heures de marche dans la vallée d'Aït Mizane en passant par le sanctuaire de Sidi Chamharouch jusqu'au refuge du Toubkal à 3 207 mètres. Dîner au refuge et coucher tôt avant le départ pour le sommet." },
       { q: "La descente est-elle difficile ?", a: "Plus longue qu'on ne l'imagine. Après le sommet, vous redescendez au refuge puis poursuivez jusqu'à Imlil — quatre à cinq heures de descente au total, sur terrain instable, avec des jambes fatiguées. C'est là que les genoux se plaignent, et cela vaut la peine de s'y préparer spécifiquement." },
       { q: "Puis-je faire ce trek en hiver ?", a: "Uniquement avec un équipement hivernal et un guide qualifié pour ces conditions. De novembre à avril environ, la partie haute de l'itinéraire est enneigée et nécessite crampons, piolet et la maîtrise de leur usage. Cela devient alors une expédition d'alpinisme plutôt qu'une randonnée." },
+      { q: "À quelle heure est la prise en charge à Marrakech ?", a: "Entre 8 h et 9 h à Marrakech. De là, il faut environ une heure et demie jusqu'à Imlil, où commence la marche vers le refuge." },
+      { q: "Comment est le refuge du Toubkal ?", a: "On dort en dortoirs. Le refuge est chauffé, il y a de l'eau chaude et des couvertures sont fournies. Tous les repas du trek sont compris." },
+      { q: "Le sac de couchage est-il compris ?", a: "Non. Le refuge fournit des couvertures et, si vous voulez aussi un sac de couchage, vous pouvez en louer un à Imlil, au départ du trek, pour 50 à 100 dirhams par jour." },
+      { q: "Y a-t-il une mule pour porter les bagages ?", a: "Non. Le trek de 2 jours ne comprend pas de mule : vous portez votre propre sac pendant les 1 470 m de montée jusqu'au refuge. Limitez-vous à ce qu'il faut pour une nuit : les couvertures sont sur place et les repas compris." },
+      { q: "Que faut-il emporter ?", a: "Des chaussures de randonnée déjà portées, avec maintien de la cheville ; plusieurs couches plutôt qu'un gros vêtement, avec une polaire ou une doudoune légère et une veste imperméable ; un chapeau, de la crème solaire SPF 50 et des lunettes de soleil ; un sac de 20 à 30 litres et 2 litres d'eau. De novembre à avril, il faut aussi des crampons et un piolet, à louer à Imlil. Notre [liste pour le Toubkal](/fr/blog/what-to-pack-high-atlas-trek-morocco) donne le détail." },
+      { q: "Quelle est la meilleure période pour l'ascension en 2 jours ?", a: "D'avril à octobre, avec la météo la plus stable de mai à septembre. De novembre à avril, le sommet est sous la neige et la glace, et l'ascension demande crampons et piolet ; voir la question sur l'hiver ci-dessus." },
     ],
     meetingPoint: { lat: 31.1369, lng: -7.9169, name: "Imlil Village, Atlas Mountains" },
     seoTitle: "Trek du Mont Toubkal en 2 jours",

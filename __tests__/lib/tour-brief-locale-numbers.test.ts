@@ -82,18 +82,26 @@ describe("tour briefs", () => {
 describe("the 2-day Toubkal trek", () => {
   const MULE = /\bmule|muletier|mulet\b|\bmula\b|mulero|muletero|maultier|\bmulo\b|mulattier|بغل|بغّال|حمّال|\bporter\b|porteur|porteador|träger|portatore/i;
   const SLUG = "toubkal-summit-2day-marrakech";
+  // Owner, 2026-12-10: the page must SAY there is no mule (an FAQ answers it),
+  // so a sentence that denies one is allowed, and so is a question. Any
+  // sentence that names a mule or porter without a negation still fails.
+  const NEGATED = /\b(no|not|without|never|pas|sans|sin|kein|keine|keinen|ohne|nicht|non|senza)\b|(^|\s)(لا|ليس|ليست|بدون|دون)\s/i;
+  const claimsMule = (block: string) =>
+    block
+      .split(/(?<=[.!?؟])\s+|\n|",\s*a:\s*"/)
+      .some((s) => MULE.test(s) && !NEGATED.test(s) && !/[?؟]"?,?\s*$/.test(s.trim()));
 
   it("has no mule or porter in any language", () => {
     const found: string[] = [];
     for (const file of ["tours.ts", ...LOCALES.map((l) => `tours.${l}.ts`)]) {
       const block = blocks(file)[SLUG];
-      if (block && MULE.test(block)) found.push(file);
+      if (block && claimsMule(block)) found.push(file);
     }
     for (const lang of LOCALES) {
       const s = readFileSync(join(LIB, `tour-includes.${lang}.ts`), "utf8");
       const start = s.indexOf(`"${SLUG}": {`);
       const block = start < 0 ? "" : s.slice(start, s.indexOf("\n  },", start));
-      if (MULE.test(block)) found.push(`tour-includes.${lang}.ts`);
+      if (claimsMule(block)) found.push(`tour-includes.${lang}.ts`);
     }
     expect(found, `The 2-day trek has no mule (owner, 2026-11-02). Remove it from:\n  ${found.join("\n  ")}`).toEqual([]);
   });

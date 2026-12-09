@@ -2572,6 +2572,7 @@ export const TOURS: Tour[] = [
       "Persönliche Trekkingausrüstung",
       "Trinkgeld für den Guide",
       "Steigeisen und Eispickel im Winter (Verleih möglich)",
+      "Schlafsack (Miete in Imlil, 50 bis 100 Dirham pro Tag)",
     ],
     itinerary: [
       {
@@ -2603,6 +2604,12 @@ export const TOURS: Tour[] = [
       { q: "Was beinhaltet der erste Tag?", a: "Einen frühen Transfer von Marrakesch nach Imlil, etwa anderthalb Stunden, dann vier bis fünf Stunden Aufstieg durch das Aït-Mizane-Tal vorbei am Schrein von Sidi Chamharouch zum Toubkal-Refugium auf 3.207 Metern. Abendessen im Refugium und früh schlafen vor dem Gipfelstart." },
       { q: "Wie anstrengend ist der Abstieg?", a: "Länger als die meisten erwarten. Nach dem Gipfel geht es zurück zum Refugium und weiter nach Imlil — insgesamt vier bis fünf Stunden Abstieg auf losem Untergrund und müden Beinen. Hier machen sich die Knie bemerkbar, und es lohnt sich, gezielt dafür zu trainieren." },
       { q: "Kann ich diesen Trek im Winter machen?", a: "Nur mit Winterausrüstung und einem für diese Bedingungen qualifizierten Guide. Von etwa November bis April ist die obere Route schneebedeckt und erfordert Steigeisen, einen Eispickel und die Fähigkeit, diese einzusetzen. Aus einer Wanderung wird dann eine Bergtour." },
+      { q: "Wann ist die Abholung in Marrakesch?", a: "Zwischen 8 und 9 Uhr in Marrakesch. Von dort sind es etwa anderthalb Stunden nach Imlil, wo der Weg zur Hütte beginnt." },
+      { q: "Wie ist die Toubkal-Hütte?", a: "Geschlafen wird in Schlafsälen. Die Hütte ist beheizt, hat warmes Wasser, und Decken werden gestellt. Alle Mahlzeiten auf der Tour sind inbegriffen." },
+      { q: "Ist ein Schlafsack inbegriffen?", a: "Nein. Die Hütte stellt Decken; wer zusätzlich einen Schlafsack möchte, kann ihn in Imlil, am Start der Tour, für 50 bis 100 Dirham pro Tag mieten." },
+      { q: "Gibt es ein Maultier für das Gepäck?", a: "Nein. Zur 2-Tage-Tour gehört kein Maultier: Sie tragen Ihren Rucksack selbst die 1.470 Höhenmeter zur Hütte hinauf. Packen Sie nur, was Sie für eine Nacht brauchen: Decken sind vor Ort und die Mahlzeiten inbegriffen." },
+      { q: "Was sollte ich mitbringen?", a: "Eingelaufene Wanderschuhe mit Knöchelhalt; mehrere Schichten statt einer dicken, mit Fleece oder leichter Daunenjacke und einer Regenjacke; Sonnenhut, Sonnencreme LSF 50 und Sonnenbrille; einen Rucksack mit 20 bis 30 Litern und 2 Liter Wasser. Von November bis April brauchen Sie außerdem Steigeisen und Pickel, die in Imlil gemietet werden. Unsere [Toubkal-Packliste](/de/blog/what-to-pack-high-atlas-trek-morocco) nennt alle Einzelheiten." },
+      { q: "Wann ist die beste Zeit für den Aufstieg in 2 Tagen?", a: "April bis Oktober, mit dem beständigsten Wetter von Mai bis September. Von November bis April liegen Schnee und Eis auf dem Gipfel, und der Aufstieg braucht Steigeisen und Pickel; siehe die Frage zum Winter oben." },
     ],
     meetingPoint: { lat: 31.1369, lng: -7.9169, name: "Imlil Village, Atlas Mountains" },
     seoTitle: "2-tägiger Mount-Toubkal-Trek ab Marrakesch",

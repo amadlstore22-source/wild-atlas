@@ -3263,6 +3263,7 @@ export const TOURS: Tour[] = [
       "Personal trekking equipment",
       "Tips for the guide",
       "Crampons and ice axe in winter (rental available)",
+      "Sleeping bag (rent one in Imlil, 50–100 dirhams a day)",
     ],
     itinerary: [
       {
@@ -3297,10 +3298,16 @@ export const TOURS: Tour[] = [
       { q: "What does day one involve?", a: "An early transfer from Marrakech to Imlil, about an hour and a half, then four to five hours walking up the Aït Mizane valley past the Sidi Chamharouch shrine to the Toubkal Refuge at 3,207 metres. Dinner at the refuge and an early night before the summit start." },
       { q: "How hard is the descent?", a: "Longer than people expect. After the summit you come back down to the refuge and continue to Imlil — four to five hours of descent in total, on loose ground, on tired legs. This is where knees complain, and it is worth training for specifically." },
       { q: "Can I do this trek in winter?", a: "Only with winter equipment and a guide qualified for those conditions. From roughly November to April the upper route is snow-covered and requires crampons, an ice axe and the skills to use them. It becomes a mountaineering trip rather than a walk." },
+      { q: "What time is the pickup in Marrakech?", a: "Between 8 and 9 am in Marrakech. From there it is about an hour and a half to Imlil, where the walk to the refuge begins." },
+      { q: "What is the Toubkal Refuge like?", a: "You sleep in dormitories. The refuge is heated, has hot water, and blankets are provided. All meals on the trek are included." },
+      { q: "Is a sleeping bag included?", a: "No. The refuge provides blankets, and if you want a sleeping bag as well you can rent one in Imlil, where the trek starts, for 50 to 100 dirhams a day." },
+      { q: "Is there a mule to carry the bags?", a: "No. The 2-day trek does not include a mule, so you carry your own pack up the 1,470 m to the refuge. Keep it to what you need for one night: the blankets are there and the meals are included." },
+      { q: "What should I bring?", a: "Broken-in trail boots with ankle support; layers rather than bulk, with a fleece or light down jacket and a waterproof shell; a sun hat, SPF 50 sunscreen and sunglasses; a 20 to 30 litre pack and 2 litres of water. From November to April you also need crampons and an ice axe, rented in Imlil. Our [Toubkal packing list](/en/blog/what-to-pack-high-atlas-trek-morocco) has the details." },
+      { q: "When is the best time for the 2-day climb?", a: "April to October, with the most settled weather from May to September. From November to April the summit is under snow and ice and the climb needs crampons and an ice axe; see the winter question above." },
     ],
     meetingPoint: { lat: 31.1369, lng: -7.9169, name: "Imlil Village, Atlas Mountains" },
     seoTitle: "2-Day Toubkal Trek from Marrakech",
-    seoDescription: "Reach North Africa’s highest peak in two days. Private or small group, overnight at Toubkal Refuge. From €258 pp for 6+. Licensed Berber guides.",
+    seoDescription: "Reach North Africa’s highest peak in two days. Private trek, overnight at the Toubkal Refuge. From €258 pp for 6+. Licensed Berber guides.",
     featured: true,
   },
   {
@@ -3584,7 +3591,7 @@ export const TOURS: Tour[] = [
     ],
     meetingPoint: { lat: 31.6316, lng: -7.9868, name: "Rahba Kedima Spice Square, Marrakech Medina" },
     seoTitle: "Marrakech Food and Market Guided Tour",
-    seoDescription: "Half-day Marrakech food tour: taste your way through the spice souks, then cook a real tagine with a local family. Small group, local guide. €100 per person.",
+    seoDescription: "Half-day Marrakech food tour: taste your way through the spice souks, then cook a real tagine with a local family. Private, with a local guide. €100 per person.",
     faq: [
       { q: "Is this tour suitable for vegetarians?", a: "Yes. The cooking class and tastings can be fully vegetarian on request — let us know when booking. Most of the souk tastings (olives, dates, spices, fresh juice) are vegetarian by default." },
       { q: "Do we need to arrive hungry?", a: "Come with an appetite but not empty-handed — the walk includes a dozen small tastings before you even reach the cooking class, so pace yourself, and skip a big breakfast." },

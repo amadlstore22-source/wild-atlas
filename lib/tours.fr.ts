@@ -1474,7 +1474,7 @@ export const TOURS: Tour[] = [
     ],
     meetingPoint: { lat: 31.6295, lng: -7.9811, name: "Marrakech — votre hôtel ou riad" },
     featured: false,
-    seoTitle: "Circuit Zagora 2 jours",
+    seoTitle: "Circuit Zagora 2 jours depuis Marrakech",
     seoDescription: "La route la plus rapide vers le Sahara — Aït Ben Haddou, les 200 km de palmeraie de la vallée du Drâa et une balade à dos de chameau dans les dunes.",
   },
   {

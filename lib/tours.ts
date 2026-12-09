@@ -1953,7 +1953,7 @@ export const TOURS: Tour[] = [
     ],
     meetingPoint: { lat: 31.6295, lng: -7.9811, name: "Marrakech — your hotel or riad" },
     featured: false,
-    seoTitle: "Private 2-Day Zagora Desert Tour",
+    seoTitle: "2-Day Zagora Desert Tour from Marrakech",
     seoDescription:
       "The fastest route to the Sahara — Aït Ben Haddou, the 200 km Draa Valley palmery, and a camel trek into the dunes. From €98 pp for 14+.",
   },

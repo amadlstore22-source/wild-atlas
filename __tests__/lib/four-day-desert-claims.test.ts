@@ -86,4 +86,28 @@ describe("4-day Marrakech desert tour: one night in the dunes", () => {
         `instead (see /en/blog/3-day-vs-4-day-sahara-tour-marrakech):\n  `,
     ).toEqual([]);
   });
+
+  /**
+   * Found 2026-12-10 while comparing the Zagora tour page with the pages that
+   * rank for "2 days tour from marrakech to zagora": the Zagora cost post's FAQ
+   * "Is one night in the desert enough?" said "the second desert night on a
+   * three-day trip is when the landscape stops being a photograph", in all six
+   * languages. Our 3-day trips spend ONE night at the camp (checked above), so
+   * a reader choosing 3 days over Zagora for a second desert night would not
+   * get one. Same shape as the 4-day claim, on a different tour and post.
+   */
+  it("no sentence gives a 3-day trip a second desert night", () => {
+    const SECOND_NIGHT = /second (desert|camp) night|second night (in|at) the (desert|dunes|camp)|deuxième nuit (dans le désert|au camp)|segunda noche en el (desierto|campamento)|zweite Wüstennacht|zweite Nacht in der Wüste|seconda notte nel deserto|الليلة الصحراوية الثانية|ليلة ثانية في الصحراء/i;
+    const THREE_DAY = /three-day|3-day|trois jours|3 jours|tres días|3 días|Drei-Tage|3-Tage|tre giorni|3 giorni|الأيام الثلاثة|ثلاثة أيام/i;
+    const bad: string[] = [];
+    for (const { file, text } of POSTS) {
+      const chunks = text.replace(/\r?\n(?!\r?\n)/g, " ").split(/(?<=[.!?؟])\s+|\n\s*\n/);
+      for (const c of chunks) if (SECOND_NIGHT.test(c) && THREE_DAY.test(c) && !NEGATED.test(c)) bad.push(`${file}: ${c.trim().slice(0, 160)}`);
+    }
+    expect(
+      bad,
+      `These sentences give a 3-day desert trip a second night in the desert. Our\n` +
+        `3-day trips have one camp night; the extra day is road and taller dunes:\n  ` + bad.join("\n  "),
+    ).toEqual([]);
+  });
 });

@@ -45,7 +45,10 @@ export default function TourItinerary({ itinerary, dict }: { itinerary: Itinerar
               style={{ animationDelay: `${(day.day - 1) * 70}ms` }}
             >
               <button
+                type="button"
                 onClick={() => setOpenDay(isOpen ? -1 : day.day)}
+                aria-expanded={isOpen}
+                aria-controls={`itinerary-day-${day.day}`}
                 className="w-full flex items-center gap-4 p-5 text-left hover:bg-surface-sunk/30 transition-colors"
               >
                 <span className={`w-10 h-10 rounded-[3px] flex items-center justify-center font-bold text-sm shrink-0 transition-colors duration-200 ${
@@ -59,25 +62,28 @@ export default function TourItinerary({ itinerary, dict }: { itinerary: Itinerar
                 <CaretDown className={`w-5 h-5 text-ink-muted shrink-0 transition-transform duration-200 ${isOpen ? "rotate-180" : ""}`} />
               </button>
 
-              {isOpen && (
-                <div className="px-5 pb-5">
-                  <div className="pl-14">
-                    <p className="text-ink-soft text-sm leading-relaxed mb-4">{day.description}</p>
-                    <div className="flex flex-wrap gap-3">
-                      {day.walking && <Chip icon={PersonSimpleWalk}>{day.walking}</Chip>}
-                      {day.driving && <Chip icon={Car}>{day.driving}</Chip>}
-                      {day.distance && <Chip icon={Path}>{day.distance}</Chip>}
-                      {day.ascent && <Chip icon={TrendUp}>{day.ascent}</Chip>}
-                      {/* Every tour now carries explicit per-day data, so each
-                          chip renders only when its fact actually applies — no
-                          more blanket "meals/accommodation included" on days that
-                          have neither. */}
-                      {day.meals && <Chip icon={ForkKnife}>{mealsLabel(day.meals, dict)}</Chip>}
-                      {day.stay && <Chip icon={Bed}>{day.stay}</Chip>}
-                    </div>
+              {/* Every day is in the HTML; closed days are only `hidden`.
+                  Until 2026-12-09 closed days were not rendered at all, so the
+                  server HTML carried day 1 and nothing else: crawlers that do
+                  not run JavaScript (AI search bots) read 1 day of a 15-day
+                  trek. See __tests__/components/itinerary-in-html.test.tsx. */}
+              <div id={`itinerary-day-${day.day}`} hidden={!isOpen} className="px-5 pb-5">
+                <div className="pl-14">
+                  <p className="text-ink-soft text-sm leading-relaxed mb-4">{day.description}</p>
+                  <div className="flex flex-wrap gap-3">
+                    {day.walking && <Chip icon={PersonSimpleWalk}>{day.walking}</Chip>}
+                    {day.driving && <Chip icon={Car}>{day.driving}</Chip>}
+                    {day.distance && <Chip icon={Path}>{day.distance}</Chip>}
+                    {day.ascent && <Chip icon={TrendUp}>{day.ascent}</Chip>}
+                    {/* Every tour now carries explicit per-day data, so each
+                        chip renders only when its fact actually applies — no
+                        more blanket "meals/accommodation included" on days that
+                        have neither. */}
+                    {day.meals && <Chip icon={ForkKnife}>{mealsLabel(day.meals, dict)}</Chip>}
+                    {day.stay && <Chip icon={Bed}>{day.stay}</Chip>}
                   </div>
                 </div>
-              )}
+              </div>
             </div>
           );
         })}

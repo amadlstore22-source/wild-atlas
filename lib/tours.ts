@@ -317,7 +317,7 @@ export const TOURS: Tour[] = [
   {
     id: "2",
     slug: "sahara-3day-marrakech",
-    relatedPosts: ["3-day-sahara-tour-cost-marrakech", "3-day-vs-4-day-sahara-tour-marrakech", "how-many-days-sahara-desert-morocco", "agafay-vs-merzouga-vs-zagora", "stairway-to-heaven-land-art-erfoud", "what-to-pack-desert-tour-morocco", "sahara-desert-morocco-what-to-expect", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide", "morocco-desert-tour-older-travellers", "morocco-film-locations-tour"],
+    relatedPosts: ["3-day-sahara-tour-cost-marrakech", "3-day-vs-4-day-sahara-tour-marrakech", "how-many-days-sahara-desert-morocco", "marrakech-to-merzouga-route-guide", "agafay-vs-merzouga-vs-zagora", "stairway-to-heaven-land-art-erfoud", "what-to-pack-desert-tour-morocco", "sahara-desert-morocco-what-to-expect", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide", "morocco-desert-tour-older-travellers", "morocco-film-locations-tour"],
     title: "Marrakech to Merzouga — 3-Day Desert Tour",
     category: "desert",
     origin: "marrakech",
@@ -2082,7 +2082,7 @@ export const TOURS: Tour[] = [
   {
     id: "25",
     slug: "desert-4day-marrakech",
-    relatedPosts: ["how-much-does-a-morocco-desert-tour-cost", "3-day-vs-4-day-sahara-tour-marrakech", "how-many-days-sahara-desert-morocco", "ait-benhaddou-guide", "stairway-to-heaven-land-art-erfoud", "todra-gorge-guide", "dades-valley-gorges-guide", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide", "morocco-desert-tour-older-travellers", "morocco-film-locations-tour"],
+    relatedPosts: ["how-much-does-a-morocco-desert-tour-cost", "3-day-vs-4-day-sahara-tour-marrakech", "how-many-days-sahara-desert-morocco", "marrakech-to-merzouga-route-guide", "ait-benhaddou-guide", "stairway-to-heaven-land-art-erfoud", "todra-gorge-guide", "dades-valley-gorges-guide", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide", "morocco-desert-tour-older-travellers", "morocco-film-locations-tour"],
     title: "Marrakech Desert Grand Tour — 4 Days",
     category: "desert",
     origin: "marrakech",
@@ -4021,7 +4021,7 @@ export const TOURS: Tour[] = [
   {
     id: "39",
     slug: "family-desert-4day-marrakech",
-    relatedPosts: ["family-desert-tour-morocco-cost", "sahara-desert-morocco-what-to-expect", "what-to-pack-desert-tour-morocco", "stairway-to-heaven-land-art-erfoud", "agafay-vs-merzouga-vs-zagora", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide"],
+    relatedPosts: ["family-desert-tour-morocco-cost", "marrakech-to-merzouga-route-guide", "sahara-desert-morocco-what-to-expect", "what-to-pack-desert-tour-morocco", "stairway-to-heaven-land-art-erfoud", "agafay-vs-merzouga-vs-zagora", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide"],
     brief: [
       "This is the standard Marrakech–Erg Chebbi circuit with the driving restructured so it works with children. The route is the same one everyone runs: over the Atlas to Aït Ben Haddou and the Dades on day one, through the Dades and Todra gorges to the dunes on day two, back via Ouarzazate on days three and four. What changes is the shape of the days — roughly 5 hours driving on day one, then 4, 4 and 4, broken into shorter stages with proper stops rather than two long hauls.",
       "The single most useful thing to know is that the desert is genuinely far from Marrakech. Erg Chebbi is around 560 km each way and no itinerary can shorten that. Four days is what makes it comfortable: three nights, three different beds, and a dune night that is not bracketed by two eight-hour drives. The 2-day versions of this trip do the same distance in half the time, which is exactly the thing that makes children miserable.",
@@ -4562,7 +4562,7 @@ export const TOURS: Tour[] = [
   {
     id: "44",
     slug: "shared-merzouga-3day-marrakech",
-    relatedPosts: ["private-vs-shared-desert-tour-morocco", "how-many-days-sahara-desert-morocco", "merzouga-travel-guide", "what-to-pack-desert-tour-morocco", "3-day-sahara-tour-cost-marrakech", "merzouga-3-day-tour-cost", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide"],
+    relatedPosts: ["private-vs-shared-desert-tour-morocco", "how-many-days-sahara-desert-morocco", "marrakech-to-merzouga-route-guide", "merzouga-travel-guide", "what-to-pack-desert-tour-morocco", "3-day-sahara-tour-cost-marrakech", "merzouga-3-day-tour-cost", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide"],
     title: "Merzouga Desert from Marrakech — 3-Day Shared Tour",
     category: "desert",
     origin: "marrakech",

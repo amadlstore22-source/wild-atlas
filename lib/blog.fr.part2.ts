@@ -9967,7 +9967,7 @@ termine dans les gorges du Dadès après environ 7 heures. Le deuxième est plus
 environ 5 heures par les gorges du Todra, pour arriver à Merzouga à temps pour entrer
 dans les dunes à dos de dromadaire au coucher du soleil. Le troisième jour commence
 par le lever du soleil sur les dunes et se termine par la plus longue route du
-voyage, environ 9 heures jusqu'à Marrakech.
+voyage, environ 9 heures jusqu'à Marrakech. [La route, étape par étape](/fr/blog/route-marrakech-merzouga) décrit chaque tronçon.
 
 Trois jours, c'est la version la plus courte que nous recommandons. Nous proposons
 bien un [circuit de 2 jours à Merzouga](/fr/tours/nuit-etoilee-merzouga)
@@ -10039,6 +10039,153 @@ explique la différence.
 - **Vous voulez marcher dans le désert plutôt que le traverser en voiture :** le [trek chamelier](/fr/tours/trek-chameau-chegaga-8-jours).
 
 Envoyez-nous vos dates et le nombre de voyageurs : nous vous répondons avec le prix pour votre groupe.
+`,
+  },
+  {
+    slug: "marrakech-to-merzouga-route-guide",
+    localizedSlug: "route-marrakech-merzouga",
+    answer: { text: "La route de Marrakech aux dunes de l'Erg Chebbi à Merzouga fait environ 560 km, trop pour en profiter en une journée : on la coupe d'ordinaire par une nuit dans les gorges du Dadès. Le premier jour franchit le Haut Atlas par le col du Tizi n'Tichka (2 260 m), s'arrête au ksar d'Aït Ben Haddou, classé par l'UNESCO, et passe Ouarzazate : environ 340 km. Le deuxième jour entre à pied dans les gorges du Todra, où les parois se resserrent à environ 10 m, et rejoint Merzouga, environ 300 km plus loin, à temps pour entrer dans les dunes à dos de dromadaire au coucher du soleil. Le retour peut emprunter une route du sud plus calme, par Alnif, Tazarine et N'Kob : environ 9 heures en une journée, ou deux jours avec une nuit à Ouarzazate." },
+    author: MET_TEAM,
+    title: "De Marrakech à Merzouga : la route du Sahara, étape par étape",
+    excerpt:
+      "Environ 560 km à travers le Haut Atlas : ce que l'on voit entre Marrakech et les dunes de Merzouga, la durée de chaque étape, où dormir, et la route plus calme du retour.",
+    heroImage: "/gallery/todra-gorge-red-walls-road.jpg",
+    heroAlt: "Une voiture sur la route des gorges du Todra, entre de hautes parois de calcaire rouge",
+    category: "desert",
+    region: "sahara-south",
+    readTime: 7,
+    publishedAt: "2026-12-10",
+    updatedAt: "2026-12-10",
+    tags: ["Marrakech Merzouga", "route du désert", "Tizi n'Tichka", "Aït Ben Haddou", "gorges du Dadès", "gorges du Todra"],
+    seoTitle: "Marrakech–Merzouga : la route et les étapes",
+    seoDescription:
+      "La route de Marrakech aux dunes de l'Erg Chebbi : Tizi n'Tichka, Aït Ben Haddou, gorges du Dadès et du Todra, durée de chaque étape et où dormir.",
+    relatedTours: ["sahara-3day-marrakech", "desert-4day-marrakech", "shared-merzouga-3day-marrakech", "family-desert-4day-marrakech"],
+    faq: [
+      { q: "Combien de temps faut-il pour aller de Marrakech à Merzouga ?", a: "Environ 560 km, soit 8 à 9 heures sans arrêt. Avec les arrêts qui en valent la peine, l'aller prend deux jours, avec une nuit dans les gorges du Dadès après environ 340 km." },
+      { q: "Quels sont les plus beaux arrêts entre Marrakech et Merzouga ?", a: "Le col du Tizi n'Tichka à 2 260 m, le ksar d'Aït Ben Haddou classé par l'UNESCO, Ouarzazate, la vallée du Dadès et les gorges du Todra. Au retour, la route du sud par Alnif, Tazarine et N'Kob montre un pays que l'on n'a pas vu à l'aller." },
+      { q: "Où dormir entre Marrakech et Merzouga ?", a: "À l'aller, dans les gorges du Dadès, à environ 340 km de Marrakech, ce qui laisse environ 300 km jusqu'à Merzouga le lendemain. Au retour, une nuit à Ouarzazate coupe le trajet en environ 5 heures puis environ 4." },
+      { q: "Vaut-il mieux conduire soi-même ou prendre un circuit ?", a: "Conduire soi-même est possible sur des routes goudronnées, mais les journées sont longues et le dernier tronçon jusqu'aux dunes se fait à dos de dromadaire ou en 4x4 : il faut un campement qui vient vous chercher. Un circuit privé suit la même route avec un chauffeur-guide, la nuit dans le Dadès et le campement compris : à partir de 380 € par personne à deux sur notre [circuit de 3 jours](/fr/tours/circuit-desert-3-jours-marrakech)." },
+    ],
+    content: `
+Merzouga est le village au pied de l'Erg Chebbi, les hautes dunes que la plupart des
+gens imaginent quand ils pensent au Sahara. Depuis Marrakech, il faut parcourir
+environ 560 km, à travers le Haut Atlas puis le long des vallées de son versant sud.
+Cette route n'est pas du temps perdu : elle passe par l'essentiel de ce que l'on vient
+voir dans le sud du Maroc. Voici le trajet de nos circuits de
+[3 jours](/fr/tours/circuit-desert-3-jours-marrakech) et de [4 jours](/fr/tours/circuit-desert-4-jours-marrakech),
+étape par étape, avec la durée de chaque tronçon et l'endroit où l'on dort.
+
+## La route en un coup d'œil
+
+| Tronçon | Distance | Sur la route | Ce que l'on traverse |
+|---|---|---|---|
+| Marrakech – gorges du Dadès | Environ 340 km | 5 à 7 h, arrêts compris | Col du Tizi n'Tichka, Aït Ben Haddou, Ouarzazate, vallée du Dadès |
+| Dadès – Merzouga | Environ 300 km | 4 à 5 h | Gorges du Todra, Tinghir, Erfoud |
+| Merzouga – Ouarzazate | Environ 360 km | Environ 5 h | Alnif, Tazarine, N'Kob, vallée du Drâa près d'Agdz |
+| Ouarzazate – Marrakech | Environ 200 km | Environ 4 h | Aït Ben Haddou à nouveau, Tizi n'Tichka |
+
+Sur le circuit de 3 jours, les deux derniers tronçons ne font qu'une journée
+d'environ 9 heures. Le circuit de 4 jours fait étape à Ouarzazate entre les deux.
+
+## Premier jour : la traversée du Haut Atlas
+
+### Le Tizi n'Tichka
+
+On quitte Marrakech à 7 h et l'on monte dans le Haut Atlas par une route en lacets
+jusqu'au col du Tizi n'Tichka, qui, à 2 260 m, est le point le plus haut du voyage.
+Il est assez haut pour être enneigé en hiver, et la vue porte en arrière sur la
+plaine de Marrakech et, au sud, vers le désert présaharien.
+
+### Aït Ben Haddou
+
+De l'autre côté du col, à environ 30 minutes de Ouarzazate, le ksar de terre d'Aït
+Ben Haddou s'étage sur une colline au-dessus de l'oued Ounila. L'UNESCO l'a classé en
+1987, et des films comme Gladiator ou Game of Thrones s'en sont servis comme décor. Le
+circuit de 4 jours lui consacre 45 minutes. Plus de détails dans notre
+[guide d'Aït Ben Haddou](/fr/blog/ait-benhaddou-guide).
+
+### Ouarzazate
+
+Ouarzazate est la capitale marocaine du cinéma et l'arrêt habituel pour le déjeuner.
+Les studios Atlas se visitent, pour environ 7 €, non inclus dans les circuits.
+
+### La vallée du Dadès
+
+À l'est de Ouarzazate, la N10 suit le Dadès à travers ce qu'on appelle la vallée des
+Mille Kasbahs : kasbahs de terre, villages d'oasis et roches rouge rosé, jusqu'aux
+formations arrondies des « doigts de singe » dans les gorges du Dadès. La première
+nuit se passe ici, dans un hôtel ou une kasbah, dîner et petit-déjeuner compris. Notre
+[guide de la vallée du Dadès](/fr/blog/dades-valley-gorges-guide) la décrit plus en
+détail.
+
+## Deuxième jour : les gorges du Todra et les dunes
+
+### Les gorges du Todra
+
+Avant les gorges, la route longe l'oasis de Tinghir, quelque 100 000 palmiers
+dattiers le long de l'oued Todra. Puis le canyon se referme : à l'endroit le plus
+étroit, les parois sont à environ 10 m l'une de l'autre et hautes de près de 300 m.
+L'essentiel tient sur environ 600 m de fond de canyon, si bien qu'un arrêt de 30 à
+60 minutes suffit pour y entrer à pied et lever les yeux. Voir notre
+[guide des gorges du Todra](/fr/blog/todra-gorge-guide).
+
+### D'Erfoud à Merzouga
+
+Depuis les gorges, la route traverse les plaines présahariennes jusqu'à Erfoud et
+Merzouga, où l'on arrive dans l'après-midi. En fin de journée, on entre dans l'Erg
+Chebbi à dos de dromadaire au coucher du soleil et l'on rejoint le campement pour le
+dîner. Sur nos circuits privés, c'est un campement fixe, avec de vrais lits et une
+salle de bains privée dans chaque tente. Le lendemain matin, on monte sur une dune
+pour le lever du soleil avant de revenir au petit-déjeuner à dos de dromadaire.
+
+## Le retour : la route du sud
+
+Au lieu de reprendre la route du Dadès, les deux circuits repartent vers l'ouest par
+la N12, via Alnif, connue pour ses fossiles de trilobites, Tazarine et N'Kob, un
+village d'environ 45 kasbahs de terre sur une ancienne route caravanière, avant de
+rejoindre la vallée du Drâa près d'Agdz puis Ouarzazate. C'est plus calme qu'à
+l'aller, et chaque kilomètre est nouveau.
+
+Sur le [circuit de 3 jours](/fr/tours/circuit-desert-3-jours-marrakech), c'est une seule
+journée d'environ 9 heures, par le Tizi n'Tichka jusqu'à Marrakech le soir. Le
+[circuit de 4 jours](/fr/tours/circuit-desert-4-jours-marrakech) fait étape à Ouarzazate après
+environ 5 heures. Le lendemain matin, il reste du temps pour la kasbah de Taourirt et
+un second regard sur Aït Ben Haddou dans la lumière du matin, et l'on est à Marrakech
+vers 17 h.
+
+## Où l'on dort
+
+- **Nuit 1 :** un hôtel ou une kasbah dans les gorges du Dadès.
+- **Nuit 2 :** le campement dans les dunes de l'Erg Chebbi.
+- **Nuit 3, sur le circuit de 4 jours seulement :** un hôtel à Ouarzazate.
+
+Le dîner et le petit-déjeuner sont compris chaque soir. Les déjeuners ne le sont pas ;
+sur le circuit de 4 jours, nous conseillons de prévoir 12 à 15 € par repas.
+
+## Peut-on le faire en une journée ?
+
+Merzouga est à environ 8 à 9 heures de Marrakech sans arrêt : la route peut donc se
+faire en une journée. Mais vous passeriez devant Aït Ben Haddou, le Dadès et le Todra
+sans les voir. Notre [circuit de 2 jours à Merzouga](/fr/tours/nuit-etoilee-merzouga)
+le fait avec environ 8 heures de route dans chaque sens, pour ceux qui viennent
+surtout pour le ciel nocturne. [Combien de jours pour le Sahara](/fr/blog/combien-de-jours-desert-sahara-maroc)
+compare toutes les options.
+
+## Conduire soi-même
+
+La route peut se faire en voiture de location : les grands axes sont goudronnés, et
+une voiture ordinaire suffit, sauf juste après de fortes chutes de neige sur le
+Tichka en hiver. Prévoyez trois choses. Les journées sont longues. Le dernier tronçon
+jusqu'aux dunes se fait à dos de dromadaire ou en 4x4 : réservez un campement qui
+vient vous chercher à Merzouga. Et le Tizi n'Tichka est une route de montagne en
+lacets, à faire de jour.
+
+Si vous préférez ne pas conduire, nos circuits suivent exactement cette route avec un
+chauffeur-guide qui s'arrête où vous voulez : le [circuit de 3 jours](/fr/tours/circuit-desert-3-jours-marrakech)
+à partir de 380 € par personne à deux, le [circuit de 4 jours](/fr/tours/circuit-desert-4-jours-marrakech)
+à partir de 526 € par personne à deux, ou le [circuit partagé de 3 jours](/fr/tours/desert-merzouga-3-jours-partage)
+à partir de 120 € par personne à deux.
 `,
   },
 ];

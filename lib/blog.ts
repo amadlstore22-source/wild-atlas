@@ -12375,7 +12375,7 @@ first day crosses the Tizi n'Tichka pass, stops at Aït Ben Haddou and ends in t
 Dades Gorges after about 7 hours. The second is shorter, about 5 hours through the
 Todra Gorge, so you reach Merzouga in time to ride a camel into the dunes at
 sunset. The third day starts with sunrise on the dunes and ends with the longest
-drive of the trip, about 9 hours back to Marrakech.
+drive of the trip, about 9 hours back to Marrakech. [The road, stop by stop](/en/blog/marrakech-to-merzouga-route-guide) describes each leg.
 
 Three days is the shortest version we recommend. We do run a
 [2-day Merzouga trip](/en/tours/merzouga-stargazing-desert-tour) for people who
@@ -12442,6 +12442,145 @@ explains the difference.
 - **You want to walk the desert, not drive it:** the [camel trek](/en/tours/chegaga-camel-trek-8day).
 
 Send us your dates and the number of travellers, and we reply with the price for your group.
+`,
+  },
+  {
+    slug: "marrakech-to-merzouga-route-guide",
+    answer: { text: "The road from Marrakech to the Erg Chebbi dunes at Merzouga is about 560 km, too far to enjoy in one day, so it is usually split with a night in the Dades Gorges. Day one crosses the High Atlas by the Tizi n'Tichka pass (2,260 m), stops at the UNESCO-listed ksar of Aït Ben Haddou and passes Ouarzazate: about 340 km. Day two walks into the Todra Gorge, where the walls close to about 10 m, and reaches Merzouga, about 300 km further, in time to ride a camel into the dunes at sunset. The way back can take a quieter southern road through Alnif, Tazarine and N'Kob: about 9 hours in one day, or two days with a night in Ouarzazate." },
+    author: MET_TEAM,
+    title: "Marrakech to Merzouga: The Road to the Sahara, Stop by Stop",
+    excerpt:
+      "About 560 km over the High Atlas: what you pass between Marrakech and the dunes at Merzouga, how long each leg takes, where to sleep, and the quieter road back.",
+    heroImage: "/gallery/todra-gorge-red-walls-road.jpg",
+    heroAlt: "A car on the road through the Todra Gorge, between sheer red limestone walls",
+    category: "desert",
+    region: "sahara-south",
+    readTime: 7,
+    publishedAt: "2026-12-10",
+    updatedAt: "2026-12-10",
+    tags: ["Marrakech to Merzouga", "Marrakech to Sahara route", "Tizi n'Tichka", "Aït Ben Haddou", "Dades Gorges", "Todra Gorge"],
+    seoTitle: "Marrakech to Merzouga: Route and Stops",
+    seoDescription:
+      "The road from Marrakech to the Erg Chebbi dunes: Tizi n'Tichka, Aït Ben Haddou, the Dades and Todra gorges, the time each leg takes and where to sleep.",
+    relatedTours: ["sahara-3day-marrakech", "desert-4day-marrakech", "shared-merzouga-3day-marrakech", "family-desert-4day-marrakech"],
+    faq: [
+      { q: "How long is the drive from Marrakech to Merzouga?", a: "About 560 km, roughly 8 to 9 hours without stops. With the stops worth making, it takes two days on the way out, with a night in the Dades Gorges after about 340 km." },
+      { q: "What are the best stops between Marrakech and Merzouga?", a: "The Tizi n'Tichka pass at 2,260 m, the UNESCO-listed ksar of Aït Ben Haddou, Ouarzazate, the Dades Valley and the Todra Gorge. On the way back, the southern road through Alnif, Tazarine and N'Kob shows you country you did not see on the way out." },
+      { q: "Where should you stay between Marrakech and Merzouga?", a: "In the Dades Gorges on the way out, about 340 km from Marrakech, which leaves about 300 km to Merzouga the next day. On the way back, a night in Ouarzazate splits the return into about 5 hours and about 4." },
+      { q: "Is it better to drive yourself or take a tour?", a: "Driving yourself is possible on paved roads, but the days are long and the last stretch into the dunes is by camel or 4x4, so you need a camp that collects you. A private tour drives the same route with a driver-guide, the Dades night and the camp included: from €380 per person for two on our [3-day tour](/en/tours/sahara-3day-marrakech)." },
+    ],
+    content: `
+Merzouga is the village at the foot of Erg Chebbi, the tall dunes most people
+picture when they think of the Sahara. From Marrakech it is about 560 km, across the
+High Atlas and down the valleys on its southern side. That road is not dead time:
+it passes most of what people come to southern Morocco to see. This is the route our
+[3-day](/en/tours/sahara-3day-marrakech) and [4-day](/en/tours/desert-4day-marrakech)
+tours drive, stop by stop, with the time each leg takes and where you sleep.
+
+## The route at a glance
+
+| Leg | Distance | On the road | What you pass |
+|---|---|---|---|
+| Marrakech to the Dades Gorges | About 340 km | 5 to 7 h, with stops | Tizi n'Tichka pass, Aït Ben Haddou, Ouarzazate, the Dades Valley |
+| Dades to Merzouga | About 300 km | 4 to 5 h | Todra Gorge, Tinghir, Erfoud |
+| Merzouga to Ouarzazate | About 360 km | About 5 h | Alnif, Tazarine, N'Kob, the Draa Valley near Agdz |
+| Ouarzazate to Marrakech | About 200 km | About 4 h | Aït Ben Haddou again, Tizi n'Tichka |
+
+On the 3-day tour the last two legs are a single day of about 9 hours. The 4-day
+tour sleeps in Ouarzazate between them.
+
+## Day one: over the High Atlas
+
+### Tizi n'Tichka
+
+You leave Marrakech at 7 am and climb into the High Atlas on a road of hairpin bends
+to the Tizi n'Tichka pass, at 2,260 m the highest point of the trip. It is high
+enough for snow in winter, and the views run back over the plain towards Marrakech
+and south towards the pre-Saharan desert.
+
+### Aït Ben Haddou
+
+On the far side of the pass, about 30 minutes before Ouarzazate, the earthen ksar of
+Aït Ben Haddou climbs a hillside above the Ounila River. UNESCO listed it in 1987,
+and films from Gladiator to Game of Thrones have used it as a set. The 4-day tour
+gives it a full 45 minutes. More in our [Aït Ben Haddou guide](/en/blog/ait-benhaddou-guide).
+
+### Ouarzazate
+
+Ouarzazate is Morocco's film capital and the usual lunch stop. The Atlas Film
+Studios are open to visitors, for about €7 that is not included in the tours.
+
+### The Dades Valley
+
+East of Ouarzazate the N10 follows the Dades through what is called the Valley of a
+Thousand Kasbahs: earthen kasbahs, oasis villages and rose-red rock, ending at the
+rounded "monkey fingers" formations of the Dades Gorges. The first night is here, in
+a hotel or kasbah, with dinner and breakfast. Our [Dades Valley guide](/en/blog/dades-valley-gorges-guide)
+covers the valley in more detail.
+
+## Day two: the Todra Gorge and the dunes
+
+### Todra Gorge
+
+Before the gorge, the road runs beside the Tinghir oasis, roughly 100,000 date
+palms along the Todra River. Then the canyon closes in: at its narrowest the walls
+are about 10 m apart and close to 300 m high. Most of the drama is in about 600 m of
+canyon floor, so a stop of 30 to 60 minutes is enough to walk in and look up. See
+our [Todra Gorge guide](/en/blog/todra-gorge-guide).
+
+### Erfoud to Merzouga
+
+From the gorge the road crosses the pre-Saharan plains to Erfoud and Merzouga, where
+you arrive in the afternoon. Late in the day you ride a camel into Erg Chebbi as the
+sun goes down and reach the camp for dinner. On our private tours it is a permanent
+camp, with proper beds and a private bathroom in each tent. Next morning you climb a
+dune for the sunrise before riding back to breakfast.
+
+## The way back: the southern road
+
+Instead of retracing the Dades road, both tours return west on the N12 through
+Alnif, known for its trilobite fossils, Tazarine and N'Kob, a village of about 45
+earthen kasbahs on an old caravan route, before joining the Draa Valley near Agdz
+and reaching Ouarzazate. It is quieter than the way out, and every kilometre of it is
+new.
+
+On the [3-day tour](/en/tours/sahara-3day-marrakech) this is one day of about 9
+hours, back over the Tizi n'Tichka to Marrakech in the evening. The
+[4-day tour](/en/tours/desert-4day-marrakech) stops in Ouarzazate after about
+5 hours. Next morning there is time for the Taourirt Kasbah and a second look at
+Aït Ben Haddou in the morning light, and you are in Marrakech by 5 pm.
+
+## Where you sleep
+
+- **Night 1:** a hotel or kasbah in the Dades Gorges.
+- **Night 2:** the camp in the Erg Chebbi dunes.
+- **Night 3, on the 4-day tour only:** a hotel in Ouarzazate.
+
+Dinner and breakfast are included every night. Lunches are not; on the 4-day tour we
+suggest a budget of €12 to €15 per meal.
+
+## Can you do it in one day?
+
+Merzouga is roughly 8 to 9 hours from Marrakech without stopping, so it can be driven
+in one day. But you would pass Aït Ben Haddou, the Dades and the Todra without seeing
+them. Our [2-day Merzouga trip](/en/tours/merzouga-stargazing-desert-tour) does it at
+about 8 hours on the road each way, for people who come mostly for the night sky.
+[How many days you need for the Sahara](/en/blog/how-many-days-sahara-desert-morocco)
+compares every option.
+
+## Driving it yourself
+
+The route can be driven in a rental car: the main roads are paved, and a standard
+car is fine except straight after heavy snow on the Tichka pass in winter. Plan for
+three things. The days are long. The last stretch into the dunes is by camel or 4x4,
+so book a camp that collects you in Merzouga. And the Tizi n'Tichka is a mountain
+road of hairpins, best driven in daylight.
+
+If you would rather not drive, our tours follow exactly this route with a
+driver-guide who stops wherever you want: the [3-day tour](/en/tours/sahara-3day-marrakech)
+from €380 per person for two, the [4-day tour](/en/tours/desert-4day-marrakech) from
+€526 per person for two, or the [shared 3-day tour](/en/tours/shared-merzouga-3day-marrakech)
+from €120 per person for two.
 `,
   },
 ];

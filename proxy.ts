@@ -64,6 +64,7 @@ const BLOG_SLUGS_FR: Record<string, string> = {
   "fes-or-marrakech-which-to-visit": "fes-ou-marrakech",
   "stairway-to-heaven-land-art-erfoud": "escalier-celeste-erfoud",
   "how-many-days-sahara-desert-morocco": "combien-de-jours-desert-sahara-maroc",
+  "marrakech-to-merzouga-route-guide": "route-marrakech-merzouga",
 };
 
 const BLOG_SLUGS_ES: Record<string, string> = {
@@ -121,6 +122,7 @@ const BLOG_SLUGS_ES: Record<string, string> = {
   "fes-or-marrakech-which-to-visit": "fez-o-marrakech",
   "stairway-to-heaven-land-art-erfoud": "escalera-celeste-erfoud",
   "how-many-days-sahara-desert-morocco": "cuantos-dias-desierto-sahara-marruecos",
+  "marrakech-to-merzouga-route-guide": "ruta-marrakech-merzouga",
 };
 
 const BLOG_SLUGS_DE: Record<string, string> = {
@@ -178,6 +180,7 @@ const BLOG_SLUGS_DE: Record<string, string> = {
   "fes-or-marrakech-which-to-visit": "fes-oder-marrakesch",
   "stairway-to-heaven-land-art-erfoud": "himmelstreppe-erfoud",
   "how-many-days-sahara-desert-morocco": "wie-viele-tage-sahara-marokko",
+  "marrakech-to-merzouga-route-guide": "route-marrakesch-merzouga",
 };
 
 const BLOG_SLUGS_IT: Record<string, string> = {
@@ -234,6 +237,7 @@ const BLOG_SLUGS_IT: Record<string, string> = {
   "fes-or-marrakech-which-to-visit": "fes-o-marrakech",
   "stairway-to-heaven-land-art-erfoud": "scala-celeste-erfoud",
   "how-many-days-sahara-desert-morocco": "quanti-giorni-deserto-sahara-marocco",
+  "marrakech-to-merzouga-route-guide": "percorso-marrakech-merzouga",
 };
 
 /* Localised tour URL segments, English slug -> locale segment.

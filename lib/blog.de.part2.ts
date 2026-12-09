@@ -9901,7 +9901,7 @@ Tizi n'Tichka, hält in Aït Ben Haddou und endet nach etwa 7 Stunden in der
 Dadès-Schlucht. Der zweite ist kürzer, etwa 5 Stunden durch die Todra-Schlucht, damit
 Sie Merzouga rechtzeitig erreichen, um bei Sonnenuntergang auf dem Kamel in die Dünen
 zu reiten. Der dritte Tag beginnt mit dem Sonnenaufgang über den Dünen und endet mit
-der längsten Fahrt der Reise, etwa 9 Stunden zurück nach Marrakesch.
+der längsten Fahrt der Reise, etwa 9 Stunden zurück nach Marrakesch. [Die Route, Halt für Halt](/de/blog/route-marrakesch-merzouga) beschreibt jede Etappe.
 
 Drei Tage sind die kürzeste Variante, die wir empfehlen. Wir bieten zwar eine
 [2-Tage-Reise nach Merzouga](/de/tours/sternenhimmel-merzouga) für alle, die
@@ -9972,6 +9972,150 @@ den Unterschied.
 - **Sie wollen die Wüste zu Fuß erleben, nicht im Auto:** das [Kameltrekking](/de/tours/kameltrekking-chegaga-8-tage).
 
 Schicken Sie uns Ihre Daten und die Zahl der Reisenden, und wir antworten mit dem Preis für Ihre Gruppe.
+`,
+  },
+  {
+    slug: "marrakech-to-merzouga-route-guide",
+    localizedSlug: "route-marrakesch-merzouga",
+    answer: { text: "Die Straße von Marrakesch zu den Dünen des Erg Chebbi bei Merzouga ist rund 560 km lang, zu weit, um sie an einem Tag zu genießen, deshalb wird sie meist mit einer Nacht in der Dadès-Schlucht geteilt. Der erste Tag überquert den Hohen Atlas über den Pass Tizi n'Tichka (2.260 m), hält am UNESCO-Ksar Aït Ben Haddou und führt an Ouarzazate vorbei: etwa 340 km. Am zweiten Tag gehen Sie zu Fuß in die Todra-Schlucht, wo die Wände auf etwa 10 m zusammenrücken, und erreichen Merzouga, etwa 300 km weiter, rechtzeitig für einen Kamelritt in die Dünen bei Sonnenuntergang. Zurück geht es auf einer ruhigeren Südroute über Alnif, Tazarine und N'Kob: etwa 9 Stunden an einem Tag oder zwei Tage mit einer Nacht in Ouarzazate." },
+    author: MET_TEAM,
+    title: "Von Marrakesch nach Merzouga: die Route in die Sahara, Halt für Halt",
+    excerpt:
+      "Rund 560 km über den Hohen Atlas: was Sie zwischen Marrakesch und den Dünen bei Merzouga sehen, wie lange jede Etappe dauert, wo Sie schlafen und die ruhigere Rückroute.",
+    heroImage: "/gallery/todra-gorge-red-walls-road.jpg",
+    heroAlt: "Ein Auto auf der Straße durch die Todra-Schlucht, zwischen steilen roten Kalksteinwänden",
+    category: "desert",
+    region: "sahara-south",
+    readTime: 7,
+    publishedAt: "2026-12-10",
+    updatedAt: "2026-12-10",
+    tags: ["Marrakesch Merzouga", "Route in die Wüste", "Tizi n'Tichka", "Aït Ben Haddou", "Dadès-Schlucht", "Todra-Schlucht"],
+    seoTitle: "Marrakesch–Merzouga: Route und Stopps",
+    seoDescription:
+      "Die Route von Marrakesch zu den Dünen des Erg Chebbi: Tizi n'Tichka, Aït Ben Haddou, Dadès- und Todra-Schlucht, Fahrzeit jeder Etappe und Übernachtung.",
+    relatedTours: ["sahara-3day-marrakech", "desert-4day-marrakech", "shared-merzouga-3day-marrakech", "family-desert-4day-marrakech"],
+    faq: [
+      { q: "Wie lange fährt man von Marrakesch nach Merzouga?", a: "Rund 560 km, etwa 8 bis 9 Stunden ohne Halt. Mit den lohnenden Stopps dauert der Hinweg zwei Tage, mit einer Nacht in der Dadès-Schlucht nach etwa 340 km." },
+      { q: "Was sind die schönsten Stopps zwischen Marrakesch und Merzouga?", a: "Der Pass Tizi n'Tichka auf 2.260 m, der UNESCO-Ksar Aït Ben Haddou, Ouarzazate, das Dadès-Tal und die Todra-Schlucht. Auf dem Rückweg zeigt die Südroute über Alnif, Tazarine und N'Kob eine Landschaft, die Sie auf dem Hinweg nicht gesehen haben." },
+      { q: "Wo übernachtet man zwischen Marrakesch und Merzouga?", a: "Auf dem Hinweg in der Dadès-Schlucht, etwa 340 km von Marrakesch, dann bleiben am nächsten Tag etwa 300 km bis Merzouga. Auf dem Rückweg teilt eine Nacht in Ouarzazate die Fahrt in etwa 5 und etwa 4 Stunden." },
+      { q: "Besser selbst fahren oder eine Tour buchen?", a: "Selbst fahren ist auf asphaltierten Straßen möglich, aber die Tage sind lang und das letzte Stück in die Dünen geht per Kamel oder 4x4, Sie brauchen also ein Camp, das Sie abholt. Eine Privattour fährt dieselbe Route mit Fahrer-Guide, mit der Nacht im Dadès und dem Camp: ab 380 € pro Person zu zweit auf unserer [3-Tage-Tour](/de/tours/wuestentour-3-tage-marrakesch)." },
+    ],
+    content: `
+Merzouga ist das Dorf am Fuß des Erg Chebbi, der hohen Dünen, an die die meisten
+denken, wenn sie an die Sahara denken. Von Marrakesch sind es rund 560 km, über den
+Hohen Atlas und durch die Täler an seiner Südseite. Diese Strecke ist keine
+verlorene Zeit: Sie führt an fast allem vorbei, wofür man in den Süden Marokkos
+kommt. Hier ist die Route unserer [3-Tage-Tour](/de/tours/wuestentour-3-tage-marrakesch) und
+[4-Tage-Tour](/de/tours/wuestentour-4-tage-marrakesch), Halt für Halt, mit der Dauer jeder
+Etappe und den Übernachtungen.
+
+## Die Route auf einen Blick
+
+| Etappe | Entfernung | Auf der Straße | Was Sie passieren |
+|---|---|---|---|
+| Marrakesch – Dadès-Schlucht | Etwa 340 km | 5 bis 7 Std., mit Stopps | Pass Tizi n'Tichka, Aït Ben Haddou, Ouarzazate, Dadès-Tal |
+| Dadès – Merzouga | Etwa 300 km | 4 bis 5 Std. | Todra-Schlucht, Tinghir, Erfoud |
+| Merzouga – Ouarzazate | Etwa 360 km | Etwa 5 Std. | Alnif, Tazarine, N'Kob, Draa-Tal bei Agdz |
+| Ouarzazate – Marrakesch | Etwa 200 km | Etwa 4 Std. | Noch einmal Aït Ben Haddou, Tizi n'Tichka |
+
+Auf der 3-Tage-Tour sind die beiden letzten Etappen ein einziger Tag von etwa 9
+Stunden. Die 4-Tage-Tour übernachtet dazwischen in Ouarzazate.
+
+## Erster Tag: über den Hohen Atlas
+
+### Tizi n'Tichka
+
+Sie verlassen Marrakesch um 7 Uhr und fahren auf einer Straße mit Haarnadelkurven in
+den Hohen Atlas hinauf bis zum Pass Tizi n'Tichka, mit 2.260 m der höchste Punkt der
+Reise. Er liegt hoch genug für Schnee im Winter, und der Blick reicht zurück über die
+Ebene von Marrakesch und nach Süden zur vorsaharischen Wüste.
+
+### Aït Ben Haddou
+
+Jenseits des Passes, etwa 30 Minuten vor Ouarzazate, zieht sich der Lehm-Ksar Aït Ben
+Haddou einen Hügel über dem Fluss Ounila hinauf. Die UNESCO hat ihn 1987 zum
+Welterbe erklärt, und Filme von Gladiator bis Game of Thrones haben ihn als Kulisse
+genutzt. Die 4-Tage-Tour nimmt sich 45 Minuten dafür Zeit. Mehr in unserem
+[Aït-Ben-Haddou-Führer](/de/blog/ait-benhaddou-guide).
+
+### Ouarzazate
+
+Ouarzazate ist Marokkos Filmhauptstadt und der übliche Halt zum Mittagessen. Die
+Atlas Film Studios sind zu besichtigen, für etwa 7 €, die in den Touren nicht
+enthalten sind.
+
+### Das Dadès-Tal
+
+Östlich von Ouarzazate folgt die N10 dem Dadès durch das sogenannte Tal der tausend
+Kasbahs: Lehmkasbahs, Oasendörfer und rosarote Felsen, bis zu den runden
+„Affenfinger“-Formationen der Dadès-Schlucht. Die erste Nacht verbringen Sie hier,
+in einem Hotel oder einer Kasbah, mit Abendessen und Frühstück. Unser
+[Führer zum Dadès-Tal](/de/blog/dades-valley-gorges-guide) beschreibt es genauer.
+
+## Zweiter Tag: die Todra-Schlucht und die Dünen
+
+### Die Todra-Schlucht
+
+Vor der Schlucht führt die Straße an der Oase von Tinghir entlang, rund 100.000
+Dattelpalmen am Fluss Todra. Dann schließt sich der Canyon: An der engsten Stelle
+stehen die Wände etwa 10 m auseinander und sind fast 300 m hoch. Das Eindrucksvollste
+liegt auf etwa 600 m Schluchtboden, deshalb reichen 30 bis 60 Minuten, um
+hineinzugehen und nach oben zu schauen. Siehe unseren
+[Führer zur Todra-Schlucht](/de/blog/todra-gorge-guide).
+
+### Von Erfoud nach Merzouga
+
+Von der Schlucht aus quert die Straße die vorsaharischen Ebenen bis Erfoud und
+Merzouga, wo Sie am Nachmittag ankommen. Am späten Nachmittag reiten Sie bei
+Sonnenuntergang auf dem Kamel in den Erg Chebbi und erreichen das Camp zum
+Abendessen. Auf unseren Privattouren ist es ein festes Camp mit richtigen Betten und
+eigenem Bad in jedem Zelt. Am nächsten Morgen steigen Sie für den Sonnenaufgang auf
+eine Düne und reiten dann zum Frühstück zurück.
+
+## Der Rückweg: die Südroute
+
+Statt die Dadès-Straße zurückzufahren, nehmen beide Touren die N12 nach Westen:
+über Alnif, bekannt für seine Trilobiten-Fossilien, Tazarine und N'Kob, ein Dorf mit
+rund 45 Lehmkasbahs an einer alten Karawanenroute, bis zum Draa-Tal bei Agdz und
+weiter nach Ouarzazate. Sie ist ruhiger als der Hinweg, und jeder Kilometer ist neu.
+
+Auf der [3-Tage-Tour](/de/tours/wuestentour-3-tage-marrakesch) ist das ein einziger Tag von
+etwa 9 Stunden, über den Tizi n'Tichka bis Marrakesch am Abend. Die
+[4-Tage-Tour](/de/tours/wuestentour-4-tage-marrakesch) hält nach etwa 5 Stunden in
+Ouarzazate. Am nächsten Morgen bleibt Zeit für die Kasbah Taourirt und einen zweiten
+Blick auf Aït Ben Haddou im Morgenlicht, und gegen 17 Uhr sind Sie in Marrakesch.
+
+## Wo Sie schlafen
+
+- **Nacht 1:** ein Hotel oder eine Kasbah in der Dadès-Schlucht.
+- **Nacht 2:** das Camp in den Dünen des Erg Chebbi.
+- **Nacht 3, nur auf der 4-Tage-Tour:** ein Hotel in Ouarzazate.
+
+Abendessen und Frühstück sind jede Nacht inbegriffen, das Mittagessen nicht; auf der
+4-Tage-Tour empfehlen wir 12 bis 15 € pro Mahlzeit einzuplanen.
+
+## Geht es an einem Tag?
+
+Merzouga liegt ohne Halt etwa 8 bis 9 Stunden von Marrakesch entfernt, an einem Tag
+ist es also machbar. Aber Sie würden an Aït Ben Haddou, am Dadès und an der Todra
+vorbeifahren, ohne sie zu sehen. Unsere [2-Tage-Reise nach Merzouga](/de/tours/sternenhimmel-merzouga)
+fährt etwa 8 Stunden pro Strecke, für alle, die vor allem wegen des Nachthimmels
+kommen. [Wie viele Tage für die Sahara](/de/blog/wie-viele-tage-sahara-marokko)
+vergleicht alle Optionen.
+
+## Selbst fahren
+
+Die Strecke lässt sich mit einem Mietwagen fahren: Die Hauptstraßen sind asphaltiert,
+und ein normales Auto genügt, außer direkt nach starkem Schneefall am Tichka im
+Winter. Planen Sie drei Dinge ein. Die Tage sind lang. Das letzte Stück in die Dünen
+geht per Kamel oder 4x4, buchen Sie also ein Camp, das Sie in Merzouga abholt. Und der
+Tizi n'Tichka ist eine Bergstraße mit Haarnadelkurven, am besten bei Tageslicht.
+
+Wenn Sie lieber nicht selbst fahren, folgen unsere Touren genau dieser Route, mit
+einem Fahrer-Guide, der hält, wo Sie möchten: die [3-Tage-Tour](/de/tours/wuestentour-3-tage-marrakesch)
+ab 380 € pro Person zu zweit, die [4-Tage-Tour](/de/tours/wuestentour-4-tage-marrakesch)
+ab 526 € pro Person zu zweit oder die [geteilte 3-Tage-Tour](/de/tours/merzouga-wueste-3-tage-geteilt)
+ab 120 € pro Person zu zweit.
 `,
   },
 ];

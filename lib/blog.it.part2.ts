@@ -9733,7 +9733,7 @@ il primo giorno attraversa il passo del Tizi n'Tichka, si ferma ad Aït Ben Hadd
 finisce nelle gole del Dadès dopo circa 7 ore. Il secondo è più breve, circa 5 ore
 attraverso le gole del Todra, per arrivare a Merzouga in tempo per entrare nelle dune
 in dromedario al tramonto. Il terzo giorno comincia con l'alba sulle dune e finisce
-con il tratto più lungo del viaggio, circa 9 ore per tornare a Marrakech.
+con il tratto più lungo del viaggio, circa 9 ore per tornare a Marrakech. [Il percorso, tappa per tappa](/it/blog/percorso-marrakech-merzouga) descrive ogni tratto.
 
 Tre giorni sono la versione più breve che consigliamo. Organizziamo anche un
 [viaggio di 2 giorni a Merzouga](/it/tours/notte-stellata-merzouga) per chi
@@ -9804,6 +9804,149 @@ differenza.
 - **Vuole camminare nel deserto, non attraversarlo in auto:** il [trekking con i cammelli](/it/tours/trek-cammelli-chegaga-8-giorni).
 
 Ci mandi le sue date e il numero di viaggiatori: le rispondiamo con il prezzo per il suo gruppo.
+`,
+  },
+  {
+    slug: "marrakech-to-merzouga-route-guide",
+    localizedSlug: "percorso-marrakech-merzouga",
+    answer: { text: "La strada da Marrakech alle dune dell'Erg Chebbi a Merzouga è di circa 560 km, troppi per goderseli in un giorno, quindi di solito si divide con una notte nelle gole del Dadès. Il primo giorno attraversa l'Alto Atlante dal passo del Tizi n'Tichka (2.260 m), si ferma allo ksar di Aït Ben Haddou, patrimonio UNESCO, e passa da Ouarzazate: circa 340 km. Il secondo giorno entra a piedi nelle gole del Todra, dove le pareti si stringono a circa 10 m, e arriva a Merzouga, circa 300 km più avanti, in tempo per entrare nelle dune in dromedario al tramonto. Il ritorno può seguire una strada del sud più tranquilla, per Alnif, Tazarine e N'Kob: circa 9 ore in un giorno, o due giorni con una notte a Ouarzazate." },
+    author: MET_TEAM,
+    title: "Da Marrakech a Merzouga: la strada per il Sahara, tappa per tappa",
+    excerpt:
+      "Circa 560 km attraverso l'Alto Atlante: cosa si vede tra Marrakech e le dune di Merzouga, quanto dura ogni tratto, dove dormire e la strada più tranquilla del ritorno.",
+    heroImage: "/gallery/todra-gorge-red-walls-road.jpg",
+    heroAlt: "Un'auto sulla strada delle gole del Todra, tra alte pareti di calcare rosso",
+    category: "desert",
+    region: "sahara-south",
+    readTime: 7,
+    publishedAt: "2026-12-10",
+    updatedAt: "2026-12-10",
+    tags: ["Marrakech Merzouga", "strada per il deserto", "Tizi n'Tichka", "Aït Ben Haddou", "gole del Dadès", "gole del Todra"],
+    seoTitle: "Da Marrakech a Merzouga: percorso e tappe",
+    seoDescription:
+      "La strada da Marrakech alle dune dell'Erg Chebbi: Tizi n'Tichka, Aït Ben Haddou, gole del Dadès e del Todra, quanto dura ogni tratto e dove dormire.",
+    relatedTours: ["sahara-3day-marrakech", "desert-4day-marrakech", "shared-merzouga-3day-marrakech", "family-desert-4day-marrakech"],
+    faq: [
+      { q: "Quanto dura il viaggio in auto da Marrakech a Merzouga?", a: "Circa 560 km, cioè 8-9 ore senza soste. Con le soste che valgono la pena, l'andata richiede due giorni, con una notte nelle gole del Dadès dopo circa 340 km." },
+      { q: "Quali sono le tappe migliori tra Marrakech e Merzouga?", a: "Il passo del Tizi n'Tichka a 2.260 m, lo ksar di Aït Ben Haddou patrimonio UNESCO, Ouarzazate, la valle del Dadès e le gole del Todra. Al ritorno, la strada del sud per Alnif, Tazarine e N'Kob mostra un paesaggio che all'andata non si vede." },
+      { q: "Dove dormire tra Marrakech e Merzouga?", a: "All'andata nelle gole del Dadès, a circa 340 km da Marrakech, così restano circa 300 km fino a Merzouga il giorno dopo. Al ritorno, una notte a Ouarzazate divide il viaggio in circa 5 ore e circa 4." },
+      { q: "Meglio guidare da soli o fare un tour?", a: "Guidare da soli è possibile su strade asfaltate, ma le giornate sono lunghe e l'ultimo tratto fino alle dune è in dromedario o in 4x4, quindi serve un campo che vi venga a prendere. Un tour privato fa lo stesso percorso con autista-guida, la notte nel Dadès e il campo inclusi: da 380 € a persona in due nel nostro [tour di 3 giorni](/it/tours/tour-deserto-3-giorni-marrakech)." },
+    ],
+    content: `
+Merzouga è il villaggio ai piedi dell'Erg Chebbi, le grandi dune che quasi tutti
+immaginano quando pensano al Sahara. Da Marrakech sono circa 560 km, attraverso
+l'Alto Atlante e lungo le valli del suo versante sud. Quella strada non è tempo
+perso: passa per quasi tutto ciò che si viene a vedere nel sud del Marocco. Ecco il
+percorso dei nostri tour di [3 giorni](/it/tours/tour-deserto-3-giorni-marrakech) e di
+[4 giorni](/it/tours/tour-deserto-4-giorni-marrakech), tappa per tappa, con la durata di ogni
+tratto e dove si dorme.
+
+## Il percorso in breve
+
+| Tratto | Distanza | In strada | Cosa si attraversa |
+|---|---|---|---|
+| Marrakech – gole del Dadès | Circa 340 km | Da 5 a 7 h, soste comprese | Passo del Tizi n'Tichka, Aït Ben Haddou, Ouarzazate, valle del Dadès |
+| Dadès – Merzouga | Circa 300 km | Da 4 a 5 h | Gole del Todra, Tinghir, Erfoud |
+| Merzouga – Ouarzazate | Circa 360 km | Circa 5 h | Alnif, Tazarine, N'Kob, valle del Draa vicino ad Agdz |
+| Ouarzazate – Marrakech | Circa 200 km | Circa 4 h | Di nuovo Aït Ben Haddou, Tizi n'Tichka |
+
+Nel tour di 3 giorni gli ultimi due tratti sono un'unica giornata di circa 9 ore. Il
+tour di 4 giorni si ferma a dormire a Ouarzazate tra i due.
+
+## Primo giorno: attraverso l'Alto Atlante
+
+### Il Tizi n'Tichka
+
+Si parte da Marrakech alle 7 e si sale nell'Alto Atlante su una strada di tornanti
+fino al passo del Tizi n'Tichka, che con i suoi 2.260 m è il punto più alto del
+viaggio. È abbastanza alto da avere neve in inverno, e la vista spazia all'indietro
+sulla pianura di Marrakech e, a sud, verso il deserto presahariano.
+
+### Aït Ben Haddou
+
+Oltre il passo, a circa 30 minuti da Ouarzazate, lo ksar di terra cruda di Aït Ben
+Haddou sale lungo una collina sopra il fiume Ounila. L'UNESCO lo ha dichiarato
+patrimonio nel 1987, e film come Il Gladiatore e Il Trono di Spade lo hanno usato come
+set. Il tour di 4 giorni gli dedica 45 minuti. Di più nella nostra
+[guida di Aït Ben Haddou](/it/blog/ait-benhaddou-guide).
+
+### Ouarzazate
+
+Ouarzazate è la capitale del cinema del Marocco e la sosta abituale per il pranzo.
+Gli Atlas Film Studios si possono visitare, per circa 7 €, non inclusi nei tour.
+
+### La valle del Dadès
+
+A est di Ouarzazate la N10 segue il Dadès attraverso quella che è chiamata la valle
+delle Mille Kasbah: kasbah di terra, villaggi d'oasi e roccia rosso rosato, fino alle
+formazioni arrotondate delle «dita di scimmia» nelle gole del Dadès. La prima notte è
+qui, in un hotel o in una kasbah, con cena e colazione. La nostra
+[guida della valle del Dadès](/it/blog/dades-valley-gorges-guide) la racconta più nel
+dettaglio.
+
+## Secondo giorno: le gole del Todra e le dune
+
+### Le gole del Todra
+
+Prima delle gole la strada costeggia l'oasi di Tinghir, circa 100.000 palme da dattero
+lungo il fiume Todra. Poi il canyon si chiude: nel punto più stretto le pareti sono a
+circa 10 m l'una dall'altra e alte quasi 300 m. Il meglio sta in circa 600 m di fondo
+del canyon, quindi una sosta di 30-60 minuti basta per entrare a piedi e guardare in
+alto. Vedi la nostra [guida delle gole del Todra](/it/blog/todra-gorge-guide).
+
+### Da Erfoud a Merzouga
+
+Dalle gole la strada attraversa le pianure presahariane fino a Erfoud e Merzouga,
+dove si arriva nel pomeriggio. A fine giornata si entra nell'Erg Chebbi in dromedario
+mentre tramonta il sole e si raggiunge il campo per la cena. Nei nostri tour privati è
+un campo fisso, con letti veri e un bagno privato in ogni tenda. La mattina dopo si
+sale su una duna per l'alba prima di tornare in dromedario a fare colazione.
+
+## Il ritorno: la strada del sud
+
+Invece di rifare la strada del Dadès, entrambi i tour tornano verso ovest sulla N12,
+per Alnif, nota per i suoi fossili di trilobiti, Tazarine e N'Kob, un villaggio di
+circa 45 kasbah di terra su un'antica rotta carovaniera, fino alla valle del Draa
+vicino ad Agdz e poi a Ouarzazate. È più tranquilla dell'andata, e ogni chilometro è
+nuovo.
+
+Nel [tour di 3 giorni](/it/tours/tour-deserto-3-giorni-marrakech) è un'unica giornata di circa
+9 ore, per il Tizi n'Tichka fino a Marrakech la sera. Il
+[tour di 4 giorni](/it/tours/tour-deserto-4-giorni-marrakech) si ferma a Ouarzazate dopo circa
+5 ore. La mattina dopo c'è tempo per la kasbah di Taourirt e un secondo sguardo ad Aït
+Ben Haddou nella luce del mattino, e si è a Marrakech verso le 17.
+
+## Dove si dorme
+
+- **Notte 1:** un hotel o una kasbah nelle gole del Dadès.
+- **Notte 2:** il campo nelle dune dell'Erg Chebbi.
+- **Notte 3, solo nel tour di 4 giorni:** un hotel a Ouarzazate.
+
+Cena e colazione sono incluse ogni notte. I pranzi no; nel tour di 4 giorni
+consigliamo di prevedere da 12 a 15 € a pasto.
+
+## Si può fare in un giorno?
+
+Merzouga è a circa 8-9 ore da Marrakech senza soste, quindi si può fare in un giorno.
+Ma passereste davanti ad Aït Ben Haddou, al Dadès e al Todra senza vederli. Il nostro
+[viaggio di 2 giorni a Merzouga](/it/tours/notte-stellata-merzouga) lo fa con
+circa 8 ore di strada per tratta, per chi viene soprattutto per il cielo notturno.
+[Quanti giorni servono per il Sahara](/it/blog/quanti-giorni-deserto-sahara-marocco)
+confronta tutte le opzioni.
+
+## Guidare da soli
+
+Il percorso si può fare in auto a noleggio: le strade principali sono asfaltate, e
+un'auto normale va bene, tranne subito dopo forti nevicate sul Tichka in inverno. Da
+prevedere tre cose. Le giornate sono lunghe. L'ultimo tratto fino alle dune si fa in
+dromedario o in 4x4, quindi prenotate un campo che vi venga a prendere a Merzouga. E
+il Tizi n'Tichka è una strada di montagna a tornanti, da percorrere di giorno.
+
+Se preferite non guidare, i nostri tour seguono esattamente questo percorso con un
+autista-guida che si ferma dove volete: il [tour di 3 giorni](/it/tours/tour-deserto-3-giorni-marrakech)
+da 380 € a persona in due, il [tour di 4 giorni](/it/tours/tour-deserto-4-giorni-marrakech)
+da 526 € a persona in due, o il [tour condiviso di 3 giorni](/it/tours/deserto-merzouga-3-giorni-condiviso)
+da 120 € a persona in due.
 `,
   },
 ];

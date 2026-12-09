@@ -451,7 +451,11 @@ export default async function TourDetailPage({ params }: TourParams) {
           </div>
 
           <div id="tour-book" className="lg:col-span-1 scroll-mt-32">
-            <div className="sticky top-24">
+            {/* Clear the section bar too, not just the header: below 1680px
+                TourNavBar is fixed at 80-126px, and at top-24 (96px) it hid
+                the top 30px of the price card (owner, 2026-12-10). At 1680px+
+                the bar becomes a left rail, so the header alone sets the top. */}
+            <div className="sticky top-24 lg:max-[1679px]:top-36">
               <BookingSidebar
                 tour={tour}
                 lang={lang}

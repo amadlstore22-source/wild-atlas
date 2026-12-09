@@ -270,7 +270,7 @@ export const TOUR_INCLUDES: Record<string, { includes: string[]; excludes: strin
     includes: [
       "Privater 4x4-Transport während der gesamten Tour",
       "Erfahrener Wüstenführer mit Geländeexpertise",
-      "1 Nacht Hotel in M'Hamid oder im Dadès-Tal",
+      "1 Nacht im Gästehaus in M'Hamid (Abendessen und Frühstück)",
       "1 Nacht im Berber-Wüstencamp (alle Mahlzeiten)",
       "Alle Kameltrekkingtouren",
       "Mineralwasser und Minztee",

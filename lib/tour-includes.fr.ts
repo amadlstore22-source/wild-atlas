@@ -270,7 +270,7 @@ export const TOUR_INCLUDES: Record<string, { includes: string[]; excludes: strin
     includes: [
       "Transport privé en 4x4 pendant tout le circuit",
       "Guide du désert expérimenté et spécialiste du hors-piste",
-      "1 nuit d'hôtel à M'Hamid ou dans la vallée du Dadès",
+      "1 nuit en maison d'hôtes à M'Hamid (dîner et petit-déjeuner)",
       "1 nuit en camp berbère dans le désert (tous repas)",
       "Tous les treks à dos de chameau",
       "Eau minérale et thé à la menthe",

@@ -270,7 +270,7 @@ export const TOUR_INCLUDES: Record<string, { includes: string[]; excludes: strin
     includes: [
       "Trasporto privato in 4x4 per tutto il tour",
       "Guida del deserto esperta con competenza fuoristrada",
-      "1 notte in hotel a M'Hamid o nella valle del Dadès",
+      "1 notte in guesthouse a M'Hamid (cena e colazione)",
       "1 notte in campo tendato berbero nel deserto (tutti i pasti)",
       "Tutti i trekking in cammello",
       "Acqua minerale e tè alla menta",

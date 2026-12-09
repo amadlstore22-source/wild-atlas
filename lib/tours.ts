@@ -1999,13 +1999,13 @@ export const TOURS: Tour[] = [
       "/gallery/dune-summit-arms-raised.jpg",
     ],
     shortDescription:
-      "Morocco's most remote desert — Erg Chegaga requires a 4x4 off-road journey past the last paved road to reach dunes rising 120 m above a vast and unpopulated sea of sand.",
+      "Morocco's most remote desert — Erg Chegaga requires a 4x4 off-road journey past the last paved road to reach Morocco's largest sand sea, with dunes rising up to about 60 m.",
     description:
       "Erg Chegaga is the Sahara that most tourists never find. Unlike Erg Chebbi near Merzouga — where camel trains file past each other in view of hotels — Chegaga requires an off-road 4x4 journey beyond the end of the tarmac at M'Hamid, the last village before the true Sahara. The dune field stretches for kilometres with barely another soul in sight. Three days from Marrakech through Aït Ben Haddou, the palm groves of the Draa Valley, and the edge of the known world — then a night deep in the desert where silence is the only sound.",
     highlights: [
-      "Erg Chegaga — fewer tourists, 120 m dunes, profound silence",
+      "Erg Chegaga — Morocco's largest sand sea, fewer tourists, profound silence",
       "4x4 off-road desert crossing from M'Hamid into the dune field",
-      "A night in a desert camp with no other camps in sight",
+      "A night in a desert camp, with far fewer camps around than at Merzouga",
       "The Draa Valley — palm groves and kasbahs from Agdz to Zagora",
       "UNESCO Ksar of Aït Ben Haddou",
       "Sunrise and sunset camel treks in a private corner of the Sahara",
@@ -2013,7 +2013,7 @@ export const TOURS: Tour[] = [
     includes: [
       "Private 4x4 transport throughout",
       "Experienced desert guide with off-road expertise",
-      "1 night hotel in M'Hamid or Dades Valley",
+      "1 night guesthouse in M'Hamid (dinner and breakfast)",
       "1 night Berber desert camp (all meals)",
       "All camel treks",
       "Mineral water and mint tea",
@@ -2040,12 +2040,12 @@ export const TOURS: Tour[] = [
         day: 2,
         meals: "B,D",
         stay: "Desert camp",
-        driving: "3–4 h (4x4)",
+        driving: "2–3 h (4x4)",
         distance: "≈60 km",
         stop: { name: "Erg Chegaga", lat: 29.841402, lng: -6.29299 },
         title: "M'Hamid → Erg Chegaga (4x4 Crossing)",
         description:
-          "After breakfast, board the 4x4 — the paved road ends here. Two to three hours of off-road driving through open desert, past scattered nomad camps and fossil-strewn hamada plains. Reach the edge of Erg Chegaga by midday. Camel trek deep into the dune field. Camp is set up in the heart of the erg — no roads, no other camps, no light pollution. Sunset over the dunes. Traditional dinner and a sky blazing with stars.",
+          "After breakfast, board the 4x4 — the paved road ends here. Two to three hours of off-road driving through open desert, past scattered nomad camps and fossil-strewn hamada plains. Reach the edge of Erg Chegaga by midday. Camel trek deep into the dune field. Camp is set up in the heart of the erg — no roads, far fewer camps than at Merzouga, no light pollution. Sunset over the dunes. Traditional dinner and a sky blazing with stars.",
       },
       {
         day: 3,
@@ -2063,21 +2063,22 @@ export const TOURS: Tour[] = [
       { q: "Why is this trip rated moderate rather than easy?", a: "The access. Reaching Chegaga means a 4x4 transfer across open desert, which is rougher going than the road route to Merzouga. The walking itself is not demanding — the rating reflects the journey rather than the effort." },
       { q: "Is Erg Chegaga worth the extra effort over Merzouga?", a: "If solitude is what you are actually after, yes. If you want the tall sculpted dunes from the photographs with straightforward access, Merzouga is the better use of the same three days. Neither is a consolation prize; they are different experiences." },
       { q: "How is Erg Chegaga different from Erg Chebbi?", a: "Chegaga is larger, wilder and much harder to reach — the last stretch is off-road across the reg, and there is no town at the edge of it. Erg Chebbi at Merzouga has a road to the dunes and far more camps. If you want the emptier of the two and do not mind the rougher approach, Chegaga is the one." },
-      { q: "Do I need a 4x4 for this, and is the off-road section difficult?", a: "Yes, and it is included. The final approach to Chegaga is genuine off-road driving across stony desert, which is why this tour costs more than a Merzouga trip of the same length. Our drivers run it routinely; for passengers it is a bumpy hour, not a technical one." },
-      { q: "What are the camp facilities out at Chegaga?", a: "Simpler than Merzouga, because everything has to be brought in across the reg. Bathroom tents with running water, beds with blankets, dinner and breakfast. That remoteness is the reason the night sky there is what it is. See [what a Sahara desert camp is actually like](/en/blog/morocco-desert-camp-what-its-really-like) for how camps differ." },
+      { q: "Do I need a 4x4 for this, and is the off-road section difficult?", a: "Yes, and it is included. The final approach to Chegaga is genuine off-road driving across stony desert, which is why this tour costs more than a Merzouga trip of the same length. Our drivers run it routinely; for passengers it is two to three bumpy hours, not a technical drive." },
+      { q: "What are the camp facilities out at Chegaga?", a: "Each tent has its own private bathroom, with proper beds and blankets, and dinner and breakfast are included. Everything is brought in by 4x4 across the reg, and that remoteness is the reason the night sky there is what it is. See [what a Sahara desert camp is actually like](/en/blog/morocco-desert-camp-what-its-really-like) for how camps differ." },
       { q: "How cold does it get at night?", a: "Around 12–18 °C on spring and autumn nights, and near freezing in midwinter. Blankets are provided, and a warm evening layer is worth packing in any season. If you are travelling between December and February, our [winter desert guide](/en/blog/morocco-desert-in-winter-guide) has the real temperatures and a packing list." },
+      { q: "Is it Erg Chegaga or Erg Chigaga?", a: "The same place. The name is written several ways in Latin letters, so maps, guidebooks and tour listings use Chegaga, Chigaga and sometimes Chegagua. All of them mean Morocco's largest sand sea, reached by about 60 km of piste from M'Hamid." },
     ],
     meetingPoint: { lat: 31.6295, lng: -7.9811, name: "Marrakech — your hotel or riad" },
     featured: true,
     brief: [
-      "Erg Chegaga is the wild alternative to Merzouga: there is no tarmac road to the dunes, no line of roadside hotels, and far fewer camps on the horizon. Day one drives roughly 460 km and 8 hours from Marrakech over the High Atlas via Aït Ben Haddou and the Draa Valley palm oases to the desert edge near Zagora and M'Hamid. Day two leaves the paved road behind for a 60 km off-road 4x4 crossing (3 to 4 hours) across stony hamada and dry riverbeds straight into dunes rising up to 120 m.",
+      "Erg Chegaga is the wild alternative to Merzouga: there is no tarmac road to the dunes, no line of roadside hotels, and far fewer camps on the horizon. Day one drives roughly 460 km and 8 hours from Marrakech over the High Atlas via Aït Ben Haddou and the Draa Valley palm oases to the desert edge near Zagora and M'Hamid. Day two leaves the paved road behind for a 60 km off-road 4x4 crossing (2 to 3 hours) across stony hamada and dry riverbeds straight into Morocco's largest sand sea, with dunes up to about 60 m high.",
       "Because the final stretch demands a real 4x4 and an experienced off-road driver, Erg Chegaga stays genuinely quiet even in peak spring and autumn months. The trade-off is distance and effort: both day one and day three are full ~460 km, 8-hour driving days across southern Morocco, so this trip rewards travellers who care more about solitude and wild desert scale than about short highway hops.",
       "Your private 4x4 stays with you throughout the 3 days for your party of 1 to 8 people. The trip includes one night in a guesthouse on day one, one night in a Berber desert camp at Erg Chegaga with private en-suite tent facilities and meals, camel treks in the dunes, mineral water and mint tea. Lunches on days one and three, travel insurance, optional quad biking near M'Hamid and optional tips are separate.",
       "Choose Erg Chegaga over Merzouga if getting off the tarmac and sleeping in a wide, uncrowded sea of sand is the whole reason you are crossing the Atlas. If you want easier tarmac access to the dunes, shorter driving days via the Todra Gorge, or a 4-day option with an Ouarzazate break, look at our Merzouga Erg Chebbi tours instead.",
     ],
-    seoTitle: "Private 3-Day Erg Chegaga Desert Tour",
+    seoTitle: "3-Day Erg Chegaga Tour from Marrakech",
     seoDescription:
-      "Morocco's most remote desert experience — 3 days from Marrakech to Erg Chegaga by 4x4, a night in a private Berber camp. From €281 pp for 5+.",
+      "Morocco's most remote desert experience — 3 days from Marrakech to Erg Chegaga by 4x4, a night in a camp tent with its own bathroom. From €281 pp for 5+.",
   },
   {
     id: "25",
@@ -2469,7 +2470,7 @@ export const TOURS: Tour[] = [
     highlights: [
       "Erg Chegaga — Morocco's most remote dune field, reached by 4x4",
       "Unique southern approach via Anti-Atlas foothills and Tata",
-      "A night in a Berber camp with no other camps in sight",
+      "A night in a Berber camp, with far fewer camps around than at Merzouga",
       "Draa Valley return — full 200 km oasis corridor",
       "Sunset and sunrise camel treks on vast, empty dunes",
       "Some of the darkest skies in North Africa for stargazing",
@@ -2503,7 +2504,7 @@ export const TOURS: Tour[] = [
         day: 2,
         meals: "B,D",
         stay: "Desert camp",
-        driving: "3–4 h (4x4)",
+        driving: "2–3 h (4x4)",
         distance: "≈70 km",
         stop: { name: "Erg Chegaga", lat: 29.841402, lng: -6.29299 },
         title: "4x4 Crossing into Erg Chegaga",
@@ -2529,9 +2530,9 @@ export const TOURS: Tour[] = [
     ],
     meetingPoint: { lat: 30.4278, lng: -9.5981, name: "Agadir — your hotel or riad" },
     featured: false,
-    seoTitle: "Private 3-Day Chegaga Tour, Agadir",
+    seoTitle: "3-Day Erg Chegaga Tour from Agadir",
     seoDescription:
-      "Morocco's most remote desert from Agadir — 3 days through the Anti-Atlas to Erg Chegaga via 4x4, a night in a private Berber camp. From €281 pp for 5+.",
+      "Morocco's most remote desert from Agadir — 3 days through the Anti-Atlas to Erg Chegaga via 4x4, a night in a Berber desert camp. From €281 pp for 5+.",
   },
   {
     id: "29",

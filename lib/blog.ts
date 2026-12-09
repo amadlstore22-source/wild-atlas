@@ -3120,7 +3120,7 @@ The mistake to avoid is booking Agafay expecting the Sahara. It is a fine trip o
     region: "sahara-south",
     readTime: 7,
     publishedAt: "2026-07-18",
-    updatedAt: "2026-10-31",
+    updatedAt: "2026-12-10",
     tags: ["Erg Chebbi", "Erg Chegaga", "Merzouga", "Sahara dunes", "Morocco desert"],
     seoTitle: "Erg Chebbi vs Erg Chegaga",
     seoDescription: "The difference between Morocco's two great sand seas — dune height, access, crowds and cost — and how to choose between Merzouga and Erg Chegaga.",
@@ -3165,7 +3165,7 @@ The defining feature is remoteness. The final approach is 4x4 across open desert
 | Area | ~170 km² | ~35 x 15 km (Morocco's largest erg) |
 | Dune character | Tall, sharply sculpted, up to ~150 m | Wider field, rolling |
 | Access | Surfaced road, short camel leg | 4x4 across open desert |
-| Getting there from Marrakech | ≈7 h to the Dades, then ≈5 h to the dunes | ≈8 h to M'Hamid, then 3–4 h by 4x4 |
+| Getting there from Marrakech | ≈7 h to the Dades, then ≈5 h to the dunes | ≈8 h to M'Hamid, then 2–3 h by 4x4 |
 | The drive back | ≈9 h, in one day | ≈8 h, in one day |
 | Our private 3-day price, each for two | [€380](/en/tours/sahara-3day-marrakech) | [€635](/en/tours/erg-chegaga-3day-marrakech) |
 | Other camps in sight | Several | Few to none |
@@ -6240,7 +6240,7 @@ any Moroccan operator keeps it with the people running the camp.
     region: "agadir-region",
     readTime: 7,
     publishedAt: "2026-08-01",
-    updatedAt: "2026-08-09",
+    updatedAt: "2026-12-10",
     tags: ["Sahara from Agadir cost", "Agadir desert tour price", "Erg Chegaga", "Foum Zguid", "desert tour from Agadir"],
     seoTitle: "Sahara Tour from Agadir Cost 2026",
     seoDescription:
@@ -6300,7 +6300,7 @@ From €1,037 solo, €319 each at four, and the only Agadir route that reaches 
 Dades Valley, a Berber camp at Erg Chebbi, and a hotel in Ouarzazate. Sunset and sunrise
 camel treks, mineral water and mint tea throughout, and a bilingual driver-guide.
 
-Erg Chebbi's dunes are higher and the erg is larger than Chegaga's. Whether that justifies
+Erg Chebbi's dunes are higher, though Chegaga is the larger sand sea. Whether that justifies
 the 4-day over the 2-day depends on how much a specific dune sea matters to you — both are real
 Sahara, and Chegaga is markedly quieter.
 
@@ -8803,7 +8803,7 @@ covers when that is worth doing and when it is not.`,
     region: "sahara-south",
     readTime: 11,
     publishedAt: "2026-08-26",
-    updatedAt: "2026-11-28",
+    updatedAt: "2026-12-10",
     tags: ["Sahara weather", "Merzouga temperature", "best time desert Morocco", "desert packing", "Erg Chebbi climate"],
     seoTitle: "How Cold Is the Sahara at Night? By Month",
     seoDescription:
@@ -8930,7 +8930,7 @@ Not sure which desert to choose? [Merzouga versus
 Zagora](/en/blog/merzouga-vs-zagora-which-desert-tour) compares the drives, the
 dunes and the cost.
 
-For the remote side of the Sahara, the [3-day Erg Chegaga expedition from Marrakech](/en/tours/erg-chegaga-3day-marrakech) leaves the last paved road at M'Hamid and crosses by 4x4 to dunes rising 120 m, from €635 per person for two.
+For the remote side of the Sahara, the [3-day Erg Chegaga expedition from Marrakech](/en/tours/erg-chegaga-3day-marrakech) leaves the last paved road at M'Hamid and crosses by 4x4 to Morocco's largest sand sea, from €635 per person for two.
 `,
   },
   {
@@ -9575,7 +9575,7 @@ otherwise spend the trip mildly disappointed and it is an expensive way to be.
     region: "sahara-south",
     readTime: 8,
     publishedAt: "2026-08-30",
-    updatedAt: "2026-10-01",
+    updatedAt: "2026-12-10",
     tags: ["Erg Chegaga cost", "Chegaga tour price", "remote Sahara Morocco", "Erg Chegaga vs Erg Chebbi", "camel trek cost"],
     seoTitle: "Erg Chegaga Tour Cost",
     seoDescription:
@@ -9584,8 +9584,8 @@ otherwise spend the trip mildly disappointed and it is an expensive way to be.
     faq: [
       { q: "How much does an Erg Chegaga tour cost?", a: "Our private 3-day trip from Marrakech is €635 per person for two, €425 at three, €336 at four and €281 at five. That is meaningfully more than a Merzouga tour of the same length, and the reason is access: the last 60 km to Chegaga is off-road, which needs a 4x4 and a driver who knows the route rather than a minibus on tarmac." },
       { q: "Why is Erg Chegaga more expensive than Merzouga?", a: "Because you cannot drive a minibus there. Erg Chebbi at Merzouga has a paved road to the dune edge and a large tourist infrastructure that spreads costs across high volume. Chegaga is reached by 60 km of piste, which requires a 4x4, more fuel, more time and a driver who can navigate it. You are paying for remoteness." },
-      { q: "Is Erg Chegaga better than Erg Chebbi?", a: "It is emptier. Chegaga is a wider, wilder sand sea with no quad bikes, no coach parties and often no other camp in sight, while Erg Chebbi has hotels along the dune edge and busy sunset viewpoints. Chebbi's dunes are marginally taller and much easier to reach. Choose Chegaga for solitude, Chebbi for convenience - see [Erg Chebbi vs Erg Chegaga](/en/blog/erg-chebbi-vs-erg-chegaga)." },
-      { q: "How long do you need for Erg Chegaga?", a: "Three days minimum from Marrakech, because the drive is roughly 550 km plus the off-road section. Two days is not realistic and any operator selling it is cutting the desert night down to a few hours. For a proper immersion, the 8-day Draa Valley camel trek walks in rather than driving." },
+      { q: "Is Erg Chegaga better than Erg Chebbi?", a: "It is emptier. Chegaga is a wider, wilder sand sea with no quad bikes, no coach parties and often no other camp in sight, while Erg Chebbi has hotels along the dune edge and busy sunset viewpoints. Chebbi's dunes are taller (about 150 m against about 60 m) and much easier to reach. Choose Chegaga for solitude, Chebbi for convenience - see [Erg Chebbi vs Erg Chegaga](/en/blog/erg-chebbi-vs-erg-chegaga)." },
+      { q: "How long do you need for Erg Chegaga?", a: "Three days minimum from Marrakech, because the drive is roughly 450 km plus the off-road section. Two days is not realistic and any operator selling it is cutting the desert night down to a few hours. For a proper immersion, the 8-day Draa Valley camel trek walks in rather than driving." },
       { q: "What does an 8-day Chegaga camel trek cost?", a: "Our 8-day trek down the Draa Valley to M'hamid is €1,352 per person for two, €1,056 at three and €909 at four. That covers eight days of walking with camels carrying the kit, all camps, all meals, the guide and the cameleers - it is a genuine expedition rather than a drive with a camp at the end." },
       { q: "How far is Erg Chegaga from Marrakech?", a: "About 450 km by road to M'hamid, where the tarmac ends, which is a full day's drive of around 8 hours over the High Atlas. From there it is roughly 60 km off-road by 4x4 to the dunes. That is why our [Erg Chegaga trip from Marrakech](/en/tours/erg-chegaga-3day-marrakech) takes three days, from €635 per person for two." },
     ],
@@ -9616,7 +9616,7 @@ are no signs. Every one of those is a real cost, and together they are the price
 
 ## The trade you are making
 
-Erg Chebbi is easier and cheaper, and its dunes are marginally taller. What it is not is
+Erg Chebbi is easier and cheaper, and its dunes are taller. What it is not is
 quiet. There are hotels along the dune edge, quad bikes in the afternoons, and a crowd at
 the popular sunset ridge.
 
@@ -9640,7 +9640,7 @@ having crossed the ground rather than been delivered to it.
 
 ## Do not compress it
 
-Chegaga does not fit into two days from Marrakech. The drive alone is roughly 550 km each
+Chegaga does not fit into two days from Marrakech. The drive alone is roughly 450 km each
 way plus the piste. Anyone selling a two-day Chegaga trip is either cutting the desert
 night to a couple of hours or quietly taking you to Zagora instead - which is a perfectly
 good trip, at [a third of the price](/en/tours/shared-zagora-2day-marrakech), but it is not
@@ -12404,7 +12404,7 @@ For the rest of the drive, read our guide to the [Todra Gorge](/en/blog/todra-go
     region: "sahara-south",
     readTime: 6,
     publishedAt: "2026-12-09",
-    updatedAt: "2026-12-09",
+    updatedAt: "2026-12-10",
     tags: ["how many days in the Sahara", "Sahara tour length", "Merzouga", "Zagora", "Erg Chegaga", "desert tour from Marrakech"],
     seoTitle: "How Many Days for the Sahara in Morocco?",
     seoDescription:
@@ -12441,7 +12441,7 @@ Hours on the road are taken from each trip's itinerary. Prices are per person wh
 | [Zagora, private](/en/tours/zagora-2day-marrakech) | 2 | ≈7 h, ≈7 h | 1 | [€195](/en/tours/zagora-2day-marrakech) |
 | [Merzouga stargazing](/en/tours/merzouga-stargazing-desert-tour) | 2 | ≈8 h, ≈8 h | 1 | [€260](/en/tours/merzouga-stargazing-desert-tour) |
 | [Merzouga, 3 days](/en/tours/sahara-3day-marrakech) | 3 | ≈7 h, ≈5 h, ≈9 h | 1 | [€380](/en/tours/sahara-3day-marrakech) |
-| [Erg Chegaga](/en/tours/erg-chegaga-3day-marrakech) | 3 | ≈8 h, 3–4 h by 4x4, ≈8 h | 1 | [€635](/en/tours/erg-chegaga-3day-marrakech) |
+| [Erg Chegaga](/en/tours/erg-chegaga-3day-marrakech) | 3 | ≈8 h, 2–3 h by 4x4, ≈8 h | 1 | [€635](/en/tours/erg-chegaga-3day-marrakech) |
 | [Merzouga, 4 days](/en/tours/desert-4day-marrakech) | 4 | ≈5 h, ≈4 h, ≈5 h, ≈4 h | 1 | [€526](/en/tours/desert-4day-marrakech) |
 | [Chegaga camel trek](/en/tours/chegaga-camel-trek-8day) | 8 | 8–9 h in, 7–8 h out, walking in between | 5 | [€1,352](/en/tours/chegaga-camel-trek-8day) |
 
@@ -12488,7 +12488,7 @@ compares the two deserts in detail.
 Erg Chegaga lies further south, past the end of the paved road at M'Hamid. The
 [3-day Erg Chegaga trip](/en/tours/erg-chegaga-3day-marrakech) drives about 8 hours
 on the first day, through the Draa Valley to a hotel night in M'Hamid, then crosses
-open desert by 4x4 for 3 to 4 hours to a camp in the dunes. The third day is about
+open desert by 4x4 for 2 to 3 hours to a camp in the dunes. The third day is about
 8 hours back to Marrakech. It is the one to choose if you want fewer camps in sight,
 and it costs €635 per person for two. [Erg Chebbi vs Erg Chegaga](/en/blog/erg-chebbi-vs-erg-chegaga)
 sets the two dune fields side by side.

@@ -684,7 +684,7 @@ L'errore da evitare è prenotare Agafay aspettandosi il Sahara. È un ottimo via
     region: "sahara-south",
     readTime: 7,
     publishedAt: "2026-07-18",
-    updatedAt: "2026-10-31",
+    updatedAt: "2026-12-10",
     tags: ["Erg Chebbi", "Erg Chegaga", "Merzouga", "dune del Sahara", "deserto Marocco"],
     seoTitle: "Erg Chebbi vs Erg Chegaga",
     seoDescription: "La differenza tra i due grandi mari di sabbia del Marocco — altezza delle dune, accesso, folla e costo — e come scegliere tra Merzouga ed Erg Chegaga.",
@@ -729,7 +729,7 @@ La caratteristica distintiva è la remotezza. L'avvicinamento finale è in 4x4 a
 | Area | ~170 km² | ~35 x 15 km (il più grande erg del Marocco) |
 | Carattere delle dune | Alte, nettamente scolpite, fino a ~150 m | Campo più ampio, ondulato |
 | Accesso | Strada asfaltata, breve tratto in cammello | 4x4 attraverso il deserto aperto |
-| Come arrivarci da Marrakech | ≈7 h fino al Dadès, poi ≈5 h fino alle dune | ≈8 h fino a M'Hamid, poi 3–4 h in 4x4 |
+| Come arrivarci da Marrakech | ≈7 h fino al Dadès, poi ≈5 h fino alle dune | ≈8 h fino a M'Hamid, poi 2–3 h in 4x4 |
 | Il ritorno | ≈9 h, in un giorno | ≈8 h, in un giorno |
 | Il nostro prezzo privato di 3 giorni, a testa in due | [380 €](/it/tours/tour-deserto-3-giorni-marrakech) | [635 €](/it/tours/erg-chegaga-3-giorni-marrakech) |
 | Altri campi in vista | Diversi | Pochi o nessuno |
@@ -3768,7 +3768,7 @@ avanti il campo.
     region: "agadir-region",
     readTime: 7,
     publishedAt: "2026-08-01",
-    updatedAt: "2026-08-01",
+    updatedAt: "2026-12-10",
     tags: ["prezzo Sahara da Agadir", "tour deserto Agadir", "Erg Chegaga", "Foum Zguid", "escursione deserto Agadir"],
     seoTitle: "Prezzo tour nel Sahara da Agadir 2026",
     seoDescription:
@@ -3831,7 +3831,7 @@ nella valle del Dades, un campo berbero all'Erg Chebbi e un hotel a Ouarzazate. 
 cammello al tramonto e all'alba, acqua minerale e tè alla menta per tutto il viaggio, e un
 autista-guida bilingue.
 
-Le dune dell'Erg Chebbi sono più alte e l'erg è più vasto di quello di Chegaga. Che questo
+Le dune dell'Erg Chebbi sono più alte, ma Chegaga è il mare di sabbia più grande. Che questo
 giustifichi quello di 4 giorni rispetto a quello di 2 giorni dipende da quanto ti importi di un
 mare di dune specifico: entrambi sono Sahara vero, e Chegaga è nettamente più tranquillo.
 
@@ -6288,7 +6288,7 @@ Se il vostro viaggio attraversa il paese, forse non serve tornare al punto di pa
     region: "sahara-south",
     readTime: 11,
     publishedAt: "2026-08-26",
-    updatedAt: "2026-10-31",
+    updatedAt: "2026-12-10",
     tags: ["clima Sahara", "temperatura Merzouga", "quando andare deserto Marocco", "cosa portare deserto", "clima Erg Chebbi"],
     seoTitle: "Clima del deserto del Sahara in Marocco",
     seoDescription:
@@ -6404,7 +6404,7 @@ Non sai quale deserto scegliere?
 [Merzouga o Zagora](/it/blog/merzouga-vs-zagora-which-desert-tour) confronta i
 tragitti, le dune e il costo.
 
-Per il Sahara più remoto, la [spedizione di 3 giorni all'Erg Chegaga da Marrakech](/it/tours/erg-chegaga-3-giorni-marrakech) lascia l'ultima strada asfaltata a M'Hamid e attraversa in 4x4 fino a dune alte 120 m, da 635 € a persona in due.
+Per il Sahara più remoto, la [spedizione di 3 giorni all'Erg Chegaga da Marrakech](/it/tours/erg-chegaga-3-giorni-marrakech) lascia l'ultima strada asfaltata a M'Hamid e attraversa in 4x4 fino al più grande mare di sabbia del Marocco, da 635 € a persona in due.
 `,
   },
   {
@@ -8507,7 +8507,7 @@ delusi, ed è un modo costoso di esserlo.
     region: "sahara-south",
     readTime: 8,
     publishedAt: "2026-08-30",
-    updatedAt: "2026-10-03",
+    updatedAt: "2026-12-10",
     tags: ["prezzo Erg Chegaga", "prezzo tour Chegaga", "Sahara remoto Marocco", "Erg Chegaga o Erg Chebbi", "costo trekking in cammello"],
     seoTitle: "Tour all'Erg Chegaga: prezzi",
     seoDescription:
@@ -8516,8 +8516,8 @@ delusi, ed è un modo costoso di esserlo.
     faq: [
       { q: "Quanto costa un tour all'Erg Chegaga?", a: "Il nostro viaggio privato di 3 giorni da Marrakech costa 635 € a persona in due, 425 € in tre, 336 € in quattro e 281 € in cinque. È sensibilmente più di un tour a Merzouga della stessa durata, e il motivo è l'accesso: gli ultimi 60 km fino a Chegaga sono fuoristrada, e servono un 4x4 e un autista che conosca il percorso, non un minibus sull'asfalto." },
       { q: "Perché l'Erg Chegaga costa più di Merzouga?", a: "Perché non ci si arriva in minibus. L'Erg Chebbi a Merzouga ha una strada asfaltata fino al bordo delle dune e una grande infrastruttura turistica che distribuisce i costi su volumi elevati. Chegaga si raggiunge con 60 km di pista, che richiedono un 4x4, più carburante, più tempo e un autista capace di orientarsi. State pagando l'isolamento." },
-      { q: "L'Erg Chegaga è meglio dell'Erg Chebbi?", a: "È più vuoto. Chegaga è un mare di sabbia più ampio e selvaggio, senza quad, senza pullman e spesso senza nessun altro campo in vista, mentre l'Erg Chebbi ha hotel lungo il bordo delle dune e punti panoramici affollati al tramonto. Le dune del Chebbi sono leggermente più alte e molto più facili da raggiungere. Scegliete Chegaga per la solitudine, Chebbi per la comodità: vedi [Erg Chebbi o Erg Chegaga](/it/blog/erg-chebbi-vs-erg-chegaga)." },
-      { q: "Quanto tempo serve per l'Erg Chegaga?", a: "Almeno tre giorni da Marrakech, perché la strada è di circa 550 km più il tratto fuoristrada. Due giorni non sono realistici, e qualunque operatore li venda riduce la notte nel deserto a poche ore. Per un'immersione vera, il trekking in cammello di 8 giorni nella valle del Draa ci arriva a piedi invece che in auto." },
+      { q: "L'Erg Chegaga è meglio dell'Erg Chebbi?", a: "È più vuoto. Chegaga è un mare di sabbia più ampio e selvaggio, senza quad, senza pullman e spesso senza nessun altro campo in vista, mentre l'Erg Chebbi ha hotel lungo il bordo delle dune e punti panoramici affollati al tramonto. Le dune del Chebbi sono più alte (circa 150 m contro circa 60 m) e molto più facili da raggiungere. Scegliete Chegaga per la solitudine, Chebbi per la comodità: vedi [Erg Chebbi o Erg Chegaga](/it/blog/erg-chebbi-vs-erg-chegaga)." },
+      { q: "Quanto tempo serve per l'Erg Chegaga?", a: "Almeno tre giorni da Marrakech, perché la strada è di circa 450 km più il tratto fuoristrada. Due giorni non sono realistici, e qualunque operatore li venda riduce la notte nel deserto a poche ore. Per un'immersione vera, il trekking in cammello di 8 giorni nella valle del Draa ci arriva a piedi invece che in auto." },
       { q: "Quanto costa un trekking in cammello di 8 giorni verso Chegaga?", a: "Il nostro trekking di 8 giorni lungo la valle del Draa fino a M'hamid costa 1.352 € a persona in due, 1.056 € in tre e 909 € in quattro. Comprende otto giorni di cammino con i cammelli che portano l'attrezzatura, tutti i campi, tutti i pasti, la guida e i cammellieri: è una vera spedizione, non un viaggio in auto con un campo alla fine." },
       { q: "Quanto dista l'Erg Chegaga da Marrakech?", a: "Circa 450 km di strada fino a M'hamid, dove finisce l'asfalto: una giornata intera di guida di circa 8 ore attraverso l'Alto Atlante. Da lì restano circa 60 km fuoristrada in 4x4 fino alle dune. Per questo il nostro [viaggio all'Erg Chegaga da Marrakech](/it/tours/erg-chegaga-3-giorni-marrakech) dura tre giorni, da 635 € a persona in due." },
     ],
@@ -8548,7 +8548,7 @@ e insieme spiegano la differenza di prezzo.
 
 ## Lo scambio che fate
 
-L'Erg Chebbi è più facile e più economico, e le sue dune sono leggermente più alte. Quello che
+L'Erg Chebbi è più facile e più economico, e le sue dune sono più alte. Quello che
 non è, è tranquillo. Ci sono hotel lungo il bordo delle dune, quad nel pomeriggio e folla sul
 crinale più popolare al tramonto.
 
@@ -8573,7 +8573,7 @@ aver attraversato il terreno, invece di esservi stati portati.
 
 ## Non comprimetelo
 
-Chegaga non sta in due giorni da Marrakech. La sola strada è di circa 550 km per tratta più la
+Chegaga non sta in due giorni da Marrakech. La sola strada è di circa 450 km per tratta più la
 pista. Chi vende un viaggio di due giorni a Chegaga o riduce la notte nel deserto a un paio
 d'ore o vi porta di nascosto a Zagora: un ottimo viaggio, a
 [un terzo del prezzo](/it/tours/deserto-zagora-2-giorni-condiviso), ma non è questo.
@@ -9763,7 +9763,7 @@ Per il resto del percorso, leggete la nostra guida alla [gola del Todra](/it/blo
     region: "sahara-south",
     readTime: 6,
     publishedAt: "2026-12-09",
-    updatedAt: "2026-12-09",
+    updatedAt: "2026-12-10",
     tags: ["quanti giorni Sahara", "durata tour deserto", "Merzouga", "Zagora", "Erg Chegaga", "deserto da Marrakech"],
     seoTitle: "Quanti giorni per il Sahara in Marocco?",
     seoDescription:
@@ -9800,7 +9800,7 @@ Le ore di strada vengono dall'itinerario di ogni viaggio. I prezzi sono a person
 | [Zagora, privato](/it/tours/tour-zagora-2-giorni-marrakech) | 2 | ≈7 h, ≈7 h | 1 | [195 €](/it/tours/tour-zagora-2-giorni-marrakech) |
 | [Notte stellata a Merzouga](/it/tours/notte-stellata-merzouga) | 2 | ≈8 h, ≈8 h | 1 | [260 €](/it/tours/notte-stellata-merzouga) |
 | [Merzouga, 3 giorni](/it/tours/tour-deserto-3-giorni-marrakech) | 3 | ≈7 h, ≈5 h, ≈9 h | 1 | [380 €](/it/tours/tour-deserto-3-giorni-marrakech) |
-| [Erg Chegaga](/it/tours/erg-chegaga-3-giorni-marrakech) | 3 | ≈8 h, 3–4 h in 4x4, ≈8 h | 1 | [635 €](/it/tours/erg-chegaga-3-giorni-marrakech) |
+| [Erg Chegaga](/it/tours/erg-chegaga-3-giorni-marrakech) | 3 | ≈8 h, 2–3 h in 4x4, ≈8 h | 1 | [635 €](/it/tours/erg-chegaga-3-giorni-marrakech) |
 | [Merzouga, 4 giorni](/it/tours/tour-deserto-4-giorni-marrakech) | 4 | ≈5 h, ≈4 h, ≈5 h, ≈4 h | 1 | [526 €](/it/tours/tour-deserto-4-giorni-marrakech) |
 | [Trekking con cammelli al Chegaga](/it/tours/trek-cammelli-chegaga-8-giorni) | 8 | 8–9 h all'andata, 7–8 h al ritorno, a piedi in mezzo | 5 | [1.352 €](/it/tours/trek-cammelli-chegaga-8-giorni) |
 
@@ -9848,7 +9848,7 @@ confronta i due deserti nel dettaglio.
 L'Erg Chegaga si trova più a sud, oltre la fine della strada asfaltata a M'Hamid. Il
 [viaggio di 3 giorni all'Erg Chegaga](/it/tours/erg-chegaga-3-giorni-marrakech) guida
 circa 8 ore il primo giorno, lungo la valle del Draa fino a una notte in hotel a
-M'Hamid, poi attraversa il deserto aperto in 4x4 per 3-4 ore fino a un campo tra le
+M'Hamid, poi attraversa il deserto aperto in 4x4 per 2-3 ore fino a un campo tra le
 dune. Il terzo giorno servono circa 8 ore per tornare a Marrakech. È quello da
 scegliere se vuole meno campi in vista, e costa 635 € a persona in due.
 [Erg Chebbi o Erg Chegaga](/it/blog/erg-chebbi-vs-erg-chegaga) mette a confronto i

@@ -317,7 +317,7 @@ export const TOURS: Tour[] = [
   {
     id: "2",
     slug: "sahara-3day-marrakech",
-    relatedPosts: ["3-day-sahara-tour-cost-marrakech", "3-day-vs-4-day-sahara-tour-marrakech", "agafay-vs-merzouga-vs-zagora", "stairway-to-heaven-land-art-erfoud", "what-to-pack-desert-tour-morocco", "sahara-desert-morocco-what-to-expect", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide", "morocco-desert-tour-older-travellers", "morocco-film-locations-tour"],
+    relatedPosts: ["3-day-sahara-tour-cost-marrakech", "3-day-vs-4-day-sahara-tour-marrakech", "how-many-days-sahara-desert-morocco", "agafay-vs-merzouga-vs-zagora", "stairway-to-heaven-land-art-erfoud", "what-to-pack-desert-tour-morocco", "sahara-desert-morocco-what-to-expect", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide", "morocco-desert-tour-older-travellers", "morocco-film-locations-tour"],
     title: "Marrakech to Merzouga — 3-Day Desert Tour",
     category: "desert",
     origin: "marrakech",
@@ -1857,7 +1857,7 @@ export const TOURS: Tour[] = [
   {
     id: "23",
     slug: "zagora-2day-marrakech",
-    relatedPosts: ["zagora-desert-guide", "merzouga-vs-zagora-which-desert-tour", "what-to-pack-desert-tour-morocco", "morocco-desert-camp-what-its-really-like", "morocco-desert-tour-older-travellers"],
+    relatedPosts: ["zagora-desert-guide", "how-many-days-sahara-desert-morocco", "merzouga-vs-zagora-which-desert-tour", "what-to-pack-desert-tour-morocco", "morocco-desert-camp-what-its-really-like", "morocco-desert-tour-older-travellers"],
     title: "Marrakech to Zagora — 2-Day Desert Tour",
     category: "desert",
     origin: "marrakech",
@@ -1960,7 +1960,7 @@ export const TOURS: Tour[] = [
   {
     id: "24",
     slug: "erg-chegaga-3day-marrakech",
-    relatedPosts: ["erg-chebbi-vs-erg-chegaga", "morocco-camel-trek-sahara-guide", "luxury-vs-standard-desert-camp-morocco", "erg-chegaga-tour-cost", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide"],
+    relatedPosts: ["erg-chebbi-vs-erg-chegaga", "how-many-days-sahara-desert-morocco", "morocco-camel-trek-sahara-guide", "luxury-vs-standard-desert-camp-morocco", "erg-chegaga-tour-cost", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide"],
     title: "Erg Chegaga from Marrakech — 3-Day Remote Desert Expedition",
     category: "desert",
     origin: "marrakech",
@@ -2082,7 +2082,7 @@ export const TOURS: Tour[] = [
   {
     id: "25",
     slug: "desert-4day-marrakech",
-    relatedPosts: ["how-much-does-a-morocco-desert-tour-cost", "3-day-vs-4-day-sahara-tour-marrakech", "ait-benhaddou-guide", "stairway-to-heaven-land-art-erfoud", "todra-gorge-guide", "dades-valley-gorges-guide", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide", "morocco-desert-tour-older-travellers", "morocco-film-locations-tour"],
+    relatedPosts: ["how-much-does-a-morocco-desert-tour-cost", "3-day-vs-4-day-sahara-tour-marrakech", "how-many-days-sahara-desert-morocco", "ait-benhaddou-guide", "stairway-to-heaven-land-art-erfoud", "todra-gorge-guide", "dades-valley-gorges-guide", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide", "morocco-desert-tour-older-travellers", "morocco-film-locations-tour"],
     title: "Marrakech Desert Grand Tour — 4 Days",
     category: "desert",
     origin: "marrakech",
@@ -3595,7 +3595,7 @@ export const TOURS: Tour[] = [
   {
     id: "35",
     slug: "merzouga-stargazing-desert-tour",
-    relatedPosts: ["merzouga-travel-guide", "sahara-desert-facts", "luxury-vs-standard-desert-camp-morocco", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide"],
+    relatedPosts: ["merzouga-travel-guide", "how-many-days-sahara-desert-morocco", "sahara-desert-facts", "luxury-vs-standard-desert-camp-morocco", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide"],
     brief: [
       "This is the shortest way from Marrakech to a properly dark desert sky. After the sunset camel trek and dinner, the evening is yours at camp under one of the darkest skies in North Africa. There is no telescope and no guided session; on a clear night you do not need either, because the Milky Way, the brighter planets and the constellations are all there to the naked eye.",
       "The reason it works at Erg Chebbi specifically is distance from anything electric. There is no city glow in any direction, so the Milky Way is visible to the naked eye on a clear night — not as a faint smudge but as a structure across the sky. That is rarer than people expect; most of Europe has nowhere left that dark.",
@@ -4562,7 +4562,7 @@ export const TOURS: Tour[] = [
   {
     id: "44",
     slug: "shared-merzouga-3day-marrakech",
-    relatedPosts: ["private-vs-shared-desert-tour-morocco", "merzouga-travel-guide", "what-to-pack-desert-tour-morocco", "3-day-sahara-tour-cost-marrakech", "merzouga-3-day-tour-cost", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide"],
+    relatedPosts: ["private-vs-shared-desert-tour-morocco", "how-many-days-sahara-desert-morocco", "merzouga-travel-guide", "what-to-pack-desert-tour-morocco", "3-day-sahara-tour-cost-marrakech", "merzouga-3-day-tour-cost", "morocco-desert-camp-what-its-really-like", "morocco-desert-in-winter-guide"],
     title: "Merzouga Desert from Marrakech — 3-Day Shared Tour",
     category: "desert",
     origin: "marrakech",
@@ -4661,7 +4661,7 @@ export const TOURS: Tour[] = [
   {
     id: "45",
     slug: "shared-zagora-2day-marrakech",
-    relatedPosts: ["private-vs-shared-desert-tour-morocco", "zagora-desert-guide", "merzouga-vs-zagora-which-desert-tour", "what-to-pack-desert-tour-morocco", "zagora-2-day-tour-cost", "morocco-desert-camp-what-its-really-like"],
+    relatedPosts: ["private-vs-shared-desert-tour-morocco", "how-many-days-sahara-desert-morocco", "zagora-desert-guide", "merzouga-vs-zagora-which-desert-tour", "what-to-pack-desert-tour-morocco", "zagora-2-day-tour-cost", "morocco-desert-camp-what-its-really-like"],
     brief: [
       "Zagora is the closest desert overnight to Marrakech, and that is the entire reason to choose it. The route runs over the Tizi n'Tichka pass, past Aït Ben Haddou and Ouarzazate, into the Draa Valley palm groves, then a camel ride into the dunes for dinner, drumming and a night at camp. Day two returns the same way. Roughly 360 km and about 8 hours each way.",
       "Be honest with yourself about the dunes before booking. Zagora's are small — nothing like the 150-metre walls at Erg Chebbi — because Zagora is a desert town with sand rather than a great erg. That is the trade you are making for a trip that fits in two days instead of three or four. People who go expecting Lawrence of Arabia are disappointed; people who go knowing this is the short version enjoy it.",

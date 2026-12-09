@@ -29,6 +29,7 @@ const BLOG_TO_EN: Record<string, Record<string, string>> = {
   fr: {
     "fes-ou-marrakech": "fes-or-marrakech-which-to-visit",
     "escalier-celeste-erfoud": "stairway-to-heaven-land-art-erfoud",
+    "combien-de-jours-desert-sahara-maroc": "how-many-days-sahara-desert-morocco",
     "comparatif-treks-toubkal": "toubkal-treks-compared-which-route",
     "meteo-erg-chebbi-par-mois": "erg-chebbi-weather-by-month",
     "volubilis-ruines-romaines": "volubilis-roman-ruins-guide",
@@ -84,6 +85,7 @@ const BLOG_TO_EN: Record<string, Record<string, string>> = {
   es: {
     "fez-o-marrakech": "fes-or-marrakech-which-to-visit",
     "escalera-celeste-erfoud": "stairway-to-heaven-land-art-erfoud",
+    "cuantos-dias-desierto-sahara-marruecos": "how-many-days-sahara-desert-morocco",
     "comparativa-treks-toubkal": "toubkal-treks-compared-which-route",
     "clima-erg-chebbi-por-meses": "erg-chebbi-weather-by-month",
     "volubilis-ruinas-romanas": "volubilis-roman-ruins-guide",
@@ -139,6 +141,7 @@ const BLOG_TO_EN: Record<string, Record<string, string>> = {
   de: {
     "fes-oder-marrakesch": "fes-or-marrakech-which-to-visit",
     "himmelstreppe-erfoud": "stairway-to-heaven-land-art-erfoud",
+    "wie-viele-tage-sahara-marokko": "how-many-days-sahara-desert-morocco",
     "toubkal-touren-vergleich": "toubkal-treks-compared-which-route",
     "wetter-erg-chebbi-merzouga": "erg-chebbi-weather-by-month",
     "volubilis-roemische-ruinen": "volubilis-roman-ruins-guide",
@@ -194,6 +197,7 @@ const BLOG_TO_EN: Record<string, Record<string, string>> = {
   it: {
     "fes-o-marrakech": "fes-or-marrakech-which-to-visit",
     "scala-celeste-erfoud": "stairway-to-heaven-land-art-erfoud",
+    "quanti-giorni-deserto-sahara-marocco": "how-many-days-sahara-desert-morocco",
     "confronto-trek-toubkal": "toubkal-treks-compared-which-route",
     "meteo-erg-chebbi-mese-per-mese": "erg-chebbi-weather-by-month",
     "volubilis-rovine-romane": "volubilis-roman-ruins-guide",

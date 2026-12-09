@@ -1,6 +1,7 @@
 import { describe, it, expect } from "vitest";
 import { blogPostsFor } from "@/lib/blog-i18n";
 import { TOURS } from "@/lib/tours";
+import { toursFor } from "@/lib/tours-i18n";
 
 /**
  * THE INCIDENT (found 2026-12-09, while writing answer boxes for the AI
@@ -38,6 +39,16 @@ const pricesOf = new Map(
   }),
 );
 
+// Translated posts link tours by their localized URL segment (/fr/tours/
+// circuit-desert-3-jours-marrakech); resolve it to the English slug the prices
+// are keyed on, or those links would be skipped as "unknown".
+const englishSlug = new Map(
+  LOCALES.map((lang) => [
+    lang,
+    new Map(toursFor(lang).flatMap((t) => [[t.slug, t.slug], ...(t.localizedSlug ? [[t.localizedSlug, t.slug]] : [])] as [string, string][])),
+  ]),
+);
+
 const num = (s: string) => Number(s.replace(/[.,\s  ]/g, ""));
 // "€313", "€ 313", "313 €", "313 يورو", optionally after "from"/"ab"/"dès"/"desde"/"da"/"à partir de".
 const PRICE = String.raw`(?:€\s?(\d[\d.,   ]*\d|\d)|(\d[\d.,   ]*\d|\d)\s?(?:€|يورو))`;
@@ -53,7 +64,8 @@ describe("blog prices tied to a tour", () => {
       for (const post of blogPostsFor(lang)) {
         const text = [post.content, ...(post.faq ?? []).map((f) => f.a)].join("\n");
         for (const m of text.matchAll(PRICE_LINK)) {
-          const [label, a, b, slug] = [m[0], m[1], m[2], m[3]];
+          const [label, a, b] = [m[0], m[1], m[2]];
+          const slug = englishSlug.get(lang)!.get(m[3]) ?? m[3];
           const ok = pricesOf.get(slug);
           if (!ok) continue; // unknown slug: the dead-link tests own that
           checked++;
@@ -61,7 +73,7 @@ describe("blog prices tied to a tour", () => {
         }
         for (const line of post.content.split(/\r?\n/)) {
           if (!line.trim().startsWith("|")) continue;
-          const tours = [...new Set([...line.matchAll(TOUR_LINK)].map((m) => m[1]))];
+          const tours = [...new Set([...line.matchAll(TOUR_LINK)].map((m) => englishSlug.get(lang)!.get(m[1]) ?? m[1]))];
           if (tours.length !== 1 || !pricesOf.has(tours[0])) continue;
           const ok = pricesOf.get(tours[0])!;
           for (const cell of line.split("|").map((c) => c.trim())) {

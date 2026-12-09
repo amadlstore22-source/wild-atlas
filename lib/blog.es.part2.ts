@@ -8818,7 +8818,7 @@ que retenga el calor.
       { q: "¿Se pasa más tiempo en el desierto con el tour de 4 días?", a: "No. Los dos tours pasan una noche en el campamento, con la llegada en dromedario al atardecer y el amanecer sobre las dunas a la mañana siguiente. El día extra se pasa en el camino de vuelta, con una noche en Uarzazate y una segunda parada, por la mañana, en Aït Ben Haddou." },
       { q: "¿Cuánto dura el viaje de vuelta de Merzouga a Marrakech?", a: "Unos 560 km. En nuestro [tour de 3 días](/es/tours/tour-desierto-3-dias-marrakech) se hace en un día de unas nueve horas, hacia el oeste por Alnif y Tazarine, Uarzazate y de nuevo el Tizi n'Tichka. El [tour de 4 días](/es/tours/tour-desierto-4-dias-marrakech) lo parte en unas cinco horas hasta Uarzazate y unas cuatro al día siguiente." },
       { q: "¿Cuánto más cuesta el tour de 4 días?", a: "Para dos personas, 526 € cada una en lugar de 380 €: 292 € más para la pareja. La diferencia se reduce cuando el grupo crece, hasta 51 € por persona a partir de cuatro y 40 € a partir de seis. Lo que se paga de más es la noche de hotel en Uarzazate con cena y desayuno, y el día extra de vehículo y conductor-guía." },
-      { q: "¿Se puede ir al Sáhara desde Marrakech en dos días?", a: "A Merzouga no: está a unos 560 km en cada sentido, y por eso el viaje más corto hasta allí es de tres días. En dos días el desierto realista es Zagora, con nuestro [tour compartido de 2 días a Zagora](/es/tours/desierto-zagora-2-dias-compartido). Sus dunas son más pequeñas; comparamos los dos en [Merzouga o Zagora](/es/blog/merzouga-vs-zagora-which-desert-tour)." },
+      { q: "¿Se puede ir al Sáhara desde Marrakech en dos días?", a: "Solo con dos días largos de carretera: Merzouga está a unos 560 km en cada sentido, y nuestro [viaje de 2 días bajo las estrellas](/es/tours/noche-estrellas-merzouga) conduce unas 8 horas cada día, así que [recomendamos tres días](/es/blog/cuantos-dias-desierto-sahara-marruecos). En dos días el desierto más cómodo es Zagora, con nuestro [tour compartido de 2 días a Zagora](/es/tours/desierto-zagora-2-dias-compartido). Sus dunas son más pequeñas; comparamos los dos en [Merzouga o Zagora](/es/blog/merzouga-vs-zagora-which-desert-tour)." },
       { q: "¿Cuál es mejor con niños o con viajeros mayores?", a: "El de cuatro días. Lo que cansa es el día más largo, no el desierto. Para familias tenemos un [tour familiar de 4 días al desierto](/es/tours/tour-desierto-familia-4-dias) por la misma carretera, con unas cinco horas de coche el primer día y unas cuatro en cada uno de los otros tres. Para viajeros mayores, ver [el desierto para viajeros mayores](/es/blog/circuito-desierto-marruecos-mayores)." },
     ],
     content: `
@@ -9223,7 +9223,7 @@ aborde en la calle.
     region: "imperial-cities",
     readTime: 8,
     publishedAt: "2026-11-15",
-    updatedAt: "2026-11-15",
+    updatedAt: "2026-12-09",
     tags: ["3 días en Marrakech", "itinerario Marrakech", "qué hacer en Marrakech", "excursiones desde Marrakech", "desierto de Agafay"],
     seoTitle: "3 días en Marrakech: el plan día a día",
     seoDescription: "La medina con un guía local, una mañana gastronómica, el atardecer en Agafay y un día fuera de la ciudad: 3 días en Marrakech, con horarios y precios.",
@@ -9273,7 +9273,7 @@ Comparamos el Agafay con las dunas de verdad en [Agafay, Merzouga o Zagora](/es/
 
 ## Si tienes más de tres días
 
-El Sáhara es lo único que no se puede hacer desde Marrakech en un día. Las grandes dunas del Erg Chebbi en Merzouga están a unos 560 km, y por eso el viaje más corto dura tres días: nuestro [tour de 3 días](/es/tours/tour-desierto-3-dias-marrakech) cruza el Atlas, para en Aït Ben Haddou y pasa una noche en un campamento entre las dunas. Si te preocupa el largo viaje de vuelta, [3 o 4 días](/es/blog/tour-sahara-3-o-4-dias-marrakech) compara los dos. Con solo dos días, Zagora es la noche en el desierto realista, con nuestro [tour privado de 2 días a Zagora](/es/tours/tour-zagora-2-dias-marrakech) o [el compartido](/es/tours/desierto-zagora-2-dias-compartido).
+El Sáhara es lo único que no se puede hacer desde Marrakech en un día. Las grandes dunas del Erg Chebbi en Merzouga están a unos 560 km, y por eso [tres días es el viaje más corto que recomendamos](/es/blog/cuantos-dias-desierto-sahara-marruecos): nuestro [tour de 3 días](/es/tours/tour-desierto-3-dias-marrakech) cruza el Atlas, para en Aït Ben Haddou y pasa una noche en un campamento entre las dunas. Si te preocupa el largo viaje de vuelta, [3 o 4 días](/es/blog/tour-sahara-3-o-4-dias-marrakech) compara los dos. Con solo dos días, Zagora es la noche en el desierto realista, con nuestro [tour privado de 2 días a Zagora](/es/tours/tour-zagora-2-dias-marrakech) o [el compartido](/es/tours/desierto-zagora-2-dias-compartido).
 
 Para un viaje más largo por el país, mira [cuántos días necesitas en Marruecos](/es/blog/how-many-days-do-you-need-in-morocco).
 
@@ -9808,6 +9808,141 @@ La visita no está en nuestros programas estándar porque alarga un día que ya 
 Cuesta 50 € por persona, con la entrada incluida. Dínoslo al reservar: comprobaremos el acceso y te diremos en qué día encaja y cuánto tiempo añade. Los tours compartidos siguen una ruta fija, así que la visita solo es posible en un tour privado.
 
 Para el resto del camino, lee nuestra guía de la [garganta del Todra](/es/blog/todra-gorge-guide).
+`,
+  },
+  {
+    slug: "how-many-days-sahara-desert-morocco",
+    localizedSlug: "cuantos-dias-desierto-sahara-marruecos",
+    answer: { text: "Tres días es el viaje más corto que recomendamos desde Marrakech hasta las grandes dunas del Erg Chebbi en Merzouga, a unos 560 km: unas 7, 5 y 9 horas de carretera, con una noche en un campamento. Un cuarto día mantiene la misma y única noche en el campamento, pero parte en dos la vuelta, de modo que ningún día pasa mucho de 5 horas. Con dos días, Zagora es la opción realista, a unas 7 horas por trayecto, con dunas más pequeñas; existe un viaje de 2 días a Merzouga, pero con unas 8 horas de conducción cada día. El Erg Chegaga, más remoto y al que se llega en 4x4, también requiere tres días. Una tarde solo alcanza para Agafay, un desierto de piedra a 30 minutos de Marrakech, que no es el Sáhara. Llegar a pie con una caravana de camellos lleva ocho días." },
+    author: MET_TEAM,
+    title: "¿Cuántos días se necesitan para el Sáhara en Marruecos?",
+    excerpt:
+      "Tres días para las grandes dunas de Merzouga, dos para Zagora, una tarde para Agafay. Horas de carretera, noches en el desierto y precios de cada opción desde Marrakech.",
+    heroImage: "/gallery/camels-resting-dune-golden-hour.jpg",
+    heroAlt: "Dromedarios tumbados en una duna al sol de última hora de la tarde, con un camellero sentado en la cresta",
+    category: "desert",
+    region: "sahara-south",
+    readTime: 6,
+    publishedAt: "2026-12-09",
+    updatedAt: "2026-12-09",
+    tags: ["cuántos días Sáhara", "duración tour desierto", "Merzouga", "Zagora", "Erg Chegaga", "desierto desde Marrakech"],
+    seoTitle: "¿Cuántos días para el Sáhara en Marruecos?",
+    seoDescription:
+      "Tres días para las dunas de Merzouga, dos para Zagora, una tarde para Agafay: horas de carretera, noches en el desierto y precio de cada viaje desde Marrakech.",
+    relatedTours: ["sahara-3day-marrakech", "desert-4day-marrakech", "zagora-2day-marrakech", "erg-chegaga-3day-marrakech"],
+    faq: [
+      { q: "¿Bastan 2 días para el Sáhara?", a: "Bastan para una noche en el desierto, pero no para un viaje cómodo a Merzouga. En dos días la opción realista es Zagora, a unas 7 horas por trayecto, con dunas más pequeñas. Nuestro [viaje de 2 días a Merzouga](/es/tours/noche-estrellas-merzouga) llega a las grandes dunas del Erg Chebbi, pero con unas 8 horas de carretera en cada uno de los dos días." },
+      { q: "¿Bastan 3 días para el Sáhara desde Marrakech?", a: "Sí. Tres días llegan al Erg Chebbi en Merzouga con una noche en un campamento, la entrada en dromedario al atardecer y el amanecer sobre las dunas. El precio es un último día largo, unas 9 horas de vuelta a Marrakech. Si ese es el problema, el [tour de 4 días](/es/tours/tour-desierto-4-dias-marrakech) lo parte con una noche en Ouarzazate." },
+      { q: "¿Se pasan más noches en el desierto en un tour más largo?", a: "No en los viajes de hasta cuatro días. Desde Marrakech, todos los viajes de dos a cuatro días pasan una noche en un campamento, y los días de más se van en la carretera. El único viaje con más es el [trek de 8 días con camellos](/es/tours/trek-camellos-chegaga-8-dias), con cinco noches en campamentos en el desierto." },
+      { q: "¿Se puede visitar el Sáhara en una excursión de un día desde Marrakech?", a: "No. Las dunas del Sáhara más cercanas, en Zagora, están a unas 7 horas. El desierto al que se llega en una tarde es Agafay, un desierto de piedra a 30 minutos de Marrakech, muy bonito para un atardecer y una cena, pero sin dunas." },
+    ],
+    content: `
+Lo que dura un viaje al Sáhara desde Marrakech lo decide la carretera, no lo que hay
+que hacer en el desierto. Todos los viajes con noche de cuatro días o menos de esta
+página pasan una sola noche en un campamento; los días de más se van en la
+carretera. La pregunta real es hasta dónde quiere llegar y cuántas horas al día está
+dispuesto a pasar en el coche para hacerlo.
+
+## La respuesta corta
+
+- **Una tarde:** Agafay, un desierto de piedra a 30 minutos de Marrakech. Paseo en dromedario y cena, vuelta hacia las 22:00. No es el Sáhara y no tiene dunas.
+- **2 días:** Zagora, a unas 7 horas por trayecto, con una noche en un campamento junto a dunas más pequeñas.
+- **3 días:** las grandes dunas del Erg Chebbi en Merzouga, el desierto que casi todo el mundo imagina. Es el viaje más corto hasta allí que recomendamos. El Erg Chegaga, más remoto y al que se llega en 4x4, también requiere tres días.
+- **4 días:** el mismo viaje al Erg Chebbi con la vuelta partida en dos, de modo que ningún día pasa mucho de 5 horas.
+- **8 días:** llegar a pie al Erg Chegaga junto a una caravana de camellos, con cinco noches en campamentos en el desierto.
+
+## Todas las opciones, una al lado de otra
+
+Las horas de carretera salen del itinerario de cada viaje. Los precios son por persona cuando viajan dos personas juntas.
+
+| Viaje | Días | Horas de carretera, día a día | Noches en campamento | Por persona, viajando dos |
+|---|---|---|---|---|
+| [Atardecer y cena en Agafay](/es/tours/atardecer-desierto-agafay) | Tarde | 30 min por trayecto | Ninguna | [94 €](/es/tours/atardecer-desierto-agafay) |
+| [Zagora, privado](/es/tours/tour-zagora-2-dias-marrakech) | 2 | ≈7 h, ≈7 h | 1 | [195 €](/es/tours/tour-zagora-2-dias-marrakech) |
+| [Noche de estrellas en Merzouga](/es/tours/noche-estrellas-merzouga) | 2 | ≈8 h, ≈8 h | 1 | [260 €](/es/tours/noche-estrellas-merzouga) |
+| [Merzouga, 3 días](/es/tours/tour-desierto-3-dias-marrakech) | 3 | ≈7 h, ≈5 h, ≈9 h | 1 | [380 €](/es/tours/tour-desierto-3-dias-marrakech) |
+| [Erg Chegaga](/es/tours/erg-chegaga-3-dias-marrakech) | 3 | ≈8 h, 3–4 h en 4x4, ≈8 h | 1 | [635 €](/es/tours/erg-chegaga-3-dias-marrakech) |
+| [Merzouga, 4 días](/es/tours/tour-desierto-4-dias-marrakech) | 4 | ≈5 h, ≈4 h, ≈5 h, ≈4 h | 1 | [526 €](/es/tours/tour-desierto-4-dias-marrakech) |
+| [Trek con camellos al Chegaga](/es/tours/trek-camellos-chegaga-8-dias) | 8 | 8–9 h a la ida, 7–8 h a la vuelta, a pie entre medias | 5 | [1.352 €](/es/tours/trek-camellos-chegaga-8-dias) |
+
+## Por qué tres días para Merzouga
+
+El Erg Chebbi, el campo de dunas de Merzouga, está a unos 560 km de Marrakech, al
+otro lado del Alto Atlas. En nuestro [tour de 3 días](/es/tours/tour-desierto-3-dias-marrakech),
+el primer día cruza el puerto del Tizi n'Tichka, para en Aït Ben Haddou y termina en
+las gargantas del Dadès tras unas 7 horas. El segundo es más corto, unas 5 horas por
+las gargantas del Todra, para llegar a Merzouga a tiempo de entrar en las dunas en
+dromedario al atardecer. El tercer día empieza con el amanecer sobre las dunas y
+termina con el trayecto más largo del viaje, unas 9 horas de vuelta a Marrakech.
+
+Tres días es la versión más corta que recomendamos. Sí hacemos un
+[viaje de 2 días a Merzouga](/es/tours/noche-estrellas-merzouga) para quien
+viene sobre todo por el cielo nocturno, pero supone unas 8 horas de carretera en cada
+uno de los dos días, alrededor de una sola noche en el campamento.
+
+## Lo que da un cuarto día, y lo que no da
+
+El [tour de 4 días](/es/tours/tour-desierto-4-dias-marrakech) sigue la misma carretera hasta el
+mismo campamento del Erg Chebbi y sigue pasando allí una sola noche. Le da una vuelta
+más fácil en lugar de más tiempo entre las dunas. En vez de un día de 9 horas hasta
+Marrakech, hace noche en Ouarzazate, y ningún día pasa mucho de 5 horas. El tiempo
+total en carretera baja de unas 21 horas a unas 18. Para dos personas cuesta 526 €
+cada una en lugar de 380 €.
+
+Por eso es el mejor viaje con niños, con viajeros mayores y para cualquiera para
+quien un día de 9 horas sea el verdadero problema.
+[3 o 4 días](/es/blog/tour-sahara-3-o-4-dias-marrakech) compara los dos día a día.
+
+## Dos días: Zagora
+
+Si solo tiene dos días, Zagora es la noche en el desierto que encaja. El
+[tour de 2 días a Zagora](/es/tours/tour-zagora-2-dias-marrakech) cruza el Atlas, para en
+Aït Ben Haddou y recorre todo el valle del Draa hasta un campamento cerca de Zagora,
+a unas 7 horas de carretera por trayecto. Las dunas son más pequeñas que las del Erg
+Chebbi, y es mejor ir sabiéndolo. Un [viaje compartido a Zagora](/es/tours/desierto-zagora-2-dias-compartido)
+cuesta 85 € por persona viajando dos. [Merzouga o Zagora](/es/blog/merzouga-vs-zagora-which-desert-tour)
+compara los dos desiertos en detalle.
+
+## Dunas remotas: el Erg Chegaga en tres días
+
+El Erg Chegaga está más al sur, pasado el final de la carretera asfaltada en M'Hamid.
+El [viaje de 3 días al Erg Chegaga](/es/tours/erg-chegaga-3-dias-marrakech) conduce unas
+8 horas el primer día, por el valle del Draa hasta una noche de hotel en M'Hamid, y
+luego cruza el desierto abierto en 4x4 durante 3 a 4 horas hasta un campamento entre
+las dunas. El tercer día son unas 8 horas de vuelta a Marrakech. Es el que hay que
+elegir si quiere ver menos campamentos, y cuesta 635 € por persona viajando dos.
+[Erg Chebbi o Erg Chegaga](/es/blog/erg-chebbi-vs-erg-chegaga) compara los dos campos
+de dunas.
+
+## Una semana: entrar a pie con camellos
+
+El [trek de 8 días con camellos al Chegaga](/es/tours/trek-camellos-chegaga-8-dias) es el
+único viaje de esta página con más de una noche en el desierto. Tras un día de
+carretera por el valle del Draa, camina junto a una caravana de camellos hasta el Erg
+Chegaga y después hasta M'Hamid, con cinco noches en campamentos móviles, sin vehículo
+y sin campamento fijo. La primera y la última noche, en Marrakech, no están
+incluidas. Cuesta 1.352 € por persona viajando dos.
+
+## Menos de un día: Agafay
+
+Agafay es un desierto de piedra a unos 30 minutos de Marrakech, de colinas bajas y
+sin dunas que merezcan ese nombre. Nuestra [salida al atardecer](/es/tours/atardecer-desierto-agafay)
+le recoge a las 15:00, incluye una sesión de quad y un paseo en dromedario al
+atardecer, sirve la cena en un campamento y le devuelve a la ciudad hacia las 22:00,
+por 94 € por persona viajando dos. Es una tarde preciosa, pero no es el Sáhara:
+[Agafay, Merzouga o Zagora](/es/blog/agafay-vs-merzouga-vs-zagora) explica la
+diferencia.
+
+## Cómo elegir
+
+- **Quiere las grandes dunas y tiene tres días:** el [tour de 3 días a Merzouga](/es/tours/tour-desierto-3-dias-marrakech).
+- **Quiere las grandes dunas, pero un día de 9 horas es demasiado:** el [tour de 4 días](/es/tours/tour-desierto-4-dias-marrakech).
+- **Tiene dos días:** el [tour de 2 días a Zagora](/es/tours/tour-zagora-2-dias-marrakech).
+- **Quiere menos gente alrededor:** el [Erg Chegaga](/es/tours/erg-chegaga-3-dias-marrakech).
+- **Tiene una tarde:** [Agafay](/es/tours/atardecer-desierto-agafay).
+- **Quiere caminar el desierto, no recorrerlo en coche:** el [trek con camellos](/es/tours/trek-camellos-chegaga-8-dias).
+
+Envíenos sus fechas y el número de viajeros, y le respondemos con el precio para su grupo.
 `,
   },
 ];

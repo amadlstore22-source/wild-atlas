@@ -135,7 +135,7 @@ Domande su un itinerario specifico o una preoccupazione particolare? [Contattaci
     region: "root",
     readTime: 9,
     publishedAt: "2026-07-15",
-    updatedAt: "2026-12-09",
+    updatedAt: "2026-12-10",
     tags: ["itinerario Marocco", "7 giorni Marocco", "pianificazione viaggio Marocco", "primo viaggio Marocco", "quanto tempo in Marocco"],
     seoTitle: "Quanti Giorni Servono in Marocco?",
     seoDescription:
@@ -214,7 +214,7 @@ Questo è il classico anello Marrakech-Fes, ed è classico perché la geografia 
 
 **Prenota un biglietto open-jaw: entra a Marrakech, esci da Fes.** È la decisione di pianificazione a maggior impatto dell'intero viaggio. Significa che non percorri mai la stessa strada due volte. Il sovrapprezzo rispetto a un andata e ritorno è di solito trascurabile.
 
-Il nostro [percorso di 3 giorni Marrakech-Fes](/it/tours/marrakech-to-fes-3day) copre esattamente la sezione centrale di questo itinerario, e il [viaggio di 5 giorni nelle città imperiali](/it/tours/marrakech-imperial-cities-5day) è la variante più orientata al nord per chi preferisce le città alle dune.
+Il nostro [viaggio di 5 giorni da Casablanca a Marrakech](/it/tours/casablanca-fes-sahara-marrakech-5-giorni) percorre la stessa strada nell'altro senso, da Fes alle dune e poi a Marrakech; il [percorso di 3 giorni Marrakech-Fes](/it/tours/marrakech-fes-3-giorni) è la via diretta verso nord, per Midelt, senza il deserto; e il [viaggio di 5 giorni nelle città imperiali](/it/tours/marrakech-imperial-cities-5day) è la variante più orientata al nord per chi preferisce le città alle dune.
 
 ## Se hai solo 5 giorni
 
@@ -2258,24 +2258,26 @@ Vuoi proprio la Paradise Valley? Falla da Agadir. Base a Marrakech e vuoi solo u
   },
   {
     slug: "7-day-morocco-itinerary",
+    answer: { text: "Una settimana in Marocco da Marrakech basta per tre paesaggi: la città, l'Alto Atlante e una notte nel Sahara. Passi i giorni da 1 a 3 a Marrakech e dintorni, con una visita guidata della medina e un'escursione di un giorno nella valle dell'Ourika, a circa un'ora. Nei giorni da 4 a 6 faccia il viaggio di 3 giorni fino alle dune dell'Erg Chebbi a Merzouga, circa 7, 5 e 9 ore di strada con una notte in un campo tendato, e riparta il giorno 7. Se i lunghi tragitti la preoccupano, il viaggio di 4 giorni nel deserto tiene ogni giornata a circa 5 ore. Per aggiungere Fes, arrivi a Casablanca e segua il percorso di 5 giorni per Fes e il Sahara fino a Marrakech." },
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
-    title: "L'itinerario perfetto di 7 giorni in Marocco (da Marrakech)",
+    title: "Itinerario di 7 giorni in Marocco: Marrakech, l'Atlante e il Sahara",
     excerpt:
-      "Una settimana basta per vedere il meglio del Marocco — la città imperiale, l'Alto Atlante e una notte sotto le stelle del Sahara — se pianifichi bene il percorso. Ecco l'itinerario di 7 giorni che daremmo a un amico.",
+      "Tre giorni a Marrakech e dintorni, tre sulla strada per le dune del Sahara e ritorno: una settimana in cui ogni giorno è un viaggio prenotabile, con ore, prezzi e altri due itinerari.",
     heroImage: "/gallery/imlil-valley-terrace-view.jpg",
     category: "tips",
     region: "root",
     readTime: 11,
     publishedAt: "2026-07-29",
-    updatedAt: "2026-07-29",
+    updatedAt: "2026-12-10",
     tags: ["7 day morocco itinerary", "morocco itinerary", "one week in morocco", "morocco from marrakech", "morocco route", "morocco 7 days"],
     seoTitle: "Itinerario 7 giorni in Marocco da Marrakech",
     seoDescription:
-      "Un itinerario pratico di 7 giorni in Marocco da Marrakech: la medina, l'Alto Atlante e una notte nel Sahara — giorno per giorno.",
-    relatedTours: ["sahara-3day-marrakech", "marrakech-medina-cultural-tour", "ourika-valley-day-hike"],
+      "Un itinerario di 7 giorni in Marocco da Marrakech, giorno per giorno: la medina, un'escursione nell'Atlante e una notte nel Sahara, con ore di strada e prezzi.",
+    relatedTours: ["sahara-3day-marrakech", "marrakech-medina-cultural-tour", "ourika-valley-day-hike", "desert-4day-marrakech", "casablanca-fes-sahara-marrakech-5day"],
     faq: [
-      { q: "Bastano 7 giorni per il Marocco?", a: "Sette giorni bastano per fare bene una regione — e l'anello classico per la prima volta collega Marrakech, l'Alto Atlante e il Sahara. Non basta ad aggiungere anche Fès e il nord senza passare la settimana in viaggio. Questo itinerario ruota attorno a Marrakech come base unica per le escursioni, più una fuga di due notti nel deserto, per vedere vera varietà senza una guida estenuante. Con più tempo, il nostro [itinerario di 10 giorni in Marocco](/it/blog/10-day-morocco-itinerary) aggiunge Fès e le città imperiali." },
-      { q: "Quanto di un viaggio di 7 giorni in Marocco si passa a guidare?", a: "Onestamente, il Sahara è lontano da Marrakech — circa 8-9 ore per tratta, per questo ogni tour serio nel deserto spezza il viaggio sul passo Tizi n'Tichka con soste ad Aït Ben Haddou e alle gole del Dades o del Todra. In questo piano, i giorni 4-6 sono la tappa del deserto dove si concentra la guida; il resto sono brevi distanze di escursione da Marrakech. Andare con un autista-guida invece di guidare da soli rende le lunghe giornate panoramiche anziché stressanti." },
+      { q: "Bastano 7 giorni per il Marocco?", a: "Sì, per un giro fatto bene. Da Marrakech, una settimana copre la città, un giorno nell'Alto Atlante e una notte tra le dune del Sahara a Merzouga. Anche Fes ci sta, se arriva a Casablanca e viaggia in una sola direzione fino a Marrakech. Quello che una settimana non permette è tutto questo più il nord senza passarne gran parte in auto." },
+      { q: "Quanto di un viaggio di 7 giorni in Marocco si passa in auto?", a: "Con questo programma circa 21 ore, quasi tutte nei giorni da 4 a 6: circa 7 ore per attraversare l'Atlante fino al Dadès, 5 fino alle dune e 9 per tornare a Marrakech. Il giorno dell'Ourika aggiunge circa un'ora per tratta. Il viaggio di 4 giorni nel deserto distribuisce la stessa strada su quattro giorni, così nessuna giornata supera di molto le 5 ore." },
+      { q: "Si possono vedere Fes e il Sahara in 7 giorni?", a: "Sì, in una sola direzione: arrivi a Casablanca, segua il nostro [percorso di 5 giorni](/it/tours/casablanca-fes-sahara-marrakech-5-giorni) per Fes e le dune dell'Erg Chebbi fino a Marrakech, e passi lì gli ultimi due giorni. Significa oltre 23 ore di strada in cinque giorni." },
       { q: "Qual è il mese migliore per questo itinerario di 7 giorni?", a: "La primavera (marzo-maggio) e l'autunno (settembre-novembre) sono ideali: giornate calde, notti fresche nel deserto e nessun estremo estivo. L'estate funziona ma il Sahara è molto caldo a mezzogiorno, quindi il tempo nel deserto si sposta all'alba e al tramonto. L'inverno è bellissimo e tranquillo, con neve sulle cime dell'Atlante e notti fredde nel deserto: porta strati. Vedi la nostra [guida mese per mese sul periodo migliore per visitare il Marocco](/it/blog/best-time-to-visit-morocco)." },
       { q: "Si può fare questo itinerario del Marocco come tour privato?", a: "Sì — e per un viaggio di una settimana con percorso fisso è spesso la scelta migliore. Un autista-guida privato ti lascia dettare il ritmo, fermarti dove vuoi e viaggiare in famiglia o in piccolo gruppo senza l'orario di un pullman. Organizziamo esattamente questa forma di viaggio come itinerario privato su misura; scrivici con le tue date e lo costruiremo attorno a te." },
     
@@ -2283,55 +2285,128 @@ Vuoi proprio la Paradise Valley? Falla da Agadir. Base a Marrakech e vuoi solo u
       { q: "Organizzate tour culturali in piccoli gruppi a Marrakech?", a: "I nostri tour sono privati più che in piccolo gruppo, il che in pratica ti dà la stessa cosa senza estranei: la [visita culturale della medina](/it/tours/marrakech-medina-cultural-tour) è una guida locale abilitata che cammina solo con il tuo gruppo. Così il percorso si piega a ciò che ti interessa — più souk e meno monumenti, o il contrario — cosa che una partenza fissa in piccolo gruppo non può fare." },
     ],
     content: `
-## Una settimana, il vero Marocco
+Una settimana è la durata giusta per un primo viaggio in Marocco, purché scelga un
+giro e lo faccia bene. Questo programma usa Marrakech come base per tre giorni, poi ne
+dedica tre alla strada classica che attraversa l'Alto Atlante fino alle dune del
+Sahara a Merzouga, andata e ritorno. Ogni giorno è un viaggio che organizziamo, quindi
+le ore e i prezzi qui sotto sono quelli veri. Seguono altri due modi di passare la
+settimana: uno con meno strada e uno che aggiunge Fes.
 
-Sette giorni sono la durata ideale per un primo viaggio in Marocco. È abbastanza per sentire tre mondi completamente diversi — il sovraccarico sensoriale di una città imperiale, la quiete verde dell'Alto Atlante e una notte silenziosa ai margini del Sahara — senza trasformare la vacanza in una maratona di guida. Il trucco non è cercare di vedere tutto. È scegliere un bell'anello e farlo bene.
+## La settimana in breve
 
-Questo è l'itinerario che daremmo davvero a un amico che atterra a Marrakech per una settimana. Usa Marrakech come base nel primo tratto, poi esce sulla classica rotta del deserto di due notti e torna. Con più tempo, l'estensione naturale è il nostro [itinerario di 10 giorni in Marocco](/it/blog/10-day-morocco-itinerary), che aggiunge Fès e le città imperiali del nord.
+| Giorno | Programma | In strada | Notte |
+|---|---|---|---|
+| 1 | Arrivo, sera nella medina | — | Marrakech |
+| 2 | [Visita guidata della medina](/it/tours/tour-culturale-medina-marrakech), dalle 9 alle 13 | — | Marrakech |
+| 3 | [Escursione di un giorno nella valle dell'Ourika](/it/tours/escursione-valle-ourika) | Circa 1 h per tratta | Marrakech |
+| 4 | Il passo del Tizi n'Tichka e Aït Ben Haddou | Circa 7 h | Gole del Dadès |
+| 5 | Gole del Todra, poi l'Erg Chebbi in dromedario al tramonto | Circa 5 h | Campo tendato |
+| 6 | Alba sulle dune, ritorno a Marrakech | Circa 9 h | Marrakech |
+| 7 | Ultima mattina, partenza | — | — |
 
-Non sei sicuro che una settimana faccia per te? Comincia da [quanti giorni servono in Marocco](/it/blog/how-many-days-do-you-need-in-morocco).
+## Giorno per giorno
 
-## Giorno 1 — Arrivo a Marrakech, entrare piano nella medina
+### Giorno 1: arrivo a Marrakech
 
-Atterra, lascia i bagagli in un riad dentro le mura della medina e non pianificare troppo la prima sera. Marrakech premia gli inizi lenti: tè alla menta su una terrazza, una prima passeggiata tra i souk vicini e una cena mentre la [piazza Jemaa el-Fna](/it/blog/marrakech-medina-complete-guide) si riempie di fumo, musica e bancarelle al calar della notte. Il jet lag più l'intensità della medina è tanto il giorno dell'arrivo: una serata tranquilla è la scelta giusta.
+Lasci i bagagli in un riad dentro le mura e non programmi molto. La medina, il giorno
+dell'arrivo, è tanta. Prenda un tè alla menta su una terrazza e scenda in
+[piazza Jemaa el-Fna](/it/blog/marrakech-medina-complete-guide) col buio, quando si
+riempie di bancarelle e musica.
 
-## Giorno 2 — La medina di Marrakech, come si deve
+### Giorno 2: la medina, con una guida
 
-Dedica una giornata intera e guidata alla città. La medina disorienta davvero da soli, e una guida locale trasforma un labirinto stressante in un racconto: il Palazzo della Bahia, le Tombe Saadiane, la Madrasa Ben Youssef, le concerie e i souk dove gli artigiani battono ancora l'ottone e tingono il cuoio. Il nostro [tour culturale della medina di Marrakech](/it/tours/marrakech-medina-cultural-tour) copre esattamente questo terreno con qualcuno che sa leggere la città per te. Nel pomeriggio, rallenta con un hammam: il bagno di vapore tradizionale è il modo giusto di chiudere una giornata in piedi.
+La nostra [visita della medina](/it/tours/tour-culturale-medina-marrakech) parte alle 9
+dalla moschea Koutoubia e dura 4 ore: il Mellah, la madrasa Ben Youssef, i suq degli
+artigiani, le concerie e Jemaa el-Fna, per finire con un tè alla menta in un riad. Gli
+ingressi sono inclusi e, in due, costa 41 € a persona. Il pomeriggio è libero, ora che
+sa orientarsi.
 
-## Giorno 3 — Escursione nell'Alto Atlante (Ourika o Imlil)
+### Giorno 3: l'Alto Atlante in un giorno
 
-Scambia la città con le montagne. A novanta minuti da Marrakech, la [valle dell'Ourika](/it/tours/ourika-valley-day-hike) sale tra terrazze verdi, villaggi berberi e le cascate di Setti Fatma: un'escursione facile e bellissima, e un cambio d'aria totale. Se preferisci camminare verso vette vere, il versante di Imlil sta sotto il monte Toubkal ed è il punto di partenza dei grandi trek. In ogni caso torni a Marrakech la sera, avendo visto il paesaggio che la maggior parte degli escursionisti si perde.
+L'[escursione nella valle dell'Ourika](/it/tours/escursione-valle-ourika) parte da
+Marrakech alle 8:30. La valle è a circa 65 km, un'ora di strada, e la camminata dura
+da 3 a 4 ore, facile, tra villaggi berberi e terrazzamenti fino alle cascate di Setti
+Fatma, con pranzo da una famiglia del posto. Si rientra in città verso le 17. In due
+costa 86 € a persona.
 
-## Giorno 4 — Da Marrakech attraverso l'Atlante alla valle del Dades
+### Giorno 4: l'Atlante fino al Dadès
 
-Comincia la tappa del deserto. Oggi è la lunga e spettacolare strada sul **passo Tizi n'Tichka** (2.260 m), la strada dell'Alto Atlante che separa il nord verde dal sud arido. Ti fermi ad **Aït Ben Haddou**, la kasbah di terra patrimonio UNESCO che ha interpretato l'antico Egitto, Gerusalemme e Westeros sullo schermo: vedi la nostra guida alle [location cinematografiche UNESCO del Marocco](/it/blog/morocco-unesco-sites-film-locations). Pernotti verso **Ouarzazate** o nella valle del **Dades** dai toni rosso-rosati, nel cuore del paese delle kasbah.
+Primo giorno del nostro [viaggio di 3 giorni nel deserto](/it/tours/tour-deserto-3-giorni-marrakech).
+Partenza alle 7, attraversamento dell'Alto Atlante dal passo del Tizi n'Tichka a
+2.260 m, sosta allo ksar di Aït Ben Haddou, patrimonio UNESCO, passaggio da Ouarzazate
+e arrivo nelle gole del Dadès dopo circa 7 ore. Notte in un hotel o in una kasbah, con
+cena e colazione.
 
-## Giorno 5 — Dal Dades a Merzouga e alle dune di Erg Chebbi
+### Giorno 5: le gole del Todra e le dune
 
-Altri grandi paesaggi del sud marocchino: la **gola del Todra**, dove pareti di 300 m si ergono su un fiume stretto, e la lunga strada verso est tra le oasi di palme da dattero fino a **Merzouga**. Nel tardo pomeriggio scambi il veicolo con i cammelli (o un 4x4) e parti verso le dune di **Erg Chebbi** — il Sahara classico e alto che quasi tutti immaginano — verso un campo. Cena attorno al fuoco, tamburi sotto le stelle e un silenzio che si sente. È la notte attorno a cui è costruito tutto il viaggio; il nostro [tour di 3 giorni nel Sahara da Marrakech](/it/tours/sahara-3day-marrakech) è pensato attorno a questa esperienza. Per sapere com'è davvero una notte in campo, leggi [il Sahara, cosa aspettarsi](/it/blog/sahara-desert-morocco-what-to-expect).
+Una passeggiata al mattino nelle gole del Todra, dove le pareti sono a circa 10 m
+l'una dall'altra e alte quasi 300 m, poi le pianure fino a Erfoud e Merzouga, circa
+5 ore in tutto. A fine giornata si entra nell'Erg Chebbi in dromedario mentre
+tramonta il sole. Il campo è fisso, con letti veri e un bagno privato in ogni tenda.
 
-## Giorno 6 — Alba sulle dune, poi verso ovest
+### Giorno 6: l'alba, poi la strada del ritorno
 
-Svegliati prima dell'alba per il sorgere del sole su Erg Chebbi: ogni minuto della sveglia mattutina vale la pena mentre le dune passano dal grigio all'oro. Dopo la colazione al campo comincia il lungo ritorno verso ovest, di solito per una rotta diversa (la valle del Draa o di nuovo sull'Atlante) per non rifare tutta la strada. È una grande giornata in auto, spezzata da soste, con arrivo a Marrakech o una sosta in kasbah per l'ultima notte.
+Salga su una duna per l'alba e torni in dromedario a fare colazione. Il ritorno segue
+la strada del sud, più tranquilla, per Alnif e Tazarine fino a Ouarzazate, poi il
+Tizi n'Tichka: circa 9 ore, con Marrakech la sera.
+[La strada da Marrakech a Merzouga](/it/blog/percorso-marrakech-merzouga)
+descrive ogni tappa.
 
-## Giorno 7 — Ultima mattina a Marrakech, partenza
+### Giorno 7: partenza
 
-Sfrutta l'ultima mattina per ciò che non hai incastrato: un ultimo giro nei souk per i regali, il Jardin Majorelle, una colazione in terrazza o semplicemente un altro tè alla menta. Poi il trasferimento in aeroporto. Sette giorni, tre paesaggi e la vera trama del paese anziché una lista di cose da spuntare.
+Usi l'ultima mattina per quello che le è sfuggito: il Giardino Majorelle, un ultimo
+suq, una lunga colazione in terrazza. Poi l'aeroporto.
 
-## La versione onesta di questo piano
+## Quanto costa la settimana
 
-Alcune cose che le versioni patinate non ti diranno:
+A persona, quando viaggiano due persone insieme:
 
-- **Il deserto è lontano.** I giorni 4-6 comportano vera guida. È il prezzo di un'autentica notte nel Sahara da Marrakech, e ne vale la pena — ma parti sapendolo e lascia che un autista-guida gestisca le strade lunghe.
-- **Non aggiungere Fès a un viaggio di 7 giorni** a meno di togliere il deserto. Provare a fare Marrakech + Sahara + Fès + il nord in una settimana significa passarla in viaggio. È a questo che serve l'[itinerario di 10 giorni](/it/blog/10-day-morocco-itinerary).
-- **Il privato batte l'orario fisso** per un percorso così. Controlli le soste e il ritmo.
+| Parte della settimana | A persona, in due |
+|---|---|
+| [Visita della medina](/it/tours/tour-culturale-medina-marrakech) | [41 €](/it/tours/tour-culturale-medina-marrakech) |
+| [Escursione nella valle dell'Ourika](/it/tours/escursione-valle-ourika) | [86 €](/it/tours/escursione-valle-ourika) |
+| [Viaggio di 3 giorni nel deserto](/it/tours/tour-deserto-3-giorni-marrakech) | [380 €](/it/tours/tour-deserto-3-giorni-marrakech) |
+| I tre insieme | 507 € |
 
-## Rendilo tuo
+Il viaggio nel deserto comprende le notti nel Dadès e al campo, con cena e colazione,
+e l'escursione nell'Ourika comprende il pranzo. A parte restano quattro notti a
+Marrakech, i pranzi dei giorni nel deserto e i voli.
 
-È un modello, non una regola. Le famiglie lo rallentano e sostituiscono le camminate di vetta con dolci passeggiate di valle; le coppie aggiungono un campo di lusso; gli escursionisti danno due giorni all'Atlante invece di uno. Costruiamo esattamente questa settimana come **itinerario privato su misura** attorno alle tue date, al tuo ritmo e ai tuoi interessi.
+## Altri due modi di passare la settimana
 
-👉 **[Scopri i nostri tour Sahara e Atlante](/it/tours/sahara-3day-marrakech)** o scrivici su WhatsApp con le tue date e daremo forma a tutta la settimana attorno a te — guide berbere qualificate, piccoli gruppi, senza la fretta di un pullman.
+### Meno strada: il viaggio di 4 giorni nel deserto
+
+Passi i giorni 1 e 2 a Marrakech, poi faccia il nostro [viaggio di 4 giorni nel deserto](/it/tours/tour-deserto-4-giorni-marrakech)
+nei giorni da 3 a 6 e riparta il giorno 7. Segue la stessa strada fino allo stesso
+campo dell'Erg Chebbi, con la stessa unica notte tra le dune, ma al ritorno si ferma
+una notte a Ouarzazate, così nessuna giornata supera di molto le 5 ore. Rinuncia al
+giorno dell'Ourika e, in due, costa 526 € a persona invece di 380 €.
+[3 o 4 giorni](/it/blog/tour-sahara-3-o-4-giorni-marrakech) confronta i due.
+
+### Fes e il Sahara: partire da Casablanca
+
+Fes e le dune stanno in una settimana solo in una direzione. Arrivi a Casablanca e
+segua il nostro [percorso di 5 giorni](/it/tours/casablanca-fes-sahara-marrakech-5-giorni)
+per Rabat, Volubilis, Meknes e Fes, con un giorno intero guidato nella medina di Fes,
+poi il Medio Atlante fino a una notte tra le dune dell'Erg Chebbi, le gole del Todra e
+del Dadès, e Aït Ben Haddou fino a Marrakech il giorno 5. I giorni 6 e 7 sono a
+Marrakech, da dove riparte. In due costa 825 € a persona, e sono oltre 23 ore di
+strada in cinque giorni. [5 giorni in Marocco](/it/blog/5-giorni-in-marocco-itinerario)
+lo descrive giorno per giorno.
+
+## La versione onesta
+
+- **Il deserto è lontano.** I giorni da 4 a 6 sommano circa 21 ore di strada. È il prezzo di una vera notte nel Sahara da Marrakech, ed è meglio saperlo prima di prenotare.
+- **Fes richiede il percorso in una sola direzione.** Andare da Marrakech al Sahara, poi a Fes e tornare in una settimana vuol dire passare quasi tutto il tempo in auto; partire da Casablanca e finire a Marrakech no.
+- **Ogni viaggio di questa pagina è privato:** solo il suo gruppo, con un autista-guida che si ferma quando lo chiede.
+
+## Su misura
+
+I giorni si possono spostare: una notte in più a Marrakech, un viaggio nel deserto più
+lento, un'altra escursione di un giorno. Con più tempo, l'[itinerario di 10 giorni in Marocco](/it/blog/10-day-morocco-itinerary)
+aggiunge il nord, e [quanti giorni servono in Marocco](/it/blog/how-many-days-do-you-need-in-morocco)
+confronta le durate. Ci mandi le sue date e il numero di viaggiatori: le rispondiamo
+con il prezzo per tutta la settimana.
 `,
   },
   {

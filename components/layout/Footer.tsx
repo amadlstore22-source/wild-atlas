@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { Envelope, Phone, MapPin, PersonSimpleBike, ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
-import { SITE, SOCIAL, TRIPADVISOR, SISTER_SITE } from "@/lib/constants";
+import { Envelope, Phone, MapPin, PersonSimpleBike, SunHorizon, ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
+import { SITE, SOCIAL, TRIPADVISOR, SISTER_SITE, DESERT_SISTER } from "@/lib/constants";
 import { marketsIn, marketPath } from "@/lib/markets";
 import { STATS } from "@/lib/stats";
 import { tourSlugFor } from "@/lib/tours-i18n";
@@ -47,6 +47,7 @@ const FOOTER_COPY: Record<Locale, {
   faq: string;
   sisterLabel: string;
   sisterBlurb: string;
+  gosBlurb: string;
   visitSite: string;
   newsletterNote: string;
   flagshipTours: { slug: string; label: string }[];
@@ -62,6 +63,7 @@ const FOOTER_COPY: Record<Locale, {
     faq: "FAQ",
     sisterLabel: "Sister brand",
     sisterBlurb: SISTER_SITE.blurb,
+    gosBlurb: "Private journeys to the Sahara and Morocco's imperial cities",
     visitSite: "Visit site",
     newsletterNote: "No spam. Occasional travel tips and exclusive offers. Unsubscribe anytime.",
     flagshipTours: [
@@ -82,6 +84,7 @@ const FOOTER_COPY: Record<Locale, {
     faq: "FAQ",
     sisterLabel: "Marque sœur",
     sisterBlurb: "Circuits guidés à VTT, vélo électrique et gravel dans le Haut Atlas",
+    gosBlurb: "Voyages privés au Sahara et dans les villes impériales",
     visitSite: "Visiter le site",
     newsletterNote: "Pas de spam. Conseils de voyage et offres occasionnelles. Désinscription à tout moment.",
     flagshipTours: [
@@ -102,6 +105,7 @@ const FOOTER_COPY: Record<Locale, {
     faq: "Preguntas frecuentes",
     sisterLabel: "Marca hermana",
     sisterBlurb: "Rutas guiadas en BTT, bicicleta eléctrica y gravel por el Alto Atlas",
+    gosBlurb: "Viajes privados al Sáhara y a las ciudades imperiales",
     visitSite: "Visitar sitio",
     newsletterNote: "Sin spam. Consejos de viaje y ofertas ocasionales. Baja en cualquier momento.",
     flagshipTours: [
@@ -122,6 +126,7 @@ const FOOTER_COPY: Record<Locale, {
     faq: "FAQ",
     sisterLabel: "Schwestermarke",
     sisterBlurb: "Geführte Mountainbike-, E-Bike- und Gravel-Touren im Hohen Atlas",
+    gosBlurb: "Private Reisen in die Sahara und die Königsstädte",
     visitSite: "Website besuchen",
     newsletterNote: "Kein Spam. Gelegentliche Reisetipps und Angebote. Jederzeit abmeldbar.",
     flagshipTours: [
@@ -142,6 +147,7 @@ const FOOTER_COPY: Record<Locale, {
     faq: "FAQ",
     sisterLabel: "Brand gemello",
     sisterBlurb: "Tour guidati in mountain bike, e-bike e gravel nell'Alto Atlante",
+    gosBlurb: "Viaggi privati nel Sahara e nelle città imperiali",
     visitSite: "Visita il sito",
     newsletterNote: "Nessuno spam. Consigli di viaggio e offerte occasionali. Disiscrizione in qualsiasi momento.",
     flagshipTours: [
@@ -162,6 +168,7 @@ const FOOTER_COPY: Record<Locale, {
     faq: "الأسئلة الشائعة",
     sisterLabel: "علامة شقيقة",
     sisterBlurb: "جولات موجّهة بالدراجات الجبلية والكهربائية في جبال الأطلس الكبير",
+    gosBlurb: "رحلات خاصة إلى الصحراء والمدن الإمبراطورية",
     visitSite: "زيارة الموقع",
     newsletterNote: "بلا رسائل مزعجة. نصائح سفر وعروض من حين لآخر. يمكنك إلغاء الاشتراك في أي وقت.",
     flagshipTours: [
@@ -364,28 +371,39 @@ export default function Footer({ lang, dict }: Props) {
           </div>
         </div>
 
-        {/* Sister brand — same team, different sport. Full-width related-service band. */}
-        <a
-          href={SISTER_SITE.url}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="group flex items-center gap-4 rounded-[4px] border border-saffron/25 bg-saffron/[0.06] px-5 py-4 mb-4 hover:border-saffron/50 hover:bg-saffron/10 transition-colors"
-        >
-          <span className="grid place-items-center w-11 h-11 rounded-[3px] bg-saffron/15 text-brass-glow shrink-0">
-            <PersonSimpleBike className="w-6 h-6" weight="duotone" />
-          </span>
-          <div className="min-w-0 flex-1">
-            <div className="flex items-center gap-1.5">
-              <span className="text-cream text-sm sm:text-base font-semibold leading-tight">{SISTER_SITE.name}</span>
-              <span className="text-cream/60 micro-text uppercase tracking-wider border border-cream/20 rounded-[2px] px-1.5 py-0.5 hidden sm:inline">{copy.sisterLabel}</span>
-            </div>
-            <p className="text-cream/60 text-xs sm:text-sm leading-snug mt-0.5">{copy.sisterBlurb}</p>
-          </div>
-          <span className="flex items-center gap-1.5 text-brass-glow text-xs font-semibold shrink-0">
-            <span className="hidden sm:inline">{copy.visitSite}</span>
-            <ArrowUpRight className="w-4 h-4 arrow-go" weight="bold" />
-          </span>
-        </a>
+        {/* Sister brands, same team (owner, 2026-12-11: link MET, Atlas Pedals
+            and The Gates of Sahara to each other). Each link opens the
+            visitor's language where that site has it: Atlas Pedals runs
+            en/fr/de/es only, so it/ar go to its English pages. */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-3 mb-4">
+          {[
+            { name: SISTER_SITE.name, href: `${SISTER_SITE.url}/${["en", "fr", "de", "es"].includes(lang) ? lang : "en"}`, blurb: copy.sisterBlurb, Icon: PersonSimpleBike },
+            { name: DESERT_SISTER.name, href: `${DESERT_SISTER.url}/${lang}`, blurb: copy.gosBlurb, Icon: SunHorizon },
+          ].map(({ name, href, blurb, Icon }) => (
+            <a
+              key={name}
+              href={href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex items-center gap-4 rounded-[4px] border border-saffron/25 bg-saffron/[0.06] px-5 py-4 hover:border-saffron/50 hover:bg-saffron/10 transition-colors"
+            >
+              <span className="grid place-items-center w-11 h-11 rounded-[3px] bg-saffron/15 text-brass-glow shrink-0">
+                <Icon className="w-6 h-6" weight="duotone" />
+              </span>
+              <div className="min-w-0 flex-1">
+                <div className="flex items-center gap-1.5">
+                  <span className="text-cream text-sm sm:text-base font-semibold leading-tight">{name}</span>
+                  <span className="text-cream/60 micro-text uppercase tracking-wider border border-cream/20 rounded-[2px] px-1.5 py-0.5 hidden sm:inline">{copy.sisterLabel}</span>
+                </div>
+                <p className="text-cream/60 text-xs sm:text-sm leading-snug mt-0.5">{blurb}</p>
+              </div>
+              <span className="flex items-center gap-1.5 text-brass-glow text-xs font-semibold shrink-0">
+                <span className="hidden sm:inline">{copy.visitSite}</span>
+                <ArrowUpRight className="w-4 h-4 arrow-go" weight="bold" />
+              </span>
+            </a>
+          ))}
+        </div>
 
         {/* Newsletter */}
         <div className="border-t border-brass/15 pt-10 pb-8 grid grid-cols-1 sm:grid-cols-[1fr_auto] items-center gap-6">

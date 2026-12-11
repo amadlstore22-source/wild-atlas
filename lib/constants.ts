@@ -131,6 +131,12 @@ export const SOCIAL = {
  * A footer link is the honest signal and carries the referral just as
  * well.
  */
+/** The desert brand run by the same team (owner, 2026-12-11: link MET, Atlas Pedals and The Gates of Sahara to each other). */
+export const DESERT_SISTER = {
+  name: "The Gates of Sahara",
+  url: "https://thegatesofsahara.com",
+} as const;
+
 export const SISTER_SITE = {
   name: "Atlas Pedals",
   url: "https://atlaspedals.com",

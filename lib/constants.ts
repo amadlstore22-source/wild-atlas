@@ -31,9 +31,9 @@ export const SITE = {
    *  "info@···.com" to deter scrapers, but the full address was already in
    *  every mailto link and in the schema, so the mask hid it from people only. */
   emailDisplay: "info@marrakechecotours.com",
-  phone: "+212 653 936 003",
-  phoneDial: "+212653936003",
-  whatsapp: "212653936003",
+  phone: "+212 663 277 079",
+  phoneDial: "+212663277079",
+  whatsapp: "212663277079",
   /** PayPal.Me handle that RECEIVES deposits. Customers see this name at the
    *  moment they pay, so it must match the business.
    *

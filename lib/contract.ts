@@ -400,7 +400,7 @@ export function renderContractHtml(c: ContractInput): string {
       <strong>Marrakech Eco Tours</strong>
       <div>Imlil 42152, Al Haouz, ${t.country}</div>
       <div>info@marrakechecotours.com</div>
-      <div>+212 653 936 003</div>
+      <div>+212 663 277 079</div>
       <div>marrakechecotours.com</div>
       ${c.ice ? `<div>ICE ${esc(c.ice)}</div>` : ""}
       ${c.rc ? `<div>RC ${esc(c.rc)}</div>` : ""}

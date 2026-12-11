@@ -88,7 +88,7 @@ function aboutJsonLd(lang: string, dict: Awaited<ReturnType<typeof getDictionary
         url: "https://marrakechecotours.com",
         description: dict.seo.about.description,
         foundingDate: String(SITE.foundedYear),
-        telephone: "+212653936003",
+        telephone: "+212663277079",
         email: SITE.email,
         address: { "@type": "PostalAddress", ...SITE.postalAddress },
         sameAs: [

@@ -385,7 +385,7 @@ export function renderInvoiceHtml(inv: InvoiceInput): string {
       <strong>Marrakech Eco Tours</strong>
       <div>Imlil 42152, Al Haouz, Morocco</div>
       <div>info@marrakechecotours.com</div>
-      <div>+212 653 936 003</div>
+      <div>+212 663 277 079</div>
       <div>marrakechecotours.com</div>
       ${inv.ice ? `<div>ICE ${esc(inv.ice)}</div>` : ""}
       ${inv.rc ? `<div>RC ${esc(inv.rc)}</div>` : ""}

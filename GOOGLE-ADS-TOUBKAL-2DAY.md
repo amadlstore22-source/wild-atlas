@@ -181,7 +181,7 @@ Book Direct & Save · Free WhatsApp Planning · Eco-Conscious · Family-Run
 - Header *Types*: `Trekking, Summit Trek, Private Tour, Guided Hike`
 - Header *Amenities*: `Meals, Mountain Refuge, Park Fees, Transfers`
 
-**Call extension:** `+212 653 936 003` (schedule to your working hours in Morocco time)
+**Call extension:** `+212 663 277 079` (schedule to your working hours in Morocco time)
 
 **Price extension** (type: *Tours*, currency EUR):
 This campaign is ONLY about the 2-day trek, so at launch use the **single row** below — it keeps the ad 100% on-message:

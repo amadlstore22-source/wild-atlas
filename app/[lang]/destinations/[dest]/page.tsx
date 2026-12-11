@@ -387,7 +387,7 @@ export default async function DestinationPage({ params }: PageParams) {
                     {d.planMyTrip}
                   </Link>
                   <WhatsAppLink
-                    href={`https://wa.me/212653936003?text=${encodeURIComponent(`Hi! I'm interested in exploring ${destination.name} with a local guide. Can you help?`)}`}
+                    href={`https://wa.me/212663277079?text=${encodeURIComponent(`Hi! I'm interested in exploring ${destination.name} with a local guide. Can you help?`)}`}
                     className="flex items-center justify-center gap-2 py-3 rounded-xl bg-[#25D366]/20 text-white font-semibold text-sm hover:bg-[#25D366]/30 transition-colors border border-[#25D366]/30"
                   >
                     <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4">

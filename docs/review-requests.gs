@@ -35,7 +35,7 @@ const REVIEW_MAX_PER_RUN = 40;
 const REVIEW_SIGNATURE = [
   'MET — Morocco Team',
   'Licensed tour operator · Marrakech Eco Tours',
-  '+212 653 936 003 · WhatsApp',
+  '+212 663 277 079 · WhatsApp',
   'info@marrakechecotours.com',
   'marrakechecotours.com · Marrakech, Morocco',
 ];

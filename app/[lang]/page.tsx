@@ -99,7 +99,7 @@ function buildWebsiteJsonLd(lang: string, description: string) {
         image: "https://marrakechecotours.com/icon.png",
         description,
         foundingDate: "2010",
-        telephone: "+212653936003",
+        telephone: "+212663277079",
         email: SITE.email,
         address: { "@type": "PostalAddress", ...SITE.postalAddress },
         geo: { "@type": "GeoCoordinates", ...SITE.geo },

@@ -57,6 +57,24 @@ describe("no dead clicks on tour pages and cards", () => {
     expect(src, 'Units must come from the dictionary, not hard-coded "days"/"yrs"').not.toMatch(/`[^`]*\}\s*(days|yrs)`/);
   });
 
+  /**
+   * The footer has a third rating strip ("★★★★★ 5.0 average rating · 1,000+
+   * happy travellers"), on every page of the site, and both earlier fixes
+   * missed it. A Clarity recording on 2026-12-12 showed a German family on a
+   * phone read the 4-day family Atlas trek, open About, email us, then tap the
+   * footer stars twice (two dead clicks) before writing their enquiry. They
+   * were checking the reviews right before booking and got nothing.
+   */
+  it("the footer's star rating links to the listing in a new tab", () => {
+    const src = read("components/layout/Footer.tsx");
+    const block = src.slice(src.indexOf("★★★★★") - 400, src.indexOf("copy.avgRating") + 40);
+    expect(
+      block,
+      "The footer's ★★★★★ rating must sit inside <a href={TRIPADVISOR.url} target=\"_blank\" rel=\"noopener noreferrer\">\n" +
+        "so a tap opens the reviews instead of doing nothing.",
+    ).toMatch(/<a\s+href=\{TRIPADVISOR\.url\}\s+target="_blank"\s+rel="noopener noreferrer"/);
+  });
+
   it("every TourCard variant is clickable as a whole, not just its button", () => {
     const src = read("components/ui/TourCard.tsx");
     const variants = (src.match(/<m\.article/g) ?? []).length;

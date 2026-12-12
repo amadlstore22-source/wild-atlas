@@ -231,10 +231,16 @@ export default function Footer({ lang, dict }: Props) {
         <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-5">
           <div className="flex flex-wrap items-center justify-between gap-4 text-xs text-cream/70">
             <div className="flex flex-wrap items-center gap-5">
-              <span className="flex items-center gap-1.5">
-                <span className="text-brass-glow">★★★★★</span>
+              {/* Linked: visitors tap the rating to read the reviews (Clarity, 2026-12-12). */}
+              <a
+                href={TRIPADVISOR.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-1.5 hover:text-cream underline-offset-4 hover:underline transition-colors"
+              >
+                <span className="text-brass-glow" aria-hidden="true">★★★★★</span>
                 <span>{TRIPADVISOR.rating.toFixed(1)} {copy.avgRating}</span>
-              </span>
+              </a>
               <span className="hidden sm:block text-cream/25">·</span>
               <span>{STATS.travellers} {copy.happyTravellers}</span>
               <span className="hidden sm:block text-cream/25">·</span>

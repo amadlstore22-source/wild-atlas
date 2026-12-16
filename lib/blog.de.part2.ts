@@ -1832,7 +1832,7 @@ Souss-Massa lässt sich naturgemäß mit den anderen Tagestouren ab Agadir kombi
     title: "Taroudant: das „kleine Marrakesch“, das Sie ab Agadir besuchen können",
     excerpt:
       "Von fünf Kilometern honigfarbener Mauern umschlossen, ist Taroudant die ummauerte berberische Marktstadt, die die Reisebusse vergessen. Ein leichter, lohnender Tag ab Agadir.",
-    heroImage: "/gallery/blog-taroudant-day-trip-from-agadir-guide.jpg",
+    heroImage: "/gallery/taroudant-city-gate-walls.jpg",
     category: "culture",
     region: "agadir-region",
     readTime: 6,
@@ -8766,7 +8766,7 @@ auf ein paar Stunden oder fährt Sie stillschweigend nach Zagora – eine völli
       { q: "Wie weit ist Ouzoud von Marrakesch entfernt?", a: "Etwa 150 km oder zweieinhalb Stunden pro Strecke auf ordentlicher Straße. Das macht es zu einem ganzen Tag – die meisten Ausflüge starten gegen 8 Uhr in Marrakesch und sind gegen 18 oder 19 Uhr zurück, mit rund vier Stunden an den Fällen, genug, um hinunterzugehen, das Boot zu nehmen und über der Kaskade zu Mittag zu essen." },
       { q: "Kann man in Ouzoud schwimmen?", a: "Ja, im Becken am Fuß des Hauptfalls, und die Leute tun es. Das Wasser ist das ganze Jahr über kalt, und die Gischt macht die Felsen glatt, also tragen Sie etwas mit gutem Halt. Das Becken ist stellenweise tief, und es gibt keine Rettungsschwimmer – es ist ein natürlicher Fluss und wird so behandelt." },
       { q: "Sehe ich die Affen?", a: "Meistens. Berberaffen leben in den Wäldern entlang des Abstiegswegs und sind an Menschen gewöhnt – genau deshalb sollten Sie sie nicht füttern, denn gefütterte Makaken werden aggressiv, und das ist dort ein echtes Problem. Halten Sie Taschen geschlossen; die Tiere sind schnell und völlig unverfroren." },
-      { q: "Wie lang ist der Weg an den Ouzoud-Wasserfällen?", a: "Kurz: etwa zwanzig Minuten von oben hinunter, vorbei an den Makaken, bis zum Fuß der Fälle. Unser [Tagesausflug](/de/tours/ausflug-ouzoud-wasserfaelle) kostet ab 62 € pro Person zu zweit und ergänzt den Schluchtpfad und eine Bootsfahrt bis zur Gischt, mit einem zertifizierten Guide." },
+      { q: "Wie lang ist der Weg an den Ouzoud-Wasserfällen?", a: "Kurz: etwa zwanzig Minuten von oben hinunter, vorbei an den Makaken, bis zum Fuß der Fälle. Unser [Tagesausflug](/de/tours/ausflug-ouzoud-wasserfaelle) kostet ab 62 € pro Person zu zweit und ergänzt den Schluchtpfad mit einem zertifizierten Guide; das Boot bis zur Gischt kostet extra, etwa 20–30 MAD, vor Ort bezahlt." },
     ],
     content: `
 ## Was es kostet

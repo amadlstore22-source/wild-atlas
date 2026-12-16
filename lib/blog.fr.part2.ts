@@ -1824,7 +1824,7 @@ Souss-Massa s'associe naturellement aux autres excursions à la journée au dép
     title: "Taroudant : la « petite Marrakech » à visiter depuis Agadir",
     excerpt:
       "Ceinte de cinq kilomètres de remparts couleur miel, Taroudant est la ville-marché berbère fortifiée que les cars de touristes oublient. C'est une journée facile et enrichissante depuis Agadir.",
-    heroImage: "/gallery/blog-taroudant-day-trip-from-agadir-guide.jpg",
+    heroImage: "/gallery/taroudant-city-gate-walls.jpg",
     category: "culture",
     region: "agadir-region",
     readTime: 6,
@@ -8819,7 +8819,7 @@ celui-ci.
       { q: "À quelle distance Ouzoud est-il de Marrakech ?", a: "Environ 150 km, soit deux heures et demie dans chaque sens sur une route correcte. C'est donc une journée complète — la plupart des excursions quittent Marrakech vers 8 h et rentrent vers 18 h ou 19 h, avec environ quatre heures aux cascades, assez pour descendre, prendre la barque et déjeuner au-dessus de la cascade." },
       { q: "Peut-on se baigner à Ouzoud ?", a: "Oui, dans le bassin au pied de la chute principale, et les gens le font. L'eau est froide toute l'année et les embruns rendent les rochers glissants, alors portez des chaussures qui accrochent. Le bassin est profond par endroits et il n'y a pas de maître-nageur — c'est une rivière naturelle, à traiter comme telle." },
       { q: "Verra-t-on les singes ?", a: "En général, oui. Des magots (macaques de Barbarie) vivent dans les bois le long du sentier de descente et sont habitués aux visiteurs, et c'est justement pour cela qu'il ne faut pas les nourrir — les macaques nourris deviennent agressifs, et c'est un vrai problème sur le site. Gardez vos sacs fermés ; ils sont rapides et tout à fait décidés." },
-      { q: "Combien de temps dure la marche aux cascades d'Ouzoud ?", a: "Peu : une vingtaine de minutes de descente depuis le haut, en passant devant les macaques, jusqu'au pied des cascades. Notre [excursion](/fr/tours/excursion-cascades-ouzoud) est à partir de 62 € par personne à deux et ajoute le sentier des gorges et une sortie en barque jusqu'aux embruns, avec un guide certifié." },
+      { q: "Combien de temps dure la marche aux cascades d'Ouzoud ?", a: "Peu : une vingtaine de minutes de descente depuis le haut, en passant devant les macaques, jusqu'au pied des cascades. Notre [excursion](/fr/tours/excursion-cascades-ouzoud) est à partir de 62 € par personne à deux et ajoute le sentier des gorges avec un guide certifié ; la barque jusqu'aux embruns est en supplément, environ 20 à 30 MAD, à régler sur place." },
     ],
     content: `
 ## Ce que ça coûte

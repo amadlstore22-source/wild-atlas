@@ -312,17 +312,16 @@ export const TOURS: Tour[] = [
     highlights: [
       "Die Ouzoud-Fälle — 110 m Kaskade, die höchste Nordafrikas",
       "Wilde Berberaffen in ihrem natürlichen Lebensraum",
-      "Bootsfahrt am Fuß der Wasserfälle",
+      "Optionale Bootsfahrt am Fuß der Wasserfälle (vor Ort bezahlt)",
       "Besuch einer traditionellen Wassermühle",
       "Malerische Schluchtenwanderung mit lokalem Guide",
     ],
     includes: [
       "Hin- und Rückfahrt ab Marrakesch",
       "Staatlich geprüfter Guide",
-      "Bootsfahrt an den Wasserfällen",
       "Mineralwasser",
     ],
-    excludes: ["Mittagessen", "Trinkgelder", "Persönliche Einkäufe"],
+    excludes: ["Mittagessen", "Bootsfahrt an den Wasserfällen (etwa 20–30 MAD pro Person, vor Ort bezahlt)", "Trinkgelder", "Persönliche Einkäufe"],
     itinerary: [
       {
         day: 1,
@@ -331,26 +330,26 @@ export const TOURS: Tour[] = [
         distance: "≈150 km pro Strecke",
         title: "Ganztägig — Ouzoud-Wasserfälle",
         description:
-          "Abfahrt aus Marrakesch um 7:30 Uhr. Ankunft in Ouzoud um 10:00 Uhr. Geführte Wanderung zu den Fällen, Schluchtenpfad, Bootsfahrt, Affenbeobachtung. Freizeit zum Mittagessen. Rückkehr nach Marrakesch bis 18:00 Uhr.",
+          "Abfahrt aus Marrakesch um 7:30 Uhr. Ankunft in Ouzoud um 10:00 Uhr. Geführte Wanderung zu den Fällen, Schluchtenpfad, optionale Bootsfahrt, Affenbeobachtung. Freizeit zum Mittagessen. Rückkehr nach Marrakesch bis 18:00 Uhr.",
       },
     ],
     faq: [
       { q: "Wie viel muss man in Ouzoud laufen?", a: "Nicht viel – es ist ein leichter Tag. Der Hauptaufwand ist der Abstieg in die Schlucht bis zum Fuß der 110 m hohen Fälle und zurück, den jeder in seinem eigenen Tempo bewältigt." },
-      { q: "Ist das Mittagessen inbegriffen?", a: "Nein. Das Mittagessen ist nicht enthalten, es gibt aber Restaurants mit Blick auf die Fälle. Der Preis umfasst Hin- und Rücktransport ab Marrakesch, einen zertifizierten Führer, die Bootsfahrt an den Fällen und Mineralwasser." },
+      { q: "Ist das Mittagessen inbegriffen?", a: "Nein. Das Mittagessen ist nicht enthalten, es gibt aber Restaurants mit Blick auf die Fälle. Der Preis umfasst Hin- und Rücktransport ab Marrakesch, einen zertifizierten Führer und Mineralwasser. Die Bootsfahrt kostet extra, etwa 20–30 Dirham pro Person, vor Ort bezahlt." },
       { q: "Werden wir die wilden Affen sehen?", a: "In Ouzoud lebt eine Kolonie wilder Berberaffen rund um die oberen Fälle, und Sichtungen sind häufig – da es Wildtiere sind, jedoch nie garantiert." },
       { q: "Wie groß ist die Gruppe?", a: "Zwischen 2 und 15 Personen, und die Tour ist privat — die Gruppe ist Ihre eigene, Sie reisen also nur mit den Personen, mit denen Sie gebucht haben. Der Preis pro Person sinkt, je größer die Gruppe wird." },
     
-      { q: "Gibt es an den Ouzoud-Fällen eine Bootsfahrt?", a: "Ja, und sie ist im Preis enthalten. Kleine Holzboote queren das Becken am Fuß der Kaskaden und bringen Sie nah genug heran, um die Gischt zu spüren — kurz, der beste Blick auf die Fälle von unten und der Moment, den die meisten fotografieren. Erreichbar über den Schluchtenpfad, der von oben hinabführt." },
+      { q: "Gibt es an den Ouzoud-Fällen eine Bootsfahrt?", a: "Ja, sie ist aber nicht im Preis enthalten: Die Boote gehören einheimischen Bootsleuten und kosten etwa 20–30 Dirham pro Person, vor Ort bezahlt. Kleine Holzboote queren das Becken am Fuß der Kaskaden und bringen Sie nah genug heran, um die Gischt zu spüren — kurz, der beste Blick auf die Fälle von unten und der Moment, den die meisten fotografieren. Erreichbar über den Schluchtenpfad, der von oben hinabführt." },
     ],
     meetingPoint: { lat: 32.0152, lng: -6.7189, name: "Ouzoud Falls, Middle Atlas" },
     brief: [
       "Mit 110 m Fallhöhe sind die Ouzoud-Wasserfälle die höchsten in Nordafrika — eine dreistufige Kaskade in einer roten Schlucht im Mittleren Atlas, rund 150 km nordöstlich von Marrakesch. Sie starten um 7:30 Uhr und erreichen die obere Schlucht gegen 10:00 Uhr (etwa 2,5 Stunden je Strecke), noch vor den Mittagsbussen, und kehren gegen 18:00 Uhr nach Marrakesch zurück.",
-      "Vor Ort führt Sie Ihr zertifizierter Guide auf einem leichten 2- bis 3-stündigen Spaziergang durch Olivenhaine bis zum Fuß der Fälle, vorbei an alten Wassermühlen und Plätzen, an denen wilde Berberaffen in den Bäumen sitzen. Die kleine Bootsfahrt im Becken direkt unter der 110 m hohen Wand ist inklusive und bietet den eindrucksvollsten Blick vom Wasser aus.",
-      "Inbegriffen sind der private Hin- und Rücktransfer ab Marrakesch für Ihre Gruppe von 1 bis 15 Personen, der zertifizierte Guide, die Bootsfahrt am Fuß der Fälle und Mineralwasser. Das Mittagessen ist nicht enthalten, sodass Sie eines der Terrassenrestaurants mit Blick auf die Wasserfälle frei wählen können; freiwillige Trinkgelder und persönliche Einkäufe sind separat.",
+      "Vor Ort führt Sie Ihr zertifizierter Guide auf einem leichten 2- bis 3-stündigen Spaziergang durch Olivenhaine bis zum Fuß der Fälle, vorbei an alten Wassermühlen und Plätzen, an denen wilde Berberaffen in den Bäumen sitzen. Die kleine Bootsfahrt im Becken direkt unter der 110 m hohen Wand bietet den eindrucksvollsten Blick vom Wasser aus; sie ist optional und wird vor Ort bezahlt, etwa 20–30 Dirham pro Person.",
+      "Inbegriffen sind der private Hin- und Rücktransfer ab Marrakesch für Ihre Gruppe von 1 bis 15 Personen, der zertifizierte Guide und Mineralwasser. Das Mittagessen ist nicht enthalten, sodass Sie eines der Terrassenrestaurants mit Blick auf die Wasserfälle frei wählen können; die Bootsfahrt, freiwillige Trinkgelder und persönliche Einkäufe sind separat.",
       "Wählen Sie die private Tour, wenn Sie Ihr eigenes Tempo an Aussichtspunkten und beim Mittagessen schätzen — ab fünf Personen ist die Privattour pro Kopf sogar günstiger als unser geteilter Ouzoud-Ausflug. Wenn Sie mehr echte Bergwanderung und weniger Fahrtzeit suchen, passt unsere Tageswanderung im Ourika-Tal besser.",
     ],
     seoTitle: "Ouzoud-Wasserfälle Tagesausflug",
-    seoDescription: "Besuchen Sie Marokkos höchsten Wasserfall — 110 Meter stürzendes Wasser, wilde Berberaffen und eine Bootsfahrt durch die Schlucht.",
+    seoDescription: "Besuchen Sie Marokkos höchsten Wasserfall — 110 Meter stürzendes Wasser, wilde Berberaffen und ein Weg durch die Schlucht bis zum Fuß der Fälle.",
     featured: false,
   },
   {
@@ -780,9 +779,9 @@ export const TOURS: Tour[] = [
     price: 169,
     depositAmount: 34,
     heroImage:
-      "/gallery/tours-taroudant-day-trip-agadir.jpg",
+      "/gallery/taroudant-city-gate-walls.jpg",
     gallery: [
-      "/gallery/tours-taroudant-day-trip-agadir.jpg",
+      "/gallery/taroudant-city-gate-walls.jpg",
       "https://images.unsplash.com/photo-1598590971729-d3040c9112cb?w=1200&q=85",
       "https://images.unsplash.com/photo-1573133001449-a19835a04971?w=1200&q=85",
     ],

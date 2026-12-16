@@ -312,17 +312,16 @@ export const TOURS: Tour[] = [
     highlights: [
       "Le cascate di Ouzoud — 110 m di salto, le più alte del Nord Africa",
       "Macachi della Barberia selvatici nel loro habitat naturale",
-      "Giro in barca alla base delle cascate",
+      "Giro in barca facoltativo alla base delle cascate (si paga sul posto)",
       "Visita a un mulino ad acqua tradizionale",
       "Passeggiata panoramica nella gola con guida locale",
     ],
     includes: [
       "Trasporto andata e ritorno da Marrakech",
       "Guida qualificata",
-      "Giro in barca alle cascate",
       "Acqua minerale",
     ],
-    excludes: ["Pranzo", "Mance", "Acquisti personali"],
+    excludes: ["Pranzo", "Giro in barca alle cascate (circa 20–30 MAD a persona, si paga sul posto)", "Mance", "Acquisti personali"],
     itinerary: [
       {
         day: 1,
@@ -331,26 +330,26 @@ export const TOURS: Tour[] = [
         distance: "≈150 km a tratta",
         title: "Giornata intera — Cascate di Ouzoud",
         description:
-          "Partenza da Marrakech alle 7:30. Arrivo a Ouzoud entro le 10:00. Passeggiata guidata fino alle cascate, sentiero nella gola, giro in barca, avvistamento dei macachi. Tempo libero per il pranzo. Rientro a Marrakech per le 18:00.",
+          "Partenza da Marrakech alle 7:30. Arrivo a Ouzoud entro le 10:00. Passeggiata guidata fino alle cascate, sentiero nella gola, giro in barca facoltativo, avvistamento dei macachi. Tempo libero per il pranzo. Rientro a Marrakech per le 18:00.",
       },
     ],
     faq: [
       { q: "Si cammina molto a Ouzoud?", a: "Non molto: è una giornata facile. Lo sforzo principale è la discesa nella gola fino ai piedi delle cascate di 110 m e la risalita, che ognuno affronta al proprio ritmo." },
-      { q: "Il pranzo è incluso?", a: "No. Il pranzo non è incluso, ma ci sono ristoranti con vista sulle cascate. Il prezzo copre il trasporto andata e ritorno da Marrakech, una guida certificata, il giro in barca ai piedi delle cascate e l'acqua minerale." },
+      { q: "Il pranzo è incluso?", a: "No. Il pranzo non è incluso, ma ci sono ristoranti con vista sulle cascate. Il prezzo copre il trasporto andata e ritorno da Marrakech, una guida certificata e l'acqua minerale. Il giro in barca è a parte, circa 20–30 dirham a persona, da pagare sul posto." },
       { q: "Vedremo le scimmie selvatiche?", a: "Ouzoud ospita una colonia di macachi di Barbaria selvatici attorno alle cascate superiori, e gli avvistamenti sono frequenti, anche se, trattandosi di animali selvatici, non sono mai garantiti." },
       { q: "Quanto è grande il gruppo?", a: "Tra 2 e 15 persone, e l'escursione è privata: il gruppo è il vostro, quindi viaggerete solo con le persone con cui avete prenotato. Il prezzo a persona diminuisce al crescere del gruppo." },
     
-      { q: "C'è un giro in barca alle cascate di Ouzoud?", a: "Sì, ed è compreso nel prezzo. Piccole barche di legno attraversano la pozza ai piedi delle cascate e ti portano abbastanza vicino da sentire gli spruzzi: è breve, è la vista migliore delle cascate dal basso ed è il momento che quasi tutti fotografano. Ci si arriva dal sentiero della gola che scende dall'alto." },
+      { q: "C'è un giro in barca alle cascate di Ouzoud?", a: "Sì, ma non è compreso nel prezzo: le barche sono gestite da barcaioli locali e costano circa 20–30 dirham a persona, da pagare sul posto. Piccole barche di legno attraversano la pozza ai piedi delle cascate e ti portano abbastanza vicino da sentire gli spruzzi: è breve, è la vista migliore delle cascate dal basso ed è il momento che quasi tutti fotografano. Ci si arriva dal sentiero della gola che scende dall'alto." },
     ],
     meetingPoint: { lat: 32.0152, lng: -6.7189, name: "Ouzoud Falls, Middle Atlas" },
     brief: [
       "Con 110 m di salto, Ouzoud è la cascata più alta del Nord Africa: una tripla caduta d'acqua in una gola di roccia rossa nel Medio Atlante, a circa 150 km a nord-est di Marrakech. Si parte alle 7:30 per arrivare intorno alle 10:00 (circa 2,5 ore a tratta), prima che i pullman di mezzogiorno affollino i belvedere, rientrando a Marrakech verso le 18:00.",
-      "Sul posto la tua guida certificata conduce una facile passeggiata di 2–3 ore tra gli uliveti fino alla base delle cascate, tra antichi mulini ad acqua e le zone alberate dove vivono i macachi berberi selvatici. Il giro in barca di legno nella pozza sotto il salto di 110 m è incluso e regala la vista più ravvicinata dall'acqua.",
-      "Sono inclusi trasporto privato andata e ritorno da Marrakech per il tuo gruppo da 1 a 15 persone, guida certificata, giro in barca ai piedi delle cascate e acqua minerale. Il pranzo non è incluso così puoi scegliere il ristorante panoramico che preferisci; mance facoltative e acquisti personali sono esclusi.",
+      "Sul posto la tua guida certificata conduce una facile passeggiata di 2–3 ore tra gli uliveti fino alla base delle cascate, tra antichi mulini ad acqua e le zone alberate dove vivono i macachi berberi selvatici. Il giro in barca di legno nella pozza sotto il salto di 110 m regala la vista più ravvicinata dall'acqua; è facoltativo e si paga sul posto, circa 20–30 dirham a persona.",
+      "Sono inclusi trasporto privato andata e ritorno da Marrakech per il tuo gruppo da 1 a 15 persone, guida certificata e acqua minerale. Il pranzo non è incluso così puoi scegliere il ristorante panoramico che preferisci; il giro in barca, le mance facoltative e gli acquisti personali sono esclusi.",
       "Scegli la formula privata se desideri seguire il tuo ritmo nei punti panoramici e a pranzo: da cinque persone in su il tour privato costa persino meno a persona della nostra escursione condivisa a Ouzoud. Se invece preferisci più camminata in montagna e meno strada, guarda l'escursione nella valle dell'Ourika.",
     ],
     seoTitle: "Gita alle Cascate di Ouzoud da Marrakech",
-    seoDescription: "Visita la cascata più alta del Marocco — 110 metri di acqua che precipita, macachi della Barberia selvatici e un giro in barca nella gola.",
+    seoDescription: "Visita la cascata più alta del Marocco — 110 metri di acqua che precipita, macachi della Barberia selvatici e un sentiero nella gola fino alle cascate.",
     featured: false,
   },
   {
@@ -780,9 +779,9 @@ export const TOURS: Tour[] = [
     price: 169,
     depositAmount: 34,
     heroImage:
-      "/gallery/tours-taroudant-day-trip-agadir.jpg",
+      "/gallery/taroudant-city-gate-walls.jpg",
     gallery: [
-      "/gallery/tours-taroudant-day-trip-agadir.jpg",
+      "/gallery/taroudant-city-gate-walls.jpg",
       "https://images.unsplash.com/photo-1598590971729-d3040c9112cb?w=1200&q=85",
       "https://images.unsplash.com/photo-1573133001449-a19835a04971?w=1200&q=85",
     ],

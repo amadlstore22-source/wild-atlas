@@ -1829,7 +1829,7 @@ Il Souss-Massa si abbina naturalmente alle altre escursioni in giornata da Agadi
     title: "Taroudant: la «piccola Marrakech» che puoi visitare da Agadir",
     excerpt:
       "Cinta da cinque chilometri di mura color miele, Taroudant è la città-mercato berbera fortificata che i pullman turistici dimenticano. È una giornata facile e appagante da Agadir.",
-    heroImage: "/gallery/blog-taroudant-day-trip-from-agadir-guide.jpg",
+    heroImage: "/gallery/taroudant-city-gate-walls.jpg",
     category: "culture",
     region: "agadir-region",
     readTime: 6,
@@ -8605,7 +8605,7 @@ d'ore o vi porta di nascosto a Zagora: un ottimo viaggio, a
       { q: "Quanto dista Ouzoud da Marrakech?", a: "Circa 150 km, cioè due ore e mezza per tratta su una strada discreta. È quindi una giornata intera: la maggior parte delle escursioni parte da Marrakech verso le 8 e rientra verso le 18 o le 19, con circa quattro ore alle cascate, abbastanza per scendere, prendere la barca e pranzare sopra la cascata." },
       { q: "Si può nuotare a Ouzoud?", a: "Sì, nella pozza alla base della cascata principale, e la gente lo fa. L'acqua è fredda tutto l'anno e gli spruzzi rendono le rocce scivolose, quindi indossate qualcosa che faccia presa. La pozza in alcuni punti è profonda e non ci sono bagnini: è un fiume naturale e va trattato come tale." },
       { q: "Vedrò le scimmie?", a: "Di solito sì. I macachi berberi vivono nei boschi lungo il sentiero di discesa e sono abituati alle persone, ed è proprio per questo che non bisogna dar loro da mangiare: i macachi nutriti diventano aggressivi ed è un problema reale sul posto. Tenete le borse chiuse; sono veloci e per nulla timidi." },
-      { q: "Quanto è lunga la camminata alle cascate di Ouzoud?", a: "Breve: circa venti minuti di discesa dall'alto, passando accanto ai macachi, fino alla base delle cascate. La nostra [escursione](/it/tours/gita-cascate-ouzoud) parte da 62 € a persona in due e aggiunge il sentiero della gola e un giro in barca fino agli spruzzi, con una guida certificata." },
+      { q: "Quanto è lunga la camminata alle cascate di Ouzoud?", a: "Breve: circa venti minuti di discesa dall'alto, passando accanto ai macachi, fino alla base delle cascate. La nostra [escursione](/it/tours/gita-cascate-ouzoud) parte da 62 € a persona in due e aggiunge il sentiero della gola con una guida certificata; la barca fino agli spruzzi è a parte, circa 20-30 MAD, da pagare sul posto." },
     ],
     content: `
 ## Quanto costa

@@ -62,11 +62,11 @@ export const TOUR_INCLUDES: Record<string, { includes: string[]; excludes: strin
     includes: [
       "Hin- und Rücktransport ab Marrakesch",
       "Zertifizierter Reiseführer",
-      "Bootsfahrt an den Wasserfällen",
       "Mineralwasser",
     ],
     excludes: [
       "Mittagessen",
+      "Bootsfahrt an den Wasserfällen (etwa 20–30 MAD pro Person, vor Ort bezahlt)",
       "Trinkgelder",
       "Persönliche Einkäufe",
     ],

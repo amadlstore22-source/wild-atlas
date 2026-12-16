@@ -1835,7 +1835,7 @@ Souss-Massa se combina de forma natural con las demás excursiones de un día de
     title: "Taroudant: la «pequeña Marrakech» que puedes visitar desde Agadir",
     excerpt:
       "Rodeada por cinco kilómetros de murallas color miel, Taroudant es la ciudad-mercado bereber amurallada que los autobuses turísticos olvidan. Es un día fácil y gratificante desde Agadir.",
-    heroImage: "/gallery/blog-taroudant-day-trip-from-agadir-guide.jpg",
+    heroImage: "/gallery/taroudant-city-gate-walls.jpg",
     category: "culture",
     region: "agadir-region",
     readTime: 6,
@@ -8743,7 +8743,7 @@ bueno, a [un tercio del precio](/es/tours/desierto-zagora-2-dias-compartido), pe
       { q: "¿A qué distancia está Ouzoud de Marrakech?", a: "A unos 150 km, o dos horas y media en cada sentido por una carretera decente. Es un día completo: la mayoría de las excursiones salen de Marrakech hacia las 8:00 y vuelven a las 18:00 o 19:00, con unas cuatro horas en las cascadas, suficiente para bajar, subir a la barca y comer sobre la cascada." },
       { q: "¿Se puede nadar en Ouzoud?", a: "Sí, en la poza de la base de la cascada principal, y la gente lo hace. El agua está fría todo el año y la espuma hace que las rocas resbalen, así que lleva calzado con agarre. La poza es profunda en algunos puntos y no hay socorristas: es un río natural y hay que tratarlo como tal." },
       { q: "¿Veré a los monos?", a: "Normalmente sí. Los macacos de Berbería viven en el bosque junto al sendero de bajada y están acostumbrados a la gente, y precisamente por eso no hay que darles de comer: los macacos alimentados se vuelven agresivos y es un problema real en el lugar. Mantén las bolsas cerradas; son rápidos y no se cortan nada." },
-      { q: "¿Cuánto se camina en las cascadas de Ouzoud?", a: "Poco: unos veinte minutos de bajada desde arriba, pasando junto a los macacos, hasta la base de las cascadas. Nuestra [excursión](/es/tours/excursion-cascadas-ouzoud) cuesta desde 62 € por persona para dos y añade el sendero del cañón y un paseo en barca hasta la espuma, con un guía titulado." },
+      { q: "¿Cuánto se camina en las cascadas de Ouzoud?", a: "Poco: unos veinte minutos de bajada desde arriba, pasando junto a los macacos, hasta la base de las cascadas. Nuestra [excursión](/es/tours/excursion-cascadas-ouzoud) cuesta desde 62 € por persona para dos y añade el sendero del cañón con un guía titulado; la barca hasta la espuma se paga aparte, unos 20-30 MAD, allí mismo." },
     ],
     content: `
 ## Lo que cuesta

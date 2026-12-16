@@ -62,11 +62,11 @@ export const TOUR_INCLUDES: Record<string, { includes: string[]; excludes: strin
     includes: [
       "Transporte de ida y vuelta desde Marrakech",
       "Guía certificado",
-      "Paseo en barca en las cascadas",
       "Agua mineral",
     ],
     excludes: [
       "Almuerzo",
+      "Paseo en barca en las cascadas (unos 20–30 MAD por persona, se paga allí)",
       "Propinas",
       "Compras personales",
     ],

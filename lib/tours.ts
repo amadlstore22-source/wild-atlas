@@ -564,17 +564,16 @@ export const TOURS: Tour[] = [
     highlights: [
       "The Ouzoud Falls — 110 m cascade, highest in North Africa",
       "Wild Barbary macaques in their natural habitat",
-      "Boat ride at the base of the falls",
+      "Optional boat ride at the base of the falls (paid on the spot)",
       "Traditional watermill visit",
       "Scenic gorge walk with local guide",
     ],
     includes: [
       "Round-trip transport from Marrakech",
       "Certified guide",
-      "Boat ride at the falls",
       "Mineral water",
     ],
-    excludes: ["Lunch", "Tips", "Personal purchases"],
+    excludes: ["Lunch", "Boat ride at the falls (about 20–30 MAD per person, paid on the spot)", "Tips", "Personal purchases"],
     itinerary: [
       {
         day: 1,
@@ -583,27 +582,27 @@ export const TOURS: Tour[] = [
         distance: "≈150 km each way",
         title: "Full Day — Ouzoud Waterfalls",
         description:
-          "Depart Marrakech at 7:30 am. Arrive Ouzoud by 10:00 am. Guided walk to the falls, gorge trail, boat ride, macaque spotting. Free time for lunch. Return to Marrakech by 6:00 pm.",
+          "Depart Marrakech at 7:30 am. Arrive Ouzoud by 10:00 am. Guided walk to the falls, gorge trail, optional boat ride, macaque spotting. Free time for lunch. Return to Marrakech by 6:00 pm.",
       },
     ],
     faq: [
       { q: "How much walking is involved at Ouzoud?", a: "Not much — it is an easy day. The main effort is the walk down into the gorge to the base of the 110 m falls and back up, which most people manage at their own pace." },
-      { q: "Is lunch included?", a: "No. Lunch is not included, though there are restaurants overlooking the falls. The price covers round-trip transport from Marrakech, a certified guide, the boat ride at the falls, and mineral water." },
+      { q: "Is lunch included?", a: "No. Lunch is not included, though there are restaurants overlooking the falls. The price covers round-trip transport from Marrakech, a certified guide and mineral water. The boat ride at the falls is extra, about 20–30 dirhams per person, paid on the spot." },
       { q: "Will we see the wild monkeys?", a: "Ouzoud has a resident colony of wild Barbary macaques around the upper falls, and sightings are common, though as wild animals they are never guaranteed." },
       { q: "How big is the group?", a: "Between 2 and 15 people, and the trip is private — the group is your own party, so you travel only with the people you booked with. The price per person falls as the group grows." },
     
-      { q: "Is there a boat ride at Ouzoud Falls?", a: "Yes, and it is included in the price. Small wooden boats run across the pool at the foot of the cascades and take you close enough to feel the spray — it is short, it is the best view of the falls from below, and it is the moment most people photograph. You reach it on the gorge trail that descends from the top." },
+      { q: "Is there a boat ride at Ouzoud Falls?", a: "Yes, though it is not included in the price: the boats are run by local boatmen and cost about 20–30 dirhams per person, paid on the spot. Small wooden boats run across the pool at the foot of the cascades and take you close enough to feel the spray — it is short, it is the best view of the falls from below, and it is the moment most people photograph. You reach it on the gorge trail that descends from the top." },
     ],
     meetingPoint: { lat: 32.0152, lng: -6.7189, name: "Ouzoud Falls, Middle Atlas" },
     brief: [
       "At 110 m, Ouzoud is the highest waterfall in North Africa — a triple cascade dropping into a red-rock Middle Atlas gorge roughly 150 km northeast of Marrakech. You depart Marrakech at 7:30 am and reach the upper gorge around 10:00 am (about 2.5 hours each way), arriving before the midday tour buses crowd the viewpoints and returning to Marrakech by about 6:00 pm.",
-      "Once at the falls, your certified local guide leads a 2 to 3-hour easy walk along the olive-shaded gorge trails to the base of the cascades, past traditional watermills and areas where wild Barbary macaques gather in the upper trees. The wooden boat crossing at the misty pool below the 110 m drop is included, giving you the closest view of the falls from the water.",
-      "Round-trip private transport from Marrakech for your party of 1 to 15 people, your certified guide, the boat ride at the base of the falls and mineral water are included. Lunch is not included so you can pick whichever terraced restaurant overlooking the cascades suits you, and optional tips and personal purchases are separate.",
+      "Once at the falls, your certified local guide leads a 2 to 3-hour easy walk along the olive-shaded gorge trails to the base of the cascades, past traditional watermills and areas where wild Barbary macaques gather in the upper trees. The wooden boats crossing the misty pool below the 110 m drop give the closest view of the falls from the water; the crossing is optional and paid on the spot, about 20–30 dirhams per person.",
+      "Round-trip private transport from Marrakech for your party of 1 to 15 people, your certified guide and mineral water are included. Lunch is not included so you can pick whichever terraced restaurant overlooking the cascades suits you, and the optional boat ride, tips and personal purchases are separate.",
       "Choose the private departure if you want to set your own pace at the viewpoints and lunch terraces — and once your group reaches five or more people, private actually works out cheaper per person than our shared Ouzoud day trip. If you want more active mountain hiking and less driving time, look at our Ourika Valley Day Hike instead.",
     ],
     seoTitle: "Private Ouzoud Waterfalls Day Trip",
     seoDescription:
-      "Visit Morocco's highest waterfall — 110 metres of cascading water, wild Barbary macaques, and a gorge boat ride. From €35 pp for 6+.",
+      "Visit Morocco's highest waterfall — 110 metres of cascading water, wild Barbary macaques, and a gorge walk to the foot of the falls. From €35 pp for 6+.",
     featured: false,
   },
   {
@@ -1135,9 +1134,9 @@ export const TOURS: Tour[] = [
     price: 169,
     depositAmount: 34,
     heroImage:
-      "/gallery/tours-taroudant-day-trip-agadir.jpg",
+      "/gallery/taroudant-city-gate-walls.jpg",
     gallery: [
-      "/gallery/tours-taroudant-day-trip-agadir.jpg",
+      "/gallery/taroudant-city-gate-walls.jpg",
     ],
     shortDescription:
       "The 'grandmother of Marrakech' — ancient rose-red walls, spice souks, and a Berber market untouched by mass tourism.",

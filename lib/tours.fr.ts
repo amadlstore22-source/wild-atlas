@@ -321,17 +321,16 @@ export const TOURS: Tour[] = [
     highlights: [
       "Les cascades d'Ouzoud — 110 m de chute, les plus hautes d'Afrique du Nord",
       "Macaques de Barbarie sauvages dans leur habitat naturel",
-      "Balade en barque au pied des chutes",
+      "Balade en barque facultative au pied des chutes (à régler sur place)",
       "Visite d'un moulin traditionnel",
       "Randonnée pittoresque dans les gorges avec un guide local",
     ],
     includes: [
       "Transport aller-retour depuis Marrakech",
       "Guide diplômé",
-      "Tour en barque au pied des cascades",
       "Eau minérale",
     ],
-    excludes: ["Déjeuner", "Pourboires", "Achats personnels"],
+    excludes: ["Déjeuner", "Balade en barque aux cascades (environ 20 à 30 MAD par personne, à régler sur place)", "Pourboires", "Achats personnels"],
     itinerary: [
       {
         day: 1,
@@ -340,26 +339,26 @@ export const TOURS: Tour[] = [
         distance: "≈150 km par trajet",
         title: "Journée complète — Cascades d'Ouzoud",
         description:
-          "Départ de Marrakech à 7h30. Arrivée à Ouzoud vers 10h00. Marche guidée jusqu'aux chutes, sentier des gorges, balade en barque, observation des macaques. Temps libre pour le déjeuner. Retour à Marrakech vers 18h00.",
+          "Départ de Marrakech à 7h30. Arrivée à Ouzoud vers 10h00. Marche guidée jusqu'aux chutes, sentier des gorges, balade en barque facultative, observation des macaques. Temps libre pour le déjeuner. Retour à Marrakech vers 18h00.",
       },
     ],
     faq: [
       { q: "Y a-t-il beaucoup de marche à Ouzoud ?", a: "Pas tant que ça — c'est une journée facile. L'effort principal est la descente dans les gorges jusqu'au pied des chutes de 110 m puis la remontée, que chacun fait à son rythme." },
-      { q: "Le déjeuner est-il inclus ?", a: "Non. Le déjeuner n'est pas inclus, mais des restaurants surplombent les chutes. Le prix couvre le transport aller-retour depuis Marrakech, un guide certifié, la balade en barque au pied des chutes et l'eau minérale." },
+      { q: "Le déjeuner est-il inclus ?", a: "Non. Le déjeuner n'est pas inclus, mais des restaurants surplombent les chutes. Le prix couvre le transport aller-retour depuis Marrakech, un guide certifié et l'eau minérale. La balade en barque est en supplément, environ 20 à 30 dirhams par personne, à régler sur place." },
       { q: "Verra-t-on les singes sauvages ?", a: "Ouzoud abrite une colonie de macaques de Barbarie sauvages autour des chutes supérieures, et les observations sont fréquentes, même si, comme pour tout animal sauvage, elles ne sont jamais garanties." },
       { q: "Quelle est la taille du groupe ?", a: "Entre 2 et 15 personnes, et l'excursion est privée — le groupe est le vôtre, vous ne voyagez donc qu'avec les personnes avec qui vous avez réservé. Le prix par personne baisse à mesure que le groupe s'agrandit." },
     
-      { q: "Y a-t-il une balade en barque aux cascades d'Ouzoud ?", a: "Oui, et elle est comprise dans le prix. De petites barques en bois traversent la vasque au pied des cascades et vous approchent assez pour sentir les embruns : c'est court, c'est la plus belle vue des chutes depuis le bas, et c'est le moment que tout le monde photographie. On y accède par le sentier des gorges qui descend depuis le sommet." },
+      { q: "Y a-t-il une balade en barque aux cascades d'Ouzoud ?", a: "Oui, mais elle n'est pas comprise dans le prix : les barques sont tenues par des bateliers locaux et coûtent environ 20 à 30 dirhams par personne, à régler sur place. De petites barques en bois traversent la vasque au pied des cascades et vous approchent assez pour sentir les embruns : c'est court, c'est la plus belle vue des chutes depuis le bas, et c'est le moment que tout le monde photographie. On y accède par le sentier des gorges qui descend depuis le sommet." },
     ],
     meetingPoint: { lat: 32.0152, lng: -6.7189, name: "Ouzoud Falls, Middle Atlas" },
     brief: [
       "Avec 110 m de hauteur, Ouzoud abrite les plus hautes cascades d'Afrique du Nord : une triple chute dans une gorge rouge du Moyen Atlas, à environ 150 km au nord-est de Marrakech. Vous partez à 7h30 pour arriver vers 10h00 (environ 2h30 de route par trajet), avant l'affluence des cars de midi, avec un retour à Marrakech vers 18h00.",
-      "Sur place, votre guide agréé vous mène pour une balade facile de 2 à 3 heures le long des sentiers d'oliviers jusqu'au pied des chutes, près des moulins traditionnels et des arbres où vivent les macaques de Barbarie sauvages. La traversée en barque sur le bassin au pied des 110 m d'eau est incluse et offre le meilleur point de vue depuis l'eau.",
-      "Le transport privé aller-retour depuis Marrakech pour votre groupe de 1 à 15 personnes, le guide agréé, la balade en barque au pied des cascades et l'eau minérale sont inclus. Le déjeuner reste libre afin de choisir le restaurant en terrasse face aux chutes qui vous convient ; pourboires facultatifs et achats personnels sont à part.",
+      "Sur place, votre guide agréé vous mène pour une balade facile de 2 à 3 heures le long des sentiers d'oliviers jusqu'au pied des chutes, près des moulins traditionnels et des arbres où vivent les macaques de Barbarie sauvages. La traversée en barque sur le bassin au pied des 110 m d'eau offre le meilleur point de vue depuis l'eau ; elle est facultative et se règle sur place, environ 20 à 30 dirhams par personne.",
+      "Le transport privé aller-retour depuis Marrakech pour votre groupe de 1 à 15 personnes, le guide agréé et l'eau minérale sont inclus. Le déjeuner reste libre afin de choisir le restaurant en terrasse face aux chutes qui vous convient ; la balade en barque, les pourboires facultatifs et les achats personnels sont à part.",
       "Choisissez la formule privée pour garder votre propre rythme aux belvédères et au déjeuner — et dès cinq personnes, le privé revient même moins cher par personne que notre excursion partagée à Ouzoud. Si vous préférez marcher davantage en montagne avec moins de route, regardez notre randonnée dans la vallée de l'Ourika.",
     ],
     seoTitle: "Excursion cascades d'Ouzoud de Marrakech",
-    seoDescription: "Visitez la plus haute cascade du Maroc — 110 mètres d'eau en chute, des macaques de Barbarie sauvages et une balade en barque dans les gorges.",
+    seoDescription: "Visitez la plus haute cascade du Maroc — 110 mètres d'eau en chute, des macaques de Barbarie sauvages et une marche dans les gorges jusqu'au pied des chutes.",
     featured: false,
   },
   {
@@ -789,9 +788,9 @@ export const TOURS: Tour[] = [
     price: 169,
     depositAmount: 34,
     heroImage:
-      "/gallery/tours-taroudant-day-trip-agadir.jpg",
+      "/gallery/taroudant-city-gate-walls.jpg",
     gallery: [
-      "/gallery/tours-taroudant-day-trip-agadir.jpg",
+      "/gallery/taroudant-city-gate-walls.jpg",
       "https://images.unsplash.com/photo-1598590971729-d3040c9112cb?w=1200&q=85",
       "https://images.unsplash.com/photo-1573133001449-a19835a04971?w=1200&q=85",
     ],

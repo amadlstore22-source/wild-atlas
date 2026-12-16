@@ -312,17 +312,16 @@ export const TOURS: Tour[] = [
     highlights: [
       "Las cascadas de Ouzoud — caída de 110 m, la más alta del norte de África",
       "Monos de Berbería salvajes en su hábitat natural",
-      "Paseo en barca al pie de las cascadas",
+      "Paseo opcional en barca al pie de las cascadas (se paga allí)",
       "Visita a un molino tradicional",
       "Paseo panorámico por la garganta con guía local",
     ],
     includes: [
       "Transporte de ida y vuelta desde Marrakech",
       "Guía titulado",
-      "Paseo en barca en las cascadas",
       "Agua mineral",
     ],
-    excludes: ["Almuerzo", "Propinas", "Compras personales"],
+    excludes: ["Almuerzo", "Paseo en barca en las cascadas (unos 20–30 MAD por persona, se paga allí)", "Propinas", "Compras personales"],
     itinerary: [
       {
         day: 1,
@@ -331,26 +330,26 @@ export const TOURS: Tour[] = [
         distance: "≈150 km por trayecto",
         title: "Día Completo — Cascadas de Ouzoud",
         description:
-          "Salida de Marrakech a las 7:30. Llegada a Ouzoud a las 10:00. Paseo guiado hasta las cascadas, ruta por la garganta, paseo en barca y avistamiento de monos. Tiempo libre para almorzar. Regreso a Marrakech antes de las 18:00.",
+          "Salida de Marrakech a las 7:30. Llegada a Ouzoud a las 10:00. Paseo guiado hasta las cascadas, ruta por la garganta, paseo opcional en barca y avistamiento de monos. Tiempo libre para almorzar. Regreso a Marrakech antes de las 18:00.",
       },
     ],
     faq: [
       { q: "¿Se camina mucho en Ouzoud?", a: "No demasiado: es un día fácil. El esfuerzo principal es bajar al desfiladero hasta el pie de las cataratas de 110 m y volver a subir, algo que cada uno hace a su ritmo." },
-      { q: "¿Está incluido el almuerzo?", a: "No. El almuerzo no está incluido, aunque hay restaurantes con vistas a las cataratas. El precio cubre el transporte de ida y vuelta desde Marrakech, un guía certificado, el paseo en barca al pie de las cataratas y el agua mineral." },
+      { q: "¿Está incluido el almuerzo?", a: "No. El almuerzo no está incluido, aunque hay restaurantes con vistas a las cataratas. El precio cubre el transporte de ida y vuelta desde Marrakech, un guía certificado y el agua mineral. El paseo en barca se paga aparte, unos 20–30 dírhams por persona, allí mismo." },
       { q: "¿Veremos los monos salvajes?", a: "Ouzoud tiene una colonia de macacos de Berbería salvajes alrededor de las cataratas superiores, y los avistamientos son frecuentes, aunque, al ser animales salvajes, nunca están garantizados." },
       { q: "¿De qué tamaño es el grupo?", a: "Entre 2 y 15 personas, y la excursión es privada: el grupo es el suyo, así que solo viajará con las personas con las que ha reservado. El precio por persona baja a medida que crece el grupo." },
     
-      { q: "¿Hay paseo en barca en las cascadas de Ouzoud?", a: "Sí, y está incluido en el precio. Pequeñas barcas de madera cruzan la poza al pie de las cascadas y te acercan lo bastante para sentir el rocío: es corto, es la mejor vista de los saltos desde abajo y es el momento que casi todos fotografían. Se llega por el sendero de la garganta que baja desde arriba." },
+      { q: "¿Hay paseo en barca en las cascadas de Ouzoud?", a: "Sí, aunque no está incluido en el precio: las barcas las llevan barqueros locales y cuestan unos 20–30 dírhams por persona, que se pagan allí. Pequeñas barcas de madera cruzan la poza al pie de las cascadas y te acercan lo bastante para sentir el rocío: es corto, es la mejor vista de los saltos desde abajo y es el momento que casi todos fotografían. Se llega por el sendero de la garganta que baja desde arriba." },
     ],
     meetingPoint: { lat: 32.0152, lng: -6.7189, name: "Ouzoud Falls, Middle Atlas" },
     brief: [
       "Con 110 m de caída, Ouzoud alberga las cascadas más altas del norte de África: un triple salto de agua en un desfiladero rojizo del Medio Atlas a unos 150 km al noreste de Marrakech. Sales a las 7:30 y llegas hacia las 10:00 (unas 2,5 horas por trayecto), antes de que los autobuses de mediodía llenen los miradores, con regreso a Marrakech hacia las 18:00.",
-      "En el lugar, tu guía titulado dirige un paseo fácil de 2 a 3 horas entre olivares hasta la base de las cataratas, pasando por molinos de agua tradicionales y las zonas altas donde suelen verse macacos de Berbería en libertad. El paseo en barca de madera en la poza bajo la caída de 110 m está incluido y ofrece la vista más cercana desde el agua.",
-      "Incluye transporte privado ida y vuelta desde Marrakech para tu grupo de 1 a 15 personas, guía certificado, paseo en barca al pie de las cascadas y agua mineral. El almuerzo no está incluido para que elijas con libertad entre los restaurantes con terraza frente a los saltos; propinas opcionales y gastos personales van aparte.",
+      "En el lugar, tu guía titulado dirige un paseo fácil de 2 a 3 horas entre olivares hasta la base de las cataratas, pasando por molinos de agua tradicionales y las zonas altas donde suelen verse macacos de Berbería en libertad. El paseo en barca de madera en la poza bajo la caída de 110 m ofrece la vista más cercana desde el agua; es opcional y se paga allí, unos 20–30 dírhams por persona.",
+      "Incluye transporte privado ida y vuelta desde Marrakech para tu grupo de 1 a 15 personas, guía certificado y agua mineral. El almuerzo no está incluido para que elijas con libertad entre los restaurantes con terraza frente a los saltos; el paseo en barca, las propinas opcionales y los gastos personales van aparte.",
       "Elige la salida privada si quieres marcar tu propio ritmo en los miradores y en la comida; además, a partir de cinco personas el tour privado sale incluso más barato por persona que nuestra excursión compartida a Ouzoud. Si prefieres más caminata de montaña y menos carretera, mira nuestra caminata por el valle de Ourika.",
     ],
     seoTitle: "Cascadas de Ouzoud, excursión de un día",
-    seoDescription: "Visita la cascada más alta de Marruecos — 110 metros de agua en caída, monos de Berbería salvajes y un paseo en barca por la garganta.",
+    seoDescription: "Visita la cascada más alta de Marruecos — 110 metros de agua en caída, monos de Berbería salvajes y un paseo por la garganta hasta el pie de las cascadas.",
     featured: false,
   },
   {
@@ -780,9 +779,9 @@ export const TOURS: Tour[] = [
     price: 169,
     depositAmount: 34,
     heroImage:
-      "/gallery/tours-taroudant-day-trip-agadir.jpg",
+      "/gallery/taroudant-city-gate-walls.jpg",
     gallery: [
-      "/gallery/tours-taroudant-day-trip-agadir.jpg",
+      "/gallery/taroudant-city-gate-walls.jpg",
       "https://images.unsplash.com/photo-1598590971729-d3040c9112cb?w=1200&q=85",
       "https://images.unsplash.com/photo-1573133001449-a19835a04971?w=1200&q=85",
     ],

@@ -4567,7 +4567,7 @@ Souss-Massa pairs naturally with the other day trips out of Agadir. Freshwater a
     title: "Taroudant: the 'Little Marrakech' You Can Visit from Agadir",
     excerpt:
       "Ringed by five kilometres of honey-coloured ramparts, Taroudant is the walled Berber market town the tour buses forget. It's an easy, rewarding day from Agadir.",
-    heroImage: "/gallery/blog-taroudant-day-trip-from-agadir-guide.jpg",
+    heroImage: "/gallery/taroudant-city-gate-walls.jpg",
     category: "culture",
     region: "agadir-region",
     readTime: 6,
@@ -9672,7 +9672,7 @@ this one.
       { q: "How far is Ouzoud from Marrakech?", a: "About 150 km, or two and a half hours each way on decent road. That makes it a full day out - most trips leave Marrakech around 8am and are back by 6 or 7pm, with roughly four hours at the falls, which is enough to walk down, take the boat and have lunch above the cascade." },
       { q: "Can you swim at Ouzoud?", a: "Yes, in the pool at the base of the main fall, and people do. The water is cold year round and the spray keeps the rocks slick, so wear something you can grip in. The pool is deep in places and there are no lifeguards - it is a natural river, treated as such." },
       { q: "Will I see the monkeys?", a: "Usually. Barbary macaques live in the woods along the descent path and are used to people, which is exactly why you should not feed them - fed macaques get aggressive and it is a real problem at the site. Keep bags closed; they are quick and entirely willing." },
-      { q: "How long is the walk at the Ouzoud waterfalls?", a: "Short: about twenty minutes down from the top, past the macaques, to the base of the falls. Our [day trip](/en/tours/ouzoud-waterfalls-day-trip) is from €62 per person for two and adds the gorge trail and a boat ride to the spray, with a certified guide." },
+      { q: "How long is the walk at the Ouzoud waterfalls?", a: "Short: about twenty minutes down from the top, past the macaques, to the base of the falls. Our [day trip](/en/tours/ouzoud-waterfalls-day-trip) is from €62 per person for two and adds the gorge trail with a certified guide; the boat to the spray is extra, about 20-30 MAD, paid on site." },
     ],
     content: `
 ## What it costs

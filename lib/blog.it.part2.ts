@@ -3514,6 +3514,7 @@ Chefchaouen non è l'unica via verso nord. L'alternativa passa da Casablanca, Ra
     slug: "morocco-camel-trek-sahara-guide",
     localizedSlug: "trekking-cammello-sahara-marocco",
     relatedTours: ["chegaga-camel-trek-8day", "sahara-3day-marrakech", "merzouga-stargazing-desert-tour"],
+    answer: { text: "Un trekking in cammello in Marocco può essere una di due cose. Nella maggior parte dei tour nel Sahara, come il nostro tour di 3 giorni a Merzouga, è una breve cavalcata al tramonto fino al campo. Un trekking carovaniero è un viaggio a piedi: i cammelli portano il campo e tu cammini al loro fianco. Il nostro copre circa 83 km a piedi in cinque giorni di cammino, dalla valle del Draa attraverso il passo di Abbes fino all'Erg Chegaga, con uscita a M'Hamid, dormendo in un bivacco itinerante e senza altri gruppi. Si fa da ottobre ad aprile e richiede una forma fisica moderata: si cammina gran parte di ogni giornata nella sabbia morbida." },
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
     title: "Trekking in cammello nel Sahara: com'è davvero (2026)",
     excerpt:
@@ -3523,9 +3524,9 @@ Chefchaouen non è l'unica via verso nord. L'alternativa passa da Casablanca, Ra
     region: "sahara-south",
     readTime: 9,
     publishedAt: "2026-08-10",
-    updatedAt: "2026-08-10",
+    updatedAt: "2026-12-16",
     tags: ["trekking cammello Marocco", "carovana Erg Chegaga", "Sahara a piedi", "benessere cammelli Marocco", "deserto M'hamid"],
-    seoTitle: "Trekking in cammello Marocco 2026",
+    seoTitle: "Trekking in cammello in Marocco: com'è?",
     seoDescription:
       "La differenza fra un giro in cammello al tramonto e una carovana di più giorni nel Sahara: distanze, ore di cammino e come valutare un operatore.",
     faq: [
@@ -4593,6 +4594,7 @@ numero che vedi per il tuo gruppo è quello che paghi.
     slug: "private-vs-shared-desert-tour-morocco",
     localizedSlug: "tour-deserto-privato-o-condiviso",
     relatedTours: ["desert-4day-marrakech", "family-desert-4day-marrakech", "sahara-3day-marrakech", "zagora-2day-marrakech"],
+    answer: { text: "Un posto condiviso costa meno se viaggi da solo, o in coppia con un budget stretto; da circa quattro persone un tour privato costa più o meno lo stesso a persona e ti dà un veicolo e un orario tutti tuoi. Le partenze condivise viaggiano su un minibus climatizzato fino a 16 persone, con orario fisso: il nostro tour condiviso di 3 giorni a Merzouga costa 120 € a persona da due persone, 160 € da solo. Un tour privato divide un veicolo e un autista-guida tra il tuo gruppo: il nostro tour privato di 4 giorni costa 889 € da solo, 526 € a persona in due, 346 € in quattro e 270 € in sei. Le famiglie con bambini piccoli e i fotografi di solito si trovano meglio in privato." },
     author: MET_TEAM,
     title: "Tour del deserto privato o condiviso in Marocco: quale conviene davvero (2026)",
     excerpt:
@@ -4602,13 +4604,13 @@ numero che vedi per il tuo gruppo è quello che paghi.
     region: "sahara-south",
     readTime: 9,
     publishedAt: "2026-08-07",
-    updatedAt: "2026-10-31",
+    updatedAt: "2026-12-16",
     tags: ["tour deserto privato o condiviso", "tour deserto condiviso Marocco", "tour Sahara privato Marocco", "confronto tour Merzouga", "minibus tour deserto", "vale la pena tour deserto Marocco"],
-    seoTitle: "Tour del deserto in Marocco",
+    seoTitle: "Tour nel deserto: privato o condiviso?",
     seoDescription:
       "I tour condivisi nel deserto marocchino costano 110–170 € a posto e non scendono mai.",
     faq: [
-      { q: "Qual è la vera differenza tra un tour privato e uno condiviso?", a: "Un tour condiviso ti mette su un minibus con altri sei-dieci viaggiatori, con un orario fisso che non può cambiare. Un tour privato è il tuo veicolo con autista-guida: orario di partenza, soste fotografiche e luoghi del pranzo li decidi tu. L'itinerario è di solito quasi identico: cambia chi altro c'è nel veicolo, chi detta il ritmo e come si comporta il prezzo quando il gruppo cresce. Offriamo entrambi: tour privati come il [Grand Tour di 4 giorni](/it/tours/tour-deserto-4-giorni-marrakech) e partenze condivise per [Merzouga](/it/tours/deserto-merzouga-3-giorni-condiviso) e [Zagora](/it/tours/deserto-zagora-2-giorni-condiviso)." },
+      { q: "Qual è la vera differenza tra un tour privato e uno condiviso?", a: "Un tour condiviso ti mette su un minibus fino a 16 persone, con un orario fisso che non può cambiare. Un tour privato è il tuo veicolo con autista-guida: orario di partenza, soste fotografiche e luoghi del pranzo li decidi tu. L'itinerario è di solito quasi identico: cambia chi altro c'è nel veicolo, chi detta il ritmo e come si comporta il prezzo quando il gruppo cresce. Offriamo entrambi: tour privati come il [Grand Tour di 4 giorni](/it/tours/tour-deserto-4-giorni-marrakech) e partenze condivise per [Merzouga](/it/tours/deserto-merzouga-3-giorni-condiviso) e [Zagora](/it/tours/deserto-zagora-2-giorni-condiviso)." },
       { q: "Vale la pena spendere di più per un tour privato nel deserto?", a: "Dipende quasi interamente dalla dimensione del gruppo. Da soli, un posto condiviso costa molto meno e la risposta onesta è di solito no: una persona non può ripartire il costo di un 4x4. In due, il nostro [tour privato di 4 giorni](/it/tours/desert-4day-marrakech) costa 526 € a testa, circa 200 € più di un posto condiviso sullo stesso itinerario. In quattro sono 346 €, vicino al prezzo condiviso, e in sei 270 €, quindi da circa cinque persone in su il privato è insieme più economico e migliore." },
       { q: "Quante persone ci sono su un tour condiviso nel deserto marocchino?", a: "Le nostre partenze condivise viaggiano su un minibus climatizzato fino a sedici posti. Non conoscerai il gruppo in anticipo, e l'orario lo detta l'itinerario e non i passeggeri: è lo scambio che accetti in cambio del prezzo più basso." },
       { q: "Si può fermarsi per le foto su un tour condiviso?", a: "Sì, ma alle soste previste e non su richiesta. L'autista segue un orario che deve funzionare per tutto il veicolo, quindi i punti panoramici del Tizi n'Tichka, Aït Ben Haddou e le gole del Todra hanno tutti la loro sosta, mentre la curva senza nome con la luce giusta no. Su un tour privato quella sosta ti costa una frase all'autista." },
@@ -7270,9 +7272,10 @@ Ciò che determina davvero se il viaggio sia un piacere o una prova di resistenz
     region: "imperial-cities",
     readTime: 9,
     publishedAt: "2026-09-03",
-    updatedAt: "2026-11-01",
+    updatedAt: "2026-12-16",
     tags: ["Volubilis", "rovine romane Marocco", "UNESCO Marocco", "Meknes", "città imperiali"],
-    seoTitle: "Volubilis: rovine romane, prezzi e consigli",
+    seoTitle: "Volubilis vale la visita?",
+    answer: { text: "Sì, soprattutto perché i mosaici di Volubilis sono ancora nei pavimenti dove furono posati, cosa rara in un sito romano. Calcola due ore, o novanta minuti a passo spedito. L'ingresso costa 100 dirham per un adulto straniero e 50 per un bambino dai 7 ai 13 anni, e il sito è aperto dalle 9 alle 17; arriva all'apertura, prima dei pullman da Fès verso le 10, perché l'ombra è quasi assente. Una guida ufficiale all'ingresso costa circa 150–200 dirham a gruppo. Volubilis è a circa 40 minuti da Meknès, con Moulay Idriss in mezzo; da Fès, i tre insieme fanno una giornata di 10–11 ore." },
     seoDescription:
       "La città romana meglio conservata del Marocco, con i mosaici ancora nel terreno. Ingresso 100 MAD, due ore, e perché conviene evitare la tarda mattinata.",
     faq: [
@@ -8166,11 +8169,12 @@ Per la storia più ampia dei siti patrimonio del Marocco sullo schermo, leggete 
     readTime: 8,
     weatherRegion: "High Atlas",
     publishedAt: "2026-09-25",
-    updatedAt: "2026-09-25",
+    updatedAt: "2026-12-16",
     tags: ["trekking Atlante con bambini", "trekking Marocco famiglia", "Alto Atlante con bambini", "Imlil in famiglia", "Marocco in famiglia", "Toubkal con bambini"],
-    seoTitle: "Trekking sull'Atlante con i bambini",
+    seoTitle: "Trekking nell'Atlante con i bambini?",
     seoDescription: "Trekking nell'Alto Atlante con i bambini? Età, quota, ore di cammino, muli e i percorsi per famiglie che funzionano, da un giorno a Ourika a quattro giorni.",
     relatedTours: ["family-atlas-4day-trek", "ourika-valley-day-hike", "atlas-mountains-3day-trek"],
+    answer: { text: "Sì. Da circa quattro anni i bambini fanno brevi camminate nelle valli dell'Alto Atlante, con i muli pronti a portarli quando si stancano; da circa sette, quasi tutti reggono una giornata intera di trekking. Il nostro trekking per famiglie di 4 giorni è pensato per questo: giornate di cammino di circa 2–3, 4, 4–5 e 3 ore nelle valli di Imlil e dell'Ourika, tre notti con famiglie berbere e muli per i bagagli e per i bambini stanchi, da 225 € a persona in sei (276 € in tre). Il Toubkal è un'altra cosa: non porteremmo un bambino sotto i dodici anni circa sulla sua vetta di 4.167 m, per via dell'altitudine. Primavera e autunno sono le stagioni più facili." },
     faq: [
       { q: "Da che età i bambini possono fare trekking sull'Atlante?", a: "Dai quattro anni circa i bambini gestiscono bene brevi camminate nelle valli, soprattutto con i muli a disposizione per i tratti di stanchezza. Verso i sette anni quasi tutti reggono una giornata intera di trekking e un percorso di villaggio in villaggio. Sotto i quattro anni funziona meglio una base fissa in valle con brevi passeggiate che un trekking itinerante. Diteci le età quando ci scrivete e vi diremo con franchezza se il viaggio è adatto alla vostra famiglia." },
       { q: "I bambini possono salire sul Toubkal?", a: "Non porteremmo sul Toubkal un bambino sotto i dodici anni circa. Il motivo è la quota, non la forma fisica: la vetta è a 4.167 m e il percorso di 2 giorni sale da Imlil, a 1.740 m, in circa trenta ore. I bambini non sono più soggetti al mal di montagna degli adulti, ma lo segnalano peggio. Gli adolescenti più grandi che vogliono la vetta dovrebbero scegliere l'itinerario di 4 giorni, che si acclimata gradualmente." },
@@ -8204,7 +8208,7 @@ Nel nostro trekking per famiglie un mulattiere e i suoi muli portano tutti i bag
 1. **Una giornata nella valle dell'Ourika.** A un'ora da Marrakech, con acqua per sguazzare e ritorno per cena. L'[escursione di un giorno nella valle dell'Ourika](/it/tours/escursione-valle-ourika) costa 69 € a persona per una famiglia di quattro.
 2. **Qualche notte a Imlil, con passeggiate dalla porta di casa.** La nostra famiglia gestisce il [Gîte Panorama](/it/blog/gite-panorama-imlil-base-camp-toubkal) a Imlil. Una base in valle permette di decidere ogni mattina fin dove arrivare, ed è ideale per i più piccoli e per fratelli di età diverse.
 3. **Il [trekking per famiglie di 4 giorni](/it/tours/trek-atlante-famiglia-4-giorni).** Pensato per i bambini fin dall'inizio: giornate di cammino di circa 2–3 ore, 4 ore, 4–5 ore e 3 ore, tra noceti, guadi e cascate. Sono incluse tre notti in case di accoglienza presso famiglie berbere, tutti i pasti, i muli e il transfer da Marrakech. Parte da tre persone: 276 € a persona in tre, 257 € in quattro, 225 € in sei.
-4. **Per gli adolescenti, il [trekking dei villaggi di 3 giorni](/it/tours/trek-villaggi-alto-atlante-3-giorni).** Giornate più lunghe, da 4 a 6 ore, e più terreno, difficoltà moderata. 192 € a persona in quattro.
+4. **Per gli adolescenti, il [trekking dei villaggi di 3 giorni](/it/tours/trek-villaggi-alto-atlante-3-giorni).** Giornate più lunghe, da 4 a 7 ore, e più terreno, difficoltà moderata. 192 € a persona in quattro.
 
 ## Il Toubkal con i bambini
 

@@ -2197,104 +2197,71 @@ Not sure which side of that line you fall on? [Tell us what you have done before
     region: "sahara-south",
     readTime: 8,
     publishedAt: "2026-07-15",
-    updatedAt: "2026-08-07",
+    updatedAt: "2026-12-16",
     tags: ["Merzouga", "Zagora", "Erg Chebbi", "Erg Chigaga", "Sahara", "desert tour", "Marrakech"],
-    seoTitle: "Merzouga vs Zagora | Marrakech Eco Tours",
+    seoTitle: "Merzouga or Zagora: Which Desert Trip?",
     seoDescription:
-      "Merzouga has 150 m dunes but is 9 hours from Marrakech. Zagora is 6 hours but has no real dunes.",
-    relatedTours: ["sahara-3day-marrakech", "zagora-2day-marrakech", "erg-chegaga-3day-marrakech"],
+      "Merzouga: 150 m dunes, three days from Marrakech. Zagora: 7–8 hours away, small dunes, two days. Drive times and our prices side by side.",
+    relatedTours: ["sahara-3day-marrakech", "zagora-2day-marrakech", "merzouga-stargazing-desert-tour", "erg-chegaga-3day-marrakech", "agafay-desert-sunset"],
+    answer: { text: "Choose Merzouga if you have three days and want tall sand dunes: Erg Chebbi rises to about 150 m, but it is roughly 560 km from Marrakech, so our private 3-day tour is €380 each for two (€120 on a shared departure). Choose Zagora only if you have two days: it is about 360 km and 7–8 hours away, with small dunes on mostly stony desert, from €195 each for two privately or €85 shared. With a single evening, Agafay is 30 minutes from Marrakech. For dunes with almost nobody else on them, Erg Chegaga takes three days and a 2–3 hour 4x4 crossing." },
     faq: [
-      {
-        q: "Is Merzouga or Zagora better for a desert tour from Marrakech?",
-        a: "Merzouga is better if you want the classic Sahara of tall golden dunes, and you need three days to do it properly because it is roughly 9 hours' drive from Marrakech each way. Zagora is better only if you are limited to two days, because it is about 6 hours away — but Zagora is a rocky, stony desert with small dunes rather than the great sand sea most people are imagining.",
-      },
-      {
-        q: "Is Zagora worth it or a tourist trap?",
-        a: "Zagora is worth it if you understand what it is: a shorter, cheaper trip to a stony desert with modest dunes, which lets you sleep in a camp under exceptional stars without giving up three days. It disappoints when people book it expecting Erg Chebbi's scenery. It is not a scam; it is frequently mis-sold.",
-      },
-      {
-        q: "How far is Merzouga from Marrakech?",
-        a: "Merzouga is roughly 560 km from Marrakech, which is about 9 hours of driving each way over the Tizi n'Tichka pass. This is why a credible Merzouga trip is 3 days rather than 2 — a 2-day version would mean spending nearly all your waking hours in a vehicle.",
-      },
-      {
-        q: "Can you do Merzouga in 2 days from Marrakech?",
-        a: "Technically yes, and we would advise against it. It means roughly 18 hours of driving inside 48 hours for perhaps 14 hours at the dunes, most of them dark. If you only have two days, either go to Zagora and accept the smaller scenery, or choose Agafay near Marrakech, which is a stone desert an hour away.",
-      },
-      {
-        q: "What about Erg Chigaga instead?",
-        a: "Erg Chigaga is the third option and the best of both in some ways: dunes comparable to Erg Chebbi, far fewer visitors, reached via M'hamid. The trade-off is a rough 4x4 approach across open desert, which is part of the appeal for some travellers and a deterrent for others.",
-      },
+      { q: "Is Merzouga or Zagora better for a desert tour from Marrakech?", a: "Merzouga, if you have three days. Its Erg Chebbi dunes rise to about 150 m, the classic Sahara most people picture, but it is roughly 560 km from Marrakech, so it needs three days to be more than a drive. Zagora is the choice for two days: about 360 km and 7–8 hours away, with small dunes on a mostly stony desert." },
+      { q: "Is Zagora worth it or a tourist trap?", a: "Zagora is worth it if you know what it is: a shorter, cheaper trip to a stony desert with modest dunes, which still gives you a camel ride at sunset and a night in camp under a sky full of stars. It disappoints people who book it expecting Erg Chebbi's scenery. It is not a scam; it is often mis-sold." },
+      { q: "How far is Merzouga from Marrakech?", a: "About 560 km, roughly 8 hours of driving on the direct road over the Tizi n'Tichka pass. Our 3-day tour splits the way out over two days (about 7 hours to the Dades Gorges, then about 5 to the dunes) and comes back in one long day of about 9 hours through Alnif and Tazarine." },
+      { q: "Can you do Merzouga in 2 days from Marrakech?", a: "Yes, and we run it as a stargazing trip: about 8 hours each way, one night in camp at Erg Chebbi, sunrise, and the drive back. That is some 16 hours in a vehicle in two days, worth it if a dark desert sky is the point and you have no third day. The [2-day Merzouga trip](/en/tours/merzouga-stargazing-desert-tour) is €260 each for two. With three days, take the 3-day route instead." },
+      { q: "What about Erg Chigaga instead?", a: "Erg Chigaga (Chegaga) has far fewer visitors and a remote feel, but smaller dunes than Erg Chebbi: up to about 60 m against about 150 m. It is reached from M'Hamid, roughly 8 hours from Marrakech, then a 2–3 hour 4x4 crossing of open desert, so it needs three days." },
     ],
     content: `
-## The question behind the question
-
-Nobody actually wants to know about Zagora. What they want to know is: **can I see the Sahara without giving up three days of a one-week Morocco trip?**
-
-The honest answer is that it depends what you mean by "the Sahara," and this is where most comparisons get evasive. So here it is plainly.
-
 ## The core trade-off
 
-**Merzouga** sits beside Erg Chebbi, a sand sea whose dunes rise over 150 m and run for more than 50 km. This is the Morocco of the photographs: an ocean of orange sand, camel trains on the ridgelines, absolute silence. It is roughly **9 hours' drive from Marrakech**, each way.
+**Merzouga** sits beside Erg Chebbi, a sand sea whose dunes rise to about 150 m. This is the Morocco of the photographs: orange sand, camel trains on the ridgelines, absolute silence. It is about **560 km from Marrakech**, roughly 8 hours each way on the direct road.
 
-**Zagora** is about **6 hours away**. It is a genuine desert and it has genuine dunes, but they are small. The landscape is predominantly rocky and stony — the pre-Saharan zone rather than the sand sea. The stars are magnificent, the camp experience is real, and the scenery is not what you pictured.
+**Zagora** is about **360 km away**, 7 to 8 hours each way over the Tizi n'Tichka pass and down the Draa Valley. It is a genuine desert with genuine dunes, but they are small, and the landscape is mostly stony hammada rather than a sand sea. The stars are magnificent and the camp night is real; the scenery is not what most people picture.
 
 Everything else in this comparison follows from those two paragraphs.
 
-It is worth understanding why the landscapes differ so much over a relatively short distance, because it is not random. An erg, the technical term for a proper sand sea like Erg Chebbi, only forms where large volumes of fine sand accumulate and the wind has room and consistency to build it into dunes — a fairly specific combination of geology and airflow. Most of the Sahara, including most of the ground between Zagora and the true dune fields, is actually hammada: flat, stony, wind-scoured plateau where the loose material has simply blown away over geological time, leaving hard ground behind. Zagora sits in exactly that zone. Erg Chebbi exists because it is one of the relatively rare places where conditions let sand pile up instead of blow through. That is the real reason a shorter, closer desert trip cannot simply be a smaller version of the real thing — it is a different kind of desert entirely, not a scaled-down one.
+## How the options compare
+
+| Option | Dunes | Driving from Marrakech | Private, per person for two | Shared seat |
+|---|---|---|---|---|
+| [Merzouga, 3 days](/en/tours/sahara-3day-marrakech) | Erg Chebbi, up to about 150 m | ≈7 h, then ≈5 h; ≈9 h back | [€380](/en/tours/sahara-3day-marrakech) | [€120](/en/tours/shared-merzouga-3day-marrakech) |
+| [Merzouga, 2 days](/en/tours/merzouga-stargazing-desert-tour) | Erg Chebbi | ≈8 h each way | [€260](/en/tours/merzouga-stargazing-desert-tour) | none |
+| [Zagora, 2 days](/en/tours/zagora-2day-marrakech) | Small dunes, mostly stony desert | ≈7–8 h each way | [€195](/en/tours/zagora-2day-marrakech) | [€85](/en/tours/shared-zagora-2day-marrakech) |
+| [Erg Chegaga, 3 days](/en/tours/erg-chegaga-3day-marrakech) | Up to about 60 m, very few visitors | ≈8 h to M'Hamid, then 2–3 h by 4x4 | [€635](/en/tours/erg-chegaga-3day-marrakech) | none |
+| [Agafay, one evening](/en/tours/agafay-desert-sunset) | Stone desert, no sand sea | ≈30 min each way | [€94](/en/tours/agafay-desert-sunset) | see the tour |
+
+Prices are per person for two travellers on a private trip; they fall as your group grows. Shared seats are per person from two people.
 
 ## Which to choose
 
-### Choose Merzouga if you have 3 days
-This is the trip most people actually want. Three days lets the drive be part of the experience rather than a penalty: the Tizi n'Tichka pass, Aït Benhaddou, the Todra Gorge, the Draa Valley palmeries. You reach the dunes in late afternoon, ride out for sunset, sleep in camp, and watch sunrise over the erg.
+### Merzouga if you have three days
+This is the trip most people actually want. Three days let the drive become part of the journey: the Tizi n'Tichka pass, Aït Ben Haddou, a night in the Dades Gorges, the Todra canyon, then the dunes in late afternoon for the sunset camel ride, a night in camp and sunrise over the erg. Our [3-day Merzouga tour](/en/tours/sahara-3day-marrakech) comes back by a different road, through Alnif and Tazarine.
 
-Our [3-day Sahara trip from Marrakech](/en/tours/sahara-3day-marrakech) is built on this shape because it is the minimum that does the place justice.
+### Zagora if you have two days
+If the choice is Zagora or nothing, take Zagora, with clear eyes. You will sleep in the desert, eat a tagine under more stars than you have seen in your life, and ride a camel at sunset. That is a good night. It is not Erg Chebbi. Our [2-day Zagora trip](/en/tours/zagora-2day-marrakech) says so on its own page.
 
-### Choose Zagora only if you have 2 days
-If your Morocco trip is short and the choice is Zagora or nothing, take Zagora — with clear eyes. You will sleep in the desert, eat a tagine under more stars than you have seen in your life, and ride a camel at sunset. That is a good night. It is not Erg Chebbi.
+### Merzouga in two days, if the sky is the point
+We also run a [2-day trip to Erg Chebbi](/en/tours/merzouga-stargazing-desert-tour). It is honest about the cost: about 8 hours each way, so roughly 16 of your 48 hours are spent in the vehicle. It makes sense for one thing above all, a properly dark desert sky; book it around a new moon. If you can find a third day, the 3-day route is the better trip.
 
-Our [2-day Zagora trip](/en/tours/zagora-2day-marrakech) is honest about this in the itinerary, which we consider a feature.
+### Erg Chegaga if you want dunes without crowds
+[Erg Chegaga](/en/tours/erg-chegaga-3day-marrakech) has far fewer visitors than Erg Chebbi, and smaller dunes, up to about 60 m. Reaching it means a 2–3 hour 4x4 crossing of open desert from M'Hamid. For some people that approach is the best part of the trip; for others it is hours of being shaken. Know which you are.
 
-### Consider Erg Chigaga if you want dunes without crowds
-[Erg Chigaga](/en/tours/erg-chegaga-3day-marrakech) has dunes on the scale of Erg Chebbi and a fraction of the visitors, because reaching it means a rough 4x4 run across open desert from M'hamid. For some people that approach is the best part of the trip. For others it is two hours of being shaken. Know which you are.
+### Agafay if you have one evening
+[Agafay](/en/tours/agafay-desert-sunset) is a stone desert about 30 minutes from Marrakech: no sand sea, but a real landscape, a camel ride, dinner at a camp and the drive home the same night.
 
-## The 2-day Merzouga problem
+## What to budget on top
 
-Some operators sell 2-day Merzouga trips. The arithmetic:
-
-- Roughly **9 hours** driving out.
-- Roughly **9 hours** driving back.
-- That is **18 hours in a vehicle inside a 48-hour trip.**
-- What remains is an evening, a night, and an early morning at the dunes — most of it dark.
-
-You would spend more time looking at the back of a headrest than at the Sahara. We do not sell this trip, and when people ask for it we suggest Zagora or [Agafay](/en/tours/agafay-desert-sunset) instead. Agafay is a stone desert an hour from Marrakech: no sand sea, but a real landscape, a real camp, and no 18-hour drive.
-
-## What each actually costs
-
-Shared 3-day Merzouga tours run roughly **€110–€170 per person** at the budget end, up to **€190–€330** private. Zagora, being shorter, sits lower. Luxury desert camps run considerably higher.
-
-Two things worth knowing about desert pricing:
-
-- **Booking direct with a licensed local operator typically saves 30–50%** versus booking through a hotel desk or a reseller platform, because you are removing a commission layer rather than a service.
-- **The cheap end has a mechanism.** An €85 3-day tour is not generous; it is recouping margin somewhere — a rushed schedule, a large group, a camp with shared facilities, or a heavy carpet-shop stop. That may be a fine trade. Just know you are making it.
-
-Budget separately for tips: roughly **350–800 MAD total** across driver, camel handlers, and camp staff for a multi-day trip. It is voluntary in theory and expected in practice, and it matters to the people doing the hardest work on your trip.
+Lunches are not included on the desert trips; allow roughly €10–15 per person per meal. Tips are voluntary in theory and expected in practice: roughly **350–800 MAD in total** across driver, camel handlers and camp staff for a multi-day trip. It matters to the people doing the hardest work on your trip.
 
 ## The summary
 
 | If you have | Go to | Because |
 |---|---|---|
 | 3 days | Merzouga (Erg Chebbi) | The dunes you came for, and the drive becomes the journey |
-| 3 days, want solitude | Erg Chigaga | Comparable dunes, far fewer people, rough 4x4 approach |
-| 2 days | Zagora | Real desert night, modest scenery, honest about it |
-| 1 day | Agafay | Stone desert an hour away, no pretence of the Sahara |
-
-If you tell us how many days you have and what you actually want out of the desert, we will point you at the right one — including telling you when the answer is "wait until you have three days." [Ask us](/en/contact).
-    
-
-Whichever you choose, the season matters as much as the destination: [Sahara weather month by month](/en/blog/sahara-desert-weather-what-to-expect) covers when to go and what the nights actually do.
-
-For the numbers behind both, see what a [3-day Merzouga tour costs](/en/blog/merzouga-3-day-tour-cost)
-and what a [2-day Zagora tour costs](/en/blog/zagora-2-day-tour-cost).
+| 3 days, want solitude | Erg Chegaga | Far fewer people, smaller dunes, a rough 4x4 approach |
+| 2 days | Zagora | A real desert night on a shorter drive, modest scenery |
+| 2 days, for the stars | Merzouga in 2 days | The darkest sky, at the price of two long drives |
+| 1 evening | Agafay | Stone desert 30 minutes away, no pretence of the Sahara |
 `,
   },
   {
@@ -5968,6 +5935,7 @@ day-by-day.`,
   {
     slug: "morocco-camel-trek-sahara-guide",
     relatedTours: ["chegaga-camel-trek-8day", "sahara-3day-marrakech", "merzouga-stargazing-desert-tour"],
+    answer: { text: "A camel trek in Morocco means one of two things. On most Sahara tours, such as our 3-day Merzouga trip, it is a short ride at sunset into the desert camp. A caravan trek is a walking journey: the camels carry the camp and you walk beside them. Ours covers about 83 km on foot over five trekking days, from the Draa Valley over the Abbes pass into Erg Chegaga and out at M'Hamid, with nights in a moving bivouac and no other groups. It runs from October to April and needs moderate fitness: you walk most of each day in soft sand." },
     author: MET_TEAM,
     title: "Camel Trekking in the Sahara: What It Is Actually Like (2026)",
     excerpt:
@@ -5977,9 +5945,9 @@ day-by-day.`,
     region: "sahara-south",
     readTime: 9,
     publishedAt: "2026-08-10",
-    updatedAt: "2026-08-10",
+    updatedAt: "2026-12-16",
     tags: ["camel trek Morocco", "Erg Chegaga camel trek", "Sahara caravan trek", "camel welfare Morocco", "M'hamid desert trek"],
-    seoTitle: "Camel Trekking Morocco 2026",
+    seoTitle: "Camel Trekking in Morocco: What Is It Like?",
     seoDescription:
       "The difference between a sunset camel ride and a multi-day Sahara caravan trek: distances, daily hours, what you actually walk.",
     faq: [
@@ -7064,6 +7032,7 @@ size is the number you pay.
   {
     slug: "private-vs-shared-desert-tour-morocco",
     relatedTours: ["desert-4day-marrakech", "family-desert-4day-marrakech", "sahara-3day-marrakech", "zagora-2day-marrakech"],
+    answer: { text: "A shared seat is cheaper if you travel alone, or as a couple on a tight budget; from about four people a private tour costs about the same per person and gives you your own vehicle and schedule. Shared departures travel in an air-conditioned minibus of up to 16 people on a fixed timetable: our shared 3-day Merzouga tour is €120 each from two people, €160 alone. A private tour splits one vehicle and driver-guide across your group: our private 4-day tour is €889 alone, €526 each for two, €346 each for four and €270 each for six. Families with young children and photographers usually do better on private." },
     author: MET_TEAM,
     title: "Private vs Shared Desert Tour in Morocco: Which Is Actually Cheaper (2026)",
     excerpt:
@@ -7073,13 +7042,13 @@ size is the number you pay.
     region: "sahara-south",
     readTime: 9,
     publishedAt: "2026-08-07",
-    updatedAt: "2026-10-31",
+    updatedAt: "2026-12-16",
     tags: ["private vs shared desert tour", "Morocco shared desert tour", "private Sahara tour Morocco", "Merzouga tour comparison", "desert tour minibus", "Morocco desert tour worth it"],
-    seoTitle: "Private vs Shared Morocco Desert Tour",
+    seoTitle: "Private or Shared Desert Tour in Morocco?",
     seoDescription:
       "Shared Morocco desert tours cost €110–170 per seat and never drop. Our private 4-day tour is €526 each for two and €270 at six.",
     faq: [
-      { q: "What is the real difference between a private and a shared desert tour?", a: "A shared tour puts you in a minibus with six to ten other travellers on a fixed schedule that cannot change. A private tour is your own vehicle and driver-guide, so departure time, photo stops and lunch spots are yours to decide. The route is usually near-identical — what changes is who else is in the vehicle, who sets the pace, and how the price behaves as your group grows. We run both: private tours such as the [4-day Grand Tour](/en/tours/desert-4day-marrakech), and shared departures to [Merzouga](/en/tours/shared-merzouga-3day-marrakech) and [Zagora](/en/tours/shared-zagora-2day-marrakech)." },
+      { q: "What is the real difference between a private and a shared desert tour?", a: "A shared tour puts you in a minibus of up to 16 people on a fixed schedule that cannot change. A private tour is your own vehicle and driver-guide, so departure time, photo stops and lunch spots are yours to decide. The route is usually near-identical — what changes is who else is in the vehicle, who sets the pace, and how the price behaves as your group grows. We run both: private tours such as the [4-day Grand Tour](/en/tours/desert-4day-marrakech), and shared departures to [Merzouga](/en/tours/shared-merzouga-3day-marrakech) and [Zagora](/en/tours/shared-zagora-2day-marrakech)." },
       { q: "Is a private desert tour worth the extra cost?", a: "It depends almost entirely on your group size. Alone, a shared seat is far cheaper and the honest answer is usually no — one person cannot spread the cost of a 4x4. At two, our [4-day private tour](/en/tours/desert-4day-marrakech) is €526 each, about €200 more than a shared seat on the same route. At four it is €346 each, close to the shared price, and at six €270, so from about five people up the private tour is both cheaper and better." },
       { q: "How many people are on a shared Morocco desert tour?", a: "Our shared departures travel in an air-conditioned minibus that takes up to sixteen people. You will not know the group in advance, and the schedule is set by the itinerary rather than by the passengers — that is the trade you are making for the lower price." },
       { q: "Can you stop for photos on a shared desert tour?", a: "Yes, but at scheduled stops rather than on request. The driver holds a timetable that has to work for everyone in the vehicle, so the Tizi n’Tichka viewpoints, Ait Ben Haddou and the Todra Gorge all get their stop, while the unmarked bend with the good light does not. On a private tour that stop costs you a sentence to the driver." },
@@ -10299,12 +10268,13 @@ The thing that actually determines whether the trip is a pleasure or an enduranc
     category: "culture",
     readTime: 9,
     publishedAt: "2026-09-03",
-    updatedAt: "2026-11-01",
+    updatedAt: "2026-12-16",
     tags: ["Volubilis", "Roman ruins Morocco", "UNESCO Morocco", "Meknes", "imperial cities"],
-    seoTitle: "Volubilis Roman Ruins Guide: Cost & Tips",
+    seoTitle: "Is Volubilis Worth Visiting? Tickets & Tips",
     seoDescription:
       "Morocco's best-preserved Roman city, with mosaics still in the ground. Entry 100 MAD, two hours, and why mid-morning is the worst time to arrive.",
     relatedTours: ["casablanca-fes-sahara-marrakech-5day", "marrakech-imperial-cities-5day", "marrakech-to-fes-3day"],
+    answer: { text: "Yes, mainly because the mosaics at Volubilis are still in the floors where they were laid, which is rare among Roman sites. Give it two hours, or ninety minutes at a brisk pace. Entry is 100 dirhams for a foreign adult and 50 for a child aged 7 to 13, and the site is open from 9am to 5pm; come at opening, before the coaches from Fes arrive around 10, because there is almost no shade. An official guide at the gate costs about 150–200 dirhams per group. Volubilis is about 40 minutes from Meknes, with Moulay Idriss between the two; from Fes, the three together make a 10 to 11 hour day." },
     faq: [
       { q: "How much does it cost to enter Volubilis?", a: "100 dirhams for a foreign adult (50 for a child aged 7 to 13), paid at the kiosk by the main gate or online on the Ministry of Culture's ticket page. Bring cash — the card machine at the booth is unreliable and there is no ATM at the site. An official guide at the entrance costs roughly 150-200 dirhams for a group, not per person, and is worth it here more than at most sites: without one you are looking at attractive stonework with no idea which house you are standing in." },
       { q: "How long do you need at Volubilis?", a: "Two hours is right for a thorough visit, including the walk out to the Arch of Caracalla and back. Ninety minutes is enough if you are moving briskly. Under an hour and you will see the basilica and the arch and miss most of the mosaics, which are spread through the houses along the Decumanus rather than gathered in one place." },
@@ -11328,11 +11298,12 @@ For the wider story of Morocco's heritage sites on screen, see [Morocco's UNESCO
     readTime: 8,
     weatherRegion: "High Atlas",
     publishedAt: "2026-09-25",
-    updatedAt: "2026-09-25",
+    updatedAt: "2026-12-16",
     tags: ["Atlas trek with kids", "family trekking Morocco", "High Atlas with children", "Imlil family", "Morocco family holiday", "Toubkal with kids"],
-    seoTitle: "Atlas Mountains Trek with Kids: Guide",
+    seoTitle: "Can Kids Trek the Atlas Mountains?",
     seoDescription: "Can children trek in Morocco's High Atlas? Ages, altitude, walking hours, mules and the family treks that work, from a day in Ourika to four days.",
     relatedTours: ["family-atlas-4day-trek", "ourika-valley-day-hike", "atlas-mountains-3day-trek"],
+    answer: { text: "Yes. From about four, children manage short valley walks in the High Atlas, with mules on hand to carry them when they tire; from about seven, most can do a full trekking day. Our 4-day family trek is built for this: walking days of about 2–3, 4, 4–5 and 3 hours through the Imlil and Ourika valleys, three nights with Berber families, and mules for the luggage and for tired children, from €225 per person for six (€276 for three). Toubkal is different: we would not take a child under about twelve to its 4,167 m summit, because of the altitude. Spring and autumn are the easiest seasons." },
     faq: [
       { q: "What age can children trek in the Atlas Mountains?", a: "From about four, children manage short valley walks well, especially with mules on hand for the tired stretches. From about seven, most can do a full trekking day and a village-to-village trek. Under four, a base in the valley with short walks works better than a moving trek. Tell us the ages when you enquire and we will say plainly whether a trip suits your family." },
       { q: "Can children climb Mount Toubkal?", a: "We would not take a child under about twelve up Toubkal. The reason is altitude, not fitness: the summit is 4,167 m and the 2-day route climbs from 1,740 m at Imlil in about thirty hours. Children are not more prone to altitude sickness than adults, but they are worse at reporting it. Older teenagers who want the summit should take the 4-day itinerary, which acclimatises gradually." },
@@ -11366,7 +11337,7 @@ On our family trek a muleteer and his mules carry all the luggage, so nobody wal
 1. **A day in the Ourika valley.** An hour from Marrakech, with water to paddle in and back for dinner. The [Ourika Valley day hike](/en/tours/ourika-valley-day-hike) costs €69 per person for a family of four.
 2. **A few nights in Imlil, with walks from the door.** Our family runs [Gite Panorama](/en/blog/gite-panorama-imlil-base-camp-toubkal) in Imlil. A base in the valley lets you decide each morning how far to go, which suits toddlers and mixed ages.
 3. **The [4-day family trek](/en/tours/family-atlas-4day-trek).** Built for children from the start: walking days of about 2–3 hours, 4 hours, 4–5 hours and 3 hours, through walnut groves, river crossings and waterfalls. Three nights in village guesthouses with Berber families, every meal, the mules and the transfer from Marrakech are included. It runs from three people: €276 per person for three, €257 for four, €225 for six.
-4. **For teenagers, the [3-day village trek](/en/tours/atlas-mountains-3day-trek).** Longer days of 4–6 hours and more ground covered, rated moderate. €192 per person for four.
+4. **For teenagers, the [3-day village trek](/en/tours/atlas-mountains-3day-trek).** Longer days of 4–7 hours and more ground covered, rated moderate. €192 per person for four.
 
 ## Toubkal with children
 

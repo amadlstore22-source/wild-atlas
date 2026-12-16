@@ -3525,6 +3525,7 @@ Chefchaouen ist nicht der einzige Weg nach Norden. Die Alternative führt über 
     slug: "morocco-camel-trek-sahara-guide",
     localizedSlug: "kameltrekking-sahara-marokko",
     relatedTours: ["chegaga-camel-trek-8day", "sahara-3day-marrakech", "merzouga-stargazing-desert-tour"],
+    answer: { text: "Ein Kameltrekking in Marokko meint eines von zwei Dingen. Bei den meisten Saharatouren, etwa unserer 3-Tage-Tour nach Merzouga, ist es ein kurzer Ritt bei Sonnenuntergang ins Wüstencamp. Ein Karawanentrek ist eine Wanderreise: Die Kamele tragen das Lager, und Sie gehen neben ihnen. Unserer führt über rund 83 km zu Fuß an fünf Wandertagen vom Draa-Tal über den Abbes-Pass in den Erg Chegaga und endet in M'Hamid, mit Nächten in einem wandernden Biwak und ohne andere Gruppen. Er läuft von Oktober bis April und verlangt mittlere Fitness: Sie gehen den größten Teil jedes Tages im weichen Sand." },
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
     title: "Kameltrekking in der Sahara: wie es wirklich ist (2026)",
     excerpt:
@@ -3534,9 +3535,9 @@ Chefchaouen ist nicht der einzige Weg nach Norden. Die Alternative führt über 
     region: "sahara-south",
     readTime: 9,
     publishedAt: "2026-08-10",
-    updatedAt: "2026-08-10",
+    updatedAt: "2026-12-16",
     tags: ["Kameltrekking Marokko", "Karawane Erg Chegaga", "Sahara zu Fuß", "Kamelwohl Marokko", "Wüste M'hamid"],
-    seoTitle: "Kameltrekking Marokko 2026",
+    seoTitle: "Kameltrekking in Marokko: wie ist es?",
     seoDescription:
       "Der Unterschied zwischen einem Kamelritt bei Sonnenuntergang und einer mehrtägigen Sahara-Karawane: Distanzen.",
     faq: [
@@ -4610,6 +4611,7 @@ und die Zahl, die Sie bei Ihrer Gruppengröße sehen, ist die, die Sie zahlen.
     slug: "private-vs-shared-desert-tour-morocco",
     localizedSlug: "wuestentour-privat-oder-geteilt",
     relatedTours: ["desert-4day-marrakech", "family-desert-4day-marrakech", "sahara-3day-marrakech", "zagora-2day-marrakech"],
+    answer: { text: "Ein geteilter Platz ist günstiger, wenn Sie allein reisen oder zu zweit mit knappem Budget; ab etwa vier Personen kostet eine private Tour pro Person ungefähr gleich viel und gibt Ihnen ein eigenes Fahrzeug und einen eigenen Zeitplan. Geteilte Abfahrten fahren in einem klimatisierten Minibus mit bis zu 16 Personen nach festem Fahrplan: Unsere geteilte 3-Tage-Tour nach Merzouga kostet 120 € pro Person ab zwei Personen, 160 € allein. Eine private Tour teilt ein Fahrzeug und einen Fahrer-Guide auf Ihre Gruppe auf: Unsere private 4-Tage-Tour kostet 889 € allein, 526 € pro Person zu zweit, 346 € zu viert und 270 € zu sechst. Familien mit kleinen Kindern und Fotografen sind meist privat besser aufgehoben." },
     author: MET_TEAM,
     title: "Wüstentour in Marokko privat oder geteilt: Was wirklich günstiger ist (2026)",
     excerpt:
@@ -4619,13 +4621,13 @@ und die Zahl, die Sie bei Ihrer Gruppengröße sehen, ist die, die Sie zahlen.
     region: "sahara-south",
     readTime: 9,
     publishedAt: "2026-08-07",
-    updatedAt: "2026-10-31",
+    updatedAt: "2026-12-16",
     tags: ["Wüstentour privat oder geteilt", "geteilte Wüstentour Marokko", "private Sahara-Tour Marokko", "Merzouga Tour Vergleich", "Wüstentour Minibus", "lohnt sich Wüstentour Marokko"],
-    seoTitle: "Marokko-Wüstentour: privat oder geteilt",
+    seoTitle: "Marokko-Wüstentour: privat oder geteilt?",
     seoDescription:
       "Geteilte Wüstentouren in Marokko kosten 110–170 € pro Platz und werden nie günstiger.",
     faq: [
-      { q: "Was ist der echte Unterschied zwischen privater und geteilter Wüstentour?", a: "Eine geteilte Tour setzt Sie mit sechs bis zehn weiteren Reisenden in einen Minibus, mit einem festen Zeitplan, der sich nicht ändern lässt. Eine Privattour ist Ihr eigenes Fahrzeug samt Fahrer-Guide: Abfahrtszeit, Fotostopps und Mittagspausen entscheiden Sie. Die Route ist meist fast identisch — anders ist, wer sonst im Fahrzeug sitzt, wer das Tempo bestimmt und wie sich der Preis verhält, wenn Ihre Gruppe wächst. Wir bieten beides an: Privattouren wie die [4-Tage-Grand-Tour](/de/tours/wuestentour-4-tage-marrakesch) und geteilte Abfahrten nach [Merzouga](/de/tours/merzouga-wueste-3-tage-geteilt) und [Zagora](/de/tours/zagora-wueste-2-tage-geteilt)." },
+      { q: "Was ist der echte Unterschied zwischen privater und geteilter Wüstentour?", a: "Eine geteilte Tour setzt Sie in einen Minibus mit bis zu 16 Personen, mit einem festen Zeitplan, der sich nicht ändern lässt. Eine Privattour ist Ihr eigenes Fahrzeug samt Fahrer-Guide: Abfahrtszeit, Fotostopps und Mittagspausen entscheiden Sie. Die Route ist meist fast identisch — anders ist, wer sonst im Fahrzeug sitzt, wer das Tempo bestimmt und wie sich der Preis verhält, wenn Ihre Gruppe wächst. Wir bieten beides an: Privattouren wie die [4-Tage-Grand-Tour](/de/tours/wuestentour-4-tage-marrakesch) und geteilte Abfahrten nach [Merzouga](/de/tours/merzouga-wueste-3-tage-geteilt) und [Zagora](/de/tours/zagora-wueste-2-tage-geteilt)." },
       { q: "Lohnt sich der Aufpreis für eine private Wüstentour?", a: "Das hängt fast vollständig von der Gruppengröße ab. Allein ist ein geteilter Platz deutlich günstiger und die ehrliche Antwort lautet meist nein — eine Person kann die Kosten eines 4x4 nicht verteilen. Zu zweit kostet unsere [private 4-Tage-Tour](/de/tours/desert-4day-marrakech) 526 € pro Person, etwa 200 € mehr als ein geteilter Platz auf derselben Route. Zu viert sind es 346 €, nah am geteilten Preis, und zu sechst 270 €, ab etwa fünf Personen ist privat also zugleich günstiger und besser." },
       { q: "Wie viele Personen sind auf einer geteilten Wüstentour in Marokko?", a: "Unsere geteilten Abfahrten fahren in einem klimatisierten Minibus mit bis zu sechzehn Plätzen. Sie kennen die Gruppe vorher nicht, und den Zeitplan bestimmt die Route, nicht die Mitreisenden — das ist der Handel, den Sie für den niedrigeren Preis eingehen." },
       { q: "Kann man auf einer geteilten Wüstentour für Fotos anhalten?", a: "Ja, aber an geplanten Stopps und nicht auf Zuruf. Der Fahrer hält einen Zeitplan ein, der für das ganze Fahrzeug funktionieren muss: Die Aussichtspunkte am Tizi n'Tichka, Aït Ben Haddou und die Todra-Schlucht bekommen alle ihren Stopp, die namenlose Kurve mit dem schönen Licht nicht. Auf einer Privattour kostet dieser Stopp einen Satz an den Fahrer." },
@@ -7291,9 +7293,10 @@ Was tatsächlich entscheidet, ob die Reise ein Vergnügen oder eine Ausdauerprü
     region: "imperial-cities",
     readTime: 9,
     publishedAt: "2026-09-03",
-    updatedAt: "2026-11-01",
+    updatedAt: "2026-12-16",
     tags: ["Volubilis", "römische Ruinen Marokko", "UNESCO Marokko", "Meknes", "Königsstädte"],
-    seoTitle: "Volubilis: römische Ruinen, Preis & Tipps",
+    seoTitle: "Lohnt sich Volubilis? Eintritt und Tipps",
+    answer: { text: "Ja, vor allem, weil die Mosaike von Volubilis noch in den Böden liegen, in die sie verlegt wurden, was an römischen Stätten selten ist. Planen Sie zwei Stunden ein, oder neunzig Minuten in zügigem Tempo. Der Eintritt kostet 100 Dirham für ausländische Erwachsene und 50 für Kinder von 7 bis 13 Jahren, geöffnet ist von 9 bis 17 Uhr; kommen Sie zur Öffnung, bevor gegen 10 Uhr die Busse aus Fès eintreffen, denn Schatten gibt es kaum. Ein offizieller Führer am Eingang kostet etwa 150–200 Dirham pro Gruppe. Volubilis liegt etwa 40 Minuten von Meknès entfernt, mit Moulay Idriss dazwischen; ab Fès ergeben die drei zusammen einen Tag von 10 bis 11 Stunden." },
     seoDescription:
       "Marokkos besterhaltene römische Stadt, mit Mosaiken noch im Boden. Eintritt 100 MAD, zwei Stunden, und warum der späte Vormittag die schlechteste Zeit ist.",
     faq: [
@@ -8326,11 +8329,12 @@ Die größere Geschichte der marokkanischen Welterbestätten im Kino erzählt un
     readTime: 8,
     weatherRegion: "High Atlas",
     publishedAt: "2026-09-25",
-    updatedAt: "2026-09-25",
+    updatedAt: "2026-12-16",
     tags: ["Atlas Trekking mit Kindern", "Familienwandern Marokko", "Hoher Atlas mit Kindern", "Imlil Familie", "Marokko Familienurlaub", "Toubkal mit Kindern"],
-    seoTitle: "Atlas-Trekking mit Kindern: Ratgeber",
+    seoTitle: "Atlas-Trekking mit Kindern: geht das?",
     seoDescription: "Mit Kindern im Hohen Atlas wandern? Alter, Höhe, Gehzeiten, Maultiere und die Familientouren, die funktionieren, vom Tag im Ourika-Tal bis zu vier Tagen.",
     relatedTours: ["family-atlas-4day-trek", "ourika-valley-day-hike", "atlas-mountains-3day-trek"],
+    answer: { text: "Ja. Ab etwa vier Jahren schaffen Kinder kurze Talwanderungen im Hohen Atlas, mit Maultieren, die sie tragen, wenn sie müde werden; ab etwa sieben schaffen die meisten einen ganzen Trekkingtag. Unser 4-tägiger Familientrek ist genau dafür gebaut: Gehtage von etwa 2–3, 4, 4–5 und 3 Stunden durch das Imlil- und das Ourika-Tal, drei Nächte bei Berberfamilien und Maultiere für das Gepäck und für müde Kinder, ab 225 € pro Person zu sechst (276 € zu dritt). Der Toubkal ist etwas anderes: Ein Kind unter etwa zwölf Jahren würden wir wegen der Höhe nicht auf seinen 4.167 m hohen Gipfel mitnehmen. Frühling und Herbst sind die einfachsten Jahreszeiten." },
     faq: [
       { q: "Ab welchem Alter können Kinder im Atlas wandern?", a: "Ab etwa vier Jahren schaffen Kinder kurze Talwanderungen gut, besonders wenn Maultiere für die müden Abschnitte dabei sind. Ab etwa sieben schaffen die meisten einen vollen Trekkingtag und eine Tour von Dorf zu Dorf. Unter vier Jahren ist ein fester Standort im Tal mit kurzen Wanderungen besser als ein Trek mit wechselnden Unterkünften. Nennen Sie uns bei der Anfrage das Alter der Kinder, und wir sagen Ihnen ehrlich, ob die Reise zu Ihrer Familie passt." },
       { q: "Können Kinder den Toubkal besteigen?", a: "Mit Kindern unter etwa zwölf Jahren würden wir nicht auf den Toubkal gehen. Der Grund ist die Höhe, nicht die Fitness: Der Gipfel liegt auf 4.167 m, und die 2-Tages-Route steigt von Imlil auf 1.740 m in rund dreißig Stunden auf. Kinder bekommen nicht leichter Höhenkrankheit als Erwachsene, melden die Symptome aber schlechter. Ältere Jugendliche, die auf den Gipfel wollen, sollten die 4-Tages-Route wählen, die sich schrittweise akklimatisiert." },
@@ -8364,7 +8368,7 @@ Auf unserem Familientrek tragen ein Maultiertreiber und seine Tiere das gesamte 
 1. **Ein Tag im Ourika-Tal.** Eine Stunde von Marrakesch, mit Wasser zum Planschen und zum Abendessen zurück. Die [Tageswanderung im Ourika-Tal](/de/tours/wanderung-ourika-tal) kostet 69 € pro Person für eine vierköpfige Familie.
 2. **Ein paar Nächte in Imlil, mit Wanderungen ab der Haustür.** Unsere Familie betreibt das [Gîte Panorama](/de/blog/gite-panorama-imlil-base-camp-toubkal) in Imlil. Mit einem festen Standort im Tal entscheiden Sie jeden Morgen neu, wie weit es geht, was Kleinkindern und Geschwistern unterschiedlichen Alters entgegenkommt.
 3. **Der [4-tägige Familientrek](/de/tours/familien-atlas-trek-4-tage).** Von Anfang an für Kinder gebaut: Gehzeiten von etwa 2–3 Stunden, 4 Stunden, 4–5 Stunden und 3 Stunden, durch Walnusshaine, über Bachfurten und zu Wasserfällen. Drei Nächte in Dorfgästehäusern bei Berberfamilien, alle Mahlzeiten, die Maultiere und der Transfer ab Marrakesch sind inklusive. Er startet ab drei Personen: 276 € pro Person zu dritt, 257 € zu viert, 225 € zu sechst.
-4. **Für Jugendliche: der [3-tägige Dorftrek](/de/tours/hoher-atlas-dorftrek-3-tage).** Längere Tage mit 4–6 Stunden und mehr Strecke, mittlerer Schwierigkeitsgrad. 192 € pro Person zu viert.
+4. **Für Jugendliche: der [3-tägige Dorftrek](/de/tours/hoher-atlas-dorftrek-3-tage).** Längere Tage mit 4–7 Stunden und mehr Strecke, mittlerer Schwierigkeitsgrad. 192 € pro Person zu viert.
 
 ## Der Toubkal mit Kindern
 

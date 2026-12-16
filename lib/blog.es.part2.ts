@@ -3523,6 +3523,7 @@ Chefchaouen no es el único camino hacia el norte. La alternativa pasa por Casab
     slug: "morocco-camel-trek-sahara-guide",
     localizedSlug: "trekking-camello-sahara-marruecos",
     relatedTours: ["chegaga-camel-trek-8day", "sahara-3day-marrakech", "merzouga-stargazing-desert-tour"],
+    answer: { text: "Un trekking en camello en Marruecos puede ser una de dos cosas. En la mayoría de los tours por el Sáhara, como nuestro tour de 3 días a Merzouga, es un paseo corto al atardecer hasta el campamento. Un trekking de caravana es un viaje a pie: los camellos llevan el campamento y tú caminas a su lado. El nuestro recorre unos 83 km a pie en cinco días de marcha, del valle del Draa por el paso de Abbes hasta el Erg Chegaga, con salida en M'Hamid, durmiendo en un vivac itinerante y sin otros grupos. Se hace de octubre a abril y exige una forma física moderada: se camina la mayor parte de cada día por arena blanda." },
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
     title: "Trekking en camello por el Sáhara: cómo es en realidad (2026)",
     excerpt:
@@ -3532,9 +3533,9 @@ Chefchaouen no es el único camino hacia el norte. La alternativa pasa por Casab
     region: "sahara-south",
     readTime: 9,
     publishedAt: "2026-08-10",
-    updatedAt: "2026-08-10",
+    updatedAt: "2026-12-16",
     tags: ["trekking camello Marruecos", "caravana Erg Chegaga", "Sáhara a pie", "bienestar camellos Marruecos", "desierto M'hamid"],
-    seoTitle: "Trekking en camello Marruecos 2026",
+    seoTitle: "Trekking en camello en Marruecos: ¿cómo es?",
     seoDescription:
       "La diferencia entre un paseo en camello al atardecer y una caravana de varios días por el Sáhara: distancias.",
     faq: [
@@ -4600,6 +4601,7 @@ ves para tu grupo es el que pagas.
     slug: "private-vs-shared-desert-tour-morocco",
     localizedSlug: "circuito-desierto-privado-o-compartido",
     relatedTours: ["desert-4day-marrakech", "family-desert-4day-marrakech", "sahara-3day-marrakech", "zagora-2day-marrakech"],
+    answer: { text: "Una plaza compartida sale más barata si viajas solo, o en pareja con un presupuesto ajustado; a partir de unas cuatro personas, un tour privado cuesta más o menos lo mismo por persona y te da tu propio vehículo y tu propio horario. Las salidas compartidas van en un minibús con aire acondicionado de hasta 16 personas, con horario fijo: nuestro tour compartido de 3 días a Merzouga cuesta 120 € por persona a partir de dos, 160 € si viajas solo. Un tour privado reparte un vehículo y un conductor-guía entre tu grupo: nuestro tour privado de 4 días cuesta 889 € solo, 526 € por persona para dos, 346 € para cuatro y 270 € para seis. A las familias con niños pequeños y a los fotógrafos les suele ir mejor en privado." },
     author: MET_TEAM,
     title: "Circuito por el desierto privado o compartido en Marruecos: cuál sale realmente más barato (2026)",
     excerpt:
@@ -4609,13 +4611,13 @@ ves para tu grupo es el que pagas.
     region: "sahara-south",
     readTime: 9,
     publishedAt: "2026-08-07",
-    updatedAt: "2026-10-31",
+    updatedAt: "2026-12-16",
     tags: ["circuito desierto privado o compartido", "circuito desierto compartido Marruecos", "circuito Sáhara privado Marruecos", "comparativa circuitos Merzouga", "minibús circuito desierto", "merece la pena circuito desierto Marruecos"],
-    seoTitle: "Circuito por el desierto de Marruecos",
+    seoTitle: "Desierto: ¿tour privado o compartido?",
     seoDescription:
       "Los circuitos compartidos por el desierto de Marruecos cuestan 110–170 € la plaza y nunca bajan.",
     faq: [
-      { q: "¿Cuál es la diferencia real entre un circuito privado y uno compartido?", a: "Un circuito compartido te sienta en un minibús con seis a diez viajeros más, con un horario fijo que no puede cambiar. Un circuito privado es tu propio vehículo y tu conductor-guía: la hora de salida, las paradas para fotos y los sitios de comida los decides tú. La ruta suele ser casi idéntica: lo que cambia es quién más va en el vehículo, quién marca el ritmo y cómo se comporta el precio cuando crece tu grupo. Ofrecemos ambos: circuitos privados como el [Gran Circuito de 4 días](/es/tours/tour-desierto-4-dias-marrakech), y salidas compartidas a [Merzouga](/es/tours/desierto-merzouga-3-dias-compartido) y [Zagora](/es/tours/desierto-zagora-2-dias-compartido)." },
+      { q: "¿Cuál es la diferencia real entre un circuito privado y uno compartido?", a: "Un circuito compartido te sienta en un minibús de hasta 16 personas, con un horario fijo que no puede cambiar. Un circuito privado es tu propio vehículo y tu conductor-guía: la hora de salida, las paradas para fotos y los sitios de comida los decides tú. La ruta suele ser casi idéntica: lo que cambia es quién más va en el vehículo, quién marca el ritmo y cómo se comporta el precio cuando crece tu grupo. Ofrecemos ambos: circuitos privados como el [Gran Circuito de 4 días](/es/tours/tour-desierto-4-dias-marrakech), y salidas compartidas a [Merzouga](/es/tours/desierto-merzouga-3-dias-compartido) y [Zagora](/es/tours/desierto-zagora-2-dias-compartido)." },
       { q: "¿Merece la pena pagar más por un circuito privado por el desierto?", a: "Depende casi por completo del tamaño del grupo. Solo, una plaza compartida es mucho más barata y la respuesta honesta suele ser no: una persona no puede repartir el coste de un 4x4. Siendo dos, nuestro [circuito privado de 4 días](/es/tours/desert-4day-marrakech) sale a 526 € cada uno, unos 200 € más que una plaza compartida en la misma ruta. Con cuatro son 346 €, cerca del precio compartido, y con seis 270 €, así que a partir de unas cinco personas el privado es a la vez más barato y mejor." },
       { q: "¿Cuánta gente va en un circuito compartido por el desierto de Marruecos?", a: "Nuestras salidas compartidas viajan en un minibús con aire acondicionado de hasta dieciséis plazas. No conocerás al grupo de antemano, y el horario lo marca el itinerario y no los pasajeros: ese es el intercambio que aceptas a cambio del precio más bajo." },
       { q: "¿Se puede parar a hacer fotos en un circuito compartido?", a: "Sí, pero en las paradas previstas y no a petición. El conductor sigue un horario que debe funcionar para todo el vehículo, así que los miradores del Tizi n'Tichka, Aït Ben Haddou y las gargantas del Todra tienen su parada, pero la curva sin nombre con la luz bonita no. En un circuito privado esa parada te cuesta una frase al conductor." },
@@ -7276,9 +7278,10 @@ Lo que de verdad determina si el viaje es un placer o una prueba de resistencia 
     region: "imperial-cities",
     readTime: 9,
     publishedAt: "2026-09-03",
-    updatedAt: "2026-11-01",
+    updatedAt: "2026-12-16",
     tags: ["Volubilis", "ruinas romanas Marruecos", "UNESCO Marruecos", "Mequinez", "ciudades imperiales"],
-    seoTitle: "Volubilis: ruinas romanas",
+    seoTitle: "¿Merece la pena visitar Volubilis?",
+    answer: { text: "Sí, sobre todo porque los mosaicos de Volubilis siguen en los suelos donde se colocaron, algo poco habitual en un yacimiento romano. Dedícale dos horas, o noventa minutos a buen ritmo. La entrada cuesta 100 dírhams para un adulto extranjero y 50 para un niño de 7 a 13 años, y el recinto abre de 9:00 a 17:00; ve a la apertura, antes de que lleguen los autocares de Fez hacia las 10, porque casi no hay sombra. Un guía oficial en la entrada cuesta unos 150–200 dírhams por grupo. Volubilis está a unos 40 minutos de Mequinez, con Moulay Idriss entre ambas; desde Fez, las tres juntas suponen una jornada de 10 a 11 horas." },
     seoDescription:
       "La ciudad romana mejor conservada de Marruecos, con los mosaicos aún en el suelo. Entrada 100 MAD, dos horas, y por qué conviene evitar media mañana.",
     faq: [
@@ -8305,11 +8308,12 @@ Para la historia completa de los sitios patrimonio de Marruecos en el cine, lee 
     readTime: 8,
     weatherRegion: "High Atlas",
     publishedAt: "2026-09-25",
-    updatedAt: "2026-09-25",
+    updatedAt: "2026-12-16",
     tags: ["trekking Atlas con niños", "senderismo Marruecos niños", "Alto Atlas con niños", "Imlil en familia", "Marruecos en familia", "Toubkal con niños"],
-    seoTitle: "Trekking por el Atlas con niños",
+    seoTitle: "Trekking con niños en el Atlas",
     seoDescription: "¿Se puede hacer trekking en el Alto Atlas con niños? Edades, altitud, horas de marcha, mulas y las rutas en familia que funcionan, de un día a cuatro días.",
     relatedTours: ["family-atlas-4day-trek", "ourika-valley-day-hike", "atlas-mountains-3day-trek"],
+    answer: { text: "Sí. Desde unos cuatro años, los niños pueden hacer caminatas cortas por los valles del Alto Atlas, con mulas a mano para llevarlos cuando se cansan; desde unos siete, la mayoría aguanta una jornada completa de trekking. Nuestro trekking familiar de 4 días está pensado para eso: jornadas de unas 2–3, 4, 4–5 y 3 horas por los valles de Imlil y Ourika, tres noches con familias bereberes y mulas para el equipaje y para los niños cansados, desde 225 € por persona para seis (276 € para tres). El Toubkal es otra cosa: no llevaríamos a un niño de menos de unos doce años a su cumbre de 4.167 m, por la altitud. La primavera y el otoño son las estaciones más fáciles." },
     faq: [
       { q: "¿A qué edad pueden los niños hacer trekking en el Atlas?", a: "Desde los cuatro años, más o menos, los niños llevan bien los paseos cortos por los valles, sobre todo con mulas para los tramos de cansancio. Hacia los siete, la mayoría aguanta un día completo de trekking y una ruta de pueblo en pueblo. Por debajo de los cuatro, funciona mejor una base fija en el valle con paseos cortos que un trekking itinerante. Dinos las edades al escribirnos y te diremos con claridad si el viaje encaja con tu familia." },
       { q: "¿Pueden los niños subir al Toubkal?", a: "No llevaríamos al Toubkal a un niño de menos de unos doce años. El motivo es la altitud, no la forma física: la cumbre está a 4.167 m y la ruta de 2 días sube desde Imlil, a 1.740 m, en unas treinta horas. Los niños no son más propensos al mal de altura que los adultos, pero lo comunican peor. Los adolescentes mayores que quieran la cumbre deberían hacer la ruta de 4 días, que aclimata de forma gradual." },
@@ -8343,7 +8347,7 @@ En nuestro trekking familiar, un arriero y sus mulas llevan todo el equipaje, as
 1. **Un día en el valle de Ourika.** A una hora de Marrakech, con agua para chapotear y de vuelta para la cena. La [excursión de senderismo al valle de Ourika](/es/tours/senderismo-valle-ourika) cuesta 69 € por persona para una familia de cuatro.
 2. **Unas noches en Imlil, con paseos desde la puerta.** Nuestra familia lleva el [Gîte Panorama](/es/blog/gite-panorama-imlil-base-camp-toubkal) en Imlil. Una base en el valle permite decidir cada mañana hasta dónde llegar, algo ideal para niños pequeños y hermanos de edades distintas.
 3. **El [trekking familiar de 4 días](/es/tours/trek-atlas-familia-4-dias).** Pensado para niños desde el principio: jornadas de unas 2–3 horas, 4 horas, 4–5 horas y 3 horas de marcha, entre nogales, vados y cascadas. Incluye tres noches en casas de huéspedes con familias bereberes, todas las comidas, las mulas y el traslado desde Marrakech. Sale a partir de tres personas: 276 € por persona para tres, 257 € para cuatro, 225 € para seis.
-4. **Para adolescentes, el [trekking de 3 días por los pueblos](/es/tours/trek-pueblos-alto-atlas-3-dias).** Jornadas más largas, de 4 a 6 horas, y más terreno, con dificultad moderada. 192 € por persona para cuatro.
+4. **Para adolescentes, el [trekking de 3 días por los pueblos](/es/tours/trek-pueblos-alto-atlas-3-dias).** Jornadas más largas, de 4 a 7 horas, y más terreno, con dificultad moderada. 192 € por persona para cuatro.
 
 ## El Toubkal con niños
 

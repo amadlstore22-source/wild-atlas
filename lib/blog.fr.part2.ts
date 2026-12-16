@@ -3520,6 +3520,7 @@ Chefchaouen n'est pas le seul itinéraire vers le nord. L'alternative passe par 
     slug: "morocco-camel-trek-sahara-guide",
     localizedSlug: "trek-dromadaire-sahara-maroc",
     relatedTours: ["chegaga-camel-trek-8day", "sahara-3day-marrakech", "merzouga-stargazing-desert-tour"],
+    answer: { text: "Un trek à dos de dromadaire au Maroc désigne l'une de deux choses. Sur la plupart des circuits au Sahara, comme notre circuit de 3 jours à Merzouga, c'est une courte balade au coucher du soleil jusqu'au campement. Un trek caravanier est un voyage à pied : les dromadaires portent le camp et vous marchez à leurs côtés. Le nôtre couvre environ 83 km à pied en cinq jours de marche, de la vallée du Drâa par le col d'Abbes jusqu'à l'Erg Chegaga, avec sortie à M'Hamid, en bivouac itinérant et sans autre groupe. Il se fait d'octobre à avril et demande une condition physique moyenne : on marche l'essentiel de chaque journée dans le sable mou." },
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
     title: "Trek à dromadaire dans le Sahara : la réalité du terrain (2026)",
     excerpt:
@@ -3529,9 +3530,9 @@ Chefchaouen n'est pas le seul itinéraire vers le nord. L'alternative passe par 
     region: "sahara-south",
     readTime: 9,
     publishedAt: "2026-08-10",
-    updatedAt: "2026-08-10",
+    updatedAt: "2026-12-16",
     tags: ["trek dromadaire Maroc", "caravane Erg Chegaga", "trek Sahara à pied", "bien-être dromadaires Maroc", "désert M'hamid"],
-    seoTitle: "Trek à dromadaire au Maroc 2026",
+    seoTitle: "Trek à dos de dromadaire au Maroc",
     seoDescription:
       "La différence entre une balade à dromadaire au coucher du soleil et une caravane de plusieurs jours dans le Sahara : distances, heures de marche.",
     faq: [
@@ -4630,6 +4631,7 @@ le nombre affiché pour votre groupe est celui que vous payez.
     slug: "private-vs-shared-desert-tour-morocco",
     localizedSlug: "circuit-desert-prive-ou-partage",
     relatedTours: ["desert-4day-marrakech", "family-desert-4day-marrakech", "sahara-3day-marrakech", "zagora-2day-marrakech"],
+    answer: { text: "Une place partagée coûte moins cher si vous voyagez seul, ou à deux avec un budget serré ; à partir d'environ quatre personnes, un circuit privé revient à peu près au même prix par personne et vous donne votre propre véhicule et votre propre horaire. Les départs partagés se font en minibus climatisé de 16 personnes au plus, sur un horaire fixe : notre circuit partagé de 3 jours à Merzouga coûte 120 € par personne à partir de deux, 160 € seul. Un circuit privé partage un véhicule et un chauffeur-guide entre les membres de votre groupe : notre circuit privé de 4 jours coûte 889 € seul, 526 € par personne à deux, 346 € à quatre et 270 € à six. Les familles avec de jeunes enfants et les photographes s'en sortent généralement mieux en privé." },
     author: MET_TEAM,
     title: "Circuit désert privé ou partagé au Maroc : lequel revient vraiment moins cher (2026)",
     excerpt:
@@ -4639,13 +4641,13 @@ le nombre affiché pour votre groupe est celui que vous payez.
     region: "sahara-south",
     readTime: 9,
     publishedAt: "2026-08-07",
-    updatedAt: "2026-10-31",
+    updatedAt: "2026-12-16",
     tags: ["circuit désert privé ou partagé", "circuit désert partagé Maroc", "circuit Sahara privé Maroc", "comparaison circuits Merzouga", "minibus circuit désert", "circuit désert Maroc vaut-il le coup"],
-    seoTitle: "Circuit désert Maroc privé ou partagé",
+    seoTitle: "Désert marocain : privé ou partagé ?",
     seoDescription:
       "Les circuits désert partagés au Maroc coûtent 110–170 € la place et ne baissent jamais.",
     faq: [
-      { q: "Quelle est la vraie différence entre un circuit privé et un circuit partagé ?", a: "Un circuit partagé vous place dans un minibus avec six à dix autres voyageurs, sur un horaire fixe qui ne peut pas changer. Un circuit privé, c'est votre propre véhicule et votre chauffeur-guide : l'heure de départ, les arrêts photo et les lieux de déjeuner vous appartiennent. L'itinéraire est presque identique — ce qui change, c'est qui d'autre est dans le véhicule, qui décide du rythme, et la façon dont le prix évolue quand votre groupe grandit. Nous proposons les deux : des circuits privés comme le [Grand Tour de 4 jours](/fr/tours/circuit-desert-4-jours-marrakech), et des départs partagés vers [Merzouga](/fr/tours/desert-merzouga-3-jours-partage) et [Zagora](/fr/tours/desert-zagora-2-jours-partage)." },
+      { q: "Quelle est la vraie différence entre un circuit privé et un circuit partagé ?", a: "Un circuit partagé vous place dans un minibus de 16 personnes au plus, sur un horaire fixe qui ne peut pas changer. Un circuit privé, c'est votre propre véhicule et votre chauffeur-guide : l'heure de départ, les arrêts photo et les lieux de déjeuner vous appartiennent. L'itinéraire est presque identique — ce qui change, c'est qui d'autre est dans le véhicule, qui décide du rythme, et la façon dont le prix évolue quand votre groupe grandit. Nous proposons les deux : des circuits privés comme le [Grand Tour de 4 jours](/fr/tours/circuit-desert-4-jours-marrakech), et des départs partagés vers [Merzouga](/fr/tours/desert-merzouga-3-jours-partage) et [Zagora](/fr/tours/desert-zagora-2-jours-partage)." },
       { q: "Un circuit désert privé vaut-il son surcoût ?", a: "Cela dépend presque entièrement de la taille de votre groupe. Seul, une place partagée est bien moins chère et la réponse honnête est généralement non — une personne ne peut pas répartir le coût d'un 4x4. À deux, notre [circuit privé de 4 jours](/fr/tours/desert-4day-marrakech) revient à 526 € chacun, environ 200 € de plus qu'une place partagée sur le même itinéraire. À quatre c'est 346 € chacun, proche du prix partagé, et à six 270 €, donc à partir d'environ cinq personnes le privé est à la fois moins cher et meilleur." },
       { q: "Combien de personnes y a-t-il sur un circuit désert partagé au Maroc ?", a: "Nos départs partagés voyagent dans un minibus climatisé qui accueille jusqu'à seize personnes. Vous ne connaîtrez pas le groupe à l'avance, et l'horaire est fixé par l'itinéraire plutôt que par les passagers — c'est le compromis que vous acceptez en échange du prix plus bas." },
       { q: "Peut-on s'arrêter pour photographier lors d'un circuit partagé ?", a: "Oui, mais aux arrêts prévus et non à la demande. Le chauffeur tient un horaire qui doit convenir à tout le véhicule : les points de vue du Tizi n'Tichka, Aït Ben Haddou et les gorges du Todra ont tous leur arrêt, mais pas le virage anonyme où la lumière est belle. Sur un circuit privé, cet arrêt ne coûte qu'une phrase au chauffeur." },
@@ -7329,9 +7331,10 @@ Ce qui détermine réellement si le voyage est un plaisir ou une épreuve, c'est
     region: undefined,
     readTime: 9,
     publishedAt: "2026-09-03",
-    updatedAt: "2026-11-01",
+    updatedAt: "2026-12-16",
     tags: ["Volubilis", "ruines romaines Maroc", "UNESCO Maroc", "Meknès", "villes impériales"],
-    seoTitle: "Volubilis : ruines romaines",
+    seoTitle: "Volubilis vaut-il la visite ?",
+    answer: { text: "Oui, surtout parce que les mosaïques de Volubilis sont encore dans les sols où elles ont été posées, ce qui est rare sur un site romain. Comptez deux heures, ou quatre-vingt-dix minutes à bon rythme. L'entrée coûte 100 dirhams pour un adulte étranger et 50 pour un enfant de 7 à 13 ans, et le site est ouvert de 9 h à 17 h ; venez à l'ouverture, avant l'arrivée des cars de Fès vers 10 h, car il n'y a presque pas d'ombre. Un guide officiel à l'entrée coûte environ 150 à 200 dirhams par groupe. Volubilis est à environ 40 minutes de Meknès, avec Moulay Idriss entre les deux ; depuis Fès, les trois ensemble font une journée de 10 à 11 heures." },
     seoDescription:
       "La cité romaine la mieux conservée du Maroc, avec ses mosaïques encore en place. Entrée 100 MAD, deux heures, et pourquoi il faut éviter le milieu de matinée.",
     faq: [
@@ -8372,11 +8375,12 @@ Pour l'histoire plus large des sites classés du Maroc à l'écran, lisez [les s
     readTime: 8,
     weatherRegion: "High Atlas",
     publishedAt: "2026-09-25",
-    updatedAt: "2026-09-25",
+    updatedAt: "2026-12-16",
     tags: ["trek Atlas en famille", "randonnée Maroc enfants", "Haut Atlas avec enfants", "Imlil en famille", "voyage Maroc en famille", "Toubkal avec enfants"],
-    seoTitle: "Trek dans l'Atlas en famille : le guide",
+    seoTitle: "Randonner dans l'Atlas avec des enfants ?",
     seoDescription: "Randonner dans le Haut Atlas avec des enfants ? Âges, altitude, heures de marche, mules et les treks famille qui marchent, d'une journée à quatre jours.",
     relatedTours: ["family-atlas-4day-trek", "ourika-valley-day-hike", "atlas-mountains-3day-trek"],
+    answer: { text: "Oui. Dès environ quatre ans, les enfants gèrent de courtes marches dans les vallées du Haut Atlas, avec des mules pour les porter quand ils fatiguent ; dès environ sept ans, la plupart tiennent une journée de trek complète. Notre trek familial de 4 jours est conçu pour cela : des journées de marche d'environ 2 à 3, 4, 4 à 5 et 3 heures dans les vallées d'Imlil et de l'Ourika, trois nuits chez des familles berbères, et des mules pour les bagages et les enfants fatigués, dès 225 € par personne à six (276 € à trois). Le Toubkal, c'est autre chose : nous n'emmènerions pas un enfant de moins de douze ans environ à son sommet de 4 167 m, à cause de l'altitude. Le printemps et l'automne sont les saisons les plus faciles." },
     faq: [
       { q: "À partir de quel âge un enfant peut-il randonner dans l'Atlas ?", a: "Dès quatre ans environ, les enfants gèrent bien de courtes marches dans les vallées, surtout avec des mules pour les passages de fatigue. Vers sept ans, la plupart tiennent une vraie journée de trek et un circuit de village en village. Avant quatre ans, un séjour en base fixe dans la vallée avec de petites balades convient mieux qu'un trek itinérant. Donnez-nous les âges et nous vous dirons franchement si le voyage convient à votre famille." },
       { q: "Un enfant peut-il faire l'ascension du Toubkal ?", a: "Nous ne ferions pas monter au Toubkal un enfant de moins de douze ans environ. La raison est l'altitude, pas la forme physique : le sommet culmine à 4 167 m et l'itinéraire en 2 jours monte depuis Imlil (1 740 m) en une trentaine d'heures. Les enfants ne sont pas plus sensibles au mal des montagnes que les adultes, mais ils le signalent moins bien. Pour des adolescents plus âgés, préférez l'itinéraire en 4 jours, qui laisse le temps de s'acclimater." },
@@ -8410,7 +8414,7 @@ Sur notre trek famille, un muletier et ses mules portent tous les bagages : pers
 1. **Une journée dans la vallée de l'Ourika.** À une heure de Marrakech, avec de l'eau pour patauger, et retour pour le dîner. La [randonnée d'une journée dans l'Ourika](/fr/tours/randonnee-vallee-ourika-journee) coûte 69 € par personne pour une famille de quatre.
 2. **Quelques nuits à Imlil, avec des balades depuis la porte.** Notre famille tient le [Gîte Panorama](/fr/blog/gite-panorama-imlil-base-camp-toubkal) à Imlil. Une base dans la vallée permet de décider chaque matin jusqu'où aller, ce qui convient aux tout-petits et aux fratries d'âges différents.
 3. **Le [trek famille de 4 jours](/fr/tours/trek-atlas-famille-4-jours).** Conçu pour les enfants dès le départ : des journées de marche d'environ 2 à 3 heures, 4 heures, 4 à 5 heures et 3 heures, entre noyeraies, gués et cascades. Trois nuits chez l'habitant dans des gîtes berbères, tous les repas, les mules et le transfert depuis Marrakech sont inclus. Il part à partir de trois personnes : 276 € par personne à trois, 257 € à quatre, 225 € à six.
-4. **Pour les adolescents, le [trek des villages en 3 jours](/fr/tours/trek-villages-haut-atlas-3-jours).** Des journées plus longues, de 4 à 6 heures, et plus de terrain, niveau modéré. 192 € par personne à quatre.
+4. **Pour les adolescents, le [trek des villages en 3 jours](/fr/tours/trek-villages-haut-atlas-3-jours).** Des journées plus longues, de 4 à 7 heures, et plus de terrain, niveau modéré. 192 € par personne à quatre.
 
 ## Le Toubkal avec des enfants
 

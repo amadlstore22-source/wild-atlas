@@ -78,7 +78,7 @@ describe("GA4 events", () => {
   it("personal data never reaches GA4, whatever the key", async () => {
     const { mod } = await loadAnalytics();
     const clean = mod.sanitizeParams({
-      email: "a@b.com",
+      email: "guest@example.com",
       name: "Krishna",
       phone: "+49 176 72940299",
       message: "hello",

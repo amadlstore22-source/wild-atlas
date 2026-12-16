@@ -17,6 +17,7 @@ import CurrencyProvider from "@/components/ui/CurrencyProvider";
 import MotionProvider from "@/components/ui/MotionProvider";
 import VercelAnalytics from "@/components/ui/VercelAnalytics";
 import WhatsAppTapCounter from "@/components/analytics/WhatsAppTapCounter";
+import EmailClickTracker from "@/components/analytics/EmailClickTracker";
 import { Toaster } from "@/components/ui/sonner";
 import { LOCALES, DEFAULT_LOCALE, hasLocale, getDictionary, type Locale } from "./dictionaries";
 import { pickDict } from "@/lib/dict-slice";
@@ -181,6 +182,7 @@ export default async function LocaleLayout({
           <Toaster richColors />
           <VercelAnalytics />
           <WhatsAppTapCounter />
+          <EmailClickTracker />
           </MotionProvider>
         </CurrencyProvider>
       </body>

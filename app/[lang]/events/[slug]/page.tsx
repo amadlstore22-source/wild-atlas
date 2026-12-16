@@ -7,7 +7,7 @@ import { hreflangForPath } from "@/lib/seo/hreflang";
 import { ogBase } from "@/lib/seo/open-graph";
 import { EVENTS, priceToursForEvent, toursForEvent } from "@/lib/events";
 import { eventFor, upcomingEventsFor } from "@/lib/events.i18n";
-import { formatEventDates, confidenceLabel, localeTag, eventSerpTitle, eventSchemaFor } from "@/lib/events-format";
+import { formatEventDates, confidenceLabel, localeTag, eventSerpTitle, eventSchemaFor, departuresSchemaFor } from "@/lib/events-format";
 import { getTourFor, tourSlugFor } from "@/lib/tours-i18n";
 import { buildBreadcrumbSchema } from "@/lib/seo/schema";
 import { lowestGroupPrice } from "@/lib/tours";
@@ -125,6 +125,16 @@ export default async function EventDetailPage({ params }: EventParams) {
 
   // Null for our own departures and unconfirmed dates: see eventSchemaFor.
   const eventSchema = eventSchemaFor(event);
+  // Our own departures get trip markup instead: the dates and the seat price
+  // already printed on this page (see departuresSchemaFor).
+  const departuresSchema =
+    ownDepartures && fromTrip
+      ? departuresSchemaFor(
+          event,
+          { title: fromTrip.title, url: `https://marrakechecotours.com${fromTrip.href}`, priceEur: fromTrip.priceEur },
+          `https://marrakechecotours.com/${lang}/events/${event.slug}`,
+        )
+      : null;
 
   // Crumb takes a `path`; buildBreadcrumbSchema prepends the site origin.
   const crumbs = {
@@ -142,6 +152,12 @@ export default async function EventDetailPage({ params }: EventParams) {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(eventSchema).replace(/</g, "\\u003c") }}
+        />
+      )}
+      {departuresSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(departuresSchema).replace(/</g, "\\u003c") }}
         />
       )}
       <script

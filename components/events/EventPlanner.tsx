@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, PaperPlaneTilt, WhatsappLogo } from "@phosphor-icons/react";
 import { useFormSubmit } from "@/hooks/useFormSubmit";
-import { track, trackConversion } from "@/lib/analytics";
+import { track, trackLead } from "@/lib/analytics";
 import { useCurrency } from "@/lib/currency";
 import { WhatsAppLink } from "@/components/ui/ContactLinks";
 import HeardAboutSelect, { type HeardAboutLabels } from "@/components/ui/HeardAboutSelect";
@@ -85,7 +85,7 @@ export default function EventPlanner({ lang, eventSlug, eventName, dates, trips,
   const { sending, sent, error, submit } = useFormSubmit({
     onSuccess: () => {
       track("event_enquiry_submit", { event: eventSlug, trip: form.trip || "unsure", heard: form.heard || "unanswered" });
-      trackConversion("enquiry");
+      trackLead("event");
     },
   });
 

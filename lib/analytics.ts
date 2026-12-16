@@ -67,7 +67,78 @@ declare global {
 export function track(event: string, params?: Record<string, unknown>): void {
   if (typeof window === "undefined") return;
   if (!GA_ID || !hasAnalyticsConsent()) return;
-  window.gtag?.("event", event, params);
+  window.gtag?.("event", event, sanitizeParams({ ...pageContext(), ...params }));
+}
+
+/**
+ * GA4 must never receive personal data (Google's terms forbid it, and the
+ * privacy policy promises it). Events carry tour, page and language context
+ * only. This is the last line of defence against a future call site passing a
+ * form field through: keys that name personal data are dropped, and so is any
+ * string value that looks like an email address or a phone number, whatever
+ * its key. "tour_name" is a product name, not a person, and is allowed.
+ */
+const PII_KEY = /(^|_)(e?mail|phone|tel|mobile|whatsapp_number|name|first_name|last_name|full_name|message|details|passport|address)$/i;
+const ALLOWED_KEYS = new Set(["tour_name", "event_name"]);
+const EMAIL_VALUE = /[^\s@]+@[^\s@]+\.[^\s@]+/;
+const PHONE_VALUE = /\+?\d[\d\s().-]{7,}\d/;
+
+export function sanitizeParams(params: Record<string, unknown>): Record<string, unknown> {
+  const out: Record<string, unknown> = {};
+  for (const [k, v] of Object.entries(params)) {
+    if (v === undefined) continue;
+    if (PII_KEY.test(k) && !ALLOWED_KEYS.has(k)) continue;
+    if (typeof v === "string" && (EMAIL_VALUE.test(v) || PHONE_VALUE.test(v))) continue;
+    out[k] = v;
+  }
+  return out;
+}
+
+/**
+ * Where the visitor is, for every event: the language (first path segment),
+ * the page type (second segment), and on a tour page the tour's canonical
+ * slug, category and private/shared type. The tour page renders those three
+ * as data attributes on a hidden marker, because a German tour URL carries the
+ * German slug and the client has no catalogue to map it back.
+ */
+export function pageContext(): Record<string, string> {
+  if (typeof window === "undefined") return {};
+  const [, language = "", pageType = "home"] = window.location.pathname.split("/");
+  const ctx: Record<string, string> = { language, page_type: pageType || "home" };
+  const marker = document.querySelector<HTMLElement>("[data-tour-slug]");
+  if (marker?.dataset.tourSlug) {
+    ctx.tour_slug = marker.dataset.tourSlug;
+    if (marker.dataset.tourCategory) ctx.tour_category = marker.dataset.tourCategory;
+    if (marker.dataset.tourType) ctx.booking_type = marker.dataset.tourType;
+  }
+  return ctx;
+}
+
+/**
+ * A lead was sent: the form's success callback, never the button press.
+ * GA4's recommended event name, so the built-in lead reports fill. No value:
+ * an enquiry is not money, and confirmed deposits are reported separately
+ * (docs/GA4_TRACKING_SETUP.md, Measurement Protocol).
+ */
+export function trackLead(formType: "tour_booking" | "contact" | "event"): void {
+  track("generate_lead", { form_type: formType, lead_source: "website_form" });
+  trackConversion("enquiry");
+}
+
+/** A tap on a WhatsApp, phone or email link. Navigation is never blocked. */
+export function trackContactClick(kind: "whatsapp" | "phone" | "email", location: string): void {
+  track(`${kind}_click`, { location });
+  if (kind !== "email") trackConversion(kind);
+}
+
+/**
+ * The deposit button was pressed. That is intent, not payment: the visitor may
+ * never pay. Reported as begin_checkout with no value, so no revenue is
+ * counted until the office confirms the deposit arrived.
+ */
+export function trackDepositClick(method: "paypal" | "payment_link"): void {
+  track("begin_checkout", { payment_method: method });
+  trackConversion("deposit");
 }
 
 /**
@@ -88,10 +159,11 @@ export function trackConversion(
   if (!GA_ID || !hasAnalyticsConsent()) return;
 
   // Always send the GA4 event so it shows up in Analytics regardless of Ads.
-  window.gtag?.("event", `conversion_${label}`, {
+  window.gtag?.("event", `conversion_${label}`, sanitizeParams({
+    ...pageContext(),
     value: opts?.value,
-    currency: opts?.currency ?? "EUR",
-  });
+    currency: opts?.value === undefined ? undefined : opts?.currency ?? "EUR",
+  }));
 
   // Optionally send the Google Ads conversion if a send_to label is configured.
   const sendTo = ADS_SEND_TO[label];

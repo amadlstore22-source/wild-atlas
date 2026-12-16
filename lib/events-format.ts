@@ -236,3 +236,41 @@ export function eventSchemaFor(event: TourEvent) {
     ...(event.sourceUrl ? { sameAs: event.sourceUrl } : {}),
   };
 }
+
+/**
+ * Structured data for OUR OWN set departures (events with departureDates),
+ * which eventSchemaFor deliberately leaves out: Google's event guidelines are
+ * for public events, not for a tour sold on dates. Added 2026-12-16 (AI SEO
+ * audit): the German 8-day departures page is an AI-assistant landing page and
+ * carried only a breadcrumb, so the dates and the seat price, both printed on
+ * the page, were invisible to parsers.
+ *
+ * Shape: one TouristTrip for the trip, with a subTrip per departure
+ * (Trip.departureTime) and one Offer at the per-seat price the page shows.
+ * Google gives no rich result for this; it is read by Bing and AI parsers.
+ * Nothing here that the page does not already say.
+ */
+export function departuresSchemaFor(
+  event: TourEvent,
+  trip: { title: string; url: string; priceEur: number },
+  pageUrl: string,
+) {
+  if (!event.departureDates?.length) return null;
+  return {
+    "@context": "https://schema.org",
+    "@type": "TouristTrip",
+    name: trip.title,
+    description: event.blurb,
+    url: trip.url,
+    provider: { "@id": "https://marrakechecotours.com/#organization" },
+    subTrip: event.departureDates.map((d) => ({ "@type": "Trip", name: `${trip.title} — ${d}`, departureTime: d })),
+    offers: {
+      "@type": "Offer",
+      price: String(trip.priceEur),
+      priceCurrency: "EUR",
+      // No `availability`: seat counts are not tracked here, and a claimed
+      // InStock on a sold-out date would be a false statement.
+      url: pageUrl,
+    },
+  };
+}

@@ -5,7 +5,7 @@ import { PaperPlaneTilt } from "@phosphor-icons/react";
 import { useFormSubmit } from "@/hooks/useFormSubmit";
 import HeardAboutSelect from "@/components/ui/HeardAboutSelect";
 import Honeypot, { honeypotValue } from "@/components/ui/Honeypot";
-import { track, trackConversion } from "@/lib/analytics";
+import { track, trackLead } from "@/lib/analytics";
 import type { Dictionary, Locale } from "@/app/[lang]/dictionaries";
 
 export default function ContactForm({ lang = "en", dict }: { lang?: Locale; dict: Pick<Dictionary, "booking" | "contact" | "enquirySource"> }) {
@@ -15,7 +15,7 @@ export default function ContactForm({ lang = "en", dict }: { lang?: Locale; dict
   const { sending, sent, error, submit: doSubmit } = useFormSubmit({
     onSuccess: () => {
       track("contact_submit", { subject: form.subject, heard: form.heard || "unanswered" });
-      trackConversion("enquiry");
+      trackLead("contact");
     },
   });
 

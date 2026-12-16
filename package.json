@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbo",
-    "prebuild": "node scripts/build-blog-lastmod.mjs",
+    "prebuild": "node scripts/build-blog-lastmod.mjs && node scripts/build-tour-lastmod.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",

@@ -3,6 +3,7 @@ import { TOURS, CATEGORIES } from "@/lib/tours";
 import { BLOG_POSTS } from "@/lib/blog";
 import { blogPostsFor, blogSlugFor, isTranslated } from "@/lib/blog-i18n";
 import BLOG_LASTMOD from "@/lib/blog-lastmod.json";
+import TOUR_LASTMOD from "@/lib/tour-lastmod.json";
 import { tourSlugFor } from "@/lib/tours-i18n";
 import { DESTINATIONS } from "@/lib/destinations";
 import { GUIDES } from "@/lib/guides";
@@ -85,7 +86,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const tourUrls = LOCALES.flatMap((lang) =>
     TOURS.map((t) => ({
       url: `${BASE}/${lang}/tours/${tourSlugFor(lang, t.slug)}`,
-      lastModified: CATALOGUE_LASTMOD,
+      // Per tour and locale, from git (scripts/build-tour-lastmod.mjs). A tour
+      // missing from the map (added since the last prebuild) falls back to
+      // the catalogue date rather than claiming to be new.
+      lastModified: new Date((TOUR_LASTMOD as Record<string, string>)[`${lang}:${t.slug}`] ?? CATALOGUE_LASTMOD),
       changeFrequency: "monthly" as const,
       priority: 0.85,
       images: img(t.heroImage),

@@ -76,7 +76,9 @@ export default async function GuideProfilePage({ params }: GuideParams) {
     "@type": "Person",
     name: guide.name,
     jobTitle: guide.role,
-    worksFor: { "@type": "TravelAgency", name: "Marrakech Eco Tours", url: "https://marrakechecotours.com" },
+    // Same @id as the organisation node on the home and about pages, so the
+    // guide is tied to that one entity rather than to a second, nameless copy.
+    worksFor: { "@type": "TravelAgency", "@id": "https://marrakechecotours.com/#organization", name: "Marrakech Eco Tours", url: "https://marrakechecotours.com" },
     knowsLanguage: guide.languages,
     description: guide.shortBio,
     url: `https://marrakechecotours.com/${lang}/guides/${id}`,

@@ -276,6 +276,9 @@ export default async function TourDetailPage({ params }: TourParams) {
       <JsonLd data={productJsonLd} />
       <JsonLd data={jsonLd} />
       <JsonLd data={breadcrumbJsonLd} />
+      {/* Read by lib/analytics.ts pageContext(): the canonical slug, category and
+          private/shared type ride along with every GA4 event on this page. */}
+      <span hidden data-tour-slug={tour.slug} data-tour-category={tour.category} data-tour-type={tour.tourType} />
       {faqJsonLd && <JsonLd data={faqJsonLd} />}
 
       <TourNavBar dict={tourDetailDict} />

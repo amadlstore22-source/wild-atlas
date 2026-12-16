@@ -23,7 +23,8 @@ import { join } from "node:path";
  * which nobody looks at per-CTA -- would ever reveal it.
  *
  * The rule: a wa.me href must sit on <WhatsAppLink> (which tracks by default)
- * or on an element whose own onClick calls trackConversion. Catalogue-wide
+ * or on an element whose own onClick calls trackConversion("whatsapp") or
+ * trackContactClick("whatsapp", …). Catalogue-wide
  * over every component and route, deliberately: both occurrences were on pages
  * nobody was editing at the time.
  */
@@ -75,7 +76,9 @@ describe("WhatsApp CTAs report a conversion", () => {
 
         // A plain <a> (or motion <m.a>) is fine only if it tracks itself.
         const element = src.slice(tagStart, tagStart + ELEMENT_SCAN);
-        if (/trackConversion\(\s*["']whatsapp["']\s*\)/.test(element)) continue;
+        // trackContactClick("whatsapp", …) (since 2026-12-16) sends the
+        // whatsapp_click event AND trackConversion("whatsapp").
+        if (/trackConversion\(\s*["']whatsapp["']\s*\)|trackContactClick\(\s*["']whatsapp["']/.test(element)) continue;
 
         const line = src.slice(0, m.index!).split("\n").length;
         const rel = file.slice(file.indexOf("wild-atlas") + 11).replace(/\\/g, "/");

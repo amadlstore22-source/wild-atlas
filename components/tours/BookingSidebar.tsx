@@ -6,7 +6,7 @@ import type { Tour } from "@/lib/tours";
 import { perPersonPrice, groupPriceTiers, lowestGroupPrice } from "@/lib/tours";
 import { SITE, TRIPADVISOR, WHATSAPP_MESSAGES, whatsappUrl } from "@/lib/constants";
 import { reviewsForTour } from "@/lib/reviews";
-import { track, trackConversion } from "@/lib/analytics";
+import { track, trackContactClick, trackDepositClick, trackLead } from "@/lib/analytics";
 import { useCurrency } from "@/lib/currency";
 import { priceIn, formatGroupTotal } from "@/lib/currency-core";
 import { localeTag } from "@/lib/events-format";
@@ -96,7 +96,7 @@ export default function BookingSidebar({
   useEffect(() => {
     if (sent) {
       track("enquiry_submit", { tour: tour.title, heard: heard || "unanswered" });
-      trackConversion("enquiry", { value: tour.depositAmount, currency: "EUR" });
+      trackLead("tour_booking");
     }
     // `heard` cannot change once sent: the form is replaced by the thank-you.
   }, [sent, tour.title, tour.depositAmount, heard]);
@@ -637,8 +637,7 @@ export default function BookingSidebar({
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => {
-                track("whatsapp_click", { location: "booking_sidebar", tour: tour.title });
-                trackConversion("whatsapp");
+                trackContactClick("whatsapp", "booking_sidebar");
               }}
               className="flex items-center justify-center gap-1.5 py-2.5 rounded-xl bg-[#25D366]/10 text-[#075E54] font-semibold text-xs hover:bg-[#25D366]/20 transition-colors border border-[#25D366]/20"
             >
@@ -648,8 +647,7 @@ export default function BookingSidebar({
             <a
               href={`tel:${SITE.phoneDial}`}
               onClick={() => {
-                track("phone_click", { location: "booking_sidebar", tour: tour.title });
-                trackConversion("phone");
+                trackContactClick("phone", "booking_sidebar");
               }}
               className="flex items-center justify-center gap-1.5 py-2.5 rounded-[3px] bg-indigo/5 text-indigo font-semibold text-xs hover:bg-indigo/10 transition-colors border border-indigo/10"
             >
@@ -733,7 +731,7 @@ export default function BookingSidebar({
               // Until now nothing called trackConversion("deposit"), so Google
               // Ads never learned which keywords produce actual payers — the
               // strongest bidding signal available.
-              onClick={() => trackConversion("deposit", { value: tour.depositAmount, currency: "EUR" })}
+              onClick={() => trackDepositClick("paypal")}
               className="w-full py-3 rounded-[3px] bg-[#0070BA] text-white font-bold hover:bg-[#005ea6] transition-colors flex items-center justify-center gap-2 shadow-lg shadow-[#0070BA]/15"
             >
               <CreditCard className="w-4 h-4" />
@@ -762,7 +760,7 @@ export default function BookingSidebar({
                 rel="noopener noreferrer"
                 // Same intent as paying: this is the deposit step while no
                 // PayPal handle is configured, so it must count the same.
-                onClick={() => trackConversion("deposit", { value: tour.depositAmount, currency: "EUR" })}
+                onClick={() => trackDepositClick("payment_link")}
                 className="w-full py-2.5 rounded-[3px] bg-indigo text-white font-bold text-sm hover:bg-indigo-deep transition-colors flex items-center justify-center gap-2"
               >
                 <CreditCard className="w-4 h-4" />
@@ -784,7 +782,7 @@ export default function BookingSidebar({
               // A large-group enquiry is worth more than a single booking, not
               // less — this was the one WhatsApp CTA inside the sidebar itself
               // that went untracked.
-              onClick={() => trackConversion("whatsapp")}
+              onClick={() => trackContactClick("whatsapp", "large_group")}
               className="flex items-center gap-1.5 text-xs font-semibold text-indigo hover:text-indigo-deep transition-colors"
             >
               <WhatsappLogo className="w-3.5 h-3.5 shrink-0" />
@@ -847,8 +845,7 @@ export default function BookingSidebar({
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => {
-              track("whatsapp_click", { location: "mobile_bar", tour: tour.title });
-              trackConversion("whatsapp");
+              trackContactClick("whatsapp", "mobile_bar");
             }}
             className={`flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full bg-[#15803D] text-white font-bold text-sm shadow-lg${
               chosen ? " flex-1" : ""

@@ -5358,7 +5358,7 @@ with season and group size.
 | Toubkal Refuge, bed + half board | 300–350 MAD / night | Dinner and breakfast included. Book ahead in high season |
 | National park entry | Small fixed fee | Payable at the Imlil checkpoint |
 | Transfer Marrakech ⇄ Imlil | 600–1,000 MAD return | Per vehicle, not per person |
-| Crampons + ice axe (winter) | 100–150 MAD / day | Rental in Imlil, Nov–Mar |
+| Crampons + ice axe (winter) | 100–150 MAD / day | Rental in Imlil, Nov–Apr |
 | Tips | 150–200 MAD / day guide | From the group, not each walker. Customary, never compulsory |
 
 **A realistic all-in total** for two people organising it themselves: roughly
@@ -5496,7 +5496,7 @@ and the guide is only the largest of them.
 | Toubkal Refuge, bed + half board | 300–350 MAD / night | Dinner and breakfast included |
 | National park entry | Small fixed fee | Payable at the Imlil checkpoint |
 | Transfer Marrakech ⇄ Imlil | 600–1,000 MAD return | Per vehicle, not per person |
-| Crampons + ice axe (winter) | 100–150 MAD / day | Rental in Imlil, Nov–Mar |
+| Crampons + ice axe (winter) | 100–150 MAD / day | Rental in Imlil, Nov–Apr |
 | Tips | 150–200 MAD / day guide | From the group, not each walker. Customary, never compulsory |
 
 Over two days that comes to roughly 1,000–1,600 MAD for the guide, 300–350 per person
@@ -5609,7 +5609,7 @@ and vary with season and group size.
 | Mountain refuge, bed + half board | 300–350 MAD / night | Yes — three nights |
 | National park entry | Small fixed fee | No |
 | Transfer Marrakech ⇄ Imlil | 600–1,000 MAD return | No |
-| Crampons + ice axe (winter) | 100–150 MAD / day | Yes, Nov–Mar |
+| Crampons + ice axe (winter) | 100–150 MAD / day | Yes, Nov–Apr |
 | Tips | 150–200 MAD / day guide, 70–100 MAD / day muleteer | From the group, not per walker |
 
 Over four days: roughly 2,000–3,200 MAD for the guide, 1,000–1,200 for the mule,
@@ -6441,7 +6441,7 @@ This trek summits **Timesguida (4,089 m)**, **Ras Ouanoukrim (4,083 m)** and
 | Mule + muleteer | 250–300 MAD / day | Carries group gear to the refuge |
 | National park entry | Small fixed fee | Payable at the Imlil checkpoint |
 | Transfer Marrakech ⇄ Imlil | 600–1,000 MAD return | Per vehicle, not per person |
-| Crampons + ice axe (Nov–Mar) | 100–150 MAD / day | Rental in Imlil, per person |
+| Crampons + ice axe (Nov–Apr) | 100–150 MAD / day | Rental in Imlil, per person |
 | Tips | 150–200 MAD / day guide, 70–100 MAD / day muleteer | From the group, not each walker. Customary, never compulsory |
 
 ## The guide is the whole difference

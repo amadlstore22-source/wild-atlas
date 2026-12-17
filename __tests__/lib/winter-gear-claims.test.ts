@@ -62,6 +62,25 @@ describe("winter gear on Toubkal: not included, rented in Imlil", () => {
     ).toEqual([]);
   });
 
+  /**
+   * The snow season on Toubkal is November to April (owner, 2026-11-07), and
+   * 85+ lines were changed from "Nov–Mar" that day. The rental rows of four
+   * cost and packing tables were missed: in all six languages they still said
+   * crampons are rented "Nov–Mar" until 2026-12-16, so a reader climbing in
+   * April was told no winter kit was needed. Found while reviewing the Toubkal
+   * guide-cost post, one of the pages ChatGPT sends visitors to.
+   */
+  it("a line about winter gear never ends the season in March", () => {
+    const MARCH_END = /nov[^\n]{0,4}?(mar(?!k)|mär)|نونبر.?.?مارس|نوفمبر.?.?مارس/i;
+    const bad: string[] = [];
+    for (const { file, text } of SOURCES) {
+      for (const line of text.split("\n")) {
+        if (GEAR.test(line) && MARCH_END.test(line)) bad.push(`${file}: ${line.trim().slice(0, 140)}`);
+      }
+    }
+    expect(bad, "The snow season is November to April. Change the month range on:\n  " + bad.join("\n  ")).toEqual([]);
+  });
+
   it("every tour that summits Toubkal lists the gear under excludes, in every locale", () => {
     const missing: string[] = [];
     for (const loc of LOCALES) {

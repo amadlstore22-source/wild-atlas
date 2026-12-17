@@ -2953,7 +2953,7 @@ de 2026 y varían según la temporada y el tamaño del grupo.
 | Refugio del Toubkal, cama + media pensión | 300–350 MAD / noche | Cena y desayuno incluidos. Reserva con antelación en temporada alta |
 | Entrada al parque nacional | Tarifa fija pequeña | Se paga en el control de Imlil |
 | Traslado Marrakech ⇄ Imlil | 600–1.000 MAD ida y vuelta | Por vehículo, no por persona |
-| Crampones + piolet (invierno) | 100–150 MAD / día | Alquiler en Imlil, nov.–mar. |
+| Crampones + piolet (invierno) | 100–150 MAD / día | Alquiler en Imlil, nov.–abr. |
 | Propinas | 150–200 MAD / día guía | Costumbre, nunca obligatorio |
 
 **Un total realista con todo incluido** para dos personas que se organizan solas: en torno a
@@ -3088,7 +3088,7 @@ el guía solo es el mayor de ellos.
 | Refugio del Toubkal, cama + media pensión | 300–350 MAD / noche | Cena y desayuno incluidos |
 | Entrada al parque nacional | Tarifa fija pequeña | Se paga en el control de Imlil |
 | Traslado Marrakech ⇄ Imlil | 600–1.000 MAD ida y vuelta | Por vehículo, no por persona |
-| Crampones + piolet (invierno) | 100–150 MAD / día | Alquiler en Imlil, nov.–mar. |
+| Crampones + piolet (invierno) | 100–150 MAD / día | Alquiler en Imlil, nov.–abr. |
 | Propinas | 150–200 MAD / día guía | Costumbre, nunca obligatorio |
 
 En dos días eso supone aproximadamente 1.000–1.600 MAD de guía, 300–350 por persona de
@@ -3204,7 +3204,7 @@ según la temporada y el tamaño del grupo.
 | Refugio, cama + media pensión | 300–350 MAD / noche | Sí — tres noches |
 | Entrada al parque nacional | Tarifa fija pequeña | No |
 | Traslado Marrakech ⇄ Imlil | 600–1.000 MAD ida y vuelta | No |
-| Crampones + piolet (invierno) | 100–150 MAD / día | Sí, nov.–mar. |
+| Crampones + piolet (invierno) | 100–150 MAD / día | Sí, nov.–abr. |
 | Propinas | 150–200 MAD / día guía, 70–100 MAD / día arriero | Proporcional |
 
 En cuatro días: unos 2.000–3.200 MAD de guía, 1.000–1.200 de mula, 900–1.050 por tres noches
@@ -4014,7 +4014,7 @@ Este trek hace cumbre en **Timesguida (4.089 m)**, **Ras Ouanoukrim (4.083 m)** 
 | Mula + muletero | 250–300 MAD / día | Sube el material del grupo al refugio |
 | Entrada al parque nacional | Tasa fija pequeña | Se paga en el control de Imlil |
 | Traslado Marrakech ⇄ Imlil | 600–1.000 MAD ida y vuelta | Por vehículo, no por persona |
-| Crampones + piolet (nov–mar) | 100–150 MAD / día | Alquiler en Imlil, por persona |
+| Crampones + piolet (nov–abr) | 100–150 MAD / día | Alquiler en Imlil, por persona |
 | Propinas | 150–200 MAD / día guía, 70–100 MAD / día arriero | Habituales, nunca obligatorias |
 
 ## El guía es toda la diferencia

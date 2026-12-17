@@ -129,7 +129,7 @@ export const EVENTS: TourEvent[] = [
     // range, and why `confirmed` is honest here when we are the organiser.
     slug: "morocco-highlights-8day-departures",
     name: "8-Day Morocco Highlights: Toubkal Summit and Sahara Desert",
-    shortName: "8-Day Highlights",
+    shortName: "Toubkal + Sahara in 8 Days",
     region: "atlas-mountains",
     startDate: "2027-03-05",
     endDate: "2027-04-22",

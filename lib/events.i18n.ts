@@ -24,7 +24,7 @@ const COPY: Table = {
   "morocco-highlights-8day-departures": {
     fr: {
       name: "Morocco Highlights 8 jours : sommet du Toubkal et désert du Sahara",
-      shortName: "Highlights 8 jours",
+      shortName: "Toubkal + Sahara en 8 jours",
       blurb:
         "Le plus haut sommet d'Afrique du Nord et les dunes de l'Erg Chebbi en un seul voyage, sur cinq départs fixes de quatorze places.",
       description:
@@ -45,7 +45,7 @@ const COPY: Table = {
     },
     es: {
       name: "Morocco Highlights 8 días: cumbre del Toubkal y desierto del Sáhara",
-      shortName: "Highlights 8 días",
+      shortName: "Toubkal + Sáhara en 8 días",
       blurb:
         "La cumbre más alta del norte de África y las dunas del Erg Chebbi en un solo viaje, en cinco salidas fijas de catorce plazas.",
       description:
@@ -66,7 +66,7 @@ const COPY: Table = {
     },
     de: {
       name: "Morocco Highlights 8 Tage: Toubkal-Gipfel und Sahara",
-      shortName: "Highlights 8 Tage",
+      shortName: "Marokko 8 Tage: Toubkal + Sahara",
       blurb:
         "Der höchste Gipfel Nordafrikas und die Dünen des Erg Chebbi in einer Reise, auf fünf festen Terminen mit je vierzehn Plätzen.",
       description:
@@ -87,7 +87,7 @@ const COPY: Table = {
     },
     it: {
       name: "Morocco Highlights 8 giorni: vetta del Toubkal e deserto del Sahara",
-      shortName: "Highlights 8 giorni",
+      shortName: "Toubkal + Sahara in 8 giorni",
       blurb:
         "La vetta più alta del Nord Africa e le dune dell'Erg Chebbi in un unico viaggio, su cinque partenze fisse da quattordici posti.",
       description:
@@ -108,7 +108,7 @@ const COPY: Table = {
     },
     ar: {
       name: "جولة المغرب المميزة في 8 أيام: قمة توبقال وصحراء مرزوكة",
-      shortName: "الجولة المميزة 8 أيام",
+      shortName: "توبقال والصحراء في 8 أيام",
       blurb:
         "أعلى قمة في شمال أفريقيا وكثبان عرق الشبي في رحلة واحدة، على خمسة مواعيد ثابتة سعة أربعة عشر مقعداً.",
       description:

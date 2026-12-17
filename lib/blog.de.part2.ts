@@ -2954,7 +2954,7 @@ für 2026 und variieren je nach Saison und Gruppengröße.
 | Toubkal-Hütte, Bett + Halbpension | 300–350 MAD / Nacht | Abendessen und Frühstück inbegriffen. In der Hochsaison vorbuchen |
 | Nationalpark-Eintritt | Kleine Pauschale | Zahlbar an der Kontrollstelle Imlil |
 | Transfer Marrakesch ⇄ Imlil | 600–1.000 MAD hin und zurück | Pro Fahrzeug, nicht pro Person |
-| Steigeisen + Eispickel (Winter) | 100–150 MAD / Tag | Verleih in Imlil, Nov.–März |
+| Steigeisen + Eispickel (Winter) | 100–150 MAD / Tag | Verleih in Imlil, Nov.–Apr. |
 | Trinkgeld | 150–200 MAD / Tag Bergführer | Üblich, nie verpflichtend |
 
 **Ein realistischer Gesamtbetrag** für zwei Personen in Eigenregie: rund
@@ -3089,7 +3089,7 @@ der Führer ist nur der größte davon.
 | Toubkal-Hütte, Bett + Halbpension | 300–350 MAD / Nacht | Abendessen und Frühstück inbegriffen |
 | Nationalpark-Eintritt | Kleine Pauschale | Zahlbar an der Kontrollstelle Imlil |
 | Transfer Marrakesch ⇄ Imlil | 600–1.000 MAD hin und zurück | Pro Fahrzeug, nicht pro Person |
-| Steigeisen + Eispickel (Winter) | 100–150 MAD / Tag | Verleih in Imlil, Nov.–März |
+| Steigeisen + Eispickel (Winter) | 100–150 MAD / Tag | Verleih in Imlil, Nov.–Apr. |
 | Trinkgeld | 150–200 MAD / Tag Bergführer | Üblich, nie verpflichtend |
 
 Über zwei Tage ergibt das grob 1.000–1.600 MAD für den Führer, 300–350 pro Person
@@ -3206,7 +3206,7 @@ Vier Tage verändern, welche Kosten skalieren und welche nicht. Die Sätze sind 
 | Berghütte, Bett + Halbpension | 300–350 MAD / Nacht | Ja — drei Nächte |
 | Nationalpark-Eintritt | Kleine Pauschale | Nein |
 | Transfer Marrakesch ⇄ Imlil | 600–1.000 MAD hin und zurück | Nein |
-| Steigeisen + Eispickel (Winter) | 100–150 MAD / Tag | Ja, Nov.–März |
+| Steigeisen + Eispickel (Winter) | 100–150 MAD / Tag | Ja, Nov.–Apr. |
 | Trinkgeld | 150–200 MAD / Tag Bergführer, 70–100 MAD / Tag Maultiertreiber | Anteilig |
 
 Über vier Tage: rund 2.000–3.200 MAD für den Führer, 1.000–1.200 für das Maultier,
@@ -4020,7 +4020,7 @@ Dieser Trek besteigt **Timesguida (4.089 m)**, **Ras Ouanoukrim (4.083 m)** und
 | Maultier + Treiber | 250–300 MAD / Tag | Trägt die Gruppenausrüstung zur Hütte |
 | Nationalpark-Eintritt | Kleine feste Gebühr | Zahlbar an der Kontrolle in Imlil |
 | Transfer Marrakesch ⇄ Imlil | 600–1.000 MAD hin und zurück | Pro Fahrzeug, nicht pro Person |
-| Steigeisen + Pickel (Nov–März) | 100–150 MAD / Tag | Verleih in Imlil, pro Person |
+| Steigeisen + Pickel (Nov–Apr.) | 100–150 MAD / Tag | Verleih in Imlil, pro Person |
 | Trinkgeld | 150–200 MAD / Tag Bergführer, 70–100 MAD / Tag Maultiertreiber | Üblich, nie verpflichtend |
 
 ## Der Bergführer macht den ganzen Unterschied

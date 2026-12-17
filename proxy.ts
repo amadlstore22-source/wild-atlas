@@ -1,4 +1,5 @@
-import { NextRequest, NextResponse } from "next/server";
+import { NextRequest, NextResponse, type NextFetchEvent } from "next/server";
+import { agentVisitWrite } from "@/lib/ai-agent-visits";
 
 /* Localised blog URL segments, English slug -> locale segment.
  *
@@ -497,7 +498,7 @@ const FILTER_PARAMS = {
   blog: ["category", "region"],
 } as const;
 
-export function proxy(request: NextRequest) {
+export function proxy(request: NextRequest, event?: NextFetchEvent) {
   const host = request.headers.get("host") ?? "";
   if (host.endsWith(".vercel.app")) {
     const url = new URL(request.url);
@@ -508,6 +509,13 @@ export function proxy(request: NextRequest) {
 
   // Past the preview-host check, these serve as-is on the canonical host.
   if (HOST_LEVEL_FILES.has(request.nextUrl.pathname)) return;
+
+  // AI assistants reading a page for someone are counted here, before any
+  // redirect below can return, because Clarity never sees them: it waits for
+  // "Accept all", which an assistant never clicks (lib/ai-agent-visits.ts).
+  // waitUntil sends the row after the response, so no page waits for it.
+  const agentVisit = agentVisitWrite(request.headers, request.nextUrl.pathname);
+  if (agentVisit) event?.waitUntil(agentVisit);
 
   // Consolidate the www host onto the bare apex, which every canonical, the
   // sitemap, and all JSON-LD already point to. Without this Googlebot indexes

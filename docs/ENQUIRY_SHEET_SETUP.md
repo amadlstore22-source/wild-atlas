@@ -76,6 +76,23 @@ function doPost(e) {
         .setMimeType(ContentService.MimeType.JSON);
     }
 
+    // AI assistants reading a page for someone (proxy.ts, lib/ai-agent-visits.ts).
+    // Same secret rule. Nothing about the person: date, assistant, language, page.
+    if (data.kind === 'agent') {
+      if (data.clickSecret !== SECRET) {
+        return ContentService
+          .createTextOutput(JSON.stringify({ ok: false, error: 'bad secret' }))
+          .setMimeType(ContentService.MimeType.JSON);
+      }
+      const ss = SpreadsheetApp.getActiveSpreadsheet();
+      const tab = ss.getSheetByName('AI agent visits') ||
+        ss.insertSheet('AI agent visits').appendRow(['Visited', 'Assistant', 'Language', 'Page']);
+      tab.appendRow([new Date(data.at || Date.now()), data.agent || '', data.lang || '', data.path || '']);
+      return ContentService
+        .createTextOutput(JSON.stringify({ ok: true }))
+        .setMimeType(ContentService.MimeType.JSON);
+    }
+
     // Reject anything not from our site.
     if (data.secret !== SECRET) {
       return ContentService

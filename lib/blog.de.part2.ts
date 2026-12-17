@@ -2891,7 +2891,7 @@ Bauen Sie keinen Urlaub um Ouarzazate – bauen Sie ihn um die Wüste und lassen
   },
   {
     slug: "toubkal-guide-cost",
-    answer: { text: "Ein lizenzierter Bergführer für den Toubkal kostet direkt in Imlil gebucht etwa 500–800 MAD pro Tag (rund 46–74 €), und dieser Preis wird von der ganzen Gruppe geteilt, nicht pro Person bezahlt. Ein Führer ist Pflicht, der Kontrollpunkt in Imlil prüft das. Er ist nur ein Posten der Rechnung: Ein Hüttenbett mit Abendessen und Frühstück kostet 300–350 MAD pro Nacht, der Transfer Marrakech–Imlil 600–1.000 MAD hin und zurück pro Fahrzeug, Steigeisen und Eispickel im Winter 100–150 MAD pro Tag, dazu eine kleine Parkgebühr. Selbst organisiert kostet eine 2-Tages-Besteigung zwei Personen meist 2.200–3.300 MAD insgesamt (etwa 205–310 €). Unser privater 2-Tages-Gipfeltrek kostet 313 € pro Person zu zweit, alles inklusive.", source: "Übliche Preise 2026 in Imlil (Kostentabelle unten); unsere Preise wie auf der Tourseite." },
+    answer: { text: "Ein lizenzierter Bergführer für den Toubkal kostet direkt in Imlil gebucht etwa 500–800 MAD pro Tag (rund 46–74 €), und dieser Preis wird von der ganzen Gruppe geteilt, nicht pro Person bezahlt. Ein Führer ist Pflicht, der Kontrollpunkt in Imlil prüft das. Er ist nur ein Posten der Rechnung: Ein Hüttenbett mit Abendessen und Frühstück kostet 420–470 MAD pro Nacht, der Transfer Marrakech–Imlil 600–1.000 MAD hin und zurück pro Fahrzeug, Steigeisen und Eispickel im Winter 100–150 MAD pro Tag, dazu eine kleine Parkgebühr. Mit selbst gebuchtem Bergführer und selbst organisiertem Rest kostet eine 2-Tages-Besteigung zwei Personen meist 2.450–3.550 MAD insgesamt (etwa 230–330 €). Unser privater 2-Tages-Gipfeltrek kostet 313 € pro Person zu zweit, alles inklusive.", source: "Übliche Preise 2026 in Imlil (Kostentabelle unten); unsere Preise wie auf der Tourseite." },
     localizedSlug: "toubkal-bergfuehrer-kosten",
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
     title: "Was kostet ein Bergführer für den Toubkal? (Preise 2026)",
@@ -2902,7 +2902,7 @@ Bauen Sie keinen Urlaub um Ouarzazate – bauen Sie ihn um die Wüste und lassen
     region: "atlas-mountains",
     readTime: 8,
     publishedAt: "2026-07-30",
-    updatedAt: "2026-08-01",
+    updatedAt: "2026-12-17",
     tags: ["Toubkal Bergführer Preis", "Toubkal Kosten", "Trekking Marokko Preis", "Bergführer Marokko", "Imlil", "Hoher Atlas"],
     seoTitle: "Toubkal-Bergführer: 500-800 MAD/Tag",
     seoDescription:
@@ -2911,7 +2911,7 @@ Bauen Sie keinen Urlaub um Ouarzazate – bauen Sie ihn um die Wüste und lassen
     faq: [
       { q: "Was kostet ein Toubkal-Bergführer pro Tag?", a: "Ein lizenzierter Bergführer kostet in der Regel 500–800 MAD pro Tag (etwa 46–74 €), wenn Sie ihn direkt in Imlil engagieren, und das Honorar wird auf die Gruppe verteilt statt pro Person berechnet. Winterbesteigungen liegen am oberen Ende, weil der Gipfel dann eine Schneetour ist. Dieses Honorar deckt nur den Führer ab — Maultier, Hütte mit Halbpension, Parkgebühr und Transfer kommen separat dazu." },
       { q: "Ist ein Bergführer am Toubkal Pflicht?", a: "Ja. Ein lizenzierter Bergführer ist am Toubkal vorgeschrieben, und eine Kontrollstelle in Imlil setzt das durch. Die Führer sind vom marokkanischen Tourismusministerium zertifiziert. Siehe [Braucht man einen Führer für den Toubkal?](/de/blog/do-you-need-a-guide-to-climb-toubkal) für die vollständige Erklärung." },
-      { q: "Was kostet ein 2-Tages-Trek zum Toubkal insgesamt?", a: "In Eigenregie geben zwei Personen typischerweise 2.200–3.300 MAD insgesamt aus (etwa 205–310 € für beide), wenn Führer, zwei Hüttenbetten mit Halbpension, Parkgebühr und Transfer ab Marrakesch zusammengerechnet werden. Unsere [2-Tages-Toubkal-Besteigung](/de/tours/toubkal-summit-2day-marrakech) kostet 313 € pro Person mit allem inklusive." },
+      { q: "Was kostet ein 2-Tages-Trek zum Toubkal insgesamt?", a: "Mit selbst gebuchtem Bergführer und selbst organisiertem Rest geben zwei Personen typischerweise 2.450–3.550 MAD insgesamt aus (etwa 230–330 € für beide), wenn Führer, zwei Hüttenbetten mit Halbpension, Parkgebühr und Transfer ab Marrakesch zusammengerechnet werden. Unsere [2-Tages-Toubkal-Besteigung](/de/tours/toubkal-summit-2day-marrakech) kostet 313 € pro Person mit allem inklusive." },
       { q: "Ist es günstiger, selbst einen Führer zu engagieren, als ein Paket zu buchen?", a: "Weniger, als die meisten erwarten. Der Tagessatz des Führers ist nur eine Zeile der Rechnung — Hütte, Verpflegung, Maultier, Parkgebühr und der Hin- und Rücktransfer ab Marrakesch machen den Großteil des Rests aus. Selbst organisieren gibt mehr Flexibilität und etwas mehr Kostenkontrolle, besonders in größeren Gruppen; ein Paket tauscht das gegen erledigte Logistik." },
       { q: "Wie viel Trinkgeld gibt man einem Toubkal-Bergführer?", a: "Etwa 150–200 MAD pro Tag für den Bergführer und 70–100 MAD für den Maultiertreiber, von der Gruppe, bar in Dirham am Ende. Es ist üblich und wird geschätzt, aber nie verpflichtend — geben Sie mehr, wenn die Bedingungen hart waren oder Ihr Führer einen schwierigen Tag gerettet hat." },
     
@@ -2951,14 +2951,14 @@ für 2026 und variieren je nach Saison und Gruppengröße.
 | Posten | Übliche Kosten | Hinweise |
 |---|---|---|
 | Lizenzierter Bergführer | 500–800 MAD / Tag | Wird auf die Gruppe verteilt |
-| Toubkal-Hütte, Bett + Halbpension | 300–350 MAD / Nacht | Abendessen und Frühstück inbegriffen. In der Hochsaison vorbuchen |
+| Toubkal-Hütte, Bett + Halbpension | 420–470 MAD / Nacht | Abendessen und Frühstück inbegriffen. In der Hochsaison vorbuchen |
 | Nationalpark-Eintritt | Kleine Pauschale | Zahlbar an der Kontrollstelle Imlil |
 | Transfer Marrakesch ⇄ Imlil | 600–1.000 MAD hin und zurück | Pro Fahrzeug, nicht pro Person |
 | Steigeisen + Eispickel (Winter) | 100–150 MAD / Tag | Verleih in Imlil, Nov.–Apr. |
 | Trinkgeld | 150–200 MAD / Tag Bergführer | Üblich, nie verpflichtend |
 
 **Ein realistischer Gesamtbetrag** für zwei Personen in Eigenregie: rund
-**2.200–3.300 MAD (205–310 €) für beide**, je nach Saison und Verhandlungsgeschick. Pro
+**2.450–3.550 MAD (230–330 €) für beide**, je nach Saison und Verhandlungsgeschick. Pro
 Person liegt das nicht weit von einem Paketpreis entfernt — was viele überrascht.
 
 ## Warum die Summen zusammenlaufen
@@ -3044,7 +3044,7 @@ Marrakesch verlassen.
   },
   {
     slug: "toubkal-2-day-trek-cost",
-    answer: { text: "Selbst organisiert kostet eine 2-Tages-Besteigung des Toubkal zwei Personen meist 2.200–3.300 MAD insgesamt (etwa 205–310 € für beide): ein lizenzierter Führer für 500–800 MAD pro Tag, den sich die Gruppe teilt, Hüttenbetten mit Abendessen und Frühstück für 300–350 MAD pro Nacht, der Transfer Marrakech–Imlil für 600–1.000 MAD hin und zurück pro Fahrzeug und eine kleine Parkgebühr. Von November bis April kommen Steigeisen und Eispickel für 100–150 MAD pro Tag dazu, und rechnen Sie mit etwa 300–400 MAD Trinkgeld für die Gruppe. Unser privater 2-Tages-Gipfeltrek kostet 313 € pro Person zu zweit, alles inklusive. Der 4-Tages-Trek kostet 586 € zu zweit: nicht das Doppelte, weil Führer und Transfer pro Reise berechnet werden, und die zusätzlichen Tage dienen der Akklimatisierung.", source: "Übliche Preise 2026 in Imlil (Tabelle unten); unsere Preise wie auf den Tourseiten." },
+    answer: { text: "Mit selbst gebuchtem Bergführer und selbst organisiertem Rest kostet eine 2-Tages-Besteigung des Toubkal zwei Personen meist 2.450–3.550 MAD insgesamt (etwa 230–330 € für beide): ein lizenzierter Führer für 500–800 MAD pro Tag, den sich die Gruppe teilt, Hüttenbetten mit Abendessen und Frühstück für 420–470 MAD pro Nacht, der Transfer Marrakech–Imlil für 600–1.000 MAD hin und zurück pro Fahrzeug und eine kleine Parkgebühr. Von November bis April kommen Steigeisen und Eispickel für 100–150 MAD pro Tag dazu, und rechnen Sie mit etwa 300–400 MAD Trinkgeld für die Gruppe. Unser privater 2-Tages-Gipfeltrek kostet 313 € pro Person zu zweit, alles inklusive. Der 4-Tages-Trek kostet 586 € zu zweit: nicht das Doppelte, weil Führer und Transfer pro Reise berechnet werden, und die zusätzlichen Tage dienen der Akklimatisierung.", source: "Übliche Preise 2026 in Imlil (Tabelle unten); unsere Preise wie auf den Tourseiten." },
     localizedSlug: "toubkal-trek-2-tage-kosten",
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
     title: "Was kostet ein 2-Tages-Trek zum Toubkal? (Aufstellung 2026)",
@@ -3055,14 +3055,14 @@ Marrakesch verlassen.
     region: "atlas-mountains",
     readTime: 7,
     publishedAt: "2026-08-01",
-    updatedAt: "2026-08-01",
+    updatedAt: "2026-12-17",
     tags: ["Toubkal 2 Tage Preis", "Toubkal Trek Kosten", "Toubkal Besteigung Preis", "Toubkal Wochenende", "Imlil", "Hoher Atlas"],
     seoTitle: "2-Tages-Toubkal-Trek: Kosten 2026",
     seoDescription:
       "Was eine 2-tägige Toubkal-Besteigung 2026 wirklich kostet: Führer, Hütte, Parkgebühr und Transfer in Dirham aufgeschlüsselt.",
     relatedTours: ["toubkal-summit-2day-marrakech", "toubkal-summit-trek-4day", "atlas-mountains-3day-trek"],
     faq: [
-      { q: "Was kostet ein 2-Tages-Trek zum Toubkal?", a: "In Eigenregie geben zwei Personen typischerweise 2.200–3.300 MAD insgesamt aus (etwa 205–310 € für beide), wenn Führer, zwei Hüttenbetten mit Halbpension, Parkgebühr und Transfer ab Marrakesch zusammengerechnet werden. Unsere [2-Tages-Toubkal-Besteigung](/de/tours/toubkal-summit-2day-marrakech) kostet 313 € pro Person mit allem inklusive." },
+      { q: "Was kostet ein 2-Tages-Trek zum Toubkal?", a: "Mit selbst gebuchtem Bergführer und selbst organisiertem Rest geben zwei Personen typischerweise 2.450–3.550 MAD insgesamt aus (etwa 230–330 € für beide), wenn Führer, zwei Hüttenbetten mit Halbpension, Parkgebühr und Transfer ab Marrakesch zusammengerechnet werden. Unsere [2-Tages-Toubkal-Besteigung](/de/tours/toubkal-summit-2day-marrakech) kostet 313 € pro Person mit allem inklusive." },
       { q: "Ist der 2-Tages-Trek günstiger als der 4-Tages-Trek?", a: "Ja, aber weniger, als die Tagesanzahl vermuten lässt. Der 2-Tages-Trek kostet ab 313 € pro Person, der [4-Tages-Trek](/de/tours/toubkal-summit-trek-4day) 586 € — nicht das Doppelte, weil Führerhonorar und Transfer ab Marrakesch pro Tour und nicht pro Tag berechnet werden. Die zwei zusätzlichen Tage kaufen vor allem Akklimatisierung, den entscheidenden Faktor für den Gipfelerfolg." },
       { q: "Was ist in einem 2-Tages-Toubkal-Paket nicht enthalten?", a: "Reiseversicherung (obligatorisch und an einem 4.167-m-Berg dringend zu empfehlen), persönliche Trekkingausrüstung, Trinkgeld für den Führer sowie Steigeisen und Eispickel zwischen November und April. Rechnen Sie mit etwa 100–150 MAD pro Tag für Winterausrüstung in Imlil und rund 300–400 MAD Trinkgeld von der Gruppe." },
       { q: "Kann man den Toubkal in 2 Tagen ohne Führer besteigen?", a: "Nein. Ein lizenzierter Bergführer ist am Toubkal vorgeschrieben, und eine Kontrollstelle in Imlil setzt das durch. Siehe [Braucht man einen Führer für den Toubkal?](/de/blog/do-you-need-a-guide-to-climb-toubkal) für Regel und Begründung." },
@@ -3071,7 +3071,7 @@ Marrakesch verlassen.
 ## Die kurze Antwort
 
 Zwei Personen, die eine 2-tägige Toubkal-Besteigung selbst organisieren, geben
-typischerweise **2.200–3.300 MAD insgesamt aus (etwa 205–310 € für beide)**. Unsere
+typischerweise **2.450–3.550 MAD insgesamt aus (etwa 230–330 € für beide)**. Unsere
 [2-Tages-Besteigung](/de/tours/toubkal-summit-2day-marrakech) kostet **313 € pro Person**.
 
 Diese beiden Zahlen liegen näher beieinander, als die meisten erwarten, und der Grund lohnt
@@ -3086,13 +3086,13 @@ der Führer ist nur der größte davon.
 | Posten | Übliche Kosten 2026 | Hinweise |
 |---|---|---|
 | Lizenzierter Bergführer | 500–800 MAD / Tag | Auf die Gruppe verteilt, nicht pro Person |
-| Toubkal-Hütte, Bett + Halbpension | 300–350 MAD / Nacht | Abendessen und Frühstück inbegriffen |
+| Toubkal-Hütte, Bett + Halbpension | 420–470 MAD / Nacht | Abendessen und Frühstück inbegriffen |
 | Nationalpark-Eintritt | Kleine Pauschale | Zahlbar an der Kontrollstelle Imlil |
 | Transfer Marrakesch ⇄ Imlil | 600–1.000 MAD hin und zurück | Pro Fahrzeug, nicht pro Person |
 | Steigeisen + Eispickel (Winter) | 100–150 MAD / Tag | Verleih in Imlil, Nov.–Apr. |
 | Trinkgeld | 150–200 MAD / Tag Bergführer | Üblich, nie verpflichtend |
 
-Über zwei Tage ergibt das grob 1.000–1.600 MAD für den Führer, 300–350 pro Person
+Über zwei Tage ergibt das grob 1.000–1.600 MAD für den Führer, 420–470 pro Person
 für die Hüttennacht und 600–1.000 für den Transfer hin und zurück.
 
 ## Wo der Hebel der Gruppengröße wirklich greift
@@ -3153,7 +3153,7 @@ Veranstalter, nicht nur bei uns.
 ## Kurzfassung
 
 Eine 2-tägige Toubkal-Besteigung selbst zu organisieren kostet ein Paar rund
-2.200–3.300 MAD und gibt Ihnen Flexibilität plus einen Vormittag Organisation in Imlil. Ein
+2.450–3.550 MAD und gibt Ihnen Flexibilität plus einen Vormittag Organisation in Imlil. Ein
 Paket kostet ab 313 € pro Person und übergibt die Logistik — einschließlich dessen, was
 passiert, wenn die Hütte voll ist oder das Wetter umschlägt — an jemand anderen.
 
@@ -3169,20 +3169,20 @@ verbringen wollen.
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
     title: "Was kostet ein 4-Tages-Trek zum Toubkal? (Aufstellung 2026)",
     excerpt:
-      "Der 4-Tages-Trek kostet bei uns ab 586 € und in Eigenregie 4.200–6.000 MAD. Hier die Aufschlüsselung — und warum die zwei zusätzlichen Tage weit weniger als das Doppelte kosten.",
+      "Der 4-Tages-Trek kostet bei uns ab 586 € und in Eigenregie 6.100–8.300 MAD. Hier die Aufschlüsselung — und warum die zwei zusätzlichen Tage weit weniger als das Doppelte kosten.",
     heroImage: "/gallery/toubkal-group-snow-ascent.jpg",
     category: "trekking",
     region: "atlas-mountains",
     readTime: 7,
     publishedAt: "2026-08-01",
-    updatedAt: "2026-08-01",
+    updatedAt: "2026-12-17",
     tags: ["Toubkal 4 Tage Preis", "Toubkal Trek Kosten", "Toubkal Akklimatisierung", "Trekking Hoher Atlas Preis", "Imlil"],
     seoTitle: "4-Tages-Toubkal-Trek: Kosten 2026",
     seoDescription:
       "Was ein 4-tägiger Toubkal-Trek 2026 kostet: Führer, Hütten, Maultier, Parkgebühren und Transfer in Dirham aufgeschlüsselt.",
     relatedTours: ["toubkal-summit-trek-4day", "toubkal-summit-2day-marrakech", "toubkal-circuit-ifni-lake-6day"],
     faq: [
-      { q: "Was kostet ein 4-Tages-Trek zum Toubkal?", a: "In Eigenregie geben zwei Personen typischerweise 4.200–6.000 MAD insgesamt aus (etwa 390–560 € für beide) für vier Tage Führerhonorar, drei Hüttennächte mit Halbpension, das Maultier, Parkgebühren und den Transfer ab Marrakesch. Unser [4-Tages-Toubkal-Trek](/de/tours/toubkal-summit-trek-4day) kostet 586 € pro Person mit allem inklusive." },
+      { q: "Was kostet ein 4-Tages-Trek zum Toubkal?", a: "Mit selbst gebuchtem Bergführer und selbst organisiertem Rest geben zwei Personen typischerweise 6.100–8.300 MAD insgesamt aus (etwa 570–775 € für beide) für vier Tage Führerhonorar, drei Hüttennächte mit Halbpension, das Maultier, Parkgebühren und den Transfer ab Marrakesch. Unser [4-Tages-Toubkal-Trek](/de/tours/toubkal-summit-trek-4day) kostet 586 € pro Person mit allem inklusive." },
       { q: "Warum kostet der 4-Tages-Trek nicht das Doppelte des 2-Tages-Treks?", a: "Weil die größten Kosten pro Tour und nicht pro Tag berechnet werden. Der Transfer ab Marrakesch und ein Teil der Führerbindung sind gleich, ob Sie zwei oder vier Tage gehen. Nur der Tagessatz des Führers, die Hüttennächte, die Mahlzeiten und das Maultier des 4-Tages-Treks skalieren mit der Dauer — deshalb werden aus 313 € 586 € und nicht 626 €." },
       { q: "Lohnt sich der Aufpreis für den 4-Tages-Trek?", a: "Für die meisten ja. Die Höhe ist der häufigste Grund für einen gescheiterten Toubkal-Versuch, und die 4-Tages-Route steigt allmählich an und lässt Zeit zur Akklimatisierung vor dem Gipfelgang. Die 2-Tages-Route geht in rund dreißig Stunden von 450 m auf 4.167 m. Die zusätzlichen 273 € kaufen eine deutlich höhere Gipfelchance." },
       { q: "Welche Zusatzkosten sollte man für einen 4-Tages-Trek einplanen?", a: "Eine Reiseversicherung, die Trekking in Höhe abdeckt, persönliche Ausrüstung und 150–200 MAD / Tag Bergführer, 70–100 MAD / Tag Maultiertreiber Trinkgeld, aufgeteilt zwischen Führer und Maultiertreiber. Von November bis April kommen Steigeisen und Eispickel für etwa 100–150 MAD pro Tag dazu. Alles andere — Hütten, alle Mahlzeiten, Maultier, Parkgebühren und Transfers — ist in unserem Paket enthalten." },
@@ -3191,7 +3191,7 @@ verbringen wollen.
 ## Die kurze Antwort
 
 Zwei Personen, die einen 4-tägigen Toubkal-Trek selbst organisieren, geben typischerweise
-**4.200–6.000 MAD insgesamt aus (etwa 390–560 € für beide)**. Unser
+**6.100–8.300 MAD insgesamt aus (etwa 570–775 € für beide)**. Unser
 [4-Tages-Trek](/de/tours/toubkal-summit-trek-4day) kostet **586 € pro Person**.
 
 ## Die detaillierte Rechnung
@@ -3203,14 +3203,14 @@ Vier Tage verändern, welche Kosten skalieren und welche nicht. Die Sätze sind 
 |---|---|---|
 | Lizenzierter Bergführer | 500–800 MAD / Tag | Ja — vier Tage |
 | Maultier + Treiber | 250–300 MAD / Tag | Ja |
-| Berghütte, Bett + Halbpension | 300–350 MAD / Nacht | Ja — drei Nächte |
+| Berghütte, Bett + Halbpension | 420–470 MAD / Nacht | Ja — drei Nächte |
 | Nationalpark-Eintritt | Kleine Pauschale | Nein |
 | Transfer Marrakesch ⇄ Imlil | 600–1.000 MAD hin und zurück | Nein |
 | Steigeisen + Eispickel (Winter) | 100–150 MAD / Tag | Ja, Nov.–Apr. |
 | Trinkgeld | 150–200 MAD / Tag Bergführer, 70–100 MAD / Tag Maultiertreiber | Anteilig |
 
 Über vier Tage: rund 2.000–3.200 MAD für den Führer, 1.000–1.200 für das Maultier,
-900–1.050 für drei Hüttennächte und derselbe Transfer für 600–1.000, den Sie auch bei einer
+1.260–1.410 pro Person für drei Hüttennächte und derselbe Transfer für 600–1.000, den Sie auch bei einer
 zweitägigen Tour zahlen würden.
 
 ## Warum vier Tage nicht zweimal zwei Tage sind
@@ -3265,7 +3265,7 @@ für die gesamte Strecke auf der Rechnung statt eines über die Tour verteilten 
 
 ## Kurzfassung
 
-Selbst organisieren kostet ein Paar rund 4.200–6.000 MAD plus einen Tag Organisation in
+Selbst organisieren kostet ein Paar rund 6.100–8.300 MAD plus einen Tag Organisation in
 Imlil. Unser Paket kostet ab 586 € pro Person mit Führer, drei Hüttennächten, allen Mahlzeiten,
 Maultier, Parkgebühren und beiden Transfers.
 
@@ -3288,14 +3288,14 @@ weil Akklimatisierung Sie nach oben bringt.
     region: "atlas-mountains",
     readTime: 10,
     publishedAt: "2026-08-01",
-    updatedAt: "2026-12-09",
+    updatedAt: "2026-12-17",
     tags: ["Toubkal Runde Preis", "Ifni-See Trek", "Toubkal 6 Tage", "Trekking Hoher Atlas Preis", "Toubkal-Massiv"],
     seoTitle: "6-Tages-Toubkal-Runde: Kosten 2026",
     seoDescription:
       "Was die 6-tägige Toubkal-Runde über den Ifni-See 2026 kostet: Führer, Maultiere, Hütten, Gîtes, Zeltlager und Parkgebühren aufgeschlüsselt.",
     relatedTours: ["toubkal-circuit-ifni-lake-6day", "toubkal-summit-trek-4day", "mgoun-massif-trek"],
     faq: [
-      { q: "Was kostet die 6-Tages-Toubkal-Runde?", a: "In Eigenregie geben zwei Personen typischerweise 6.000–9.000 MAD insgesamt aus (etwa 560–840 € für beide) für sechs Tage Führung, fünf Nächte gemischte Unterkunft, Maultiere für die Lagerausrüstung, Parkgebühren und Transfers. Unsere [6-Tages-Toubkal-Runde](/de/tours/toubkal-circuit-ifni-lake-6day) kostet 1007 € pro Person mit allem inklusive." },
+      { q: "Was kostet die 6-Tages-Toubkal-Runde?", a: "Mit selbst gebuchtem Bergführer und selbst organisiertem Rest geben zwei Personen typischerweise 6.000–9.000 MAD insgesamt aus (etwa 560–840 € für beide) für sechs Tage Führung, fünf Nächte gemischte Unterkunft, Maultiere für die Lagerausrüstung, Parkgebühren und Transfers. Unsere [6-Tages-Toubkal-Runde](/de/tours/toubkal-circuit-ifni-lake-6day) kostet 1007 € pro Person mit allem inklusive." },
       { q: "Warum kostet die Runde pro Tag mehr als der Gipfeltrek?", a: "Weil sie das Hüttennetz verlässt. Die Runde quert zum Ifni-See und in die Südtäler, wo es keine Hütten gibt, sodass die Nächte sich auf Berghütten, Dorf-Gîtes und Zeltlager verteilen — und Zelten bedeutet zusätzliche Maultiere, einen Koch und Material. Das sind echte Mehrkosten, kein Aufschlag." },
       { q: "Lohnt sich der Ifni-See als Ergänzung zu einer Toubkal-Reise?", a: "Wenn Sie die Tage haben, ja. Der Ifni-See ist der einzige permanente See im Hohen Atlas, in einem Kessel unterhalb der Südseite des Massivs, und ihn zu erreichen bedeutet, einen hohen Pass zu queren, den die meisten Toubkal-Besucher nie sehen. Die Gipfelrouten zeigen Ihnen den Berg; die Runde zeigt Ihnen das Gebirge ringsum." },
       { q: "Was ist im Preis der 6-Tages-Runde nicht enthalten?", a: "Reiseversicherung, persönliche Trekkingausrüstung einschließlich Schlafsack für die Zeltnächte, und Trinkgeld für Führer, Koch und Maultiertreiber — typischerweise 150–200 MAD pro Tag für den Bergführer und 70–100 MAD für den Maultiertreiber, von der Gruppe. Alles andere, einschließlich aller fünf Nächte, sämtlicher Mahlzeiten, der Maultiere und der Parkgebühren, ist enthalten." },
@@ -3327,7 +3327,7 @@ verändert die Rechnung:
 | Lizenzierter Bergführer | 500–800 MAD / Tag | Sechs Tage |
 | Maultiere + Treiber | 250–300 MAD / Tag je | Mehr Tiere — Lagerausrüstung |
 | Koch | Zusätzlicher Tagessatz | Nötig, sobald gezeltet wird |
-| Berghütte, Bett + Halbpension | 300–350 MAD / Nacht | Nur an Hüttennächten |
+| Berghütte, Bett + Halbpension | 420–470 MAD / Nacht | Nur an Hüttennächten |
 | Dorf-Gîte | Ähnliche Spanne | Südtäler |
 | Zeltlager | Material + Logistik | Zelte, Küche, Wasser |
 | Nationalpark-Eintritt | Kleine Pauschale | Kontrollstelle Imlil |
@@ -3989,7 +3989,7 @@ hält sie im Land.
     region: "atlas-mountains",
     readTime: 7,
     publishedAt: "2026-08-03",
-    updatedAt: "2026-08-03",
+    updatedAt: "2026-12-17",
     tags: ["Toubkal Drei Gipfel Kosten", "Ouanoukrim Preis", "Timesguida", "Ras Ouanoukrim", "4000er Marokko", "Hoher Atlas"],
     seoTitle: "Toubkal-Drei-Gipfel-Trek Kosten 2026",
     seoDescription:
@@ -4016,7 +4016,7 @@ Dieser Trek besteigt **Timesguida (4.089 m)**, **Ras Ouanoukrim (4.083 m)** und
 | Posten | Üblicher Preis 2026 | Anmerkungen |
 |---|---|---|
 | Lizenzierter Höhenbergführer | 700–800 MAD / Tag | Oberes Ende — Experten-Einstufung |
-| Toubkal-Hütte, Halbpension | 300–350 MAD / Nacht | Zwei Nächte, Abendessen und Frühstück |
+| Toubkal-Hütte, Halbpension | 420–470 MAD / Nacht | Zwei Nächte, Abendessen und Frühstück |
 | Maultier + Treiber | 250–300 MAD / Tag | Trägt die Gruppenausrüstung zur Hütte |
 | Nationalpark-Eintritt | Kleine feste Gebühr | Zahlbar an der Kontrolle in Imlil |
 | Transfer Marrakesch ⇄ Imlil | 600–1.000 MAD hin und zurück | Pro Fahrzeug, nicht pro Person |
@@ -4076,7 +4076,7 @@ Einzelfaktor dafür, ob Menschen tatsächlich oben ankommen.
     region: "atlas-mountains",
     readTime: 8,
     publishedAt: "2026-08-03",
-    updatedAt: "2026-08-03",
+    updatedAt: "2026-12-17",
     tags: ["Mgoun Trek Kosten", "Jbel Mgoun Preis", "M'Goun Massiv", "7 Tage Trek Marokko", "Berber Gastfamilie", "Hoher Atlas"],
     seoTitle: "Mgoun-Massiv Trek Kosten 2026",
     seoDescription:
@@ -4100,7 +4100,7 @@ ich selbst“ — und zu verstehen, warum, erklärt den gesamten Preis.
 ## Der Mgoun kostet anders als der Toubkal
 
 Am Toubkal gehen Sie zu einer **Hütte**: ein Gebäude mit Betten, Küche und Hüttenwart.
-Sie zahlen 300–350 MAD pro Nacht und tragen fast nichts. Der Berg hat Infrastruktur.
+Sie zahlen 420–470 MAD pro Nacht und tragen fast nichts. Der Berg hat Infrastruktur.
 
 Der Mgoun hat sie nicht. Auf dem größten Teil der sieben Tage gibt es keine Hütte, keine
 Straße und keinen Laden. Ihre Unterkunft, Ihre Verpflegung und die Person, die kocht,
@@ -4167,7 +4167,7 @@ zu einer einzigen Durchquerung.
     region: "atlas-mountains",
     readTime: 9,
     publishedAt: "2026-08-03",
-    updatedAt: "2026-08-03",
+    updatedAt: "2026-12-17",
     tags: ["Hoher Atlas Durchquerung Kosten", "Grand Traverse Preis", "M'Goun bis Toubkal", "15 Tage Trek Marokko", "Aït Bougmez", "Magdaz"],
     seoTitle: "Grand Traverse Hoher Atlas Kosten 2026",
     seoDescription:
@@ -4199,7 +4199,7 @@ Die Durchquerung führt vom Tal **Aït Bougmez** über den **M'Goun (4.068 m)**,
 | Lizenzierter Höhenbergführer | 700–900 MAD / Tag | Für alle 15 Tage |
 | Koch | 300–400 MAD / Tag | Fix, unabhängig von der Gruppengröße |
 | Maultierkarawane | 250–300 MAD / Tier / Tag | Trägt Ausrüstung, Verpflegung und Lager |
-| Dorf-Gîtes und Hütten | 150–350 MAD / Person / Nacht | Je nach Ort unterschiedlich |
+| Dorf-Gîtes und Hütten | 150–470 MAD / Person / Nacht | Je nach Ort unterschiedlich |
 | Zeltnächte | Ausrüstung mitgeführt | Wo es kein Dorf gibt |
 | Parkgebühren M'Goun + Toubkal | Zwei getrennte Gebühren | Beide inklusive |
 | Transfers zu den Ausgangspunkten | je 600–1.000 MAD | Verschiedene Täler an beiden Enden |
@@ -4264,7 +4264,7 @@ halben Aufwand ab.
     region: "atlas-mountains",
     readTime: 8,
     publishedAt: "2026-08-03",
-    updatedAt: "2026-08-03",
+    updatedAt: "2026-12-17",
     tags: ["Toubkal Sahara Kosten", "Berg und Wüste Marokko", "5 Tage Marokko Preis", "Toubkal Gipfel", "Erg Chebbi", "Kombinationstour"],
     seoTitle: "Toubkal & Sahara 5-Tage-Tour Kosten 2026",
     seoDescription:
@@ -4306,7 +4306,7 @@ Wüstenetappe, was allein den Großteil des Preisunterschieds ausmacht.
 |---|---|---|
 | Lizenzierter Bergführer (Trek) | 500–800 MAD / Tag | Auf die Gruppe verteilt |
 | Privater Fahrer-Guide (Wüste) | 800–1.200 MAD / Tag | Pro Fahrzeug, Englisch/Französisch |
-| Toubkal-Hütte, Halbpension | 300–350 MAD / Nacht | Nacht 1, auf 3.207 m |
+| Toubkal-Hütte, Halbpension | 420–470 MAD / Nacht | Nacht 1, auf 3.207 m |
 | Gästehaus in Imlil | 200–300 MAD / Nacht | Nacht 2, nach dem Gipfel |
 | Hotel im Dades-Tal | 250–400 MAD / Nacht | Nacht 3, Abendessen und Frühstück |
 | Wüstencamp Erg Chebbi | 300–500 MAD / Nacht | Nacht 4, Abendessen und Frühstück |

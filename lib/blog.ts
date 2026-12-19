@@ -7808,7 +7808,7 @@ right for the age you are bringing.
     region: "sahara-south",
     readTime: 9,
     publishedAt: "2026-08-11",
-    updatedAt: "2026-12-09",
+    updatedAt: "2026-12-17",
     tags: [
       "luxury desert camp Morocco",
       "standard desert camp",
@@ -7939,7 +7939,7 @@ Sahara.
 
 **On a shared departure, outside winter.** Our [shared 3-day
 Merzouga trip](/en/tours/shared-merzouga-3day-marrakech) is €120 per person, with a shared
-bathroom block. A tent with its own bathroom is €30 per person more. From December to
+bathroom block. A tent with its own bathroom is €50 per person more. From December to
 February it is worth it, because it is also the tent with a heater; in spring and autumn
 it is easy to skip.
 
@@ -7968,7 +7968,7 @@ our desert trips includes:
 |---|---|---|---|
 | Private Merzouga tours ([3-day](/en/tours/sahara-3day-marrakech), [4-day](/en/tours/desert-4day-marrakech), [family 4-day](/en/tours/family-desert-4day-marrakech)) | Sahara Garden, Erg Chebbi | Private, with shower and WC | Air-conditioned |
 | [Private Erg Chegaga 3-day](/en/tours/erg-chegaga-3day-marrakech) | Camp Naji, Erg Chegaga | Private, with toilet and shower | Ask us for your dates |
-| [Shared Merzouga 3-day](/en/tours/shared-merzouga-3day-marrakech) | Standard shared camp, Erg Chebbi | Shared block, or your own for €30 per person more | Blankets only; the private-bathroom tent has a heater |
+| [Shared Merzouga 3-day](/en/tours/shared-merzouga-3day-marrakech) | Standard shared camp, Erg Chebbi | Shared block, or your own for €50 per person more | Blankets only; the private-bathroom tent has a heater |
 | [Shared Zagora 2-day](/en/tours/shared-zagora-2day-marrakech) | Shared camp, Zagora | Private, with hot water | Heater |
 
 So on our private tours, the feature that separates luxury from standard elsewhere, your

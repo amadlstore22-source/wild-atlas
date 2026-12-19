@@ -4967,7 +4967,7 @@ export const TOURS: Tour[] = [
     // on the Tour interface for why the ladder does not apply here.
     price: 1126,
     fixedDeparture: {
-      dates: ["2027-03-05", "2027-03-12", "2027-03-26", "2027-04-05", "2027-04-15"],
+      dates: ["2027-02-08", "2027-03-05", "2027-03-12", "2027-03-26", "2027-04-05", "2027-04-15"],
       seatsTotal: 14,
       // EUR 1164 (+59 on 2026-11-13; 1105 after the 2026-10-09 +20%, 921 before) -- the standard rate this trip sells at outside the launch
       // promotion. A real price, not an invented anchor: if the discount ever
@@ -5106,7 +5106,7 @@ export const TOURS: Tour[] = [
     meetingPoint: { lat: 31.6295, lng: -7.9811, name: "Marrakech Menara Airport -- we collect you" },
     seoTitle: "8-Day Toubkal Summit and Sahara Desert Tour",
     seoDescription:
-      "Toubkal (4,167 m) and the Erg Chebbi dunes in one 8-day trip from Marrakech. Five set departures from March 2027, 14 seats, €1,126 pp — was €1,164.",
+      "Toubkal (4,167 m) and the Erg Chebbi dunes in one 8-day trip from Marrakech. Six set departures from 8 February 2027, 14 seats, €1,126 pp — was €1,164.",
     featured: true,
   },
   {

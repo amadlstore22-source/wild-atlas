@@ -6420,7 +6420,7 @@ Per il Sahara più remoto, la [spedizione di 3 giorni all'Erg Chegaga da Marrake
     region: "atlas-mountains",
     readTime: 8,
     publishedAt: "2026-08-28",
-    updatedAt: "2026-08-28",
+    updatedAt: "2026-12-19",
     tags: ["Toubkal", "Sahara", "Erg Chebbi", "trekking", "Marocco"],
     seoTitle: "Tour Toubkal e Sahara 8 giorni",
     seoDescription:
@@ -6496,7 +6496,7 @@ mezzo.
 
 ## Le partenze
 
-Cinque date, marzo e aprile 2027, 14 posti ciascuna. Le partenze di marzo sono in
+Sei date, dall'8 febbraio a metà aprile 2027, 14 posti ciascuna. Le partenze di febbraio e marzo sono in
 condizioni invernali in vetta: leggi
 [salire sul Toubkal a marzo](/it/blog/climbing-toubkal-in-march) prima di scegliere, perché
 la montagna a inizio marzo e la stessa montagna a metà aprile sono proposte sensibilmente

@@ -14,6 +14,7 @@ import TourGallery from "@/components/tours/TourGallery";
 import TourItinerary from "@/components/tours/TourItinerary";
 import TourBrief from "@/components/tours/TourBrief";
 import RefugeNotice from "@/components/tours/RefugeNotice";
+import DepartureBanner from "@/components/tours/DepartureBanner";
 import { ONE_DAY_PRICE_FROM, offersOneDay, oneDayPricesFrom } from "@/lib/refuge";
 import DurationChooser from "@/components/tours/DurationChooser";
 import TourWeather from "@/components/tours/TourWeather";
@@ -332,6 +333,9 @@ export default async function TourDetailPage({ params }: TourParams) {
           </div>
         </div>
       </div>
+
+      {/* "New departure" headline (lib/featured-departure.ts). */}
+      <DepartureBanner lang={lang} dict={dict} currentTourSlug={tour.slug} />
 
       <TourTrustBar dict={dict} tourTitle={tour.title} />
 

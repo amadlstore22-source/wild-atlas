@@ -6425,7 +6425,7 @@ Para el Sáhara más remoto, la [expedición de 3 días al Erg Chegaga desde Mar
     region: "atlas-mountains",
     readTime: 8,
     publishedAt: "2026-08-28",
-    updatedAt: "2026-08-28",
+    updatedAt: "2026-12-19",
     tags: ["Toubkal", "Sáhara", "Erg Chebbi", "trekking", "Marruecos"],
     seoTitle: "Circuito Toubkal y Sáhara 8 días",
     seoDescription:
@@ -6503,7 +6503,7 @@ vehículo vacío entre medias.
 
 ## Las salidas
 
-Cinco fechas, marzo y abril de 2027, 14 plazas cada una. Las salidas de marzo son
+Seis fechas, del 8 de febrero a mediados de abril de 2027, 14 plazas cada una. Las salidas de febrero y marzo son
 condiciones invernales en la cumbre — lee
 [subir al Toubkal en marzo](/es/blog/climbing-toubkal-in-march) antes de elegir, porque la
 montaña a principios de marzo y la misma montaña a mediados de abril son propuestas

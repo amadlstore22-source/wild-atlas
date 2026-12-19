@@ -827,5 +827,14 @@
     "friend": "Freunde oder Familie",
     "returning": "Ich bin schon mit Ihnen gereist",
     "other": "Sonstiges"
+  },
+  "departureBanner": {
+    "label": "Neuer Termin",
+    "trip": "Toubkal-Gipfel + Sahara in 8 Tagen",
+    "from": "ab {price} pro Person",
+    "cta": "Zur Reise",
+    "aria": "Neuer Termin",
+    "route": "Marrakesch · Toubkal 4.167 m · Dünen des Erg Chebbi",
+    "seats": "Kleingruppe, max. {count}"
   }
 }

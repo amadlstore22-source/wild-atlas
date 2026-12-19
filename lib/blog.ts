@@ -8913,7 +8913,7 @@ For the remote side of the Sahara, the [3-day Erg Chegaga expedition from Marrak
     category: "trekking",
     readTime: 8,
     publishedAt: "2026-08-28",
-    updatedAt: "2026-08-28",
+    updatedAt: "2026-12-19",
     tags: ["Toubkal", "Sahara", "Erg Chebbi", "trekking", "Morocco"],
     seoTitle: "8-Day Toubkal and Sahara Tour Cost",
     seoDescription:
@@ -8989,7 +8989,7 @@ from Marrakech, two extra guiding days, and the empty vehicle days between them.
 
 ## The departures
 
-Five dates, March and April 2027, 14 seats each. The March departures are winter
+Six dates, from 8 February to mid-April 2027, 14 seats each. The February and March departures are winter
 conditions on the summit -- see [climbing Toubkal in March](/en/blog/climbing-toubkal-in-march)
 before choosing, because the mountain in early March and the same mountain in mid-April
 are meaningfully different propositions.

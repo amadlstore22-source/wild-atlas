@@ -827,5 +827,14 @@
     "friend": "A friend or family member",
     "returning": "I've travelled with you before",
     "other": "Other"
+  },
+  "departureBanner": {
+    "label": "New departure",
+    "trip": "Toubkal summit + Sahara in 8 days",
+    "from": "from {price} per person",
+    "cta": "See the trip",
+    "aria": "New departure",
+    "route": "Marrakech · Toubkal 4,167 m · Erg Chebbi dunes",
+    "seats": "Small group, max {count}"
   }
 }

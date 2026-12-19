@@ -6440,7 +6440,7 @@ Für die abgelegene Seite der Sahara: Die [3-tägige Erg-Chegaga-Expedition ab M
     region: "atlas-mountains",
     readTime: 8,
     publishedAt: "2026-08-28",
-    updatedAt: "2026-08-28",
+    updatedAt: "2026-12-19",
     tags: ["Toubkal", "Sahara", "Erg Chebbi", "Trekking", "Marokko"],
     seoTitle: "Toubkal und Sahara 8 Tage",
     seoDescription:
@@ -6518,7 +6518,7 @@ dazwischen.
 
 ## Die Termine
 
-Fünf Daten, März und April 2027, je 14 Plätze. Die März-Termine bedeuten winterliche
+Sechs Daten, vom 8. Februar bis Mitte April 2027, je 14 Plätze. Die Februar- und März-Termine bedeuten winterliche
 Verhältnisse am Gipfel — lesen Sie
 [Toubkal im März besteigen](/de/blog/climbing-toubkal-in-march), bevor Sie wählen, denn der
 Berg Anfang März und derselbe Berg Mitte April sind spürbar verschiedene Unternehmungen.

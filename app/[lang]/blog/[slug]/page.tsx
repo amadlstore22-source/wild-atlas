@@ -1,4 +1,5 @@
 import { formatDate, intlLocale } from "@/lib/format-date";
+import DepartureBanner from "@/components/tours/DepartureBanner";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -458,6 +459,9 @@ export default async function BlogPostPage({ params }: BlogParams) {
             </div>
           </div>
         </div>
+
+        {/* "New departure" headline (lib/featured-departure.ts). */}
+        <DepartureBanner lang={lang} dict={dict} />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_320px] gap-14">

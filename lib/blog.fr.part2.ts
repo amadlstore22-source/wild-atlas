@@ -6476,7 +6476,7 @@ Pour le Sahara le plus isolé, l'[expédition de 3 jours à l'Erg Chegaga depuis
     region: "atlas-mountains",
     readTime: 8,
     publishedAt: "2026-08-28",
-    updatedAt: "2026-08-28",
+    updatedAt: "2026-12-19",
     tags: ["Toubkal", "Sahara", "erg Chebbi", "trekking", "Maroc"],
     seoTitle: "Circuit Toubkal et Sahara 8 jours",
     seoDescription:
@@ -6552,7 +6552,7 @@ jours de véhicule à vide entre les deux.
 
 ## Les départs
 
-Cinq dates, mars et avril 2027, 14 places chacune. Les départs de mars se font en
+Six dates, du 8 février à la mi-avril 2027, 14 places chacune. Les départs de février et de mars se font en
 conditions hivernales au sommet — lisez
 [gravir le Toubkal en mars](/fr/blog/climbing-toubkal-in-march) avant de choisir, car la
 montagne début mars et la même montagne à la mi-avril sont deux propositions bien

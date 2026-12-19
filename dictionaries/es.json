@@ -827,5 +827,14 @@
     "friend": "Un amigo o familiar",
     "returning": "Ya he viajado con vosotros",
     "other": "Otro"
+  },
+  "departureBanner": {
+    "label": "Nueva salida",
+    "trip": "Cumbre del Toubkal + Sáhara en 8 días",
+    "from": "desde {price} por persona",
+    "cta": "Ver el viaje",
+    "aria": "Nueva salida",
+    "route": "Marrakech · Toubkal 4.167 m · dunas del Erg Chebbi",
+    "seats": "Grupo pequeño, máx. {count}"
   }
 }

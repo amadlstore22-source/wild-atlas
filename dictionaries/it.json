@@ -827,5 +827,14 @@
     "friend": "Un amico o un familiare",
     "returning": "Ho già viaggiato con voi",
     "other": "Altro"
+  },
+  "departureBanner": {
+    "label": "Nuova partenza",
+    "trip": "Vetta del Toubkal + Sahara in 8 giorni",
+    "from": "da {price} a persona",
+    "cta": "Vedi il viaggio",
+    "aria": "Nuova partenza",
+    "route": "Marrakech · Toubkal 4.167 m · dune dell'Erg Chebbi",
+    "seats": "Piccolo gruppo, max {count}"
   }
 }

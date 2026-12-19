@@ -4157,7 +4157,7 @@ export const TOURS: Tour[] = [
       "È il viaggio che mette insieme i due estremi del Marocco in una sola settimana: il Jbel Toubkal a 4.167 m e il mare di sabbia di Erg Chebbi. Si parte e si torna in un riad di Marrakech, si sale al rifugio del Toubkal e si raggiunge la vetta all'alba, poi si scende dalla montagna verso sud passando per Ait Ben Haddou e le gole del Dades e del Todra fino al deserto, entrando fra le dune a dorso di cammello per una notte in tenda. È un unico itinerario continuo con una sola guida: per questo funziona come otto giorni e non come due tour accostati. A differenza delle nostre partenze private, questa ha date fisse e un numero limitato di posti.",
     seoTitle: "Toubkal e Sahara — Tour di 8 giorni",
     seoDescription:
-      "Toubkal (4.167 m) e le dune di Erg Chebbi in 8 giorni da Marrakech. Cinque partenze fisse da marzo 2027, 14 posti, €1.126 a persona — anziché €1.164.",
+      "Toubkal (4.167 m) e le dune di Erg Chebbi in 8 giorni da Marrakech. Sei partenze fisse dall'8 febbraio 2027, 14 posti, €1.126 a persona — anziché €1.164.",
     faq: [
       { q: "Che forma fisica serve per la parte del Toubkal?", a: "Quella che basta per due giornate lunghe consecutive, la seconda di circa nove ore con partenza prima dell'alba. Non c'è arrampicata tecnica, non c'è corda e non ci sono passaggi da scalare: è una lunga camminata in quota. Se riesci a camminare sei ore in media montagna senza temere il giorno dopo, sei pronto." },
       { q: "È un tour privato?", a: "No. È una partenza a data fissa con 14 posti, quindi viaggi con altre persone che hanno prenotato la stessa data. È questo che rende il prezzo a persona fisso invece che legato alla dimensione del tuo gruppo. Se preferisci avere l'itinerario tutto per voi, chiedici un preventivo privato." },
@@ -4173,7 +4173,7 @@ export const TOURS: Tour[] = [
     rating: 5,
     price: 1126,
     fixedDeparture: {
-      dates: ["2027-03-05", "2027-03-12", "2027-03-26", "2027-04-05", "2027-04-15"],
+      dates: ["2027-02-08", "2027-03-05", "2027-03-12", "2027-03-26", "2027-04-05", "2027-04-15"],
       seatsTotal: 14,
       listPrice: 1164,
     },

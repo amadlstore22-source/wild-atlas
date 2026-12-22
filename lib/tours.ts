@@ -2559,15 +2559,15 @@ export const TOURS: Tour[] = [
     // Curve measured from the tours with operator-confirmed ladders:
     // vehicle-based. Solo carries the whole guide/vehicle, so it sits ~1.8x above.
     groupPricing: [
-      { minPeople: 1, price: 1037 },
-      { minPeople: 2, price: 519 },
-      { minPeople: 3, price: 380 },
-      { minPeople: 4, price: 319 },
-      { minPeople: 5, price: 276 },
-      { minPeople: 6, price: 242 },
+      { minPeople: 1, price: 1146 },
+      { minPeople: 2, price: 628 },
+      { minPeople: 3, price: 489 },
+      { minPeople: 4, price: 428 },
+      { minPeople: 5, price: 385 },
+      { minPeople: 6, price: 351 },
     ],
-    price: 1037,
-    depositAmount: 207,
+    price: 1146,
+    depositAmount: 229,
     heroImage:
       "/gallery/tours-desert-4day-agadir.jpg",
     gallery: [
@@ -2659,7 +2659,7 @@ export const TOURS: Tour[] = [
     featured: false,
     seoTitle: "Private 4-Day Agadir Desert Tour",
     seoDescription:
-      "The complete Agadir desert grand tour — 4 days via Taroudant, Aït Ben Haddou, Todra Gorge and an Erg Chebbi camp. From €242 pp for 6+.",
+      "The complete Agadir desert grand tour — 4 days via Taroudant, Aït Ben Haddou, Todra Gorge and an Erg Chebbi camp. From €351 pp for 6+.",
   },
 
   // ─────────────────────────────────────────────

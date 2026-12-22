@@ -3789,7 +3789,7 @@ betreiben.
       "Was eine Wüstentour ab Agadir 2026 kostet: 2-, 3- und 4-Tages-Routen im Vergleich, warum Touren ab Agadir zum Erg Chegaga statt nach Merzouga fahren.",
     relatedTours: ["sahara-2day-agadir", "erg-chegaga-3day-agadir", "desert-4day-agadir"],
     faq: [
-      { q: "Was kostet eine Saharatour ab Agadir?", a: "Unsere [2-Tages-Tour zum Erg Chegaga](/de/tours/sahara-2day-agadir) kostet zu zweit 500 € pro Person, die [3-tägige Privatroute](/de/tours/erg-chegaga-3day-agadir) 605 € und die [4-Tages-Route zum Erg Chebbi](/de/tours/desert-4day-agadir) 519 €. Die 2-Tages-Tour ist pro Reise am günstigsten, umfasst aber rund 16 Stunden Fahrt an zwei Tagen, sodass die Kosten pro Stunde in den Dünen die höchsten der drei sind." },
+      { q: "Was kostet eine Saharatour ab Agadir?", a: "Unsere [2-Tages-Tour zum Erg Chegaga](/de/tours/sahara-2day-agadir) kostet zu zweit 500 € pro Person, die [3-tägige Privatroute](/de/tours/erg-chegaga-3day-agadir) 605 € und die [4-Tages-Route zum Erg Chebbi](/de/tours/desert-4day-agadir) 628 €. Die 2-Tages-Tour ist pro Reise am günstigsten, umfasst aber rund 16 Stunden Fahrt an zwei Tagen, sodass die Kosten pro Stunde in den Dünen die höchsten der drei sind." },
       { q: "Warum fahren Wüstentouren ab Agadir zum Erg Chegaga statt nach Merzouga?", a: "Geografie. Der Erg Chegaga liegt etwa 450 km von Agadir entfernt über Tata und Foum Zguid; Merzouga rund 700 km. Bei einer 2-Tages-Tour ist Chegaga erreichbar und Merzouga nicht, weshalb die kurzen Routen dorthin führen. Die 4-Tages-Route hat die Zeit, stattdessen den Erg Chebbi zu erreichen." },
       { q: "Reichen 2 Tage für eine Wüstenreise ab Agadir?", a: "Sie reichen, um in den Dünen zu übernachten — das, wofür die meisten kommen. Eine entspannte Reise ist es nicht: rund 8 Stunden Fahrt je Richtung, ein Kamelritt bei Sonnenuntergang, eine Nacht im Camp, ein Kamelritt im Morgengrauen und die Rückfahrt. Wenn Sie mehr Wüste und weniger Fahrzeug wollen, teilt die 3-Tages-Tour die Fahrt mit einer Hotelnacht auf, für 105 € mehr pro Person (zu zweit)." },
       { q: "Was ist bei einer Wüstentour ab Agadir nicht enthalten?", a: "Bei der 2-Tages-Tour: das Mittagessen an Tag eins, persönliche Dinge und Trinkgeld. Bei der 4-Tages-Tour: alle Mittagessen zu je etwa 12–15 €, das optionale Ticket für die Atlas-Filmstudios (~7 €), alkoholische Getränke, Reiseversicherung und Trinkgeld. Unterkunft, Abendessen, Frühstück, Kamelritte und der gesamte Transport sind auf allen Routen enthalten." },
@@ -3808,7 +3808,7 @@ der Küste anders kostet als dieselbe Reise ab Marrakesch.
 |---|---|---|---|
 | [2 Tage Erg Chegaga](/de/tours/sahara-2day-agadir) | 500 € | 1 (Camp) | Erg Chegaga |
 | [3 Tage Erg Chegaga, privat](/de/tours/erg-chegaga-3day-agadir) | 605 € | 2 (Hotel + Camp) | Erg Chegaga |
-| [4 Tage Erg Chebbi](/de/tours/desert-4day-agadir) | 519 € | 3 (Hotel + Camp + Hotel) | Merzouga |
+| [4 Tage Erg Chebbi](/de/tours/desert-4day-agadir) | 628 € | 3 (Hotel + Camp + Hotel) | Merzouga |
 
 ## Die 2-Tages-Tour, ehrlich betrachtet
 
@@ -3839,7 +3839,7 @@ Die 2-Tages-Tour ist nur dann besser, wenn Ihre Einschränkung Zeit und nicht Ge
 
 ## Die 4-Tages-Tour nach Merzouga
 
-Ab 1.037 € allein und je 319 € zu viert, und die einzige Route ab Agadir, die den **Erg Chebbi** erreicht. Drei Nächte: ein
+Ab 1.146 € allein und je 428 € zu viert, und die einzige Route ab Agadir, die den **Erg Chebbi** erreicht. Drei Nächte: ein
 Hotel im Dades-Tal, ein Berbercamp am Erg Chebbi und ein Hotel in Ouarzazate. Kamelritte bei
 Sonnenuntergang und Sonnenaufgang, Mineralwasser und Minztee durchgehend, und ein
 zweisprachiger Fahrer-Guide.
@@ -3870,7 +3870,7 @@ Routen ab Agadir je Richtung einen 3-Stunden-Transfer. Wir vergleichen beide Bas
 
 ## Wohin das Geld fließt
 
-Plattformprovisionen liegen bei **25–40 %**. Bei einer Tour für 519 € sind das bis zu 208 €,
+Plattformprovisionen liegen bei **25–40 %**. Bei einer Tour für 628 € sind das bis zu 251 €,
 die Marokko verlassen — mehr als Camp und Kameltreiber zusammen verdienen. Direkt zu buchen
 hält das bei den Menschen, die das Camp betreiben.
 
@@ -5573,7 +5573,7 @@ Auf unseren Privattouren ist das, was anderswo Luxus von Standard trennt, nämli
       },
       {
         q: "Was kostet eine Woche Marokko ab Agadir?",
-        a: "Für die Touren selbst rechnen Sie mit etwa 470 bis 600 EUR pro Person bei zwei Reisenden auf den Routen dieses Artikels, durchgehend privat. Nicht enthalten sind Ihr Hotel in Agadir an den freien Tagen, Mahlzeiten außerhalb der jeweiligen Leistungen und Trinkgelder. Zu viert statt zu zweit zu reisen senkt den Preis pro Person auf allen mehrtägigen Touren deutlich — je nach Route um etwa 18 bis 39 Prozent.",
+        a: "Für die Touren selbst rechnen Sie mit etwa 515 bis 850 EUR pro Person bei zwei Reisenden auf den Routen dieses Artikels, durchgehend privat. Nicht enthalten sind Ihr Hotel in Agadir an den freien Tagen, Mahlzeiten außerhalb der jeweiligen Leistungen und Trinkgelder. Zu viert statt zu zweit zu reisen senkt den Preis pro Person auf allen mehrtägigen Touren dieses Artikels deutlich — je nach Route um etwa 28 bis 33 Prozent.",
       },
       {
         q: "Wann ist die beste Reisezeit für diese Route?",
@@ -5597,17 +5597,17 @@ Eine ehrliche Einordnung vorweg: **Agadir ist eine hervorragende Basis für den 
 
 | Variante | Tage | Was Sie sehen | Pro Person, zwei Reisende |
 | --- | --- | --- | --- |
-| Wüstenwoche | 4 Tour + 3 Küste | Sahara am Erg Chebbi, Aït Ben Haddou, Todra | etwa 519 EUR |
+| Wüstenwoche | 4 Tour + 3 Küste | Sahara am Erg Chebbi, Aït Ben Haddou, Todra | etwa 823 EUR |
 | Königsstädte-Woche | 6 Tour + 1 Küste | Marrakesch, Meknes, Fes, Rabat | etwa 515 EUR |
-| Küste und Berge | Tagesausflüge | Paradise Valley, Taroudant, Antiatlas | etwa 330 EUR |
+| Küste und Berge | Tagesausflüge | Paradise Valley, Taroudant, Antiatlas | etwa 847 EUR |
 
-Alle drei sind private Touren. Die Preise sinken mit der Gruppengröße deutlich — dieselbe Wüstentour kostet zu viert etwa 319 EUR pro Person und zu sechst 242 EUR.
+Alle drei sind private Touren. Die Preise sinken mit der Gruppengröße deutlich — dieselbe Wüstentour kostet zu viert etwa 428 EUR pro Person und zu sechst 351 EUR.
 
 ## Variante 1: die Wüstenwoche
 
 Die beste Wahl, wenn Sie die Sahara noch nie gesehen haben, und die, für die sich die meisten entscheiden sollten.
 
-**Tage 1 bis 4 — [Große Wüstentour ab Agadir](/de/tours/wuestentour-4-tage-agadir), 519 EUR pro Person zu zweit.**
+**Tage 1 bis 4 — [Große Wüstentour ab Agadir](/de/tours/wuestentour-4-tage-agadir), 628 EUR pro Person zu zweit.**
 
 Tag eins führt landeinwärts über Taroudant und über den Atlas nach Ouarzazate. Tag zwei bringt Sie nach Aït Ben Haddou und in die Dades- oder Todra-Schlucht. Tag drei ist der lange Vorstoß zum Erg Chebbi, der Kamelritt bei Sonnenuntergang und die Nacht im Wüstencamp. Tag vier führt zurück an die Küste.
 
@@ -5621,7 +5621,7 @@ Sie kommen müde zurück und nutzen die restlichen Tage in der Nähe:
 - [Taroudant](/de/tours/ausflug-taroudant-agadir), 125 EUR pro Person zu zweit — die ummauerte Marktstadt, weit ruhiger als Marrakesch
 - Ein Tag, an dem Sie am Strand gar nichts tun, was nach vier Tagen Wüstenfahrt kein verlorener Tag ist
 
-**Wochensumme, zwei Reisende: rund 714 EUR pro Person** für die Touren, plus Ihre Unterkunft in Agadir an den freien Tagen.
+**Wochensumme, zwei Reisende: rund 823 EUR pro Person** für die Touren, plus Ihre Unterkunft in Agadir an den freien Tagen.
 
 ## Variante 2: die Königsstädte-Woche
 
@@ -5677,7 +5677,7 @@ Und wenn Sie mit kleinen Kindern reisen, nehmen Sie Variante drei. Über das [Re
 
 Zwei Dinge, die Sie früh entscheiden sollten:
 
-**Die Gruppengröße verändert den Preis stärker als alles andere.** Jede private Tour oben fällt pro Person deutlich, je größer die Gruppe wird. Vier Reisende zahlen je nach Route zwischen etwa 18 und 39 Prozent weniger pro Person als zwei.
+**Die Gruppengröße verändert den Preis stärker als alles andere.** Jede private Tour oben fällt pro Person deutlich, je größer die Gruppe wird. Vier Reisende zahlen je nach Route zwischen etwa 16 und 33 Prozent weniger pro Person als zwei.
 
 **Sie müssen nicht nach Agadir zurück.** Wenn Sie ab Marrakesch heimfliegen, sagen Sie es bei der Buchung: Eine Wüsten- oder Königsstädte-Tour dort zu beenden spart eine 250-km-Etappe und schenkt Ihnen zwei ruhige Nächte in der Medina.
 

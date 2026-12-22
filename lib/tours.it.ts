@@ -1971,8 +1971,8 @@ export const TOURS: Tour[] = [
     groupSize: "1–10 persone",
     reviewCount: 39,
     rating: 4.8,
-    price: 1037,
-    depositAmount: 207,
+    price: 1146,
+    depositAmount: 229,
     heroImage:
       "/gallery/tours-desert-4day-agadir.jpg",
     gallery: [

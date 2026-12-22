@@ -6214,7 +6214,7 @@ any Moroccan operator keeps it with the people running the camp.
     seoDescription:
       "What a Sahara desert tour from Agadir costs in 2026: 2-day, 3-day and 4-day routes compared, why Agadir trips reach Erg Chegaga rather than Merzouga.",
     faq: [
-      { q: "How much does a Sahara tour from Agadir cost?", a: "Our [2-day Erg Chegaga trip](/en/tours/sahara-2day-agadir) is €500 per person for two (€990 solo), the [3-day private Chegaga route](/en/tours/erg-chegaga-3day-agadir) is €605 and the [4-day route to Erg Chebbi](/en/tours/desert-4day-agadir) is €519, also per person for two. The 2-day is cheapest per trip but involves roughly 16 hours of driving across two days, so the cost per hour actually in the dunes is the highest of the three." },
+      { q: "How much does a Sahara tour from Agadir cost?", a: "Our [2-day Erg Chegaga trip](/en/tours/sahara-2day-agadir) is €500 per person for two (€990 solo), the [3-day private Chegaga route](/en/tours/erg-chegaga-3day-agadir) is €605 and the [4-day route to Erg Chebbi](/en/tours/desert-4day-agadir) is €628, also per person for two. The 2-day is cheapest per trip but involves roughly 16 hours of driving across two days, so the cost per hour actually in the dunes is the highest of the three." },
       { q: "Why do Agadir desert tours go to Erg Chegaga instead of Merzouga?", a: "Geography. Erg Chegaga is roughly 450 km from Agadir via Tata and Foum Zguid; Merzouga is around 700 km. On a 2-day trip Chegaga is reachable and Merzouga is not, which is why the short Agadir itineraries head there. The 4-day route has the time to reach Erg Chebbi at Merzouga instead." },
       { q: "Is 2 days enough for a desert trip from Agadir?", a: "It is enough to sleep in the dunes, which is the thing most people came for. It is not a relaxed trip: roughly 8 hours of driving each way, a sunset camel trek in, a night at camp, a dawn camel trek and the drive back. If you want more desert and less vehicle, the 3-day splits the drive with a hotel night on the way, for €105 more per person (for two)." },
       { q: "What is not included in an Agadir desert tour?", a: "On the 2-day: lunch on day one, personal items and tips. On the 4-day: lunches throughout at roughly €12–15 each, the optional Atlas Film Studios ticket (~€7), alcoholic drinks, travel insurance and tips. Accommodation, dinners, breakfasts, camel treks and all transport are included on every route." },
@@ -6233,7 +6233,7 @@ desert trip costs differently from the same trip out of Marrakech.
 |---|---|---|---|
 | [2-day Erg Chegaga](/en/tours/sahara-2day-agadir) | €500 | 1 (camp) | Erg Chegaga |
 | [3-day Erg Chegaga, private](/en/tours/erg-chegaga-3day-agadir) | €605 | 2 (hotel + camp) | Erg Chegaga |
-| [4-day Erg Chebbi](/en/tours/desert-4day-agadir) | €519 | 3 (hotel + camp + hotel) | Merzouga |
+| [4-day Erg Chebbi](/en/tours/desert-4day-agadir) | €628 | 3 (hotel + camp + hotel) | Merzouga |
 
 ## The 2-day trip, honestly
 
@@ -6264,7 +6264,7 @@ better value only if your constraint is time rather than money.
 
 ## The 4-day to Merzouga
 
-From €1,037 solo, €319 each at four, and the only Agadir route that reaches **Erg Chebbi**. Three nights: a hotel in the
+From €1,146 solo, €428 each at four, and the only Agadir route that reaches **Erg Chebbi**. Three nights: a hotel in the
 Dades Valley, a Berber camp at Erg Chebbi, and a hotel in Ouarzazate. Sunset and sunrise
 camel treks, mineral water and mint tea throughout, and a bilingual driver-guide.
 
@@ -6294,7 +6294,7 @@ save you a 3-hour transfer each way. We compare the two bases in
 
 ## Where the money goes
 
-Platform commission runs **25–40%**. On a €519 trip that is up to €208 leaving Morocco —
+Platform commission runs **25–40%**. On a €628 trip that is up to €251 leaving Morocco —
 more than the camp and the camel handlers earn between them. Booking direct with any
 Moroccan operator keeps it with the people running the camp.
 
@@ -8024,7 +8024,7 @@ camp is included.
       },
       {
         q: "How much does a week in Morocco from Agadir cost?",
-        a: "For the touring itself, plan roughly 470 to 600 EUR per person for two travellers on the routes in this article, private throughout. That excludes your Agadir hotel on the free days, meals not listed in each tour, and tips. Travelling as four rather than two cuts the per-person figure substantially on every multi-day tour we run — between about 18 and 39 percent depending on the route.",
+        a: "For the touring itself, plan roughly 515 to 850 EUR per person for two travellers on the routes in this article, private throughout. That excludes your Agadir hotel on the free days, meals not listed in each tour, and tips. Travelling as four rather than two cuts the per-person figure substantially on every multi-day tour in this article — between about 28 and 33 percent depending on the route.",
       },
       {
         q: "What is the best time of year for this itinerary?",
@@ -8048,17 +8048,17 @@ One honest framing before the days: **Agadir is a superb base for the south and 
 
 | Option | Days | What you get | Per person, two travellers |
 | --- | --- | --- | --- |
-| Desert week | 4 touring + 3 coast | Sahara at Erg Chebbi, Aït Ben Haddou, Todra | about 519 EUR |
+| Desert week | 4 touring + 3 coast | Sahara at Erg Chebbi, Aït Ben Haddou, Todra | about 823 EUR |
 | Imperial week | 6 touring + 1 coast | Marrakech, Meknes, Fes, Rabat | about 515 EUR |
-| Coast and mountains | day trips throughout | Paradise Valley, Taroudant, Anti-Atlas | about 330 EUR |
+| Coast and mountains | day trips throughout | Paradise Valley, Taroudant, Anti-Atlas | about 847 EUR |
 
-All three are private tours. Prices fall substantially with group size — the same desert tour is about 319 EUR each for four people, and 242 EUR each for six.
+All three are private tours. Prices fall substantially with group size — the same desert tour is about 428 EUR each for four people, and 351 EUR each for six.
 
 ## Option 1: the desert week
 
 The strongest choice if you have never seen the Sahara, and the one most people should take.
 
-**Days 1–4 — [Agadir Desert Grand Tour](/en/tours/desert-4day-agadir), 519 EUR per person for two.**
+**Days 1–4 — [Agadir Desert Grand Tour](/en/tours/desert-4day-agadir), 628 EUR per person for two.**
 
 Day one runs inland through Taroudant and over the Atlas to Ouarzazate. Day two takes you through Aït Ben Haddou and the Dades or Todra gorges. Day three is the long push to Erg Chebbi, the camel ride at sunset, and the night in a desert camp. Day four brings you back to the coast.
 
@@ -8072,7 +8072,7 @@ Come back tired and use the remaining days close to home:
 - [Taroudant](/en/tours/taroudant-day-trip-agadir), 125 EUR per person for two — the walled market town, far quieter than Marrakech
 - A day doing nothing at all on the beach, which after four days of desert driving is not a wasted day
 
-**Week total, two travellers: roughly 714 EUR per person** for the touring, plus your Agadir accommodation on the free days.
+**Week total, two travellers: roughly 823 EUR per person** for the touring, plus your Agadir accommodation on the free days.
 
 ## Option 2: the imperial week
 
@@ -8128,7 +8128,7 @@ And if you are travelling with young children, take option three. We have writte
 
 Two things worth deciding early:
 
-**Group size changes the price more than anything else.** Every private tour above drops steeply per person as the group grows. Four travellers pay between about 18 and 39 percent less each than two, depending on the route.
+**Group size changes the price more than anything else.** Every private tour above drops steeply per person as the group grows. Four travellers pay between about 16 and 33 percent less each than two, depending on the route.
 
 **You do not have to return to Agadir.** If you are flying home from Marrakech, say so when booking — finishing a desert or imperial tour there removes a 250 km leg and buys you two unhurried nights in the medina.
 

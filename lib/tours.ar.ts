@@ -1946,8 +1946,8 @@ export const TOURS: Tour[] = [
     groupSize: "1–10 أشخاص",
     reviewCount: 39,
     rating: 4.8,
-    price: 1037,
-    depositAmount: 207,
+    price: 1146,
+    depositAmount: 229,
     heroImage:
       "/gallery/tours-desert-4day-agadir.jpg",
     gallery: [
@@ -2038,7 +2038,7 @@ export const TOURS: Tour[] = [
     meetingPoint: { lat: 30.4278, lng: -9.5981, name: "أكادير — فندقك أو الرياض الذي تقيم فيه" },
     featured: false,
     seoTitle: "جولة صحراوية 4 أيام من أݣادير",
-    seoDescription: "الجولة الصحراوية الكبرى من أݣادير — 4 أيام عبر تارودانت وآيت بن حدو ومضيق تودرا ومخيم أرق الشبي وطريق الألف قصبة. من 242 € للفرد لـ6+.",
+    seoDescription: "الجولة الصحراوية الكبرى من أݣادير — 4 أيام عبر تارودانت وآيت بن حدو ومضيق تودرا ومخيم أرق الشبي وطريق الألف قصبة. من 351 € للفرد لـ6+.",
   },
 
   // ─────────────────────────────────────────────

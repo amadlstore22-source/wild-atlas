@@ -3795,7 +3795,7 @@ cette somme chez les gens qui font tourner le camp.
       "Ce que coûte un circuit dans le désert depuis Agadir en 2026 : itinéraires de 2, 3 et 4 jours comparés.",
     relatedTours: ["sahara-2day-agadir", "erg-chegaga-3day-agadir", "desert-4day-agadir"],
     faq: [
-      { q: "Combien coûte un circuit dans le Sahara depuis Agadir ?", a: "Notre [circuit de 2 jours à l'Erg Chegaga](/fr/tours/sahara-2day-agadir) est à 500 € par personne à deux, le [circuit privé de 3 jours](/fr/tours/erg-chegaga-3day-agadir) à 605 €, et le [circuit de 4 jours vers l'Erg Chebbi](/fr/tours/desert-4day-agadir) à 519 €. Le 2 jours est le moins cher par voyage mais implique environ 16 heures de route sur deux jours, donc le coût par heure réellement passée dans les dunes est le plus élevé des trois." },
+      { q: "Combien coûte un circuit dans le Sahara depuis Agadir ?", a: "Notre [circuit de 2 jours à l'Erg Chegaga](/fr/tours/sahara-2day-agadir) est à 500 € par personne à deux, le [circuit privé de 3 jours](/fr/tours/erg-chegaga-3day-agadir) à 605 €, et le [circuit de 4 jours vers l'Erg Chebbi](/fr/tours/desert-4day-agadir) à 628 €. Le 2 jours est le moins cher par voyage mais implique environ 16 heures de route sur deux jours, donc le coût par heure réellement passée dans les dunes est le plus élevé des trois." },
       { q: "Pourquoi les circuits depuis Agadir vont-ils à l'Erg Chegaga plutôt qu'à Merzouga ?", a: "La géographie. L'Erg Chegaga est à environ 450 km d'Agadir via Tata et Foum Zguid ; Merzouga est à environ 700 km. Sur un circuit de 2 jours, Chegaga est atteignable et Merzouga ne l'est pas, d'où le choix des itinéraires courts. Le circuit de 4 jours a le temps d'atteindre l'Erg Chebbi." },
       { q: "Deux jours suffisent-ils pour un séjour dans le désert depuis Agadir ?", a: "C'est suffisant pour dormir dans les dunes, ce que la plupart des gens viennent chercher. Ce n'est pas un séjour reposant : environ 8 heures de route à l'aller comme au retour, une méharée au coucher du soleil, une nuit au camp, une méharée à l'aube et le retour. Si vous voulez plus de désert et moins de véhicule, le 3 jours coupe la route avec une nuit d'hôtel, pour 105 € de plus par personne (à deux)." },
       { q: "Qu'est-ce qui n'est pas inclus dans un circuit désert depuis Agadir ?", a: "Sur le 2 jours : le déjeuner du jour un, les effets personnels et les pourboires. Sur le 4 jours : tous les déjeuners à environ 12–15 € chacun, le billet optionnel des studios Atlas (~7 €), les boissons alcoolisées, l'assurance voyage et les pourboires. Hébergement, dîners, petits-déjeuners, méharées et transport sont inclus sur tous les itinéraires." },
@@ -3816,7 +3816,7 @@ Marrakech.
 |---|---|---|---|
 | [2 jours Erg Chegaga](/fr/tours/sahara-2day-agadir) | 500 € | 1 (camp) | Erg Chegaga |
 | [3 jours Erg Chegaga, privé](/fr/tours/erg-chegaga-3day-agadir) | 605 € | 2 (hôtel + camp) | Erg Chegaga |
-| [4 jours Erg Chebbi](/fr/tours/desert-4day-agadir) | 519 € | 3 (hôtel + camp + hôtel) | Merzouga |
+| [4 jours Erg Chebbi](/fr/tours/desert-4day-agadir) | 628 € | 3 (hôtel + camp + hôtel) | Merzouga |
 
 ## Le circuit de 2 jours, honnêtement
 
@@ -3848,7 +3848,7 @@ l'argent.
 
 ## Le 4 jours vers Merzouga
 
-À partir de 1 037 € en solo et 319 € chacun à quatre, et le seul itinéraire depuis Agadir qui atteigne l'**Erg Chebbi**. Trois nuits : un
+À partir de 1 146 € en solo et 428 € chacun à quatre, et le seul itinéraire depuis Agadir qui atteigne l'**Erg Chebbi**. Trois nuits : un
 hôtel dans la vallée du Dadès, un camp berbère à l'Erg Chebbi, un hôtel à Ouarzazate.
 Méharées au coucher et au lever du soleil, eau minérale et thé à la menthe tout du long, et
 un chauffeur-guide bilingue.
@@ -3880,8 +3880,8 @@ comparons les deux bases dans
 
 ## Où va l'argent
 
-La commission des plateformes va de **25 à 40 %**. Sur un circuit à 519 €, cela représente
-jusqu'à 208 € qui quittent le Maroc — plus que ce que gagnent ensemble le camp et les
+La commission des plateformes va de **25 à 40 %**. Sur un circuit à 628 €, cela représente
+jusqu'à 251 € qui quittent le Maroc — plus que ce que gagnent ensemble le camp et les
 chameliers. Réserver en direct garde cette somme chez les gens qui font tourner le camp.
 
 👉 **[Découvrez le circuit de 2 jours à l'Erg Chegaga depuis Agadir](/fr/tours/sahara-2day-agadir)** — 500 € par personne, campement berbère, toutes les méharées incluses.
@@ -5603,7 +5603,7 @@ Sur nos circuits privés, ce qui distingue ailleurs le luxe du standard, votre p
       },
       {
         q: "Combien coûte une semaine au Maroc depuis Agadir ?",
-        a: "Pour les circuits eux-mêmes, comptez environ 470 à 600 EUR par personne pour deux voyageurs sur les itinéraires de cet article, en privé du début à la fin. Cela exclut votre hôtel à Agadir les jours libres, les repas non listés dans chaque circuit, et les pourboires. Voyager à quatre plutôt qu'à deux réduit nettement le prix par personne sur tous nos circuits de plusieurs jours — d'environ 18 à 39 % selon l'itinéraire.",
+        a: "Pour les circuits eux-mêmes, comptez environ 515 à 850 EUR par personne pour deux voyageurs sur les itinéraires de cet article, en privé du début à la fin. Cela exclut votre hôtel à Agadir les jours libres, les repas non listés dans chaque circuit, et les pourboires. Voyager à quatre plutôt qu'à deux réduit nettement le prix par personne sur tous les circuits de plusieurs jours de cet article — d'environ 28 à 33 % selon l'itinéraire.",
       },
       {
         q: "Quelle est la meilleure période pour cet itinéraire ?",
@@ -5627,17 +5627,17 @@ Un cadrage honnête avant de commencer : **Agadir est une base superbe pour le s
 
 | Formule | Jours | Ce que vous voyez | Par personne, deux voyageurs |
 | --- | --- | --- | --- |
-| Semaine désert | 4 de circuit + 3 sur la côte | Sahara à l'Erg Chebbi, Aït Ben Haddou, Todra | environ 519 EUR |
+| Semaine désert | 4 de circuit + 3 sur la côte | Sahara à l'Erg Chebbi, Aït Ben Haddou, Todra | environ 823 EUR |
 | Semaine impériale | 6 de circuit + 1 sur la côte | Marrakech, Meknès, Fès, Rabat | environ 515 EUR |
-| Côte et montagnes | excursions à la journée | Paradise Valley, Taroudant, Anti-Atlas | environ 330 EUR |
+| Côte et montagnes | excursions à la journée | Paradise Valley, Taroudant, Anti-Atlas | environ 847 EUR |
 
-Les trois sont des circuits privés. Les prix baissent fortement avec la taille du groupe — le même circuit désertique revient à environ 319 EUR par personne à quatre, et 242 EUR à six.
+Les trois sont des circuits privés. Les prix baissent fortement avec la taille du groupe — le même circuit désertique revient à environ 428 EUR par personne à quatre, et 351 EUR à six.
 
 ## Formule 1 : la semaine désert
 
 Le meilleur choix si vous n'avez jamais vu le Sahara, et celui que la plupart des gens devraient retenir.
 
-**Jours 1 à 4 — [Grand circuit désert depuis Agadir](/fr/tours/circuit-desert-4-jours-agadir), 519 EUR par personne pour deux.**
+**Jours 1 à 4 — [Grand circuit désert depuis Agadir](/fr/tours/circuit-desert-4-jours-agadir), 628 EUR par personne pour deux.**
 
 Le premier jour file vers l'intérieur par Taroudant et franchit l'Atlas jusqu'à Ouarzazate. Le deuxième vous emmène à Aït Ben Haddou puis dans les gorges du Dadès ou du Todra. Le troisième est la longue poussée vers l'Erg Chebbi, la balade à dos de dromadaire au coucher du soleil et la nuit au campement. Le quatrième vous ramène sur la côte.
 
@@ -5651,7 +5651,7 @@ Rentrez fatigués et utilisez les jours restants près de la base :
 - [Taroudant](/fr/tours/excursion-taroudant-agadir), 125 EUR par personne pour deux — la ville close et son marché, bien plus calme que Marrakech
 - Une journée à ne rien faire sur la plage, ce qui, après quatre jours de route dans le désert, n'est pas une journée perdue
 
-**Total de la semaine, deux voyageurs : environ 714 EUR par personne** pour les circuits, plus votre hébergement à Agadir les jours libres.
+**Total de la semaine, deux voyageurs : environ 823 EUR par personne** pour les circuits, plus votre hébergement à Agadir les jours libres.
 
 ## Formule 2 : la semaine impériale
 
@@ -5707,7 +5707,7 @@ Et si vous voyagez avec de jeunes enfants, prenez la formule trois. Nous avons �
 
 Deux choses à trancher tôt :
 
-**La taille du groupe change le prix plus que tout le reste.** Chaque circuit privé ci-dessus baisse fortement par personne à mesure que le groupe grandit. Quatre voyageurs paient chacun entre 18 et 39 % de moins que deux, selon l'itinéraire.
+**La taille du groupe change le prix plus que tout le reste.** Chaque circuit privé ci-dessus baisse fortement par personne à mesure que le groupe grandit. Quatre voyageurs paient chacun entre 16 et 33 % de moins que deux, selon l'itinéraire.
 
 **Vous n'êtes pas obligé de revenir à Agadir.** Si vous rentrez depuis Marrakech, dites-le à la réservation : terminer un circuit désertique ou impérial là-bas supprime une étape de 250 km et vous offre deux nuits tranquilles dans la médina.
 

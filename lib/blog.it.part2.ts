@@ -3776,7 +3776,7 @@ avanti il campo.
       "Quanto costa un tour nel deserto da Agadir nel 2026: itinerari di 2, 3 e 4 giorni a confronto, e perché vanno all'Erg Chegaga invece che a Merzouga.",
     relatedTours: ["sahara-2day-agadir", "erg-chegaga-3day-agadir", "desert-4day-agadir"],
     faq: [
-      { q: "Quanto costa un tour nel Sahara da Agadir?", a: "Il nostro [viaggio di 2 giorni all'Erg Chegaga](/it/tours/sahara-2day-agadir) costa 500 € a persona in due, l'[itinerario privato di 3 giorni](/it/tours/erg-chegaga-3day-agadir) 605 €, e quello [di 4 giorni all'Erg Chebbi](/it/tours/desert-4day-agadir) 519 €. Quello di 2 giorni è il più economico per viaggio ma comporta circa 16 ore di strada in due giorni, quindi il costo per ora effettivamente passata tra le dune è il più alto dei tre." },
+      { q: "Quanto costa un tour nel Sahara da Agadir?", a: "Il nostro [viaggio di 2 giorni all'Erg Chegaga](/it/tours/sahara-2day-agadir) costa 500 € a persona in due, l'[itinerario privato di 3 giorni](/it/tours/erg-chegaga-3day-agadir) 605 €, e quello [di 4 giorni all'Erg Chebbi](/it/tours/desert-4day-agadir) 628 €. Quello di 2 giorni è il più economico per viaggio ma comporta circa 16 ore di strada in due giorni, quindi il costo per ora effettivamente passata tra le dune è il più alto dei tre." },
       { q: "Perché i tour da Agadir vanno all'Erg Chegaga invece che a Merzouga?", a: "Geografia. L'Erg Chegaga dista circa 450 km da Agadir via Tata e Foum Zguid; Merzouga circa 700 km. In un viaggio di 2 giorni Chegaga è raggiungibile e Merzouga no, ed è per questo che gli itinerari brevi vanno lì. Quello di 4 giorni ha il tempo di raggiungere l'Erg Chebbi." },
       { q: "Bastano 2 giorni per un viaggio nel deserto da Agadir?", a: "Bastano per dormire tra le dune, che è ciò per cui la maggior parte parte. Non è un viaggio rilassante: circa 8 ore di strada per senso, un giro in cammello al tramonto, una notte al campo, un giro all'alba e il ritorno. Se vuoi più deserto e meno veicolo, quello di 3 giorni spezza il viaggio con una notte in hotel, per 105 € in più a persona (in due)." },
       { q: "Cosa non è incluso in un tour nel deserto da Agadir?", a: "In quello di 2 giorni: il pranzo del giorno uno, gli effetti personali e le mance. In quello di 4 giorni: tutti i pranzi a circa 12-15 € ciascuno, il biglietto facoltativo per gli Atlas Studios (~7 €), le bevande alcoliche, l'assicurazione di viaggio e le mance. Alloggio, cene, colazioni, giri in cammello e tutto il trasporto sono inclusi in ogni itinerario." },
@@ -3795,7 +3795,7 @@ un viaggio nel deserto dalla costa costi diversamente dallo stesso viaggio da Ma
 |---|---|---|---|
 | [2 giorni Erg Chegaga](/it/tours/sahara-2day-agadir) | 500 € | 1 (campo) | Erg Chegaga |
 | [3 giorni Erg Chegaga, privato](/it/tours/erg-chegaga-3day-agadir) | 605 € | 2 (hotel + campo) | Erg Chegaga |
-| [4 giorni Erg Chebbi](/it/tours/desert-4day-agadir) | 519 € | 3 (hotel + campo + hotel) | Merzouga |
+| [4 giorni Erg Chebbi](/it/tours/desert-4day-agadir) | 628 € | 3 (hotel + campo + hotel) | Merzouga |
 
 ## Il viaggio di 2 giorni, onestamente
 
@@ -3827,7 +3827,7 @@ il tempo e non il denaro.
 
 ## Quello di 4 giorni a Merzouga
 
-Da 1.037 € da soli e 319 € ciascuno in quattro, e l'unico itinerario da Agadir che raggiunge l'**Erg Chebbi**. Tre notti: un hotel
+Da 1.146 € da soli e 428 € ciascuno in quattro, e l'unico itinerario da Agadir che raggiunge l'**Erg Chebbi**. Tre notti: un hotel
 nella valle del Dades, un campo berbero all'Erg Chebbi e un hotel a Ouarzazate. Giri in
 cammello al tramonto e all'alba, acqua minerale e tè alla menta per tutto il viaggio, e un
 autista-guida bilingue.
@@ -3858,8 +3858,8 @@ risparmiano un transfer di 3 ore per senso. Confrontiamo le due basi in
 
 ## Dove finiscono i soldi
 
-La commissione delle piattaforme va dal **25 al 40 %**. Su un viaggio da 519 € sono fino a
-208 € che escono dal Marocco, più di quanto guadagnino insieme il campo e i cammellieri.
+La commissione delle piattaforme va dal **25 al 40 %**. Su un viaggio da 628 € sono fino a
+251 € che escono dal Marocco, più di quanto guadagnino insieme il campo e i cammellieri.
 Prenotare in diretta mantiene quella somma alle persone che mandano avanti il campo.
 
 👉 **[Scopri il viaggio di 2 giorni all'Erg Chegaga da Agadir](/it/tours/sahara-2day-agadir)** — 500 € a persona, campo berbero nel deserto, tutti i giri in cammello inclusi.
@@ -5556,7 +5556,7 @@ Sui nostri tour privati, quello che altrove separa il lusso dallo standard, il t
       },
       {
         q: "Quanto costa una settimana in Marocco da Agadir?",
-        a: "Per i tour in sé, calcola circa 470-600 EUR a persona per due viaggiatori sugli itinerari di questo articolo, in privato dall'inizio alla fine. Sono esclusi l'hotel ad Agadir nei giorni liberi, i pasti non elencati in ciascun tour e le mance. Viaggiare in quattro anziché in due riduce sensibilmente la cifra a persona su tutti i nostri tour di più giorni: tra il 18 e il 39 per cento circa a seconda dell'itinerario.",
+        a: "Per i tour in sé, calcola circa 515-850 EUR a persona per due viaggiatori sugli itinerari di questo articolo, in privato dall'inizio alla fine. Sono esclusi l'hotel ad Agadir nei giorni liberi, i pasti non elencati in ciascun tour e le mance. Viaggiare in quattro anziché in due riduce sensibilmente la cifra a persona su tutti i tour di più giorni di questo articolo: tra il 28 e il 33 per cento circa a seconda dell'itinerario.",
       },
       {
         q: "Qual è il periodo migliore per questo itinerario?",
@@ -5580,17 +5580,17 @@ Un inquadramento onesto prima dei giorni: **Agadir è una base ottima per il sud
 
 | Opzione | Giorni | Cosa vedi | A persona, due viaggiatori |
 | --- | --- | --- | --- |
-| Settimana deserto | 4 di tour + 3 di costa | Sahara all'Erg Chebbi, Aït Ben Haddou, Todra | circa 519 EUR |
+| Settimana deserto | 4 di tour + 3 di costa | Sahara all'Erg Chebbi, Aït Ben Haddou, Todra | circa 823 EUR |
 | Settimana imperiale | 6 di tour + 1 di costa | Marrakech, Meknes, Fes, Rabat | circa 515 EUR |
-| Costa e montagna | gite in giornata | Paradise Valley, Taroudant, Anti-Atlante | circa 330 EUR |
+| Costa e montagna | gite in giornata | Paradise Valley, Taroudant, Anti-Atlante | circa 847 EUR |
 
-Tutte e tre sono private. I prezzi calano molto con la dimensione del gruppo: lo stesso tour nel deserto viene circa 319 EUR a testa in quattro, e 242 EUR in sei.
+Tutte e tre sono private. I prezzi calano molto con la dimensione del gruppo: lo stesso tour nel deserto viene circa 428 EUR a testa in quattro, e 351 EUR in sei.
 
 ## Opzione 1: la settimana nel deserto
 
 La scelta migliore se non hai mai visto il Sahara, e quella che dovrebbe fare la maggior parte delle persone.
 
-**Giorni 1-4 — [Grand Tour del Deserto da Agadir](/it/tours/tour-deserto-4-giorni-agadir), 519 EUR a persona per due.**
+**Giorni 1-4 — [Grand Tour del Deserto da Agadir](/it/tours/tour-deserto-4-giorni-agadir), 628 EUR a persona per due.**
 
 Il primo giorno punta verso l'interno passando per Taroudant e valica l'Atlante fino a Ouarzazate. Il secondo ti porta ad Aït Ben Haddou e nelle gole del Dades o del Todra. Il terzo è la lunga spinta verso l'Erg Chebbi, il giro in dromedario al tramonto e la notte nel campo. Il quarto ti riporta sulla costa.
 
@@ -5604,7 +5604,7 @@ Torni stanco e usi i giorni rimasti vicino alla base:
 - [Taroudant](/it/tours/gita-taroudant-agadir), 125 EUR a persona per due: la città murata e il suo mercato, molto più tranquilla di Marrakech
 - Una giornata a non fare assolutamente nulla in spiaggia, che dopo quattro giorni di strada nel deserto non è una giornata sprecata
 
-**Totale settimana, due viaggiatori: circa 714 EUR a persona** per i tour, più il tuo alloggio ad Agadir nei giorni liberi.
+**Totale settimana, due viaggiatori: circa 823 EUR a persona** per i tour, più il tuo alloggio ad Agadir nei giorni liberi.
 
 ## Opzione 2: la settimana imperiale
 
@@ -5660,7 +5660,7 @@ E se viaggi con bambini piccoli, prendi l'opzione tre. Abbiamo scritto a parte s
 
 Due cose da decidere presto:
 
-**La dimensione del gruppo cambia il prezzo più di ogni altra cosa.** Ogni tour privato qui sopra scende molto a persona man mano che il gruppo cresce. Quattro viaggiatori pagano ciascuno tra il 18 e il 39 per cento in meno rispetto a due, a seconda dell'itinerario.
+**La dimensione del gruppo cambia il prezzo più di ogni altra cosa.** Ogni tour privato qui sopra scende molto a persona man mano che il gruppo cresce. Quattro viaggiatori pagano ciascuno tra il 16 e il 33 per cento in meno rispetto a due, a seconda dell'itinerario.
 
 **Non sei obbligato a tornare ad Agadir.** Se riparti da Marrakech, dillo quando prenoti: far finire lì un tour nel deserto o imperiale elimina una tratta di 250 km e ti regala due notti senza fretta nella medina.
 

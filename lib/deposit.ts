@@ -4,7 +4,7 @@ import { perPersonPrice, type Tour } from "@/lib/tours";
  * The deposit for a GROUP, in whole euros.
  *
  * The Terms say the deposit is "normally 20% of the tour price", and the
- * office invoices 20% of the group's total (Kei, 4 people, EUR 1,384 ->
+ * office invoices 20% of the group's total (a real group of 4: EUR 1,384 ->
  * EUR 276.80). `tour.depositAmount` is 20% of the SOLO price only, and the
  * booking box showed that one number whatever the group size, so a couple on
  * the private 3-day saw "Deposit EUR 138" while their invoice said EUR 152,

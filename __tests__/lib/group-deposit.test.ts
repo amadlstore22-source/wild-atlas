@@ -12,7 +12,7 @@ import { enquiryTourInfo } from "@/lib/enquiry-tour";
  * the invoice disagreed for every booking of two or more:
  *
  *   private 3-day Merzouga, 2 people: page "Deposit €138", invoice €152
- *   (Juan, Dec 2026, worked out 20% of €760 himself and asked which was right);
+ *   (a client, Dec 2026, worked out 20% of €760 himself and asked which was right);
  *   same tour, 4 people: page €138, real deposit €236.
  *
  * The WhatsApp "send me a payment link" message quoted the same wrong figure,

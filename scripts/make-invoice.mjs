@@ -143,7 +143,7 @@ Required:
 Optional:
   --pickup    "Riad X, Derb Y, Medina, 7:00"   pick-up place and time for the team
   --email     alejandro@example.com   omitted from the invoice if not given
-  --phone     "+34 692 86 92 45"       client phone/WhatsApp, same treatment
+  --phone     "+34 600 000 000"        client phone/WhatsApp, same treatment
   --bill-to   "Company Ltd|Street, City, Country|Reg. no. 123|Represented by X"
                             bill a company instead of the person: its name, then
                             each line as it should print. The person stays on the

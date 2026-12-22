@@ -80,7 +80,7 @@ describe("GA4 events", () => {
     const clean = mod.sanitizeParams({
       email: "guest@example.com",
       name: "Krishna",
-      phone: "+49 176 72940299",
+      phone: "+49 170 0000000",
       message: "hello",
       note: "write to me at someone@example.org",
       contact: "+212 663 277 079",

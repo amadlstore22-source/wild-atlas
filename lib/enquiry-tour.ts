@@ -1,6 +1,7 @@
 import { SITE } from "@/lib/constants";
 import { perPersonPrice, type Tour } from "@/lib/tours";
 import { toursFor } from "@/lib/tours-i18n";
+import { groupDeposit } from "@/lib/deposit";
 
 /**
  * Which tour a booking enquiry is about, for the owner's inbox (2026-11-08).
@@ -85,5 +86,8 @@ export function enquiryTourInfo(title: string, people: number): { tag: string; l
   }
   const pp = perPersonPrice(tour, people);
   lines.push(`Website price for ${people}: ${eur(pp)} per person (${eur(pp * people)} total)`);
+  // The figure the booking box showed them (lib/deposit.ts), so the reply and
+  // the invoice can quote the same deposit the visitor already saw.
+  lines.push(`Deposit shown on the page: ${eur(groupDeposit(tour, people))}`);
   return { tag: kind, lines };
 }

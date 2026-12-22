@@ -9,6 +9,7 @@ import { reviewsForTour } from "@/lib/reviews";
 import { track, trackContactClick, trackDepositClick, trackLead } from "@/lib/analytics";
 import { useCurrency } from "@/lib/currency";
 import { priceIn, formatGroupTotal } from "@/lib/currency-core";
+import { groupDeposit } from "@/lib/deposit";
 import { localeTag } from "@/lib/events-format";
 import { useFormSubmit } from "@/hooks/useFormSubmit";
 import HeardAboutSelect from "@/components/ui/HeardAboutSelect";
@@ -99,7 +100,7 @@ export default function BookingSidebar({
       trackLead("tour_booking");
     }
     // `heard` cannot change once sent: the form is replaced by the thank-you.
-  }, [sent, tour.title, tour.depositAmount, heard]);
+  }, [sent, tour.title, heard]);
 
   const waUrl = whatsappUrl(WHATSAPP_MESSAGES.tour(tour.title));
   // depositAmount is stored in USD but the page displays the active currency.
@@ -120,7 +121,11 @@ export default function BookingSidebar({
     .toISOString()
     .slice(0, 10);
 
-  const depositDue = priceIn(tour.depositAmount, currency);
+  // 20% of THIS group's total (lib/deposit.ts), not of the solo price: the
+  // box used to show the solo deposit for every group size, so a couple saw
+  // EUR 138 on a trip their invoice put at EUR 152.
+  const deposit = groupDeposit(tour, people);
+  const depositDue = priceIn(deposit, currency);
   // Only render a payment link when a handle is actually configured. An empty
   // SITE.paypal would otherwise build ".../paypalme//155EUR", sending customers
   // to a stranger's account or a dead page with their deposit in hand.
@@ -128,7 +133,7 @@ export default function BookingSidebar({
     ? `https://www.paypal.com/paypalme/${SITE.paypal}/${depositDue}${currency}`
     : null;
   const depositRequestUrl = whatsappUrl(
-    `Hello! I'd like to pay the ${format(tour.depositAmount)} deposit for "${tour.title}". Could you send me a payment link?`,
+    `Hello! I'd like to pay the ${format(deposit)} deposit for "${tour.title}" (${people} ${people === 1 ? "person" : "people"}). Could you send me a payment link?`,
   );
   const priceMax = tour.priceMax ?? null;
   // Group-size pricing: the per-person rate drops as the group grows. `effPer`
@@ -245,8 +250,8 @@ export default function BookingSidebar({
           )}
           <div className="mt-4 pt-4 border-t border-white/15 grid grid-cols-2 gap-2 text-sm">
             <div>
-              <div className="text-white/65 text-xs">{b.deposit}</div>
-              <div className="font-bold text-brass-glow">{format(tour.depositAmount)}</div>
+              <div className="text-white/65 text-xs">{b.deposit} · {peopleLabel}</div>
+              <div className="font-bold text-brass-glow">{format(deposit)}</div>
             </div>
             <div>
               <div className="text-white/65 text-xs">{b.response}</div>
@@ -735,7 +740,7 @@ export default function BookingSidebar({
               className="w-full py-3 rounded-[3px] bg-[#0070BA] text-white font-bold hover:bg-[#005ea6] transition-colors flex items-center justify-center gap-2 shadow-lg shadow-[#0070BA]/15"
             >
               <CreditCard className="w-4 h-4" />
-              {b.payDepositPaypal.replace("{amount}", format(tour.depositAmount))}
+              {b.payDepositPaypal.replace("{amount}", format(deposit))}
             </a>
           ) : (
             // No PayPal handle configured. Rather than hide the deposit step,
@@ -747,7 +752,7 @@ export default function BookingSidebar({
                   {b.depositToConfirm}
                 </span>
                 <span className="font-display text-lg font-bold text-ink">
-                  {format(tour.depositAmount)}
+                  {format(deposit)}
                 </span>
               </div>
               <p className="text-xs text-ink-soft leading-snug">

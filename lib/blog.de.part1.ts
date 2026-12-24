@@ -684,12 +684,18 @@ Essaouira trägt aus gutem Grund den Beinamen "die windige Stadt Afrikas". Der *
     category: "culture",
     readTime: 7,
     publishedAt: "2025-07-15",
-    updatedAt: "2026-07-15",
+    updatedAt: "2026-12-24",
     tags: ["Chefchaouen", "blaue Stadt", "Rif-Gebirge", "Marokko Medina", "Nordmarokko"],
     seoTitle: "Chefchaouen Reiseführer 2026",
     seoDescription:
       "Ihr kompletter Leitfaden zu Chefchaouen – warum sie blau ist, was Sie sehen sollten, wo Sie übernachten.",
     relatedTours: ["marrakech-to-chefchaouen-4day", "agadir-to-chefchaouen-5day"],
+    answer: { text: "Planen Sie ein oder zwei Nächte in Chefchaouen ein. Eine Nacht und ein ganzer Tag, so besuchen es unsere Touren, reichen für die blauen Gassen der Medina, den Hauptplatz mit seiner Kasbah und den Aussichtspunkt an der Spanischen Moschee bei Sonnenuntergang. Eine zweite Nacht bringt Ihnen die Medina vor 9:00 Uhr, fast menschenleer und im schönsten Licht, und Zeit für einen Ausflug: Die Akchour-Wasserfälle liegen etwa 1 Stunde entfernt, mit einer 2,5-stündigen Wanderung durch Flussschluchten, der Nationalpark Talassemtane etwa 30 Minuten. Es gibt keinen Zug: Chefchaouen liegt 3–3,5 Stunden Fahrt von Fès, 2,5 Stunden von Tanger und 8–9 Stunden von Marrakesch, deshalb verbinden die meisten es mit Fès. Frühling (April–Mai) und Herbst (September–Oktober) sind die besten Jahreszeiten." },
+    faq: [
+      { q: "Wie viele Tage braucht man in Chefchaouen?", a: "Ein oder zwei Nächte. Eine Nacht und ein ganzer Tag reichen für die Medina, den Hauptplatz, die Kasbah und den Aussichtspunkt an der Spanischen Moschee bei Sonnenuntergang; unsere [4-Tage-Tour ab Marrakesch](/de/tours/marrakech-to-chefchaouen-4day) kommt am Abend an und verbringt den ganzen nächsten Tag dort. Bleiben Sie eine zweite Nacht, wenn Sie die leere Medina vor 9:00 Uhr oder eine Wanderung zu den Akchour-Wasserfällen möchten." },
+      { q: "Wie kommt man von Marrakesch nach Chefchaouen?", a: "Auf der Straße, meist über Fès: Es gibt keinen Zug nach Chefchaouen, und der nächste Bahnhof ist Fès. Die Fahrt ab Marrakesch dauert 8–9 Stunden, deshalb unterbrechen die meisten sie mit ein oder zwei Nächten in Fès, das 3–3,5 Stunden entfernt liegt. Unsere [4-Tage-Tour](/de/tours/marrakech-to-chefchaouen-4day) macht genau das, mit Volubilis und Meknès unterwegs." },
+      { q: "Wann ist die beste Reisezeit für Chefchaouen?", a: "Frühling (April–Mai) und Herbst (September–Oktober), wegen der milden Temperaturen und des guten Lichts. In jedem Monat gilt: früh losgehen, denn die Medina vor 9:00 Uhr ist fast menschenleer und das Licht am schönsten." },
+    ],
     content: `
 ## Warum ist Chefchaouen blau?
 

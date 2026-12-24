@@ -838,11 +838,12 @@ Si tu viaje está fijado en pleno verano, eso solo puede decidirlo. Ver [La mejo
     region: "atlas-mountains",
     readTime: 9,
     publishedAt: "2026-07-18",
-    updatedAt: "2026-10-31",
+    updatedAt: "2026-12-24",
     tags: ["trekking en Marruecos", "trekking de varios días", "M'Goun", "lago Ifni", "Anti-Atlas", "Alto Atlas"],
     seoTitle: "Mejores treks en Marruecos",
     seoDescription: "Cuatro treks marroquíes de varios días más allá de la ruta estándar del Toubkal: el circuito del lago Ifni, la travesía del M'Goun.",
     relatedTours: ["toubkal-circuit-ifni-lake-6day", "mgoun-massif-trek", "anti-atlas-trekking-agadir", "toubkal-three-peaks-4000m-3day"],
+    answer: { text: "Más allá de la subida clásica al Toubkal, los mejores treks de varios días en Marruecos son el circuito del Toubkal y el lago Ifni en seis días, que suma a la cumbre la otra vertiente del macizo; la travesía del M'Goun en siete días, la más tranquila, por el valle de Aït Bouguemez; los tres picos de 4.000 m del Toubkal en tres días, para caminantes ya habituados a la altitud; y el Anti-Atlas en tres días desde Agadir, alrededor de Tafraoute, el más accesible. Elige según tus días y tu experiencia: tres días para el Anti-Atlas (moderado) o los tres picos (experto), seis para el circuito de Ifni (exigente) y siete para el M'Goun (experto). Las rutas del Alto Atlas van aproximadamente de abril a octubre; el Anti-Atlas es mejor a finales de invierno y en primavera. Las mulas llevan el equipaje y un guía con licencia es lo habitual, obligatorio en el macizo del Toubkal." },
     faq: [
       { q: "¿Cuál es el mejor trekking de varios días en Marruecos?", a: "Para la mayoría de la gente con una semana, el circuito del Toubkal de seis días con el lago Ifni: incluye la cima además de terreno que quienes hacen excursiones de un día nunca ven. Si quieres algo genuinamente tranquilo, la travesía del M'Goun de siete días cruza el segundo macizo de Marruecos y ve una fracción del tráfico." },
       { q: "¿Es el M'Goun más difícil que el Toubkal?", a: "Sí, en los aspectos que importan a lo largo de una semana. Calificamos la travesía del M'Goun como experta frente a exigente para las rutas del Toubkal, no porque ningún día concreto sea más técnico, sino porque son siete días de caminata sostenida, más remotos, con menos vías de escape." },
@@ -941,16 +942,20 @@ Para cómo se comparan las rutas estándar del Toubkal, ver [Toubkal en 2 días 
     region: "agadir-region",
     readTime: 7,
     publishedAt: "2026-07-18",
-    updatedAt: "2026-10-01",
+    updatedAt: "2026-12-24",
     tags: ["Sahara desde Agadir", "tour al desierto desde Agadir", "Merzouga desde Agadir", "Erg Chegaga"],
     seoTitle: "¿Se puede visitar el Sahara desde Agadir?",
     seoDescription: "El desierto desde Agadir: por qué el Sahara no es una excursión de un día y cómo se comparan las rutas de 2, 3 y 4 días a Erg Chegaga y Merzouga.",
     relatedTours: ["sahara-2day-agadir", "merzouga-3day-agadir", "erg-chegaga-3day-agadir", "desert-4day-agadir"],
+    answer: { text: "Sí, pero no como excursión de un día. Las dunas del Sáhara están al otro lado del Anti-Atlas, así que todos los viajes al desierto que hacemos desde Agadir duran al menos dos días. El más corto llega a Erg Chegaga por la carretera del sur, por Tata y Foum Zguid: unas 8 horas y 450 km en cada sentido, desde 500 € por persona siendo dos. Tres días llegan a las altas dunas de Erg Chebbi en Merzouga, desde 366 € por persona siendo dos, con una noche en el valle del Dades, pero el día de vuelta dura unas 12,5 horas. Cuatro días cubren el mismo recorrido con una noche en Ouarzazate a la vuelta, la opción más suave con niños. Si el tiempo importa más que el punto de partida, Marrakech está más cerca de todos los desiertos." },
     faq: [
       { q: "¿Se puede hacer una excursión de un día al Sahara desde Agadir?", a: "No. Las dunas de verdad están lo bastante lejos de Agadir como para que una excursión de un día sea casi enteramente conducción, con minutos en el destino. Cualquiera que venda un viaje al Sahara de un día desde Agadir o te lleva a un sitio que no es el Sahara, o cuenta con que no te importe pasar el día en un vehículo." },
       { q: "¿Cuántos días se necesitan para el desierto desde Agadir?", a: "Dos como mínimo absoluto: nuestro viaje más corto llega a Erg Chegaga por la ruta del sur, vía Tata y Foum Zguid. Tres días es la cifra realista para Merzouga o para la travesía en 4x4 hasta Erg Chegaga, y cuatro dan un ritmo más relajado con más paradas en la ruta en lugar de más tiempo en las dunas." },
       { q: "¿Es mejor hacer el desierto desde Marrakech o desde Agadir?", a: "Marrakech tiene trayectos más cortos a cada destino del desierto, así que si eliges solo por tiempo de viaje, gana. Pero si ya estás instalado en Agadir, los viajes desde allí son reales y están bien establecidos: no merece la pena trasladarse a Marrakech solo por el desierto." },
       { q: "¿Qué se ve en el trayecto de Agadir al desierto?", a: "Las rutas desde Agadir van hacia el interior por Taroudant y el valle del Souss antes de girar hacia el desierto, un terreno distinto del acceso desde Marrakech por el puerto de Tizi n'Tichka. Ninguno de los dos es tiempo muerto, pero muestran partes diferentes de Marruecos." },
+      { q: "¿Está Agadir en el desierto del Sáhara?", a: "No. Agadir está en la costa atlántica de Marruecos, y las dunas del Sáhara quedan al otro lado del Anti-Atlas, a un día entero de carretera hacia el interior. Aun así se puede llegar desde Agadir: nuestro [viaje de 2 días a Erg Chegaga](/es/tours/sahara-2day-agadir) es el más corto, desde 500 € por persona siendo dos, y el [viaje de 3 días a Merzouga](/es/tours/merzouga-3day-agadir) llega a las altas dunas de Erg Chebbi, desde 366 € por persona siendo dos." },
+      { q: "¿A qué distancia está el desierto del Sáhara de Agadir?", a: "Unos 350 km por carretera hasta Foum Zguid, y luego el último tramo hasta las dunas de Erg Chegaga: nuestro [viaje de 2 días](/es/tours/sahara-2day-agadir) calcula unas 8 horas y 450 km en cada sentido. Merzouga y las dunas de Erg Chebbi están a unos 650 km por carretera, por eso ese [viaje dura tres días](/es/tours/merzouga-3day-agadir), con una noche en el valle del Dades por el camino." },
+      { q: "¿Es adecuado un viaje al desierto desde Agadir para niños?", a: "Sí, pero organízalo en torno a la carretera más que al desierto. Todas las rutas desde Agadir tienen días largos: unas 8 horas en cada sentido en el viaje de 2 días, y una vuelta de unas 12,5 horas en el de 3 días a Merzouga. El [viaje de 4 días](/es/tours/tour-desierto-4-dias-agadir) es la opción más suave, con su día más largo de unas 9 horas y una noche en Ouarzazate a la vuelta. Si puedes salir desde Marrakech, nuestro [tour del desierto en familia](/es/tours/tour-desierto-familia-4-dias) deja cada día de coche en unas 5 horas." },
     ],
     content: `
 Busca viajes al Sahara desde Agadir y encontrarás excursiones de un día anunciadas. Sáltatelas. La distancia simplemente no lo permite, y los viajes que afirman lo contrario, o van a un sitio que no es el Sahara, o cuentan con que aceptes un día de conducción.
@@ -983,13 +988,19 @@ La ruta desde Marrakech, en cambio, sube por el puerto de Tizi n'Tichka y pasa p
 
 Ambas merecen verse. Si ya has hecho el trayecto desde Marrakech en un viaje anterior, el acceso desde Agadir te ofrece terreno nuevo en lugar de una repetición.
 
+## Con niños
+
+Es lo que más nos preguntan las familias, y la respuesta honesta tiene que ver con las horas de coche, no con el desierto. Todas las rutas desde Agadir tienen días largos. El viaje de 2 días son unas 8 horas en cada sentido. El de 3 días a Merzouga son unas 8,5, 5 y 12,5 horas, porque el último día te trae de vuelta desde las dunas de una sola vez. El de 4 días cubre el mismo terreno en unas 8,5, 5, 9 y 6,5 horas, con una noche en Ouarzazate que parte la vuelta.
+
+Con niños pequeños, el de 4 días es la opción más suave desde Agadir: ningún día es tan largo como la vuelta del de 3 días. Todas las salidas son a las 6:30. Los paseos en dromedario son cortos y opcionales, y los viajes están calificados como fáciles porque el esfuerzo es ir sentado, no caminar. Si puedes salir desde Marrakech, nuestro [tour del desierto en familia](/es/tours/tour-desierto-familia-4-dias) no tiene ningún día de coche de más de unas 5 horas, porque Marrakech está más cerca de las dunas.
+
 ## Comparación
 
 | | Erg Chegaga, 2 días | Merzouga, 3 días | Erg Chegaga en 4x4, 3 días | 4 días |
 |---|---|---|---|---|
-| Dunas | Campo amplio y remoto | Altas, Erg Chebbi | Campo amplio y remoto | Varía según la ruta |
+| Dunas | Campo amplio y remoto | Altas, Erg Chebbi | Campo amplio y remoto | Altas, Erg Chebbi |
 | Calificación | Fácil | Fácil | Moderado | Fácil |
-| Otros campamentos cerca | Pocos | Varios | Pocos | Varía |
+| Otros campamentos cerca | Pocos | Varios | Pocos | Varios |
 | Recomendado para | La opción real más corta | Las dunas clásicas | Soledad | Ritmo tranquilo |
 
 ## ¿Deberías trasladarte a Marrakech en su lugar?

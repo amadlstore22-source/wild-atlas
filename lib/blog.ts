@@ -805,12 +805,18 @@ Essaouira is nicknamed "the Windy City of Africa" for good reason. The *alizé* 
     category: "culture",
     readTime: 7,
     publishedAt: "2025-07-15",
-    updatedAt: "2026-08-07",
+    updatedAt: "2026-12-24",
     tags: ["Chefchaouen", "blue city", "Rif Mountains", "Morocco medina", "northern Morocco"],
     seoTitle: "Chefchaouen Travel Guide 2026",
     seoDescription:
       "Your complete guide to Chefchaouen — why it's blue, what to see, where to stay, how to get there.",
     relatedTours: ["marrakech-to-chefchaouen-4day", "agadir-to-chefchaouen-5day"],
+    answer: { text: "Plan one or two nights in Chefchaouen. One night with a full day, which is how our tours do it, covers the medina's blue lanes, Uta el-Hammam Square and its kasbah, and the Spanish Mosque viewpoint at sunset. A second night gives you the medina before 9:00 am, when it is nearly empty and the light is at its best, and time for a day trip: the Akchour Waterfalls are about 1 hour away, with a 2.5-hour hike through river gorges, and Talassemtane National Park about 30 minutes. There is no train: Chefchaouen is 3–3.5 hours by road from Fes, 2.5 hours from Tangier and 8–9 hours from Marrakech, so most travellers combine it with Fes. Spring (April–May) and autumn (September–October) are the best seasons." },
+    faq: [
+      { q: "How many days do you need in Chefchaouen?", a: "One or two nights. One night and a full day covers the medina, Uta el-Hammam Square, the kasbah and the Spanish Mosque viewpoint at sunset; our [4-day tour from Marrakech](/en/tours/marrakech-to-chefchaouen-4day) arrives in the evening and spends the next full day there. Stay a second night if you want the empty medina before 9:00 am or a day hike to the Akchour Waterfalls." },
+      { q: "How do you get to Chefchaouen from Marrakech?", a: "By road, usually via Fes: there is no train to Chefchaouen, and the nearest station is Fes. The drive from Marrakech takes 8–9 hours, so most travellers break it with a night or two in Fes, which is 3–3.5 hours away. Our [4-day tour](/en/tours/marrakech-to-chefchaouen-4day) does exactly that, with Volubilis and Meknes on the way." },
+      { q: "When is the best time to visit Chefchaouen?", a: "Spring (April–May) and autumn (September–October), for cool temperatures and good light. Whatever the month, go out early: the medina before 9:00 am is nearly empty, and the light is at its best." },
+    ],
     content: `
 ## Why Is Chefchaouen Blue?
 
@@ -3243,11 +3249,12 @@ If your trip is fixed to high summer, that alone may decide it. See [The Best Ti
     region: "atlas-mountains",
     readTime: 9,
     publishedAt: "2026-07-18",
-    updatedAt: "2026-10-31",
+    updatedAt: "2026-12-24",
     tags: ["Morocco trekking", "multi-day trek", "M'Goun", "Ifni Lake", "Anti-Atlas", "High Atlas"],
     seoTitle: "The Best Multi-Day Treks in Morocco",
     seoDescription: "Four multi-day Moroccan treks past the standard Toubkal route — the Ifni Lake circuit, the M'Goun traverse, the Anti-Atlas and the three-peaks challenge.",
     relatedTours: ["toubkal-circuit-ifni-lake-6day", "mgoun-massif-trek", "anti-atlas-trekking-agadir", "toubkal-three-peaks-4000m-3day"],
+    answer: { text: "The best multi-day treks in Morocco beyond the standard Toubkal climb are the six-day Toubkal Circuit with Lake Ifni, which adds the far side of the massif to the summit; the seven-day M'Goun traverse, the quietest of the routes, through the Aït Bouguemez valley; the three-day Toubkal Three 4,000 m Peaks, for walkers already at home at altitude; and the three-day Anti-Atlas trek from Agadir around Tafraoute, the most approachable. Choose by days and experience: three days suits the Anti-Atlas (moderate) or the three peaks (expert), six the Ifni circuit (challenging), seven M'Goun (expert). High Atlas routes run roughly April to October; the Anti-Atlas is best in late winter and spring. Mules carry the luggage and a licensed guide is standard, legally required in the Toubkal massif." },
     faq: [
       { q: "What is the best multi-day trek in Morocco?", a: "For most people with a week, the six-day Toubkal Circuit with Ifni Lake — it takes in the summit plus country that day-trippers never see. If you want somewhere genuinely quiet, the seven-day M'Goun traverse crosses Morocco's second massif and sees a fraction of the traffic." },
       { q: "Is M'Goun harder than Toubkal?", a: "Yes, in the ways that matter over a week. We rate the M'Goun traverse expert against challenging for the Toubkal routes — not because any single day is more technical, but because it is seven days of sustained walking, remoter, with fewer places to bail out." },
@@ -3346,11 +3353,12 @@ For how the standard Toubkal routes compare, see [Toubkal in 2 Days or 4](/en/bl
     region: "agadir-region",
     readTime: 7,
     publishedAt: "2026-07-18",
-    updatedAt: "2026-10-01",
+    updatedAt: "2026-12-24",
     tags: ["Sahara from Agadir", "Agadir desert tour", "Merzouga from Agadir", "Erg Chegaga"],
     seoTitle: "Can You Visit the Sahara From Agadir? Yes",
     seoDescription: "Desert trips from Agadir explained — why the Sahara is not a day trip, and how the 2, 3 and 4-day routes to Erg Chegaga and Merzouga compare.",
     relatedTours: ["sahara-2day-agadir", "merzouga-3day-agadir", "erg-chegaga-3day-agadir", "desert-4day-agadir"],
+    answer: { text: "Yes, but not as a day trip. The Sahara's dunes lie on the far side of the Anti-Atlas, so every desert trip we run from Agadir takes at least two days. The shortest reaches Erg Chegaga by the southern road through Tata and Foum Zguid: about 8 hours and 450 km each way, from €500 per person for two. Three days reaches the tall Erg Chebbi dunes at Merzouga, from €366 per person for two, with a night in the Dades Valley, but its return day is about 12.5 hours. Four days covers the same ground with a night in Ouarzazate on the way back, the gentler choice with children. If time matters more than where you start, Marrakech is closer to every desert." },
     faq: [
       { q: "Can you do a Sahara day trip from Agadir?", a: "No. The real dunes are far enough from Agadir that a day trip would be almost entirely driving, with minutes at the destination. Anyone selling a one-day Sahara trip from Agadir is either taking you somewhere that is not the Sahara or expecting you not to mind spending the day in a vehicle." },
       { q: "How many days do you need for the desert from Agadir?", a: "Two at an absolute minimum: our shortest trip reaches Erg Chegaga by the southern road through Tata and Foum Zguid. Three days is the realistic figure for Merzouga or for the 4x4 crossing into Erg Chegaga, and four gives you a more relaxed pace with more stops along the way rather than a longer stay in the dunes." },
@@ -3358,6 +3366,7 @@ For how the standard Toubkal routes compare, see [Toubkal in 2 Days or 4](/en/bl
       { q: "What do you see on the drive from Agadir to the desert?", a: "The Agadir routes run inland through Taroudant and the Souss valley before turning toward the desert, which is different country from the Marrakech approach over the Tizi n'Tichka pass. Neither is dead time, but they show you different parts of Morocco." },
       { q: "Is Agadir in the Sahara Desert?", a: "No. Agadir is on Morocco's Atlantic coast, and the Sahara's dunes lie on the far side of the Anti-Atlas mountains, a full day's drive inland. You can still reach them from Agadir: our [2-day trip to Erg Chegaga](/en/tours/sahara-2day-agadir) is the shortest, from €500 per person for two travellers, and the [3-day trip to Merzouga](/en/tours/merzouga-3day-agadir) reaches the tall Erg Chebbi dunes, from €366 per person for two." },
       { q: "How far is the Sahara desert from Agadir?", a: "About 350 km by road to Foum Zguid, then the last stretch into the Erg Chegaga dunes: our [2-day trip](/en/tours/sahara-2day-agadir) allows roughly 8 hours and 450 km each way. Merzouga and the Erg Chebbi dunes are about 650 km by road, which is why that [trip takes three days](/en/tours/merzouga-3day-agadir), with a night in the Dades Valley on the way." },
+      { q: "Is a desert trip from Agadir suitable for children?", a: "Yes, but plan around the driving rather than the desert. Every route from Agadir has long days: about 8 hours each way on the 2-day trip, and a return day of about 12.5 hours on the 3-day Merzouga trip. The [4-day trip](/en/tours/desert-4day-agadir) is the gentler choice, with its longest day about 9 hours and a night in Ouarzazate on the way back. If you can start from Marrakech, our [family desert tour](/en/tours/family-desert-4day-marrakech) keeps every driving day to about 5 hours." },
     ],
     content: `
 Search for Sahara trips from Agadir and you will find day tours advertised. Skip them. The distance simply does not allow it, and the trips that claim otherwise are either going somewhere that is not the Sahara or counting on you to accept a day of driving.
@@ -3390,13 +3399,19 @@ The Marrakech route instead climbs over the Tizi n'Tichka pass and passes Aït B
 
 Both are worth seeing. If you have already done the Marrakech run on a previous trip, the Agadir approach gives you new ground rather than a repeat.
 
+## With children
+
+Families ask about this more than anything else, and the honest answer is about hours in the vehicle, not the desert. Every route from Agadir has long days. The 2-day trip is about 8 hours each way. The 3-day Merzouga trip runs about 8.5, 5 and 12.5 hours, because the last day brings you back from the dunes in one go. The 4-day trip covers the same ground in about 8.5, 5, 9 and 6.5 hours, with a night in Ouarzazate breaking the way home.
+
+With young children the 4-day is the gentler choice from Agadir: no day is as long as the 3-day's return. Every trip starts with a 6:30 am pick-up. The camel rides are short and optional, and the trips are rated easy because the effort is sitting, not walking. If you can start from Marrakech instead, our [family desert tour](/en/tours/family-desert-4day-marrakech) has no driving day longer than about 5 hours, because Marrakech is closer to the dunes.
+
 ## Comparison
 
 | | Erg Chegaga, 2 days | Merzouga, 3 days | Erg Chegaga by 4x4, 3 days | 4-day |
 |---|---|---|---|---|
-| Dunes | Wide, remote field | Tall Erg Chebbi | Wide, remote field | Varies by route |
+| Dunes | Wide, remote field | Tall Erg Chebbi | Wide, remote field | Tall Erg Chebbi |
 | Rating | Easy | Easy | Moderate | Easy |
-| Other camps nearby | Few | Several | Few | Varies |
+| Other camps nearby | Few | Several | Few | Several |
 | Best for | Shortest real option | The classic dunes | Solitude | Unhurried pace |
 
 ## Should you relocate to Marrakech instead?

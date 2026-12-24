@@ -691,12 +691,18 @@ Essaouira est surnommée « la ville venteuse d'Afrique », et pour de bonnes ra
     category: "culture",
     readTime: 7,
     publishedAt: "2025-07-15",
-    updatedAt: "2026-07-15",
+    updatedAt: "2026-12-24",
     tags: ["Chefchaouen", "ville bleue", "Rif", "médina marocaine", "nord du Maroc"],
     seoTitle: "Guide de voyage Chefchaouen 2026",
     seoDescription:
       "Votre guide complet de Chefchaouen — pourquoi elle est bleue, que voir, où loger, comment s'y rendre.",
     relatedTours: ["marrakech-to-chefchaouen-4day", "agadir-to-chefchaouen-5day"],
+    answer: { text: "Prévoyez une ou deux nuits à Chefchaouen. Une nuit et une journée complète, c'est ainsi que nos circuits la visitent, suffisent pour les ruelles bleues de la médina, la place centrale et sa kasbah, et le point de vue de la mosquée espagnole au coucher du soleil. Une deuxième nuit vous offre la médina avant 9h00, presque déserte et dans la plus belle lumière, et le temps d'une excursion : les cascades d'Akchour sont à environ 1 heure, avec une randonnée de 2h30 dans les gorges, et le parc national de Talassemtane à environ 30 minutes. Il n'y a pas de train : Chefchaouen est à 3 à 3h30 de route de Fès, 2h30 de Tanger et 8 à 9 heures de Marrakech, donc la plupart des voyageurs la combinent avec Fès. Le printemps (avril-mai) et l'automne (septembre-octobre) sont les meilleures saisons." },
+    faq: [
+      { q: "Combien de jours faut-il à Chefchaouen ?", a: "Une ou deux nuits. Une nuit et une journée complète suffisent pour la médina, la place centrale, la kasbah et le point de vue de la mosquée espagnole au coucher du soleil ; notre [circuit de 4 jours depuis Marrakech](/fr/tours/marrakech-to-chefchaouen-4day) arrive le soir et y passe toute la journée du lendemain. Restez une deuxième nuit pour la médina déserte avant 9h00 ou une randonnée jusqu'aux cascades d'Akchour." },
+      { q: "Comment aller de Marrakech à Chefchaouen ?", a: "Par la route, en général via Fès : il n'y a pas de train pour Chefchaouen, et la gare la plus proche est à Fès. Le trajet depuis Marrakech prend 8 à 9 heures, donc la plupart des voyageurs le coupent par une ou deux nuits à Fès, à 3 à 3h30 de route. Notre [circuit de 4 jours](/fr/tours/marrakech-to-chefchaouen-4day) fait exactement cela, avec Volubilis et Meknès en chemin." },
+      { q: "Quelle est la meilleure période pour visiter Chefchaouen ?", a: "Le printemps (avril-mai) et l'automne (septembre-octobre), pour la fraîcheur et la belle lumière. Quel que soit le mois, sortez tôt : la médina avant 9h00 est presque déserte, et la lumière y est la plus belle." },
+    ],
     content: `
 ## Pourquoi Chefchaouen est-elle bleue ?
 

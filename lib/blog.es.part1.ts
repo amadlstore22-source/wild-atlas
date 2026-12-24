@@ -691,12 +691,18 @@ Esauira tiene el apodo de «la ciudad ventosa de África» por un buen motivo. E
     category: "culture",
     readTime: 7,
     publishedAt: "2025-07-15",
-    updatedAt: "2026-07-15",
+    updatedAt: "2026-12-24",
     tags: ["Chefchaouen", "ciudad azul", "montañas del Rif", "medina de Marruecos", "norte de Marruecos"],
     seoTitle: "Guía de viaje a Chefchaouen 2026",
     seoDescription:
       "Guía completa de Chefchaouen: por qué es azul, qué ver, dónde alojarte y cuándo visitar la ciudad azul del Rif marroquí.",
     relatedTours: ["marrakech-to-chefchaouen-4day", "agadir-to-chefchaouen-5day"],
+    answer: { text: "Calcula una o dos noches en Chefchaouen. Una noche y un día completo, que es como la visitan nuestros tours, bastan para las callejuelas azules de la medina, la plaza principal y su kasbah, y el mirador de la mezquita española al atardecer. Una segunda noche te da la medina antes de las 9:00, casi vacía y con la mejor luz, y tiempo para una excursión: las cascadas de Akchour están a 1 hora, con una caminata de 2,5 horas por gargantas, y el parque nacional de Talassemtane a unos 30 minutos. No hay tren: Chefchaouen está a 3-3,5 horas por carretera de Fez, a 2,5 horas de Tánger y a 8-9 horas de Marrakech, así que la mayoría la combina con Fez. La primavera (abril-mayo) y el otoño (septiembre-octubre) son las mejores épocas." },
+    faq: [
+      { q: "¿Cuántos días hacen falta en Chefchaouen?", a: "Una o dos noches. Una noche y un día completo bastan para la medina, la plaza principal, la kasbah y el mirador de la mezquita española al atardecer; nuestro [tour de 4 días desde Marrakech](/es/tours/marrakech-to-chefchaouen-4day) llega al anochecer y pasa allí todo el día siguiente. Quédate una segunda noche si quieres la medina vacía antes de las 9:00 o una caminata a las cascadas de Akchour." },
+      { q: "¿Cómo se llega de Marrakech a Chefchaouen?", a: "Por carretera, normalmente pasando por Fez: no hay tren a Chefchaouen, y la estación más cercana es Fez. El trayecto desde Marrakech dura 8-9 horas, así que la mayoría lo parte con una o dos noches en Fez, a 3-3,5 horas. Nuestro [tour de 4 días](/es/tours/marrakech-to-chefchaouen-4day) hace exactamente eso, con Volubilis y Meknes por el camino." },
+      { q: "¿Cuál es la mejor época para visitar Chefchaouen?", a: "La primavera (abril-mayo) y el otoño (septiembre-octubre), por las temperaturas suaves y la buena luz. Sea cual sea el mes, sal temprano: la medina antes de las 9:00 está casi vacía y la luz es la mejor." },
+    ],
     content: `
 ## ¿Por qué Chefchaouen es azul?
 

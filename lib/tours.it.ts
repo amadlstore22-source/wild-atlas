@@ -312,7 +312,7 @@ export const TOURS: Tour[] = [
     shortDescription:
       "Le cascate più spettacolari del Marocco — 110 m di acqua che precipita, macachi della Barberia selvatici e una gola mozzafiato.",
     description:
-      "Con i suoi 110 metri, le cascate di Ouzoud sono le più alte del Nord Africa. La gola avvolta nella foschia ospita gruppi di macachi della Barberia allo stato selvatico, piscine attraversate dall'arcobaleno alla base e antichi mulini ancora in funzione per la macinazione dell'argan. Due ore di auto da Marrakech, e ne vale assolutamente la pena.",
+      "Con i suoi 110 metri, le cascate di Ouzoud sono le più alte del Nord Africa. La gola avvolta nella foschia ospita gruppi di macachi della Barberia allo stato selvatico, piscine attraversate dall'arcobaleno alla base e antichi mulini ancora in funzione per la macinazione dell'argan. Una gita privata da Marrakech, circa 2,5 ore di auto per tratta, e ne vale assolutamente la pena.",
     highlights: [
       "Le cascate di Ouzoud — 110 m di salto, le più alte del Nord Africa",
       "Macachi della Barberia selvatici nel loro habitat naturale",

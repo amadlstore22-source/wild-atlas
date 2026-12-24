@@ -321,7 +321,7 @@ export const TOURS: Tour[] = [
     shortDescription:
       "Les plus spectaculaires cascades du Maroc — 110 m d'eau en cascade, des macaques de Barbarie sauvages et des gorges époustouflantes.",
     description:
-      "Avec ses 110 mètres, les cascades d'Ouzoud sont les plus hautes chutes d'Afrique du Nord. Les gorges baignées d'embruns abritent des troupes de macaques de Barbarie sauvages, des bassins irisés d'arcs-en-ciel au pied des chutes, et des moulins traditionnels qui pressent toujours l'argan. Deux heures de route depuis Marrakech, et ça les vaut amplement.",
+      "Avec ses 110 mètres, les cascades d'Ouzoud sont les plus hautes chutes d'Afrique du Nord. Les gorges baignées d'embruns abritent des troupes de macaques de Barbarie sauvages, des bassins irisés d'arcs-en-ciel au pied des chutes, et des moulins traditionnels qui pressent toujours l'argan. Une excursion privée depuis Marrakech, à environ 2,5 heures de route dans chaque sens, et qui les vaut amplement.",
     highlights: [
       "Les cascades d'Ouzoud — 110 m de chute, les plus hautes d'Afrique du Nord",
       "Macaques de Barbarie sauvages dans leur habitat naturel",

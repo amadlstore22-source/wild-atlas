@@ -2796,13 +2796,14 @@ If you want the High Atlas without the summit, the [2-day Azzaden Valley trek](/
     region: "atlas-mountains",
     readTime: 9,
     publishedAt: "2026-07-18",
-    updatedAt: "2026-11-28",
+    updatedAt: "2026-12-24",
     tags: ["Toubkal difficulty", "how hard is Toubkal", "Toubkal for beginners", "High Atlas", "Morocco trekking"],
     seoTitle: "How Hard Is Toubkal?",
     seoDescription: "Whether a beginner can climb Jbel Toubkal, what the summit day actually demands, how altitude affects it, and the training that genuinely helps.",
     relatedTours: ["toubkal-summit-2day-marrakech", "toubkal-summit-trek-4day", "toubkal-aguelzim-pass-3day"],
     faq: [
       { q: "Can a beginner climb Toubkal?", a: "Yes, and many do. There is no climbing skill required on the normal summer route — it is walking on rough ground. What a beginner needs is hillwalking stamina, a tolerance for early starts, and ideally the longer itinerary so the body has time to adjust to altitude." },
+      { q: "How fit do you need to be for Toubkal?", a: "Fit enough to walk uphill for five hours with a daypack and still function the next morning. That is the physical base: the approach to the refuge is four to five hours of steady ascent, and summit day adds about three hours up and four to five hours down. You do not need to be an athlete; altitude and pacing decide more summits than strength does." },
       { q: "Is Toubkal a technical climb?", a: "Not in summer. The standard South Cirque route is a walk-up on rock and scree with no ropes or climbing moves. In winter it changes character completely: snow cover turns the upper mountain into a climb requiring crampons, an ice axe and the skills to use them." },
       { q: "How long is summit day on Toubkal?", a: "Long. From the refuge it is around three hours of ascent to the summit, starting before dawn, then the descent back to the refuge and often onward to Imlil — four to five hours of downhill on top of the climb. Expect a full day on your feet with a very early start." },
       { q: "How do I train for Toubkal?", a: "Walk uphill, repeatedly, carrying a daypack. Long hilly walks on consecutive weekends do more than gym work, because they train the specific thing the trek asks for: sustained ascent, then descent on tired legs. Descending is what most people underprepare for, and it is where knees complain." },
@@ -4149,13 +4150,15 @@ Practically: tours run as normal through Ramadan. On our [desert tours from Marr
     region: "root",
     readTime: 5,
     publishedAt: "2026-07-20",
-    updatedAt: "2026-08-07",
+    updatedAt: "2026-12-24",
     tags: ["alcohol in Morocco", "Morocco drinking laws", "can you drink in Morocco", "Morocco bars"],
     seoTitle: "Is Alcohol Legal in Morocco? Drinking Age",
     seoDescription:
-      "The legal drinking age in Morocco is 18. Where to buy alcohol (Carrefour, Marjane, licensed bars), what it costs, and where drinking is banned.",
+      "Morocco's 1967 alcohol law sets the minimum age at 16, not the 18 often quoted. Where to buy (Carrefour, Marjane, licensed bars) and where drinking is banned.",
+    answer: { text: "Yes. Alcohol is legal in Morocco for visitors, but it is sold only in licensed places: hotel bars and restaurants, some bars and beach clubs, supermarkets such as Carrefour and Marjane, and liquor shops in the cities. The legal minimum age is 16: Morocco's 1967 alcohol law forbids licensed venues to sell or give alcohol to anyone under 16, and the 18 often quoted is the age of majority, not an alcohol rule. The same law bars sales to Moroccan Muslims, though it is loosely enforced. Drinking in public is an offence, so drink in licensed venues or your accommodation. Villages on desert and mountain routes usually sell none, and many shops stop selling during Ramadan.", source: "Arrêté n° 3-177-66 of 17 July 1967 regulating the alcohol trade (BO n° 2856, 26 July 1967), articles 28 to 31." },
     faq: [
-      { q: "Is alcohol legal in Morocco?", a: "Yes. Morocco is a Muslim-majority country and most Moroccans don't drink, but alcohol is legal for anyone over 18, sold and served in licensed venues: hotel bars and restaurants, some standalone bars and beach clubs, larger supermarkets like Carrefour and Marjane, and dedicated liquor shops in cities." },
+      { q: "Is alcohol legal in Morocco?", a: "Yes. Morocco is a Muslim-majority country and most Moroccans don't drink, but alcohol is legal for visitors, sold and served in licensed venues: hotel bars and restaurants, some standalone bars and beach clubs, larger supermarkets like Carrefour and Marjane, and dedicated liquor shops in cities." },
+      { q: "What is the legal drinking age in Morocco?", a: "16, in law. Morocco's alcohol law, Arrêté n° 3-177-66 of 17 July 1967, forbids licensed bars, restaurants and hotels to sell or give alcohol to anyone under 16, and to admit under-16s who are not with a parent or responsible adult. No Moroccan text sets 18 for alcohol: 18 is the age of majority, which is why many travel sites quote it. The same law also forbids licensed venues to sell alcohol to Moroccan Muslims." },
       { q: "Can I drink in public in Morocco?", a: "No — public drinking is a criminal offence, and visible public intoxication can lead to a fine or a short spell in a holding cell. Drink inside licensed venues, hotel rooms or private settings, and carry alcohol discreetly rather than visibly through the medina." },
       { q: "Will alcohol be available on a desert or mountain trip?", a: "Rarely, and don't plan around it. Small towns and villages along desert and trekking routes typically have no licensed venues, and most rural areas have none at all. If it matters to your trip, buy what you want in Marrakech or Agadir before departing, and drink it responsibly and discreetly at your accommodation." },
       { q: "Does this change during Ramadan?", a: "Yes — many liquor shops and some bars stop alcohol sales entirely for the month of Ramadan, or restrict them to hotel guests only. If your trip falls during Ramadan, buy in advance or check with your hotel rather than assuming shops will be open — see our guide to [visiting Morocco during Ramadan](/en/blog/visiting-morocco-during-ramadan)." },
@@ -4177,7 +4180,7 @@ Licensed hotel bars and restaurants are the most reliable option in any city, an
 
 ## What's Actually Restricted
 
-The legal drinking age is 18. Public drinking — in the street, in a park, openly in the medina — is a criminal offence in Morocco, not just a social faux pas, and visible drunkenness in public can lead to a fine or a short hold in custody until you've sobered up. The practical rule is simple: drink in licensed venues or private accommodation, and be discreet moving alcohol between the two — don't carry visible bottles through the souks.
+The law sets no drinking age as such. What it does set, in Arrêté n° 3-177-66 of 17 July 1967, is that licensed bars, restaurants and hotels may not sell or give alcohol to anyone under 16, nor admit under-16s unless a parent or responsible adult is with them. The 18 quoted on many travel sites is Morocco's age of majority, not an alcohol rule. Public drinking — in the street, in a park, openly in the medina — is a criminal offence in Morocco, not just a social faux pas, and visible drunkenness in public can lead to a fine or a short hold in custody until you've sobered up. The practical rule is simple: drink in licensed venues or private accommodation, and be discreet moving alcohol between the two — don't carry visible bottles through the souks.
 
 This matters more than it might seem, because Morocco's relationship with alcohol runs on a kind of public/private divide rather than a strict availability divide. It's genuinely easy to buy and drink; it's genuinely frowned upon to do either visibly, and the law backs that social expectation with real (if unevenly enforced) consequences. Visitors who treat Morocco like a country with no restrictions at all, rather than one with restrictions concentrated on visibility, are the ones who occasionally run into trouble.
 

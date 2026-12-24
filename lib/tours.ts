@@ -564,7 +564,7 @@ export const TOURS: Tour[] = [
     shortDescription:
       "Morocco's most spectacular waterfalls — 110 m of cascading water, wild Barbary macaques, and a stunning gorge.",
     description:
-      "At 110 metres, the Ouzoud Falls are the highest waterfalls in North Africa. The mist-soaked gorge is home to troops of wild Barbary macaques, rainbow-framed pools at the base, and traditional mill houses still grinding argan. A two-hour drive from Marrakech and completely worth it.",
+      "At 110 metres, the Ouzoud Falls are the highest waterfalls in North Africa. The mist-soaked gorge is home to troops of wild Barbary macaques, rainbow-framed pools at the base, and traditional mill houses still grinding argan. It is a private day trip from Marrakech, about 2.5 hours each way, in your own vehicle with your own guide, and completely worth it.",
     highlights: [
       "The Ouzoud Falls — 110 m cascade, highest in North Africa",
       "Wild Barbary macaques in their natural habitat",
@@ -606,7 +606,7 @@ export const TOURS: Tour[] = [
     ],
     seoTitle: "Private Ouzoud Waterfalls Day Trip",
     seoDescription:
-      "Visit Morocco's highest waterfall — 110 metres of cascading water, wild Barbary macaques, and a gorge walk to the foot of the falls. From €35 pp for 6+.",
+      "Private day trip from Marrakech to the Ouzoud Waterfalls, 110 m high: gorge walk, wild Barbary macaques, your own vehicle and guide. From €35 pp for 6+.",
     featured: false,
   },
   {

@@ -312,7 +312,7 @@ export const TOURS: Tour[] = [
     shortDescription:
       "Las cascadas más espectaculares de Marruecos — 110 m de agua en caída, monos de Berbería salvajes y una garganta impresionante.",
     description:
-      "Con sus 110 metros, las cascadas de Ouzoud son las más altas del norte de África. La garganta, envuelta en niebla, alberga grupos de monos de Berbería salvajes, pozas enmarcadas por arcoíris en la base y molinos tradicionales que aún muelen argán. Dos horas de trayecto desde Marrakech y absolutamente merece la pena.",
+      "Con sus 110 metros, las cascadas de Ouzoud son las más altas del norte de África. La garganta, envuelta en niebla, alberga grupos de monos de Berbería salvajes, pozas enmarcadas por arcoíris en la base y molinos tradicionales que aún muelen argán. Una excursión privada desde Marrakech, a unas 2,5 horas de trayecto en cada sentido, y merece totalmente la pena.",
     highlights: [
       "Las cascadas de Ouzoud — caída de 110 m, la más alta del norte de África",
       "Monos de Berbería salvajes en su hábitat natural",

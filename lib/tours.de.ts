@@ -312,7 +312,7 @@ export const TOURS: Tour[] = [
     shortDescription:
       "Marokkos spektakulärste Wasserfälle — 110 m stürzendes Wasser, wilde Berberaffen und eine atemberaubende Schlucht.",
     description:
-      "Mit 110 Metern sind die Ouzoud-Fälle die höchsten Wasserfälle Nordafrikas. In der nebelfeuchten Schlucht leben Gruppen wilder Berberaffen, am Fuß der Fälle liegen regenbogenumrahmte Becken, und traditionelle Mühlen mahlen noch heute Arganöl. Zwei Stunden Fahrt von Marrakesch — und jede Minute wert.",
+      "Mit 110 Metern sind die Ouzoud-Fälle die höchsten Wasserfälle Nordafrikas. In der nebelfeuchten Schlucht leben Gruppen wilder Berberaffen, am Fuß der Fälle liegen regenbogenumrahmte Becken, und traditionelle Mühlen mahlen noch heute Arganöl. Ein privater Tagesausflug ab Marrakesch, rund 2,5 Stunden Fahrt pro Strecke — und jede Minute wert.",
     highlights: [
       "Die Ouzoud-Fälle — 110 m Kaskade, die höchste Nordafrikas",
       "Wilde Berberaffen in ihrem natürlichen Lebensraum",

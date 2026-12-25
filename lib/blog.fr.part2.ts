@@ -9944,7 +9944,7 @@ l'itinéraire des villes impériales](/fr/blog/villes-imperiales-maroc-itinerair
     region: "sahara-south",
     readTime: 6,
     publishedAt: "2026-12-07",
-    updatedAt: "2026-12-07",
+    updatedAt: "2026-12-24",
     tags: ["Escalier céleste", "Hannsjörg Voth", "land art Maroc", "Erfoud", "Spirale d'or", "Cité d'Orion"],
     seoTitle: "L'Escalier céleste d'Erfoud : land art",
     seoDescription:
@@ -9962,7 +9962,7 @@ La plupart des voyageurs passent à côté sans le savoir. La route des gorges d
 
 ## Qui les a construites
 
-Hannsjörg Voth est né en Allemagne en 1940. Il a étudié l'art à Brême et s'est aussi formé comme charpentier, et depuis les années 1970 il réalise de grandes œuvres en pleine nature. La plaine de Marha est devenue son site principal. Il y a construit les trois œuvres l'une après l'autre, chacune liée au ciel et aux étoiles, et a financé lui-même la première.
+Hannsjörg Voth est né en Allemagne en 1940. Il s'est formé comme charpentier, puis a étudié le graphisme publicitaire à Brême, et depuis les années 1970 il réalise de grandes œuvres en pleine nature. La plaine de Marha est devenue son site principal. Il y a construit les trois œuvres l'une après l'autre, chacune liée au ciel et aux étoiles, et a financé lui-même la première.
 
 ## L'Escalier céleste (Himmelstreppe), 1980–1987
 

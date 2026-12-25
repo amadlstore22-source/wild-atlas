@@ -9849,7 +9849,7 @@ ciudades imperiales](/es/blog/ciudades-imperiales-marruecos-ruta).
     region: "sahara-south",
     readTime: 6,
     publishedAt: "2026-12-07",
-    updatedAt: "2026-12-07",
+    updatedAt: "2026-12-24",
     tags: ["Escalera Celeste Marruecos", "Hannsjörg Voth", "land art Marruecos", "Erfoud", "Espiral Dorada", "Ciudad de Orión"],
     seoTitle: "La Escalera Celeste de Erfoud: land art",
     seoDescription:
@@ -9867,7 +9867,7 @@ La mayoría de los viajeros pasa de largo sin saberlo. La carretera de la gargan
 
 ## Quién las construyó
 
-Hannsjörg Voth nació en Alemania en 1940. Estudió arte en Bremen y también se formó como carpintero, y desde los años setenta hizo grandes obras en paisajes abiertos. La llanura de Marha se convirtió en su lugar principal. Allí construyó las tres obras una tras otra, cada una ligada al cielo y a las estrellas, y pagó la primera de su bolsillo.
+Hannsjörg Voth nació en Alemania en 1940. Se formó como carpintero y después estudió diseño gráfico publicitario en Bremen, y desde los años setenta hizo grandes obras en paisajes abiertos. La llanura de Marha se convirtió en su lugar principal. Allí construyó las tres obras una tras otra, cada una ligada al cielo y a las estrellas, y pagó la primera de su bolsillo.
 
 ## La Escalera Celeste (Himmelstreppe), 1980–1987
 

@@ -9880,7 +9880,7 @@ Königsstädte](/de/blog/koenigsstaedte-marokko-route).
     region: "sahara-south",
     readTime: 6,
     publishedAt: "2026-12-07",
-    updatedAt: "2026-12-07",
+    updatedAt: "2026-12-24",
     tags: ["Himmelstreppe Marokko", "Hannsjörg Voth", "Land Art Marokko", "Erfoud", "Goldene Spirale", "Stadt des Orion"],
     seoTitle: "Himmelstreppe bei Erfoud: Voths Land Art",
     seoDescription:
@@ -9898,7 +9898,7 @@ Die meisten Reisenden fahren daran vorbei, ohne es zu wissen. Die Straße von de
 
 ## Wer sie gebaut hat
 
-Hannsjörg Voth wurde 1940 in Deutschland geboren. Er studierte Kunst in Bremen und lernte auch das Zimmererhandwerk, und seit den 1970er-Jahren schuf er große Werke in offener Landschaft. Die Marha-Ebene wurde sein wichtigster Ort. Dort baute er die drei Werke nacheinander, jedes auf den Himmel und die Sterne bezogen, und finanzierte das erste selbst.
+Hannsjörg Voth wurde 1940 in Deutschland geboren. Nach einer Zimmermannslehre studierte er Gebrauchsgrafik in Bremen, und seit den 1970er-Jahren schuf er große Werke in offener Landschaft. Die Marha-Ebene wurde sein wichtigster Ort. Dort baute er die drei Werke nacheinander, jedes auf den Himmel und die Sterne bezogen, und finanzierte das erste selbst.
 
 ## Die Himmelstreppe, 1980–1987
 

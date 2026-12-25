@@ -9708,7 +9708,7 @@ all'itinerario delle città imperiali](/it/blog/citta-imperiali-marocco-itinerar
     region: "sahara-south",
     readTime: 6,
     publishedAt: "2026-12-07",
-    updatedAt: "2026-12-07",
+    updatedAt: "2026-12-24",
     tags: ["Scala Celeste Marocco", "Hannsjörg Voth", "land art Marocco", "Erfoud", "Spirale d'Oro", "Città di Orione"],
     seoTitle: "La Scala Celeste di Erfoud: land art",
     seoDescription:
@@ -9726,7 +9726,7 @@ La maggior parte dei viaggiatori ci passa accanto senza saperlo. La strada dalla
 
 ## Chi le ha costruite
 
-Hannsjörg Voth è nato in Germania nel 1940. Ha studiato arte a Brema e si è formato anche come carpentiere, e dagli anni Settanta ha realizzato grandi opere in paesaggi aperti. La piana di Marha è diventata il suo luogo principale. Lì ha costruito le tre opere una dopo l'altra, ciascuna legata al cielo e alle stelle, e ha finanziato da sé la prima.
+Hannsjörg Voth è nato in Germania nel 1940. Si è formato come carpentiere e poi ha studiato grafica pubblicitaria a Brema, e dagli anni Settanta ha realizzato grandi opere in paesaggi aperti. La piana di Marha è diventata il suo luogo principale. Lì ha costruito le tre opere una dopo l'altra, ciascuna legata al cielo e alle stelle, e ha finanziato da sé la prima.
 
 ## La Scala Celeste (Himmelstreppe), 1980–1987
 

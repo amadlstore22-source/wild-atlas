@@ -12321,7 +12321,7 @@ guide](/en/blog/morocco-imperial-cities-route-guide).
     region: "sahara-south",
     readTime: 6,
     publishedAt: "2026-12-07",
-    updatedAt: "2026-12-07",
+    updatedAt: "2026-12-24",
     tags: ["Stairway to Heaven Morocco", "Celestial Staircase", "Hannsjörg Voth", "land art Morocco", "Erfoud", "Golden Spiral"],
     seoTitle: "Stairway to Heaven near Erfoud: Land Art",
     seoDescription:
@@ -12339,7 +12339,7 @@ Most travellers drive past without knowing they are there. The road from the Tod
 
 ## Who built them
 
-Hannsjörg Voth was born in Germany in 1940. He studied art in Bremen and also trained as a carpenter, and from the 1970s he made large works in open landscapes. The plain of Marha became his main site. He built the three works there one after another, each linked to the sky and the stars, and paid for the first himself.
+Hannsjörg Voth was born in Germany in 1940. He trained as a carpenter and then studied commercial graphic design in Bremen, and from the 1970s he made large works in open landscapes. The plain of Marha became his main site. He built the three works there one after another, each linked to the sky and the stars, and paid for the first himself.
 
 ## The Stairway to Heaven (Himmelstreppe), 1980–1987
 

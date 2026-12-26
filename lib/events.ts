@@ -229,19 +229,26 @@ export const EVENTS: TourEvent[] = [
     shortName: "Marrakech Marathon",
     city: "Marrakech",
     region: "marrakech",
-    // 37th edition, confirmed on marrakechmarathon.com: "Sunday 31 Jan 2027".
-    // A single-day range is correct here precisely BECAUSE it is confirmed —
-    // the one-day rule in events.test.ts applies only to unconfirmed events.
+    // 37th edition, confirmed on the organiser's own site marathonmarrakech.ma
+    // ("Sunday, January 31, 2027"; checked 2026-12-26) and earlier on
+    // marrakechmarathon.com. A single-day range is correct here precisely
+    // BECAUSE it is confirmed — the one-day rule in events.test.ts applies only
+    // to unconfirmed events.
     startDate: "2027-01-31",
     endDate: "2027-01-31",
     confidence: "confirmed",
-    sourceUrl: "https://marrakechmarathon.com/",
+    sourceUrl: "https://marathonmarrakech.ma/",
     // The race is run by the Association Le Grand Atlas (AGA), led by its
     // director Mohamed Knidiri: Aujourd'hui le Maroc and Hespress, checked
     // 2026-10-17. marrakechmarathon.com is NOT the organiser: its footer says
     // it "is a trading name of Travel Gateway, the official Marathon partner".
-    // No URL: no site of the association's own could be confirmed.
-    organizer: { name: "Association Le Grand Atlas" },
+    // Neither is marathon-marrakech.com (the Prêt à Partir travel agency).
+    // marathonmarrakech.ma IS the association's site, checked 2026-12-26: it is
+    // titled "Site Officiel", and its rules text reads "L'Association « Le Grand
+    // Atlas », organisatrice de la course pédestre « Marathon International de
+    // Marrakech »", at the Dar Talib, Daoudiate address. Search Console flagged
+    // the missing organizer url on 2026-12-23.
+    organizer: { name: "Association Le Grand Atlas", url: "https://marathonmarrakech.ma/" },
     year: 2027,
     blurb:
       "The 37th edition runs the ramparts and palm groves in the cool of a Marrakech January.",

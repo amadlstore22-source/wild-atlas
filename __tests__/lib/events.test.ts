@@ -439,6 +439,20 @@ describe("event structured data", () => {
       .toEqual([]);
   });
 
+  // Search Console, 2026-12-23: "Missing field url (in organizer)" on the
+  // Marathon pages (en, ar). The organiser was named but its url was left out,
+  // because in October no site of the association's own had been found; it
+  // was marathonmarrakech.ma all along. Non-critical for Google, but it fires
+  // on every new event marked up with a name only, and nothing else catches it:
+  // the markup is valid and the page builds. The url must be the host's OWN
+  // site, never a travel partner's (see the Marathon's comment in lib/events.ts).
+  it("gives every marked-up organiser its own website", () => {
+    const missing = EVENTS.filter((e) => eventSchemaFor(e) && e.organizer?.name && !e.organizer.url)
+      .map((e) => `${e.slug} (${e.organizer?.name})`);
+    expect(missing, `Add organizer.url in lib/events.ts: the organiser's own site, checked, with a source comment:\n  ${missing.join("\n  ")}`)
+      .toEqual([]);
+  });
+
   it("gives every confirmed festival a real place, not the event's own name", () => {
     const missing = EVENTS.filter((e) => e.confidence === "confirmed" && !e.departureDates?.length && !e.city)
       .map((e) => e.slug);

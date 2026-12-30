@@ -1343,7 +1343,7 @@ Aït Benhaddou liegt an der Ouarzazate-Straße, die unsere [4-tägige Große Wü
     region: "atlas-mountains",
     readTime: 8,
     publishedAt: "2026-07-20",
-    updatedAt: "2026-07-20",
+    updatedAt: "2026-12-30",
     tags: ["Berber", "Amazigh", "Berberkultur Marokko", "wer sind die Berber", "Volk des Atlasgebirges"],
     seoTitle: "Wer sind die Berber?",
     seoDescription:
@@ -1378,7 +1378,7 @@ Neben der marokkanischen Nationalflagge werden Sie im Land oft eine zweite Flagg
 
 ## Yennayer: das Amazigh-Neujahr
 
-Wenn Sie einmal Mitte Januar in Marokko sind, bemerken Sie vielleicht einen Feiertag, der weder mit dem islamischen noch mit dem gregorianischen Kalender zu tun hat: Yennayer, das Amazigh-Neujahr. Es markiert den Beginn des Amazigh-Agrarkalenders, eines Landwirtschaftskalenders, der älter ist als die Ankunft des Islam in Nordafrika, und es wird nach einer eigenen Jahreszählung gerechnet – der Januar 2026 markierte den Beginn des Jahres 2976 in diesem Kalender, nicht 2026. Im Mai 2023 kündigte König Mohammed VI. an, dass Yennayer ein offizieller, bezahlter gesetzlicher Feiertag werden würde, und der 14. Januar 2024 war das erste Jahr, in dem er landesweit neben den übrigen gesetzlichen Feiertagen des Landes begangen wurde. In der Praxis beginnen viele Amazigh-Familien und -Gemeinschaften die Feier ein oder zwei Tage früher, am Abend des 12. oder 13. Januar, mit einem besonderen Familienessen – die Gerichte variieren je nach Region, aber Couscous mit sieben Gemüsesorten und ein Hühnchen- oder Lamm-Tajine sind verbreitet – vor dem eigentlichen 14.
+Wenn Sie einmal Mitte Januar in Marokko sind, bemerken Sie vielleicht einen Feiertag, der weder mit dem islamischen noch mit dem gregorianischen Kalender zu tun hat: Yennayer, das Amazigh-Neujahr. Es markiert den Beginn des Amazigh-Agrarkalenders, eines Landwirtschaftskalenders, der älter ist als die Ankunft des Islam in Nordafrika, und es wird nach einer eigenen Jahreszählung gerechnet – der Januar 2027 markiert den Beginn des Jahres 2977 in diesem Kalender. Im Mai 2023 kündigte König Mohammed VI. an, dass Yennayer ein offizieller, bezahlter gesetzlicher Feiertag werden würde, und der 14. Januar 2024 war das erste Jahr, in dem er landesweit neben den übrigen gesetzlichen Feiertagen des Landes begangen wurde. In der Praxis beginnen viele Amazigh-Familien und -Gemeinschaften die Feier ein oder zwei Tage früher, am Abend des 12. oder 13. Januar, mit einem besonderen Familienessen – die Gerichte variieren je nach Region, aber Couscous mit sieben Gemüsesorten und ein Hühnchen- oder Lamm-Tajine sind verbreitet – vor dem eigentlichen 14.
 
 Das ist vor einer Reise wirklich nützlich zu wissen, nicht nur eine kulturelle Randnotiz: Ein Januarbesuch bedeutet, dass Sie sowohl in Marrakech als auch in Bergdörfern Tifinagh-Banner und Yennayer-Grüße sehen können, und falls Ihre Reise genau auf dieses Datum fällt, ist es ein guter Anlass, Ihren Guide zu fragen, wie seine eigene Familie es begeht – jedes Tal macht es ein wenig anders.
 
@@ -1559,7 +1559,7 @@ Zahlen auf einer Seite vermitteln nicht wirklich, wie sich ein Dünenmeer bei Mo
     slug: "best-sim-card-morocco-tourists",
     relatedTours: ["sahara-3day-marrakech", "marrakech-medina-cultural-tour"],
     author: MET_TEAM,
-    title: "Die beste SIM-Karte in Marokko für Touristen (2026)",
+    title: "Die beste SIM-Karte in Marokko für Touristen (2027)",
     excerpt:
       "Sie brauchen funktionierende Daten im Atlas und in der Sahara mehr als in Marrakech, und das verändert, welches Netz tatsächlich zählt. Was Sie kaufen sollten und wo.",
     heroImage: "/gallery/blog-best-sim-card-morocco-tourists.jpg",
@@ -1567,9 +1567,9 @@ Zahlen auf einer Seite vermitteln nicht wirklich, wie sich ein Dünenmeer bei Mo
     region: "root",
     readTime: 5,
     publishedAt: "2026-07-20",
-    updatedAt: "2026-07-20",
+    updatedAt: "2026-12-30",
     tags: ["Marokko SIM-Karte", "Marokko eSIM", "Maroc Telecom", "Orange Marokko", "Inwi", "Marokko Datenplan"],
-    seoTitle: "Beste SIM-Karte Marokko 2026",
+    seoTitle: "Beste SIM-Karte Marokko 2027",
     seoDescription:
       "Welches marokkanische Mobilfunknetz Sie als Tourist wählen sollten, warum die Abdeckung im Atlas und in der Sahara mehr zählt als in den Städten.",
     faq: [
@@ -1593,13 +1593,13 @@ Marokko hat drei Mobilfunkanbieter: Maroc Telecom (Marke IAM), Orange und Inwi. 
 
 ## Was Sie tatsächlich kaufen sollten, und was es kostet
 
-Die Preise für Touristen-SIM-Karten in Marokko sind nach den Maßstäben der meisten Herkunftsländer wirklich günstig. Ein Basispaket mit mehreren Gigabyte Daten kostet typischerweise 30–50 MAD (etwa 3–5 €); ein größeres Touristenbündel – üblicherweise 20–30 GB, gültig für einen Monat, mit einigen Gesprächsminuten inklusive – kostet eher 150–200 MAD (etwa 15–20 $). Dieses größere Paket deckt eine typische zweiwöchige Reise inklusive Navigation, Messaging und Foto-Uploads bequem ab. Handyläden in der Stadt sind durchweg 20–40 % günstiger als dieselbe SIM-Karte am Flughafenkiosk, sodass es sich lohnt, bis zur Stadt zu warten, wenn Bequemlichkeit nicht entscheidend ist.
+Die Preise für Touristen-SIM-Karten in Marokko sind nach den Maßstäben der meisten Herkunftsländer wirklich günstig. Ein Basispaket mit mehreren Gigabyte Daten kostet typischerweise 30–50 MAD (etwa 3–5 €); ein größeres Paket – rund 20 GB, gültig für einen Monat – kostet nach aktuellen Berichten im Handyladen etwa 100 MAD (rund 9 €). Dieses größere Paket deckt eine typische zweiwöchige Reise inklusive Navigation, Messaging und Foto-Uploads bequem ab. Handyläden in der Stadt sind durchweg 20–40 % günstiger als dieselbe SIM-Karte am Flughafenkiosk, sodass es sich lohnt, bis zur Stadt zu warten, wenn Bequemlichkeit nicht entscheidend ist.
 
 Kaufen Sie bei Ankunft an einem Flughafenkiosk aus Bequemlichkeit (verfügbar an den Flughäfen Marrakech, Casablanca, Agadir, Fes und Tanger) oder in einem Handyladen in jedem Stadtzentrum. So oder so, bringen Sie Ihren Reisepass mit – die Registrierung ist verpflichtend und dauert am Schalter nur wenige Minuten.
 
 ## eSIM vs. physische SIM-Karte
 
-Eine eSIM lässt Sie Daten aktivieren, bevor Sie landen, was wirklich nützlich ist, wenn Sie in dem Moment, in dem Sie aus dem Flugzeug steigen, Konnektivität möchten. Sie ist meist etwas teurer als eine lokale physische SIM-Karte für dieselbe Datenmenge – rechnen Sie mit 5–15 € für ein eSIM-Bündel, das ungefähr einer lokalen SIM-Karte für 150–200 MAD entspricht –, und sie gibt Ihnen keine marokkanische Telefonnummer, die manche Taxi-Apps und Hotels möchten. Viele Reisende nutzen eine eSIM für den ersten Tag und wechseln, sobald sie sich eingelebt haben, zu einer lokalen physischen SIM-Karte, um den Ankunftskomfort zu bekommen, ohne den eSIM-Aufpreis für die ganze Reise zu zahlen.
+Eine eSIM lässt Sie Daten aktivieren, bevor Sie landen, was wirklich nützlich ist, wenn Sie in dem Moment, in dem Sie aus dem Flugzeug steigen, Konnektivität möchten. Sie ist meist etwas teurer als eine lokale physische SIM-Karte für dieselbe Datenmenge – rechnen Sie mit 5–15 € für ein eSIM-Bündel, das weniger Daten bietet als eine lokale SIM-Karte für 100 MAD –, und sie gibt Ihnen keine marokkanische Telefonnummer, die manche Taxi-Apps und Hotels möchten. [Maroc Telecom](https://www.iam.ma/) verkauft online schon vor dem Flug eine eigene Besucher-eSIM: 20 GB für 120 MAD (rund 11 €), Stand Dezember 2026. Viele Reisende nutzen eine eSIM für den ersten Tag und wechseln, sobald sie sich eingelebt haben, zu einer lokalen physischen SIM-Karte, um den Ankunftskomfort zu bekommen, ohne den eSIM-Aufpreis für die ganze Reise zu zahlen.
 
 ## Abdeckung beim Trek und in der Wüste
 
@@ -1684,17 +1684,17 @@ Manche unserer Reiserouten – etwa die [4-tägige Große Wüstentour](/de/tours
     author: MET_TEAM,
     title: "Marokko während des Ramadan besuchen: Was sich tatsächlich ändert",
     excerpt:
-      "Der Ramadan 2026 läuft von Mitte Februar bis Mitte März. Hier ist, was sich für einen Besucher tatsächlich ändert – Restaurantöffnungszeiten, Lebenstempo und wie man ein rücksichtsvoller Gast ist – und was nicht.",
+      "Der Ramadan 2027 läuft etwa vom 8. Februar bis 9. März. Hier ist, was sich für einen Besucher tatsächlich ändert – Restaurantöffnungszeiten, Lebenstempo und wie man ein rücksichtsvoller Gast ist – und was nicht.",
     heroImage: "/gallery/blog-visiting-morocco-during-ramadan.jpg",
     category: "culture",
     region: "root",
     readTime: 7,
     publishedAt: "2026-07-20",
-    updatedAt: "2026-07-20",
-    tags: ["Ramadan Marokko", "Marokko Ramadan 2026", "Marokko während Ramadan besuchen", "Marokko Reiseetikette"],
-    seoTitle: "Marokko während des Ramadan 2026 besuchen",
+    updatedAt: "2026-12-30",
+    tags: ["Ramadan Marokko", "Marokko Ramadan 2027", "Marokko während Ramadan besuchen", "Marokko Reiseetikette"],
+    seoTitle: "Marokko während des Ramadan 2027 besuchen",
     seoDescription:
-      "Was sich in Marokko während des Ramadan ändert (18. Februar – 19. März 2026): Restaurantöffnungszeiten, Essen am Tag als Besucher.",
+      "Was sich in Marokko während des Ramadan ändert (etwa 8. Februar – 9. März 2027): Restaurantöffnungszeiten, Essen am Tag als Besucher.",
     faq: [
       { q: "Dürfen Touristen während des Ramadan in der Öffentlichkeit essen und trinken?", a: "Es gibt kein Gesetz dagegen, und Hotels sowie Touristenrestaurants servieren im Allgemeinen den ganzen Tag über Essen. Erwartet wird Diskretion, nicht Enthaltsamkeit: Offen auf einer Café-Terrasse in einer Kleinstadt zu essen, fällt eher auf, als in einem Restaurant oder im eigenen Riad zu essen. In den Touristenvierteln von Marrakech ist das kaum je ein Thema." },
       { q: "Haben Restaurants tagsüber während des Ramadan geöffnet?", a: "Viele lokale Alltagsrestaurants schließen tagsüber und öffnen nach Sonnenuntergang wieder. Internationale Hotels und Restaurants für Touristen bleiben meist durchgehend geöffnet, wenn auch mit ruhigerer Atmosphäre. Rechnen Sie mit einer kurzen Servicepause genau um den Sonnenuntergang (Iftar), wenn das Personal pausiert, um das eigene Fasten zu brechen." },
@@ -1702,9 +1702,9 @@ Manche unserer Reiserouten – etwa die [4-tägige Große Wüstentour](/de/tours
       { q: "Ist der Ramadan eine gute oder schlechte Reisezeit?", a: "Beides, je nachdem, was Sie möchten. Weniger Andrang an großen Sehenswürdigkeiten, und die Abende erwachen auf eine Art, wie es sonst im Jahr nicht der Fall ist, mit Straßenessen und einer wirklich festlichen Atmosphäre nach Sonnenuntergang. Der Tausch ist ein langsameres Tagestempo, kürzere Öffnungszeiten für manche Geschäfte und lokale Restaurants, und etwas weniger spontane Energie in den Souks vor dem Iftar." },
     ],
     content: `
-## Wann der Ramadan 2026 fällt
+## Wann der Ramadan 2027 fällt
 
-Der Ramadan 2026 läuft von etwa 18. Februar bis 19. März, wenngleich das genaue Start- und Enddatum erst am Vorabend durch die Sichtung des Neumonds bestätigt wird – behandeln Sie diese Angaben also als nahe Schätzungen statt als feste Daten. Während dieses Monats fastet der Großteil der muslimischen Bevölkerung Marokkos von der Morgendämmerung bis zum Sonnenuntergang – kein Essen, Wasser oder Rauchen während der Tagesstunden –, was den Rhythmus des Landes tatsächlich verändert, wenn auch weniger, als viele Erstbesucher erwarten.
+Der Ramadan 2027 wird etwa vom 8. Februar bis 9. März erwartet, das Fest Eid al-Fitr um den 10. März, wenngleich das genaue Start- und Enddatum erst am Vorabend durch die Sichtung des Neumonds bestätigt wird – behandeln Sie diese Angaben also als nahe Schätzungen statt als feste Daten. Während dieses Monats fastet der Großteil der muslimischen Bevölkerung Marokkos von der Morgendämmerung bis zum Sonnenuntergang – kein Essen, Wasser oder Rauchen während der Tagesstunden –, was den Rhythmus des Landes tatsächlich verändert, wenn auch weniger, als viele Erstbesucher erwarten. Eines ist einfacher als früher: Marokko bleibt jetzt das ganze Jahr bei GMT, die Uhren werden für den Ramadan also nicht mehr umgestellt.
 
 ## Was sich tatsächlich ändert
 
@@ -1747,14 +1747,14 @@ Praktisch heißt das: Touren laufen im Ramadan normal weiter. Auf unseren [Wüst
     region: "root",
     readTime: 5,
     publishedAt: "2026-07-20",
-    updatedAt: "2026-12-24",
+    updatedAt: "2026-12-30",
     tags: ["Alkohol in Marokko", "Marokko Alkoholgesetze", "kann man in Marokko trinken", "Marokko Bars"],
     seoTitle: "Alkohol in Marokko: Regeln und Preise",
     seoDescription:
-      "Mindestalter laut Marokkos Alkoholgesetz von 1967: 16, nicht 18. Wo Sie Alkohol kaufen (Carrefour, Marjane, lizenzierte Bars) und wo Trinken verboten ist.",
-    answer: { text: "Ja. Alkohol ist in Marokko für Besucher legal, wird aber nur an lizenzierten Orten verkauft: in Hotelbars und -restaurants, einigen Bars und Strandclubs, Supermärkten wie Carrefour und Marjane und Spirituosenläden in den Städten. Das gesetzliche Mindestalter ist 16: Marokkos Alkoholgesetz von 1967 verbietet lizenzierten Betrieben, Alkohol an Personen unter 16 zu verkaufen oder auszugeben. Die oft genannte 18 ist das Alter der Volljährigkeit, keine Alkoholregel. Dasselbe Gesetz verbietet den Verkauf an marokkanische Muslime, wird aber locker durchgesetzt. Trinken in der Öffentlichkeit ist strafbar, also trinken Sie in lizenzierten Betrieben oder in Ihrer Unterkunft. Dörfer an Wüsten- und Bergrouten verkaufen meist keinen Alkohol, und viele Läden stellen den Verkauf im Ramadan ein.", source: "Arrêté n° 3-177-66 vom 17. Juli 1967 zur Regelung des Handels mit alkoholischen Getränken (BO n° 2856 vom 26. Juli 1967), Artikel 28 bis 31." },
+      "Mindestalter laut Marokkos Alkoholgesetz von 1967: 16, nicht 18. Wo Sie Alkohol kaufen (Carrefour, lizenzierte Bars) und wo Trinken verboten ist.",
+    answer: { text: "Ja. Alkohol ist in Marokko für Besucher legal, wird aber nur an lizenzierten Orten verkauft: in Hotelbars und -restaurants, einigen Bars und Strandclubs, manchen Carrefour-Supermärkten und Spirituosenläden in den Städten. Das gesetzliche Mindestalter ist 16: Marokkos Alkoholgesetz von 1967 verbietet lizenzierten Betrieben, Alkohol an Personen unter 16 zu verkaufen oder auszugeben. Die oft genannte 18 ist das Alter der Volljährigkeit, keine Alkoholregel. Dasselbe Gesetz verbietet den Verkauf an marokkanische Muslime, wird aber locker durchgesetzt. Trinken in der Öffentlichkeit ist strafbar, also trinken Sie in lizenzierten Betrieben oder in Ihrer Unterkunft. Dörfer an Wüsten- und Bergrouten verkaufen meist keinen Alkohol, und viele Läden stellen den Verkauf im Ramadan ein.", source: "Arrêté n° 3-177-66 vom 17. Juli 1967 zur Regelung des Handels mit alkoholischen Getränken (BO n° 2856 vom 26. Juli 1967), Artikel 28 bis 31." },
     faq: [
-      { q: "Ist Alkohol in Marokko legal?", a: "Ja. Marokko ist ein mehrheitlich muslimisches Land, und die meisten Marokkaner trinken nicht, aber Alkohol ist für Besucher legal, verkauft und ausgeschenkt in lizenzierten Betrieben: Hotelbars und -restaurants, manche eigenständige Bars und Strandclubs, größere Supermärkte wie Carrefour und Marjane, und spezialisierte Spirituosenläden in den Städten." },
+      { q: "Ist Alkohol in Marokko legal?", a: "Ja. Marokko ist ein mehrheitlich muslimisches Land, und die meisten Marokkaner trinken nicht, aber Alkohol ist für Besucher legal, verkauft und ausgeschenkt in lizenzierten Betrieben: Hotelbars und -restaurants, manche eigenständige Bars und Strandclubs, viele größere Carrefour-Supermärkte und spezialisierte Spirituosenläden in den Städten." },
       { q: "Ab welchem Alter darf man in Marokko Alkohol trinken?", a: "Ab 16, laut Gesetz. Marokkos Alkoholgesetz, der Arrêté n° 3-177-66 vom 17. Juli 1967, verbietet lizenzierten Bars, Restaurants und Hotels, Alkohol an Personen unter 16 Jahren zu verkaufen oder auszugeben und unter 16-Jährige ohne Eltern oder eine verantwortliche erwachsene Person einzulassen. Kein marokkanischer Text legt für Alkohol 18 fest: 18 ist das Alter der Volljährigkeit, deshalb nennen es viele Reiseseiten. Dasselbe Gesetz verbietet lizenzierten Betrieben außerdem, Alkohol an marokkanische Muslime zu verkaufen." },
       { q: "Darf ich in Marokko in der Öffentlichkeit trinken?", a: "Nein – öffentliches Trinken ist eine Straftat, und sichtbare öffentliche Trunkenheit kann zu einer Geldstrafe oder einem kurzen Aufenthalt in Gewahrsam führen. Trinken Sie innerhalb lizenzierter Betriebe, Hotelzimmer oder privater Umgebungen, und transportieren Sie Alkohol diskret statt sichtbar durch die Medina." },
       { q: "Wird Alkohol auf einer Wüsten- oder Bergreise verfügbar sein?", a: "Selten, und planen Sie nicht damit. Kleinstädte und Dörfer entlang von Wüsten- und Trekkingrouten haben typischerweise keine lizenzierten Betriebe, und die meisten ländlichen Gebiete haben gar keine. Wenn es Ihnen bei Ihrer Reise wichtig ist, kaufen Sie, was Sie möchten, vor der Abreise in Marrakech oder Agadir, und trinken Sie es verantwortungsvoll und diskret in Ihrer Unterkunft." },
@@ -1773,7 +1773,7 @@ Marokko produziert seit über 2.000 Jahren Wein, älter als die Ankunft des Isla
 
 ## Wo Sie kaufen und trinken können
 
-Lizenzierte Hotelbars und -restaurants sind in jeder Stadt die zuverlässigste Option, und die meisten Riads und Hotels im mittleren bis gehobenen Segment servieren Gästen Alkohol, auch wenn das Gebäude von außen traditionell wirkt. Eigenständige Bars gibt es in Marrakech, Casablanca, Agadir und anderen größeren Städten, dazu Strandclubs an der Küste. Zum Mitnehmen haben große Supermarktketten – Carrefour und Marjane sind die zwei, die Sie am häufigsten sehen – Alkoholabteilungen, und spezialisierte Spirituosenläden betreiben in den meisten Städten mit eigenen Öffnungszeiten, häufig etwa 10–20 Uhr, sonntags geschlossen.
+Lizenzierte Hotelbars und -restaurants sind in jeder Stadt die zuverlässigste Option, und die meisten Riads und Hotels im mittleren bis gehobenen Segment servieren Gästen Alkohol, auch wenn das Gebäude von außen traditionell wirkt. Eigenständige Bars gibt es in Marrakech, Casablanca, Agadir und anderen größeren Städten, dazu Strandclubs an der Küste. Zum Mitnehmen ist Carrefour die richtige Supermarktkette: Viele größere Filialen haben eine Alkoholabteilung, während Marjane seit Jahren keinen Alkohol mehr verkauft, und spezialisierte Spirituosenläden betreiben in den meisten Städten mit eigenen Öffnungszeiten, häufig etwa 10–20 Uhr, sonntags geschlossen. Kaufen Sie nur versiegelte Flaschen in lizenzierten Geschäften: Die [britische Regierung](https://www.gov.uk/foreign-travel-advice/morocco/health) berichtet von Todesfällen und schweren Erkrankungen in Marokko durch methanolhaltige Getränke; Methanol lässt sich weder schmecken noch riechen.
 
 ## Was tatsächlich eingeschränkt ist
 
@@ -1787,7 +1787,7 @@ Sobald Sie große Städte verlassen – in den Kleinstädten entlang einer Wüst
 
 ## Der Ramadan ändert das
 
-Während des Ramadan stellen viele Spirituosenläden und manche Bars den Alkoholverkauf für den Monat ein oder beschränken den Service auf Hotelgäste. Wenn Ihre Reise in den Ramadan fällt – siehe [Marokko während des Ramadan besuchen](/de/blog/visiting-morocco-during-ramadan) für die Daten 2026 – planen Sie voraus, statt normale Verfügbarkeit anzunehmen. Das ist auch der Monat, in dem die Sichtbarkeitsregel am meisten zählt: Essen und Trinken in der Öffentlichkeit während der Fastenzeiten wird für alle, Touristen eingeschlossen, allgemein missbilligt, und das erstreckt sich natürlich auch auf Alkohol.
+Während des Ramadan stellen viele Spirituosenläden und manche Bars den Alkoholverkauf für den Monat ein oder beschränken den Service auf Hotelgäste. Wenn Ihre Reise in den Ramadan fällt – siehe [Marokko während des Ramadan besuchen](/de/blog/visiting-morocco-during-ramadan) für die Daten 2027 – planen Sie voraus, statt normale Verfügbarkeit anzunehmen. Das ist auch der Monat, in dem die Sichtbarkeitsregel am meisten zählt: Essen und Trinken in der Öffentlichkeit während der Fastenzeiten wird für alle, Touristen eingeschlossen, allgemein missbilligt, und das erstreckt sich natürlich auch auf Alkohol.
 
 ## Eine praktische Zusammenfassung
 
@@ -3541,7 +3541,7 @@ Chefchaouen ist nicht der einzige Weg nach Norden. Die Alternative führt über 
     relatedTours: ["chegaga-camel-trek-8day", "sahara-3day-marrakech", "merzouga-stargazing-desert-tour"],
     answer: { text: "Ein Kameltrekking in Marokko meint eines von zwei Dingen. Bei den meisten Saharatouren, etwa unserer 3-Tage-Tour nach Merzouga, ist es ein kurzer Ritt bei Sonnenuntergang ins Wüstencamp. Ein Karawanentrek ist eine Wanderreise: Die Kamele tragen das Lager, und Sie gehen neben ihnen. Unserer führt über rund 83 km zu Fuß an fünf Wandertagen vom Draa-Tal über den Abbes-Pass in den Erg Chegaga und endet in M'Hamid, mit Nächten in einem wandernden Biwak und ohne andere Gruppen. Er läuft von Oktober bis April und verlangt mittlere Fitness: Sie gehen den größten Teil jedes Tages im weichen Sand." },
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
-    title: "Kameltrekking in der Sahara: wie es wirklich ist (2026)",
+    title: "Kameltrekking in der Sahara: wie es wirklich ist (2027)",
     excerpt:
       "Die meisten «Kameltrekkings» in Marokko sind ein neunzigminütiger Ritt in die Dünen bei Sonnenuntergang. Eine echte Karawane ist etwas anderes: Sie gehen zu Fuß, die Kamele tragen das Lager, und Sie legen rund 17 km am Tag zurück. Hier ist der Unterschied — und die Tierschutzfrage, die niemand auf eine Buchungsseite schreibt.",
     heroImage: "/gallery/camel-caravan-dune-ridge-backlit.jpg",
@@ -3549,7 +3549,7 @@ Chefchaouen ist nicht der einzige Weg nach Norden. Die Alternative führt über 
     region: "sahara-south",
     readTime: 9,
     publishedAt: "2026-08-10",
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-30",
     tags: ["Kameltrekking Marokko", "Karawane Erg Chegaga", "Sahara zu Fuß", "Kamelwohl Marokko", "Wüste M'hamid"],
     seoTitle: "Kameltrekking in Marokko: wie ist es?",
     seoDescription:
@@ -3557,7 +3557,7 @@ Chefchaouen ist nicht der einzige Weg nach Norden. Die Alternative führt über 
     faq: [
       { q: "Reitet man auf einem mehrtägigen Trek die ganze Zeit?", a: "Nein, und wer das verspricht, beschreibt eine andere Reise. Bei einer Karawane tragen die Kamele das Lager — Zelte, Wasser, Essen, Küchenausrüstung — und die Gruppe geht daneben. Auf unserem [8-tägigen Chegaga-Trek](/de/tours/chegaga-camel-trek-8day) gehen Sie an sechs aufeinanderfolgenden Tagen fünf bis sieben Stunden täglich, rund 17 km. Kurze Ritte sind meist möglich, aber das Gehen ist die Reise. Der ein- bis zweistündige Ritt, den die meisten im Kopf haben, ist ein anderes Produkt und in unserer [3-tägigen Sahara-Tour](/de/tours/sahara-3day-marrakech) enthalten." },
       { q: "Wie weit läuft man tatsächlich?", a: "Unsere Route sind rund 83 km zu Fuß an fünf Trekkingtagen: Draa-Tal, Hamada du Draa, über den Abbes-Pass in den Erg Chegaga, dann Bougarne, Oued Naam und Ausstieg in M'hamid. Etwas weniger als 17 km am Tag. Das klingt wenig, bis man es im Sand macht — flaches Gelände, keine Höhe, aber die Wiederholung ist die Schwierigkeit, nicht ein einzelner Tag." },
-      { q: "Ist Kameltrekking in Marokko ethisch vertretbar?", a: "Das hängt vollständig vom Veranstalter ab, und die Sorge ist berechtigt. Marokko hat kein nationales Tierschutzgesetz, und PETA hat an touristischen Reitplätzen Kamele dokumentiert, die geschlagen, an sehr kurzen Stricken ohne Schatten angebunden und nach dem Ende ihrer Rentabilität als Schlachttiere verkauft wurden. Die Merkmale eines verantwortlichen Treks sind konkret: Tiere im Besitz der Nomadenfamilien, die mit ihnen arbeiten, statt einer Reitkonzession; Kamele, die Ausrüstung statt Menschen tragen; genug Tiere, damit keines überladen wird; Ruhe zwischen den Abreisen; weiche Kopfseile statt Nasenringen. Stellen Sie diese Fragen direkt — wer es richtig macht, antwortet ohne Zögern." },
+      { q: "Ist Kameltrekking in Marokko ethisch vertretbar?", a: "Das hängt vollständig vom Veranstalter ab, und die Sorge ist berechtigt. Wir haben kein marokkanisches Gesetz gefunden, das Arbeitstiere wie Kamele schützt, und PETA hat an touristischen Reitplätzen Kamele dokumentiert, die geschlagen, an sehr kurzen Stricken ohne Schatten angebunden und nach dem Ende ihrer Rentabilität als Schlachttiere verkauft wurden. Die Merkmale eines verantwortlichen Treks sind konkret: Tiere im Besitz der Nomadenfamilien, die mit ihnen arbeiten, statt einer Reitkonzession; Kamele, die Ausrüstung statt Menschen tragen; genug Tiere, damit keines überladen wird; Ruhe zwischen den Abreisen; weiche Kopfseile statt Nasenringen. Stellen Sie diese Fragen direkt — wer es richtig macht, antwortet ohne Zögern." },
       { q: "Wie fit muss man sein?", a: "Mäßig. Keine Höhe, kein technisches Gelände, also kein Bergtrekking — aber Sie gehen sechs Tage hintereinander fast einen ganzen Arbeitstag durch weichen Sand. Wer schon eine mehrtägige Wanderung gemacht hat, schafft das. Die echten Schwierigkeiten sind Hitze, Sonne und das Schlafen im Freien, nicht der Untergrund." },
       { q: "Wann ist die beste Zeit?", a: "Oktober bis April. Ab Mai werden die Mittagstemperaturen im Draa und um Chegaga gefährlich, und der Karawanenkalender ergibt keinen Sinn mehr. Der Winter ist das beste Fenster: klare, gut begehbare Tage — auch wenn die Nächte an den Gefrierpunkt reichen und ein richtiger Schlafsack wichtiger ist, als die meisten erwarten." },
       { q: "Wo schläft man?", a: "In einem mobilen Biwak, das die Karawane mitführt und jeden Abend aufbaut — kein festes Camp mit Restaurant. Das ist der Handel: keine Sanitäranlagen, kein Generator, keine anderen Gruppen und im Umkreis von rund 50 km um die Chegaga-Dünen kein künstliches Licht. Wer Dusche und Bett möchte, ist mit den festen Camps ab Merzouga besser bedient — die betreiben wir ebenfalls." }
@@ -3606,7 +3606,7 @@ und das gehört erklärt.
 
 Sie verdient eine klare Antwort statt eines beruhigenden Absatzes.
 
-Marokko hat **kein nationales Tierschutzgesetz**. PETAs Recherchen an
+Wir haben **kein marokkanisches Gesetz gefunden, das Arbeitstiere wie Kamele schützt**. Ein neues Gesetz vom August 2026 (Nr. 19.25) betrifft streunende Tiere. PETAs Recherchen an
 marokkanischen Touristenplätzen dokumentierten Kamele, die geschlagen, bei
 großer Hitze an wenige Handbreit kurzen Stricken ohne Schatten angebunden und
 nach dem Ende ihrer Rentabilität geschlachtet wurden — oft nach etwa fünf
@@ -5200,7 +5200,7 @@ geprüften einheimischen Bergführer geleitet.
     region: "atlas-mountains",
     readTime: 11,
     publishedAt: "2026-08-11",
-    updatedAt: "2026-08-11",
+    updatedAt: "2026-12-30",
     tags: [
       "Marokko mit Kindern",
       "Familienreise Marokko",
@@ -5218,7 +5218,7 @@ geprüften einheimischen Bergführer geleitet.
       },
       {
         q: "Gibt es in Marokko Kindersitze?",
-        a: "Das marokkanische Gesetz schreibt sie nicht vor, und Mietfahrzeuge haben selten einen, der wirklich passt. Wenn Ihr Kind einen braucht, bringen Sie den eigenen mit — es ist das einzige sperrige Gepäckstück, das sich wirklich lohnt. Sagen Sie uns bei der Buchung Alter und Sitztyp, dann prüfen wir, ob das Fahrzeug ihn ordentlich befestigen lässt.",
+        a: "Eine klare gesetzliche Pflicht haben wir nicht gefunden, Kinder unter 10 dürfen aber nicht vorne sitzen. Mietfahrzeuge haben selten einen, der wirklich passt. Wenn Ihr Kind einen braucht, bringen Sie den eigenen mit — es ist das einzige sperrige Gepäckstück, das sich wirklich lohnt. Sagen Sie uns bei der Buchung Alter und Sitztyp, dann prüfen wir, ob das Fahrzeug ihn ordentlich befestigen lässt.",
       },
       {
         q: "Wie lange hält ein Kind im 4x4 durch?",
@@ -5292,7 +5292,7 @@ drei Tage. Die Dünen sind es wert; die Fahrt dorthin in drei Tagen nicht.
 
 ## Kindersitze, klar gesagt
 
-Marokko schreibt Kindersitze gesetzlich nicht vor, und die meisten Fahrzeuge hier haben
+Eine klare gesetzliche Kindersitzpflicht haben wir für Marokko nicht gefunden, Kinder unter 10 dürfen aber nicht vorne sitzen. Die meisten Fahrzeuge hier haben
 keinen, der Ihrem Kind wirklich passt.
 
 Wenn Ihr Kind einen braucht: **von zu Hause mitbringen.** Er ist sperrig und lästig im
@@ -6066,9 +6066,9 @@ Was Sie danach auf eigene Faust bestellen sollten, steht im [Marokko-Küchenguid
     region: "root",
     readTime: 11,
     publishedAt: "2026-08-26",
-    updatedAt: "2026-08-26",
+    updatedAt: "2026-12-30",
     tags: ["Marokko Festivals", "Gnaoua Festival", "Rosenfest Marokko", "Moussem Imilchil", "Marokko Veranstaltungen"],
-    seoTitle: "Marokkos Feste Monat f\u00fcr Monat",
+    seoTitle: "Marokkos Feste 2027, Monat f\u00fcr Monat",
     seoDescription:
       "Monatsweiser \u00dcberblick der marokkanischen Feste: Gnaoua in Essaouira, die Rosenernte in Kelaat M'Gouna, das Moussem von Imilchil, Ramadan.",
     relatedTours: ["shared-essaouira-day-trip", "shared-merzouga-3day-marrakech", "atlas-mountains-3day-trek", "marrakech-medina-cultural-tour"],
@@ -6091,18 +6091,19 @@ hat.
 | --- | --- | --- |
 | Marrakesch-Marathon | Ende Januar | **Bestätigt**, weit im Voraus |
 | Mandelblüte, Anti-Atlas | Februar–März | Eine Saison, kein Datum |
-| Ramadan und Eid al-Fitr | Jedes Jahr ~11 Tage früher | Mondsichtung |
+| Ramadan und Eid al-Fitr | 2027: etwa 8. Februar – 9. März, Eid um den 10. März | Mondsichtung |
 | Rosenfest, Kelaat M'Gouna | Erste Maihälfte | Folgt der Ernte |
+| Eid al-Adha | 2027: um den 17. Mai | Mondsichtung |
 | Gnaoua, Essaouira | Ende Juni | **Bestätigt**: 24.–26. Juni 2027 |
+| Jazzablanca, Casablanca | Anfang Juli | **Bestätigt**: 1.–10. Juli 2027 |
 | Moussem von Imilchil | September | Lokal festgelegt, oft wenige Wochen |
 
 ## Januar — der Marathon und die klarste Luft des Jahres
 
-Der [Marrakesch-Marathon](/de/events/marrakech-international-marathon) ist der
-einzige wirklich feste Termin dieser Liste: Die 37. Ausgabe läuft am
+Der [Marrakesch-Marathon](/de/events/marrakech-international-marathon) ist einer der wenigen wirklich festen Termine dieser Liste: Die 37. Ausgabe läuft am
 **Sonntag, 31. Januar 2027**, weit im Voraus auf der Seite der Veranstalter
 angekündigt. Marathon und Halbmarathon durch die alten Stadtmauern, die
-Palmeraie und die Alleen von Gueliz, mit rund 15.000 Läuferinnen und Läufern.
+Palmeraie und die Alleen von Gueliz, mit rund 15.000 Läuferinnen und Läufern. Neu 2027: ein 5-km-Lauf für alle am Samstag, 30. Januar.
 
 Der Januar ist außerdem, unerwartet, einer der besten Monate hier. Die Luft ist
 klar, der Atlas liegt unter Schnee, und die Wüstentage sind angenehm, auch wenn
@@ -6148,6 +6149,10 @@ zwölf Monate** im Voraus ausgebucht sein. Deshalb ist ein
 [Tagesausflug ab Marrakesch](/de/tours/essaouira-gruppentagestour) oft der
 realistischere Weg.
 
+## Juli — Jazzablanca in Casablanca
+
+Casablancas großes Sommer-Musikfestival wird 2027 zwanzig Jahre alt. Die [Veranstalter](https://www.jazzablanca.com/) kündigen es für den **1. bis 10. Juli 2027** an. Es lässt sich leicht an den Anfang oder das Ende einer Reise legen, denn die meisten Langstreckenflüge landen in Casablanca.
+
 ## September — das Moussem von Imilchil
 
 Auf einer Hochebene um 2.200 m im Hohen Atlas ist es zuerst ein Vieh- und
@@ -6180,7 +6185,7 @@ Zeitfenster ist — den aktuellen Stand aller finden Sie auf unserer
     region: "root",
     readTime: 12,
     publishedAt: "2026-08-26",
-    updatedAt: "2026-08-26",
+    updatedAt: "2026-12-30",
     tags: ["Marokko Verkehr", "Marokko Zug", "ONCF", "Al Boraq", "Fortbewegung Marokko"],
     seoTitle: "Fortbewegung in Marokko",
     seoDescription:
@@ -6229,8 +6234,7 @@ zweiten Klasse, 129 bis 292 in der ersten. **Der Verkauf öffnet drei Monate
 vorher.** Die erste Klasse bietet ein klimatisiertes Sechs-Personen-Abteil, im
 Sommer den kleinen Aufpreis wert.
 
-Eine Verlängerung der Schnellfahrstrecke Richtung Marrakesch ist im Bau. Sie
-ist noch nicht in Betrieb.
+Eine Verlängerung der Schnellfahrstrecke Richtung Marrakesch ist im Bau. Sie ist noch nicht in Betrieb. Wegen der Bauarbeiten gelten seit dem 14. September 2026 neue Zugzeiten: Prüfen Sie Ihre Verbindung auf [oncf-voyages.ma](https://www.oncf-voyages.ma/) statt in einem älteren Reiseführer. In Casablanca und Marrakesch gibt es seit November 2025 wieder Uber für kurze Stadtfahrten.
 
 ## Wohin die Züge nicht fahren
 
@@ -7405,7 +7409,7 @@ Wenn Sie lieber von Marrakesch starten, deckt unsere [Königsstädte-Rundreise](
     region: "imperial-cities",
     readTime: 8,
     publishedAt: "2026-09-03",
-    updatedAt: "2026-09-03",
+    updatedAt: "2026-12-30",
     tags: ["Meknes", "Moulay Idriss", "Bab Mansour", "Königsstädte", "Kultur Marokko"],
     seoTitle: "Meknes & Moulay Idriss: was man sieht",
     seoDescription:
@@ -7415,7 +7419,7 @@ Wenn Sie lieber von Marrakesch starten, deckt unsere [Königsstädte-Rundreise](
       { q: "Wie lange braucht man in Meknes?", a: "Ein halber Tag deckt es ordentlich ab: Bab Mansour und der Place el-Hedim, die Kornspeicher von Heri es-Souani, das Mausoleum von Moulay Ismail und ein Gang durch die Medina. Neunzig Minuten — was die meisten Rundreisen einplanen — bringen Ihnen das Tor, ein Foto und den Rückweg zum Fahrzeug. Die Kornspeicher sind das, was man bei Eile auslässt, und das, woran man sich hinterher erinnert." },
       { q: "Dürfen Nicht-Muslime Moulay Idriss besuchen?", a: "Ja. Die Stadt steht seit Jahrzehnten allen Besuchern offen; Sie können durch die Straßen gehen, zu den Aussichtsterrassen hinaufsteigen und von oben auf das Heiligtum blicken. Nicht offen für Nicht-Muslime ist das Heiligtum selbst und das Mausoleum in seinem Inneren. Diese Grenze ist deutlich markiert und wird vor Ort beachtet — ein niedriger Holzbalken quer über der Gasse zeigt, wo Schluss ist." },
       { q: "Wie weit ist Moulay Idriss von Volubilis entfernt?", a: "Etwa fünf Kilometer — die weiße Stadt auf ihren zwei Hügeln ist von der römischen Anlage aus zu sehen, und die Fahrt dauert zehn Minuten. Volubilis, Moulay Idriss und Meknes werden meist als eine Runde besucht, und die Geografie macht es naheliegend: die römische Stadt, die heilige Stadt, teils aus ihren Steinen errichtet, und die Königsstadt, die tausend Jahre später kam — alles innerhalb von vierzig Minuten." },
-      { q: "Was ist Heri es-Souani, und lohnt der Eintritt?", a: "Die königlichen Kornspeicher: ein riesiges Gewölbelager, das Moulay Ismail in seiner Kasbah errichten ließ, um Getreide zu lagern und die Stadt und ihre Pferde durch eine Belagerung zu bringen. Der Eintritt liegt bei etwa 10 Dirham, nur bar, geöffnet ungefähr 9-12 und 15-18:30 Uhr. Es lohnt sich — der Maßstab ist der Punkt. Gewaltige Gewölbehallen mit Mauern dick genug, um das Getreide durch einen marokkanischen Sommer kühl zu halten, und ein teils eingestürztes Dach, was den Ort besser macht statt schlechter." },
+      { q: "Was ist Heri es-Souani, und lohnt der Eintritt?", a: "Die königlichen Kornspeicher: ein riesiges Gewölbelager, das Moulay Ismail in seiner Kasbah errichten ließ, um Getreide zu lagern und die Stadt und ihre Pferde durch eine Belagerung zu bringen. Die genannten Eintrittspreise reichen von 10 bis 70 Dirham, nehmen Sie Bargeld mit; geöffnet ungefähr 9-12 und 15-18:30 Uhr. Es lohnt sich — der Maßstab ist der Punkt. Gewaltige Gewölbehallen mit Mauern dick genug, um das Getreide durch einen marokkanischen Sommer kühl zu halten, und ein teils eingestürztes Dach, was den Ort besser macht statt schlechter." },
     ],
     content: `
 ## Die Stadt, die aufhörte, Hauptstadt zu sein
@@ -7438,7 +7442,7 @@ Der Place el-Hedim davor ist ein Platz mit Alltag, kleiner und ruhiger als der J
 
 Ein Teil des Dachs ist über die Jahrhunderte eingestürzt, sodass Licht in Bahnen zwischen die Bögen fällt, in Räume, die dunkel sein sollten. Das Ergebnis ist einer der fotogensten Innenräume Marokkos — und fast immer still.
 
-Eintritt etwa 10 Dirham, nur bar. Öffnungszeiten grob 9 bis 12 Uhr und 15 bis 18:30 Uhr — die Mittagsschließung überrascht viele und ist der häufigste Grund, warum Besucher den Ort verpassen.
+Die zuletzt genannten Eintrittspreise gehen weit auseinander, von 10 bis 70 Dirham: Fragen Sie am Eingang und halten Sie Bargeld bereit. Öffnungszeiten grob 9 bis 12 Uhr und 15 bis 18:30 Uhr — die Mittagsschließung überrascht viele und ist der häufigste Grund, warum Besucher den Ort verpassen.
 
 Nebenan liegen die Ruinen der königlichen Stallungen, gebaut für eine Kavallerie, die nach Tausenden zählte.
 
@@ -7830,9 +7834,9 @@ Züge, Busse und private Transfers nach Strecke.
     category: "culture",
     readTime: 8,
     publishedAt: "2026-09-07",
-    updatedAt: "2026-09-07",
+    updatedAt: "2026-12-30",
     tags: ["Casablanca", "Hassan-II.-Moschee", "Ankunft Marokko", "Art déco", "Städte Marokko"],
-    seoTitle: "Casablanca Reiseführer 2026",
+    seoTitle: "Casablanca Reiseführer 2027",
     seoDescription:
       "Was Sie in Casablanca sehen: die Hassan-II.-Moschee, Eintritt und Führungszeiten, das Habous-Viertel — und ob die Stadt einen Tag wert ist.",
     relatedTours: ["casablanca-fes-sahara-marrakech-5day", "marrakech-imperial-cities-5day"],
@@ -7878,15 +7882,13 @@ Einfach hineingehen ist nicht möglich.
 
   Ausländische Erwachsene    140 MAD
   Studierende mit Ausweis     70 MAD
-  Kinder über 6 Jahre         30 MAD
-  Kinder unter 6 Jahren       frei
+  Kinder über 4 Jahre         30 MAD
+  Kinder unter 4 Jahren       frei
   Museum (separat)            30 MAD
 
-Führungen finden **Samstag bis Donnerstag um 9, 10, 11, 12, 15 und 16 Uhr**
-statt. **Freitags** reduziert sich das auf 9, 10, 15 und 16 Uhr, wobei die
+Laut dem [Zeitplan der Moschee-Stiftung](https://www.fmh2.ma/), geprüft im Dezember 2026, finden Führungen **Samstag bis Donnerstag um 8, 9, 10, 11 und 14 Uhr** statt. **Freitags** reduziert sich das auf 8, 9, 10 und 14 Uhr, wobei die
 Vormittagsführungen häufig ausfallen — wenn Freitag Ihr einziger Tag ist,
-planen Sie den Nachmittag ein. Im **Ramadan** sind Besuche nur vormittags
-möglich, etwa zwischen 9 und 11 Uhr.
+planen Sie den Nachmittag ein. Im **Ramadan** gelten andere Zeiten: Prüfen Sie sie vor dem Besuch. Ältere Reiseführer nennen Zeiten eine Stunde später, aus der Zeit vor Marokkos Rückkehr zur GMT im September 2026.
 
 Die Innenführung dauert rund 45 Minuten. Rechnen Sie insgesamt mit 1,5 bis 2,5
 Stunden inklusive Schlange, Sicherheitskontrolle und Zeit draußen: Außenbau und
@@ -7986,9 +7988,9 @@ Sie starten in Marrakesch? Die [5-tägige Königsstädte-Tour](/de/tours/koenigs
     category: "culture",
     readTime: 8,
     publishedAt: "2026-09-07",
-    updatedAt: "2026-09-07",
+    updatedAt: "2026-12-30",
     tags: ["Essaouira", "Mogador", "Atlantikküste", "UNESCO Marokko", "Kitesurfen Marokko", "Gnaoua-Festival"],
-    seoTitle: "Essaouira Reiseführer 2026",
+    seoTitle: "Essaouira Reiseführer 2027",
     seoDescription:
       "Medina, Wälle und Hafen von Essaouira, der Wind, der die Stadt prägt, die beste Reisezeit — und ob ein Tagesausflug reicht.",
     relatedTours: ["shared-essaouira-day-trip", "agadir-to-essaouira-day-trip"],
@@ -8032,8 +8034,7 @@ Die Seemauer entlang des nördlichen Medinarands, besetzt mit Bronzekanonen, die
 noch immer auf den Atlantik zeigen.
 
 Das ist das Postkartenmotiv, und es verdient das: Wellen, die unten gegen die
-Wälle schlagen, salzgrüne Rohre und die Purpurinseln draußen. Der Eintritt
-kostet etwa **10 MAD**, geöffnet ungefähr **9:00 bis 17:30 Uhr**. Kommen Sie am
+Wälle schlagen, salzgrüne Rohre und die Purpurinseln draußen. Der Zugang zu diesem Wall ist **kostenlos**. Die Skala du Port, der befestigte Turm am Hafen, ist eine eigene Sehenswürdigkeit und kostet für ausländische Erwachsene rund **60 MAD**. Kommen Sie am
 späten Nachmittag — das Licht steigt vom Wasser auf und die ganze Mauer wird
 golden.
 
@@ -8073,8 +8074,7 @@ August in Sahara-Kleidung an und kaufen am ersten Abend einen Pullover.
 ## Das Gnaoua-Festival
 
 Essaouiras zweite Identität ist musikalisch. Das **Gnaoua and World Music
-Festival** füllt die Stadt jeden Juni vier Tage lang — **25. bis 27. Juni
-2026**, die 27. Ausgabe — mit Gnaoua-Maâlems neben Jazz-, Funk- und
+Festival** füllt die Stadt jeden Juni drei Tage lang — **24. bis 26. Juni 2027**, die 28. Ausgabe — mit Gnaoua-Maâlems neben Jazz-, Funk- und
 Weltmusikern auf offenen Bühnen.
 
 Es ist sehr gut, und die Stadt ist restlos voll. 2026 waren die Bühnen kostenpflichtig (die Hauptbühne kostete 400–600 MAD pro Abend). Wer dabei
@@ -9426,7 +9426,7 @@ Für eine längere Reise durch das Land siehe, [wie viele Tage Sie in Marokko br
     region: "root",
     readTime: 6,
     publishedAt: "2026-11-15",
-    updatedAt: "2026-11-15",
+    updatedAt: "2026-12-30",
     tags: ["Geld in Marokko", "marokkanischer Dirham", "Trinkgeld in Marokko", "Geldautomaten Marokko", "Marokko Reisetipps"],
     seoTitle: "Geld in Marokko: Bargeld und Trinkgeld",
     seoDescription: "Der Dirham bleibt in Marokko, in den Souks zählt Bargeld, Trinkgeld ist freiwillig: Geld mitbringen, abheben, ausgeben und zurücktauschen, Regeln 2026.",
@@ -9455,7 +9455,7 @@ Ausländische Banknoten dürfen frei nach Marokko eingeführt werden. Ist Ihr Ba
 
 ## Dirham besorgen
 
-- **Geldautomaten** sind am einfachsten. Ihre Bank kann Gebühren für Abhebungen im Ausland verlangen, und der Automat kann eigene Gebühren aufschlagen: Erkundigen Sie sich vor der Reise und heben Sie lieber seltener größere Beträge ab als jeden Tag ein wenig.
+- **Geldautomaten** sind am einfachsten. Ihre Bank kann Gebühren für Abhebungen im Ausland verlangen, und die meisten Automaten schlagen eigene Gebühren auf, nach aktuellen Berichten rund 35 MAD pro Abhebung, bei einem üblichen Limit von etwa 2.000 MAD. Erkundigen Sie sich vor der Reise und heben Sie lieber seltener größere Beträge ab als jeden Tag ein wenig.
 - **Wählen Sie Dirham.** Manche Automaten und Kartenterminals bieten an, in Euro statt in Dirham abzurechnen. Lehnen Sie ab: Dann wird zu einem Kurs umgerechnet, den die Bank des Geräts festlegt, und der ist oft schlechter als der Ihrer eigenen Bank.
 - **Banken und Wechselstuben** tauschen ausländische Banknoten in Dirham. Heben Sie den Beleg auf, den Sie bekommen, den *bordereau de change*: Sie brauchen ihn, um Dirham bei der Abreise zurückzutauschen.
 

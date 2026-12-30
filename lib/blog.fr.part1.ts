@@ -12,9 +12,9 @@ export const BLOG_POSTS_PART1: BlogPost[] = [
     region: "root",
     readTime: 12,
     publishedAt: "2025-01-01",
-    updatedAt: "2026-07-15",
+    updatedAt: "2026-12-30",
     tags: ["Maroc", "voyage d'aventure", "guide du Maroc", "voyager au Maroc", "tourisme au Maroc"],
-    seoTitle: "Guide du voyage d'aventure au Maroc 2026",
+    seoTitle: "Guide du voyage d'aventure au Maroc 2027",
     seoDescription:
       "Votre guide complet du voyage d'aventure au Maroc — Atlas, désert du Sahara, villes impériales, côte atlantique et régions du sud.",
     relatedTours: ["toubkal-summit-2day-marrakech", "sahara-3day-marrakech", "marrakech-medina-cultural-tour"],
@@ -97,7 +97,7 @@ Les deux saisons intermédiaires — **avril–mai** et **septembre–octobre** 
 
 ## L'essentiel pratique
 
-**Visa :** les citoyens de l'UE, du Royaume-Uni, des États-Unis, du Canada, de l'Australie, du Japon et de la plupart des pays occidentaux n'ont pas besoin de visa pour des séjours de moins de 90 jours. Votre passeport doit rester valide au moins 6 mois après vos dates de voyage.
+**Visa :** les citoyens de l'UE, du Royaume-Uni, des États-Unis, du Canada, de l'Australie, du Japon et de la plupart des pays occidentaux n'ont pas besoin de visa pour des séjours de moins de 90 jours. La validité exigée du passeport dépend de votre nationalité : 3 mois après l'arrivée pour les Britanniques, 6 mois à l'entrée pour les Américains, 6 mois après le départ pour les Canadiens. Vérifiez la page de votre gouvernement ; six mois après le voyage couvrent tous ces cas.
 
 **Monnaie :** le dirham marocain (MAD). Non librement convertible — changez à l'arrivée ou aux distributeurs des grandes villes. Les cartes sont acceptées dans les riads et restaurants ; les espèces sont indispensables dans les souks, les villages, et partout hors des villes.
 
@@ -343,9 +343,9 @@ Le retour en chameau au lever du soleil est plus court et généralement effectu
     category: "tips",
     readTime: 6,
     publishedAt: "2025-02-14",
-    updatedAt: "2026-07-15",
+    updatedAt: "2026-12-30",
     tags: ["conseils voyage Maroc", "meilleure période pour visiter", "météo", "saisons"],
-    seoTitle: "Quand visiter le Maroc en 2026",
+    seoTitle: "Quand visiter le Maroc en 2027",
     seoDescription:
       "Quelle est la meilleure période pour visiter le Maroc ? Un guide pratique mois par mois établi par des guides locaux — pour la randonnée.",
     relatedTours: ["toubkal-summit-trek-4day", "sahara-3day-marrakech", "marrakech-medina-cultural-tour"],
@@ -409,7 +409,7 @@ Nos mois préférés pour presque tout. L'affluence estivale se dissipe, la chal
 
 ## Qu'en est-il du Ramadan ?
 
-Le Ramadan se déplace dans le calendrier d'environ dix jours chaque année, car il suit le calendrier lunaire islamique plutôt que le calendrier grégorien, il vaut donc mieux vérifier les dates précises pour votre année de voyage plutôt que de faire des suppositions. Il change le rythme du Maroc mais pas sa beauté. De nombreux restaurants restent ouverts pour les visiteurs non musulmans pendant la journée. Les soirées après l'Iftar (rupture du jeûne) sont festives et pleines d'ambiance. Nous continuons de proposer des circuits tout au long du Ramadan ; certains sites culturels ont des horaires réduits. Un détail utile pour la planification : comme le Ramadan avance chaque année, il devrait tomber en février pendant les prochaines années, ce qui le fera chevaucher avec la saison de floraison des amandiers de l'Anti-Atlas mentionnée plus haut certaines années — cela vaut la peine de vérifier les deux calendriers ensemble si cette combinaison compte pour votre voyage. Pour un tableau complet de ce qui change au jour le jour, voir [Visiter le Maroc pendant le Ramadan](/fr/blog/visiting-morocco-during-ramadan).
+Le Ramadan se déplace dans le calendrier d'environ dix jours chaque année, car il suit le calendrier lunaire islamique plutôt que le calendrier grégorien, il vaut donc mieux vérifier les dates précises pour votre année de voyage plutôt que de faire des suppositions. Il change le rythme du Maroc mais pas sa beauté. De nombreux restaurants restent ouverts pour les visiteurs non musulmans pendant la journée. Les soirées après l'Iftar (rupture du jeûne) sont festives et pleines d'ambiance. Nous continuons de proposer des circuits tout au long du Ramadan ; certains sites culturels ont des horaires réduits. Un détail utile pour la planification : comme le Ramadan avance chaque année, il est attendu vers le 8 février – 9 mars en 2027 et dès la fin janvier en 2028, ce qui le fera chevaucher avec la saison de floraison des amandiers de l'Anti-Atlas mentionnée plus haut certaines années — cela vaut la peine de vérifier les deux calendriers ensemble si cette combinaison compte pour votre voyage. Pour un tableau complet de ce qui change au jour le jour, voir [Visiter le Maroc pendant le Ramadan](/fr/blog/visiting-morocco-during-ramadan).
 
 ## L'essentiel à retenir
 
@@ -691,9 +691,9 @@ Essaouira est surnommée « la ville venteuse d'Afrique », et pour de bonnes ra
     category: "culture",
     readTime: 7,
     publishedAt: "2025-07-15",
-    updatedAt: "2026-12-24",
+    updatedAt: "2026-12-30",
     tags: ["Chefchaouen", "ville bleue", "Rif", "médina marocaine", "nord du Maroc"],
-    seoTitle: "Guide de voyage Chefchaouen 2026",
+    seoTitle: "Guide de voyage Chefchaouen 2027",
     seoDescription:
       "Votre guide complet de Chefchaouen — pourquoi elle est bleue, que voir, où loger, comment s'y rendre.",
     relatedTours: ["marrakech-to-chefchaouen-4day", "agadir-to-chefchaouen-5day"],
@@ -729,7 +729,7 @@ Il n'y a pas de train pour Chefchaouen. La gare la plus proche est à Fès.
 ## La médina : que voir
 
 ### La place Uta el-Hammam
-Le cœur de Chefchaouen — une vaste place centrée sur une fontaine, entourée de terrasses de café. La kasbah du XVe siècle du côté nord de la place abrite un petit musée ethnographique et une belle cour-jardin. Vaut les 10 MAD d'entrée.
+Le cœur de Chefchaouen — une vaste place centrée sur une fontaine, entourée de terrasses de café. La kasbah du XVe siècle du côté nord de la place abrite un petit musée ethnographique et une belle cour-jardin. L'entrée coûte environ 80 MAD pour un adulte étranger (certains guides récents indiquent encore 60).
 
 ### Les ruelles bleues
 Aucune carte n'est nécessaire. Se perdre véritablement dans la médina, c'est tout l'intérêt. Les rues les plus photogéniques se trouvent dans la médina haute, au-dessus de la place principale — en particulier le secteur de la rue Sidi Abdelhamid, où pots bleus empilés et tissus drapés créent des compositions d'un parfait pittoresque.
@@ -876,7 +876,7 @@ Toutes les dégustations, le cours et le déjeuner sont inclus, et toute la mati
     category: "trekking",
     readTime: 5,
     publishedAt: "2025-09-10",
-    updatedAt: "2026-07-15",
+    updatedAt: "2026-12-30",
     tags: ["vallée de l'Ourika", "excursion depuis Marrakech", "Haut Atlas", "villages berbères", "randonnée"],
     seoTitle: "Vallée de l'Ourika depuis Marrakech",
     seoDescription:
@@ -939,7 +939,7 @@ Ouzoud existe aussi en [excursion partagée](/fr/tours/excursion-partagee-cascad
 
 **Juillet–août :** populaire auprès des familles marocaines fuyant la chaleur de Marrakech. Le fond de la vallée se remplit le week-end, mais le sentier des cascades reste toujours praticable.
 
-**Évitez novembre–mars** après de fortes pluies — les crues éclair dans la vallée sont un risque réel, et ce n'est pas un avertissement théorique. Setti Fatma se trouve dans une gorge étroite qui canalise rapidement les précipitations de l'Atlas, et le village a été reconstruit plus d'une fois pour cette raison : une crue sévère en 1995 a causé des dégâts majeurs, et des inondations éclair ont de nouveau frappé la vallée en août 2025, emportant cafés et mobilier en bordure de rivière avec peu de préavis. Une pluie soudaine et intense dans les montagnes en amont est le déclencheur, ce qui explique pourquoi cela peut survenir même par une journée claire dans la vallée elle-même. Vérifiez les conditions avant de visiter après de fortes pluies récentes, pas seulement au cœur de l'hiver.
+**Évitez novembre–mars** après de fortes pluies — les crues éclair dans la vallée sont un risque réel, et ce n'est pas un avertissement théorique. Setti Fatma se trouve dans une gorge étroite qui canalise rapidement les précipitations de l'Atlas, et le village a été reconstruit plus d'une fois pour cette raison : une crue sévère en 1995 a causé des dégâts majeurs, et des inondations éclair ont de nouveau frappé la vallée en août 2025, emportant cafés et mobilier en bordure de rivière avec peu de préavis. Le 2 octobre 2026, des crues ont laissé boue et rochers sur la route de Setti Fatma ; la circulation est revenue à la normale à partir du 13 octobre. Une pluie soudaine et intense dans les montagnes en amont est le déclencheur, ce qui explique pourquoi cela peut survenir même par une journée claire dans la vallée elle-même. Vérifiez les conditions avant de visiter après de fortes pluies récentes, pas seulement au cœur de l'hiver.
 
 ## Conseils pratiques
 
@@ -1036,7 +1036,7 @@ Si Agafay vous donne envie d'aller plus loin, le Haut Atlas offre encore plus. O
   {
     slug: "marrakech-medina-complete-guide",
     region: "imperial-cities",
-    answer: { text: "Vous pouvez explorer la médina de Marrakech seul, et lors d'une deuxième visite, c'est ce qu'il faut faire. La première fois, un guide change ce que vous voyez : les souks sont organisés par métier, beaucoup de portes donnent sur des ateliers où l'on peut entrer, et les bâtiments qui comptent ressemblent à des murs aveugles depuis la ruelle. Si vous en voulez un, réservez un guide agréé par votre riad ou une agence, jamais quelqu'un qui vous aborde dans la rue ; notre visite privée de quatre heures coûte 41 € par personne à deux. Partez avant 9 h, quand la médina est calme, et comptez 8 à 12 km de marche sur une journée. Les incontournables : Jemaa el-Fna, les souks, le palais de la Bahia (100 dirhams) et les tombeaux saadiens (100 MAD). La médersa Ben Youssef coûte environ 70 MAD." },
+    answer: { text: "Vous pouvez explorer la médina de Marrakech seul, et lors d'une deuxième visite, c'est ce qu'il faut faire. La première fois, un guide change ce que vous voyez : les souks sont organisés par métier, beaucoup de portes donnent sur des ateliers où l'on peut entrer, et les bâtiments qui comptent ressemblent à des murs aveugles depuis la ruelle. Si vous en voulez un, réservez un guide agréé par votre riad ou une agence, jamais quelqu'un qui vous aborde dans la rue ; notre visite privée de quatre heures coûte 41 € par personne à deux. Partez avant 9 h, quand la médina est calme, et comptez 8 à 12 km de marche sur une journée. Les incontournables : Jemaa el-Fna, les souks, le palais de la Bahia (100 dirhams) et les tombeaux saadiens (100 MAD). La médersa Ben Youssef coûte 50 MAD." },
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
     title: "La médina de Marrakech : le guide complet de l'initié",
     excerpt:
@@ -1046,9 +1046,9 @@ Si Agafay vous donne envie d'aller plus loin, le Haut Atlas offre encore plus. O
     category: "culture",
     readTime: 9,
     publishedAt: "2025-11-10",
-    updatedAt: "2026-12-09",
+    updatedAt: "2026-12-30",
     tags: ["Marrakech", "médina", "Djemaa el-Fna", "souks", "guide de la ville marocaine"],
-    seoTitle: "Guide de la médina de Marrakech 2026",
+    seoTitle: "Guide de la médina de Marrakech 2027",
     seoDescription:
       "Le guide de la médina de Marrakech : souks, palais, hammams, gastronomie, et comment s'y retrouver sans être submergé.",
     relatedTours: ["marrakech-medina-cultural-tour"],
@@ -1096,7 +1096,7 @@ Les souks (marchés) occupent la moitié nord de la médina, à peu près entre 
 
 ## La mosquée et la médersa Ben Youssef
 
-La médersa Ben Youssef (collège islamique, XIVe siècle, reconstruit au XVIe siècle) est le plus bel exemple d'architecture hispano-mauresque à Marrakech. La cour centrale, avec son stuc sculpté, ses boiseries de cèdre et son zellige s'élevant sur trois étages, est l'un des intérieurs les plus beaux d'Afrique du Nord. Entrée environ 70 MAD. Les non-musulmans ne peuvent pas entrer dans la mosquée mais la médersa est ouverte à tous.
+La médersa Ben Youssef (collège islamique, XIVe siècle, reconstruit au XVIe siècle) est le plus bel exemple d'architecture hispano-mauresque à Marrakech. La cour centrale, avec son stuc sculpté, ses boiseries de cèdre et son zellige s'élevant sur trois étages, est l'un des intérieurs les plus beaux d'Afrique du Nord. L'entrée coûte 50 MAD pour un adulte étranger. Les non-musulmans ne peuvent pas entrer dans la mosquée mais la médersa est ouverte à tous.
 
 ## Les hammams
 
@@ -1137,9 +1137,9 @@ Vous prévoyez plusieurs jours en ville ? Notre [programme de 3 jours à Marrake
     category: "tips",
     readTime: 7,
     publishedAt: "2025-11-25",
-    updatedAt: "2026-07-15",
+    updatedAt: "2026-12-30",
     tags: ["Taghazout", "surf au Maroc", "Agadir", "surfer au Maroc", "côte atlantique"],
-    seoTitle: "Guide du surf à Taghazout 2026",
+    seoTitle: "Guide du surf à Taghazout 2027",
     seoDescription:
       "Le guide complet du surf à Taghazout, au Maroc — meilleurs spots, écoles de surf, quand y aller, où loger.",
     relatedTours: ["agadir-surf-lesson", "paradise-valley-agadir"],
@@ -1148,7 +1148,7 @@ Vous prévoyez plusieurs jours en ville ? Notre [programme de 3 jours à Marrake
 
 À vingt kilomètres au nord d'Agadir sur la côte atlantique marocaine, Taghazout est passée d'un petit village de pêcheurs à l'une des destinations de surf les plus visitées au monde. Les raisons sont simples : une houle constante toute l'année venue de l'Atlantique Nord, une eau chaude comparée à l'Europe (18–23 °C), un hébergement et une nourriture bon marché, et une variété stupéfiante de spots sur seulement 15 km de côte.
 
-C'est aussi, pour le moment, encore un vrai village. Les maisons blanchies à la chaux, les bateaux de pêche tirés sur la plage, la musique gnawa le soir — Taghazout s'est considérablement commercialisée mais n'a pas encore perdu son caractère. Visitez avant 2027, date à laquelle le nouveau complexe touristique au nord du village doit ouvrir.
+C'est aussi, pour le moment, encore un vrai village. Les maisons blanchies à la chaux, les bateaux de pêche tirés sur la plage, la musique gnawa le soir — Taghazout s'est considérablement commercialisée mais n'a pas encore perdu son caractère.
 
 ## D'un village de pêcheurs à une capitale du surf
 
@@ -1171,7 +1171,7 @@ Un droit au nord d'Anchor Point. Moins régulier mais exceptionnel quand ça mar
 Une longue plage en croissant à 3 km au sud de Taghazout. Beach break plus doux, idéal pour débutants et intermédiaires, et nettement moins fréquenté que Hash Point. Bon pour le longboard les jours de petites vagues.
 
 **Killer Point**
-Un droit à Imsouane, à 60 km au nord de Taghazout — techniquement une excursion d'une journée mais qui mérite d'être incluse. Avec une bonne houle, elle produit des vagues jusqu'à 500 mètres. L'une des vagues surfables les plus longues d'Afrique.
+Une droite de pointe juste au nord de Taghazout, l'une des vagues les plus régulières du secteur. Pour surfeurs confirmés. (Imsouane, à environ une heure de route plus au nord, est un autre village, avec sa propre longue vague de baie.)
 
 ## Quand y aller
 
@@ -1208,11 +1208,11 @@ Taghazout n'est pas réservée qu'aux surfeurs. Les partenaires et compagnons no
 - **Yoga** — plusieurs studios proposent des cours quotidiens. Les retraites surf-yoga sont courantes.
 - **Visites de coopératives d'argan** — la région du Souss est l'unique source mondiale d'huile d'argan. Les coopératives féminines près de Taghazout proposent des visites et des prix d'achat direct.
 - **Excursions à Agadir** — la ville moderne reconstruite (une grande partie de l'ancienne Agadir a été détruite lors du séisme de 1960) possède un bon souk, une marina, et la meilleure promenade de plage du Maroc.
-- **La Vallée du Paradis** — à 35 km au sud, l'un des plus beaux sites naturels du Maroc.
+- **La Vallée du Paradis** — dans l'arrière-pays, dans les collines derrière Agadir et Taghazout, l'un des plus beaux sites naturels du Maroc.
 
 ## Notes pratiques
 
-- **Pour y aller :** 25 minutes en taxi depuis l'aéroport d'Agadir Al Massira. Taxis depuis la station de l'aéroport : 100 à 150 MAD jusqu'à Taghazout. De nombreux camps de surf proposent une prise en charge à l'aéroport.
+- **Pour y aller :** environ 45 km depuis l'aéroport d'Agadir Al Massira, soit 40 à 50 minutes en taxi. Le tarif officiel de l'aéroport serait de 300 MAD par voiture : fixez-le avant de monter. De nombreux camps de surf proposent une prise en charge à l'aéroport.
 - **Pour manger :** tajines de poisson frais, pêche du jour grillée, plateaux de petit-déjeuner marocain. Le Café Aftas sur la plage principale est un favori fiable. Prévoyez 60 à 120 MAD par repas.
 - **Respectez la file d'attente dans l'eau (line-up) :** l'étiquette du surf s'applique. Les surfeurs marocains locaux qui ont grandi sur ces spots méritent la priorité. Soyez amical, patient et respectueux. La communauté du surf ici accueille bien les visiteurs qui font preuve de la même courtoisie.
     `,
@@ -1230,9 +1230,9 @@ Taghazout n'est pas réservée qu'aux surfeurs. Les partenaires et compagnons no
     category: "trekking",
     readTime: 8,
     publishedAt: "2025-12-01",
-    updatedAt: "2026-07-15",
+    updatedAt: "2026-12-30",
     tags: ["Anti-Atlas", "Tafraoute", "randonnée au Maroc", "Agadir", "hors des sentiers battus"],
-    seoTitle: "Guide de randonnée dans l'Anti-Atlas 2026",
+    seoTitle: "Guide de randonnée dans l'Anti-Atlas 2027",
     seoDescription:
       "Votre guide de la randonnée dans l'Anti-Atlas marocain — Tafraoute, la vallée des Ameln, les rochers peints, la floraison des amandiers.",
     relatedTours: ["anti-atlas-trekking-agadir", "mgoun-massif-trek"],
@@ -1276,7 +1276,7 @@ Une formation rocheuse naturelle à 3 km de Tafraoute qui, sous le bon angle, re
 
 Les amandiers de l'Anti-Atlas fleurissent en février — généralement dans les deux dernières semaines, bien que cela varie selon la température. Lorsque les vergers sont en fleur, la vallée des Ameln se pare de blanc et de rose contre le granit rosé. C'est l'un des événements naturels les plus beaux du Maroc, et l'un des moins visités.
 
-Le Festival des Amandiers de Tafraoute (généralement mi-février) célèbre la floraison avec musique, gastronomie, et événements culturels au centre-ville. Cela vaut la peine de planifier un voyage autour de cette date.
+Le Festival des Amandiers de Tafraoute célèbre la floraison avec musique, gastronomie, et événements culturels au centre-ville. Sa date change chaque année : la dernière édition a eu lieu en avril 2026, après la floraison, et celle de 2027 n'est pas encore annoncée. Pour les fleurs elles-mêmes, visez début février à début mars.
 
 ## Faune
 
@@ -1412,7 +1412,7 @@ Quelle que soit votre arrivée, accordez deux journées pleines à la médina. U
   {
     slug: "is-morocco-safe-tourist-guide",
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
-    title: "Le Maroc est-il sûr pour les touristes ? Un guide honnête (2025)",
+    title: "Le Maroc est-il sûr pour les touristes ? Un guide honnête (2027)",
     excerpt:
       "Le Maroc est largement sûr pour les touristes — mais il est utile de savoir ce qui est réel et ce qui relève de la mise en scène. Un guide berbère agréé vous donne le tableau sans fard : où sont les vrais risques, où ils ne sont pas, et comment éviter chaque arnaque qui cible les visiteurs de première fois.",
     heroImage:
@@ -1421,7 +1421,7 @@ Quelle que soit votre arrivée, accordez deux journées pleines à la médina. U
     region: "root",
     readTime: 11,
     publishedAt: "2025-03-10",
-    updatedAt: "2026-07-15",
+    updatedAt: "2026-12-30",
     tags: ["sécurité au Maroc", "arnaques au Maroc", "le Maroc est-il sûr", "conseils voyage Maroc", "le Maroc pour les touristes", "sécurité à Marrakech"],
     seoTitle: "Le Maroc est-il sûr pour les touristes ?",
     seoDescription:
@@ -1436,7 +1436,7 @@ Nous organisons des circuits au Maroc chaque semaine. Voici ce que nous disons �
 
 ## Le tableau honnête sur la criminalité
 
-Le taux de criminalité violente au Maroc est faible. Les agressions, les violences physiques et les vols avec violence sont rares et ne font pas partie de l'expérience touristique. Le Département d'État américain classe le Maroc au niveau 1 (« exercer des précautions normales ») — la même note que la France et le Japon. Le Foreign Office britannique déclare que le Maroc est « globalement sûr pour la plupart des visiteurs ».
+Le taux de criminalité violente au Maroc est faible. Les agressions, les violences physiques et les vols avec violence sont rares et ne font pas partie de l'expérience touristique. Les avis officiels sont plus prudents que la plupart des blogs. Le [Département d'État américain](https://travel.state.gov/en/international-travel/travel-advisories/morocco.html) classe le Maroc au niveau 2 sur 4, « vigilance accrue », en raison du terrorisme, et a confirmé ce niveau le 4 septembre 2026. Le [Foreign Office britannique](https://www.gov.uk/foreign-travel-advice/morocco) met en garde contre la petite délinquance dans les médinas, une criminalité violente occasionnelle, les faux guides et le risque terroriste. Lisez la page de votre propre gouvernement avant de réserver.
 
 Ce que le Maroc possède, c'est une **économie persistante de petites arnaques** concentrée dans une poignée de zones touristiques — principalement les médinas de Marrakech et de Fès, et dans une moindre mesure Chefchaouen. Les arnaques sont non violentes mais bien réelles, elles ciblent spécifiquement les visiteurs de première fois, et elles peuvent véritablement gâcher une journée.
 
@@ -1494,7 +1494,7 @@ Marcher seule dans la médina la nuit — en particulier à Marrakech après 22h
 
 ## Les zones frontalières et le Sahara
 
-Les frontières avec l'Algérie et le Sahara occidental sont interdites aux touristes. Le sud du Maroc (Ouarzazate, Zagora, Merzouga) est parfaitement sûr et compte parmi les régions les plus extraordinaires du pays à visiter. Les itinéraires sahariens vers l'Erg Chebbi près de Merzouga figurent parmi les expériences touristiques les mieux gérées du Maroc.
+La frontière terrestre avec l'Algérie est fermée, et tenter de la franchir est illégal. Le Sahara occidental est un territoire disputé, avec ses propres conseils aux voyageurs : consultez la page de votre gouvernement avant de descendre aussi loin. Le sud du Maroc (Ouarzazate, Zagora, Merzouga) est parfaitement sûr et compte parmi les régions les plus extraordinaires du pays à visiter. Les itinéraires sahariens vers l'Erg Chebbi près de Merzouga figurent parmi les expériences touristiques les mieux gérées du Maroc.
 
 Évitez l'extrême coin sud-est près de la frontière algérienne (à peu près à l'est de Figuig). Au-delà, le sud est ouvert.
 
@@ -1914,7 +1914,7 @@ Si vous voulez discuter de l'itinéraire adapté à votre forme physique et à v
     region: "atlas-mountains",
     readTime: 9,
     publishedAt: "2026-07-15",
-    updatedAt: "2026-12-07",
+    updatedAt: "2026-12-30",
     tags: ["Toubkal en hiver", "trekking hivernal", "crampons", "piolet", "Haut Atlas", "Maroc en hiver"],
     seoTitle: "Le Toubkal en hiver, mois par mois",
     seoDescription:
@@ -2006,6 +2006,8 @@ Maximale moyenne de la journée et minimale moyenne de la nuit pour chaque mois 
 C'est la partie qui compte. Au-dessus du refuge, l'itinéraire gravit une large pente d'éboulis qui, sous la neige, devient une pente ferme et uniforme. Ce n'est pas assez raide pour qu'on parle d'escalade. C'est absolument assez raide pour qu'une glissade incontrôlée vous emporte loin dans les rochers.
 
 Ce seul fait explique pourquoi un piolet n'est pas facultatif. Le piolet est ce qui arrête la glissade.
+
+L'année écoulée montre pourquoi nous insistons. Le 18 janvier 2026, une avalanche au Toubkal a tué trois personnes, deux randonneurs marocains et un guide local. Le 14 novembre 2026, un randonneur de 25 ans est mort après une chute sur la glace, environ 300 m sous le sommet. Renseignez-vous sur la neige la veille, et faites demi-tour si votre guide le dit.
 
 ### Crampons et piolet
 Les deux sont requis en hiver. Ils ne sont pas inclus dans nos treks : ils se louent à Imlil. Si vous n'en avez jamais utilisé, c'est normal et attendu. Ce qui n'est pas normal, c'est d'arriver sans avoir accepté qu'il faudra apprendre.

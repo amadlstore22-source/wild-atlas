@@ -92,9 +92,9 @@ export const BLOG_POSTS: BlogPost[] = [
     region: "root",
     readTime: 12,
     publishedAt: "2025-01-01",
-    updatedAt: "2026-07-30",
+    updatedAt: "2026-12-30",
     tags: ["Morocco", "adventure travel", "Morocco guide", "travel Morocco", "Morocco tourism"],
-    seoTitle: "Morocco Adventure Travel Guide 2026",
+    seoTitle: "Morocco Adventure Travel Guide 2027",
     seoDescription:
       "Your complete guide to adventure travel in Morocco — Atlas Mountains, Sahara desert, imperial cities, Atlantic coast, and southern regions.",
     relatedTours: ["toubkal-summit-2day-marrakech", "sahara-3day-marrakech", "marrakech-medina-cultural-tour"],
@@ -168,7 +168,7 @@ The two shoulder seasons — **April–May** and **September–October** — are
 
 ## Practical Essentials
 
-**Visa:** Citizens of the EU, UK, USA, Canada, Australia, Japan, and most Western countries do not need a visa for stays under 90 days. Your passport must be valid for at least 6 months beyond your travel dates.
+**Visa:** Citizens of the EU, UK, USA, Canada, Australia, Japan, and most Western countries do not need a visa for stays under 90 days. Passport rules depend on your nationality: British passports need at least 3 months left on arrival, US passports 6 months on entry, and Canada tells its citizens 6 months beyond the day they leave. Six months after your trip covers every case.
 
 **Currency:** Moroccan Dirham (MAD). Not freely convertible — exchange on arrival or at ATMs in major cities. Cards accepted in riads and restaurants; cash essential in souks, villages, and anywhere outside the cities.
 
@@ -449,9 +449,9 @@ For the numbers behind that — highs, lows and the best months to come — see 
     category: "tips",
     readTime: 6,
     publishedAt: "2025-02-14",
-    updatedAt: "2026-08-07",
+    updatedAt: "2026-12-30",
     tags: ["Morocco travel tips", "best time to visit", "weather", "seasons"],
-    seoTitle: "Best Time to Visit Morocco 2026",
+    seoTitle: "Best Time to Visit Morocco 2027",
     seoDescription:
       "When is the best time to visit Morocco? A practical month-by-month guide from local guides — for trekking, desert tours, beach holidays, and city breaks.",
     relatedTours: ["toubkal-summit-trek-4day", "sahara-3day-marrakech", "marrakech-medina-cultural-tour"],
@@ -515,7 +515,7 @@ Our favourite months for almost everything. The summer crowds thin out, the heat
 
 ## What About Ramadan?
 
-Ramadan moves through the calendar by about ten days each year, since it follows the lunar Islamic calendar rather than the Gregorian one, so it is worth checking the specific dates for your travel year rather than assuming. It changes the rhythm of Morocco but not its beauty. Many restaurants open for non-Muslim visitors during daylight hours. The evenings after Iftar (breaking of fast) are festive and atmospheric. We continue to run tours throughout Ramadan; some cultural sites have reduced hours. One planning wrinkle worth knowing: because Ramadan drifts earlier each year, it is expected to fall in February for the next few years running, which means it will overlap with the Anti-Atlas almond blossom season mentioned above in some years — worth checking both calendars together if that combination matters to your trip. For the full picture of what changes day to day, see [Visiting Morocco During Ramadan](/en/blog/visiting-morocco-during-ramadan).
+Ramadan moves through the calendar by about ten days each year, since it follows the lunar Islamic calendar rather than the Gregorian one, so it is worth checking the specific dates for your travel year rather than assuming. It changes the rhythm of Morocco but not its beauty. Many restaurants open for non-Muslim visitors during daylight hours. The evenings after Iftar (breaking of fast) are festive and atmospheric. We continue to run tours throughout Ramadan; some cultural sites have reduced hours. One planning wrinkle worth knowing: because Ramadan drifts earlier each year, it is expected from about 8 February to 9 March in 2027 and from late January in 2028, which means it will overlap with the Anti-Atlas almond blossom season mentioned above in some years — worth checking both calendars together if that combination matters to your trip. For the full picture of what changes day to day, see [Visiting Morocco During Ramadan](/en/blog/visiting-morocco-during-ramadan).
 
 ## The Bottom Line
 
@@ -805,9 +805,9 @@ Essaouira is nicknamed "the Windy City of Africa" for good reason. The *alizé* 
     category: "culture",
     readTime: 7,
     publishedAt: "2025-07-15",
-    updatedAt: "2026-12-24",
+    updatedAt: "2026-12-30",
     tags: ["Chefchaouen", "blue city", "Rif Mountains", "Morocco medina", "northern Morocco"],
-    seoTitle: "Chefchaouen Travel Guide 2026",
+    seoTitle: "Chefchaouen Travel Guide 2027",
     seoDescription:
       "Your complete guide to Chefchaouen — why it's blue, what to see, where to stay, how to get there.",
     relatedTours: ["marrakech-to-chefchaouen-4day", "agadir-to-chefchaouen-5day"],
@@ -843,7 +843,7 @@ There is no train to Chefchaouen. The nearest train station is Fes.
 ## The Medina: What to See
 
 ### Uta el-Hammam Square
-The heart of Chefchaouen — a broad, fountain-centred plaza surrounded by café terraces. The 15th-century kasbah on the north side of the square houses a small ethnographic museum and a beautiful garden courtyard. Worth the 10 MAD entry fee.
+The heart of Chefchaouen — a broad, fountain-centred plaza surrounded by café terraces. The 15th-century kasbah on the north side of the square houses a small ethnographic museum and a beautiful garden courtyard. Entry for foreign adults is about 80 MAD (some recent guides still say 60).
 
 ### The Blue Alleyways
 No map required. Getting genuinely lost in the medina is the point. The most photogenic streets are in the upper medina, above the main square — particularly the Rue Sidi Abdelhamid area, where stacked blue pots and draped textiles create impossibly perfect compositions.
@@ -990,9 +990,9 @@ All the tastings, the class and the lunch are included, and the whole morning ca
     category: "trekking",
     readTime: 5,
     publishedAt: "2025-09-10",
-    updatedAt: "2026-11-17",
+    updatedAt: "2026-12-30",
     tags: ["Ourika Valley", "Marrakech day trip", "High Atlas", "Berber villages", "hiking"],
-    seoTitle: "Ourika Valley Day Trip from Marrakech 2026",
+    seoTitle: "Ourika Valley Day Trip from Marrakech 2027",
     seoDescription:
       "Everything about the Ourika Valley day trip from Marrakech — what to see, the waterfall hike, Berber villages, best time to visit, and practical tips.",
     relatedTours: ["ourika-valley-day-hike", "toubkal-summit-2day-marrakech"],
@@ -1056,7 +1056,7 @@ Ouzoud also runs as a [shared day trip](/en/tours/shared-ouzoud-waterfalls-day-t
 
 **July–August:** Popular with Moroccan families escaping Marrakech heat. The valley floor gets busy at weekends but the waterfall trail is always walkable.
 
-**Avoid November–March** after heavy rains — flash floods in the valley are a genuine risk, and this is not a theoretical warning. Setti Fatma sits in a narrow gorge that channels Atlas rainfall fast, and the village has been rebuilt more than once because of it: a severe flood in 1995 caused major damage, and flash flooding struck the valley again in August 2025, sweeping away riverside cafés and furnishings along the water's edge with little warning. Sudden, intense rain in the mountains upstream is the trigger, which is exactly why it can happen even on a clear day down in the valley itself. Check conditions before visiting after any recent heavy rain, not just in the depths of winter.
+**Avoid November–March** after heavy rains — flash floods in the valley are a genuine risk, and this is not a theoretical warning. Setti Fatma sits in a narrow gorge that channels Atlas rainfall fast, and the village has been rebuilt more than once because of it: a severe flood in 1995 caused major damage, and flash flooding struck the valley again in August 2025, sweeping away riverside cafés and furnishings along the water's edge with little warning. On 2 October 2026 floods left mud and rocks on the road to Setti Fatma, and traffic was back to normal from 13 October. Sudden, intense rain in the mountains upstream is the trigger, which is exactly why it can happen even on a clear day down in the valley itself. Check conditions before visiting after any recent heavy rain, not just in the depths of winter.
 
 ## Practical Tips
 
@@ -1161,7 +1161,7 @@ For what an evening out there actually runs to, see
   {
     slug: "marrakech-medina-complete-guide",
     region: "imperial-cities",
-    answer: { text: "You can explore the Marrakech medina on your own, and on a second visit you should. On a first visit a guide changes what you see: the souks are laid out by trade, many doorways are workshops you can step into, and the buildings that matter look like blank walls from the lane. If you want one, book a licensed guide through your riad or a tour operator, never someone who approaches you in the street; our private four-hour walk costs €41 each for two. Start before 9:00 am, when the medina is quiet, and expect to walk 8–12 km in a full day. The key sights are Djemaa el-Fna, the souks, the Bahia Palace (100 dirhams) and the Saadian Tombs (100 MAD). The Ben Youssef Medersa costs around 70 MAD." },
+    answer: { text: "You can explore the Marrakech medina on your own, and on a second visit you should. On a first visit a guide changes what you see: the souks are laid out by trade, many doorways are workshops you can step into, and the buildings that matter look like blank walls from the lane. If you want one, book a licensed guide through your riad or a tour operator, never someone who approaches you in the street; our private four-hour walk costs €41 each for two. Start before 9:00 am, when the medina is quiet, and expect to walk 8–12 km in a full day. The key sights are Djemaa el-Fna, the souks, the Bahia Palace (100 dirhams) and the Saadian Tombs (100 MAD). The Ben Youssef Medersa costs 50 MAD." },
     author: MET_TEAM,
     title: "Marrakech Medina: The Insider's Complete Guide",
     excerpt:
@@ -1171,9 +1171,9 @@ For what an evening out there actually runs to, see
     category: "culture",
     readTime: 9,
     publishedAt: "2025-11-10",
-    updatedAt: "2026-12-09",
+    updatedAt: "2026-12-30",
     tags: ["Marrakech", "medina", "Djemaa el-Fna", "souks", "Morocco city guide"],
-    seoTitle: "Marrakech Medina Guide 2026",
+    seoTitle: "Marrakech Medina Guide 2027",
     seoDescription:
       "The complete insider guide to Marrakech's medina — souks, palaces, hammams, food, and how to navigate the world's greatest labyrinth without getting.",
     relatedTours: ["marrakech-medina-cultural-tour"],
@@ -1221,7 +1221,7 @@ The souks (markets) occupy the northern half of the medina, roughly between Djem
 
 ## Ben Youssef Mosque and Medersa
 
-The Ben Youssef Medersa (Islamic college, 14th century, rebuilt 16th century) is the finest example of Moroccan-Andalusian architecture in Marrakech. The central courtyard, with its carved stucco, cedar woodwork, and zellij tilework rising three storeys, is one of the most beautiful interiors in North Africa. Entry around 70 MAD. Non-Muslims may not enter the mosque but the medersa is open to all.
+The Ben Youssef Medersa (Islamic college, 14th century, rebuilt 16th century) is the finest example of Moroccan-Andalusian architecture in Marrakech. The central courtyard, with its carved stucco, cedar woodwork, and zellij tilework rising three storeys, is one of the most beautiful interiors in North Africa. Entry is 50 MAD for foreign adults. Non-Muslims may not enter the mosque but the medersa is open to all.
 
 ## Hammams
 
@@ -1262,9 +1262,9 @@ Planning several days in the city? Our [3-day Marrakech plan](/en/blog/3-days-in
     category: "tips",
     readTime: 7,
     publishedAt: "2025-11-25",
-    updatedAt: "2026-08-07",
+    updatedAt: "2026-12-30",
     tags: ["Taghazout", "Morocco surf", "Agadir", "surfing Morocco", "Atlantic coast"],
-    seoTitle: "Taghazout Surf Guide 2026",
+    seoTitle: "Taghazout Surf Guide 2027",
     seoDescription:
       "The complete guide to surfing Taghazout, Morocco — best breaks, surf schools, when to go, where to stay.",
     relatedTours: ["agadir-surf-lesson", "paradise-valley-agadir"],
@@ -1273,7 +1273,7 @@ Planning several days in the city? Our [3-day Marrakech plan](/en/blog/3-days-in
 
 Twenty kilometres north of Agadir on Morocco's Atlantic coast, Taghazout has transformed from a small fishing village into one of the world's most visited surf destinations. The reasons are straightforward: consistent year-round swell from the North Atlantic, warm water relative to Europe (18–23°C), cheap accommodation and food, and a staggering variety of breaks within a 15-km stretch of coast.
 
-It is also, for now, still a real village. The whitewashed houses, the fishing boats pulled up on the beach, the Gnawa music in the evenings — Taghazout has commercialised substantially but has not yet lost its character. Visit before 2027 when the new resort development north of the village is scheduled to open.
+It is also, for now, still a real village. The whitewashed houses, the fishing boats pulled up on the beach, the Gnawa music in the evenings — Taghazout has commercialised substantially but has not yet lost its character.
 
 ## From Fishing Village to Surf Capital
 
@@ -1296,7 +1296,7 @@ A right-hander north of Anchor Point. Less consistent but exceptional when it fi
 A long crescent beach 3 km south of Taghazout. Softer beach break, ideal for beginners and intermediates, and significantly less crowded than Hash Point. Good for longboarding on small days.
 
 **Killer Point**
-A right-hander at Imsouane, 60 km north of Taghazout — technically a day trip but worth including. On a good swell it produces rides of up to 500 metres. One of the longest surfable waves in Africa.
+A right-hand point break just north of Taghazout and one of the most consistent waves in the area. For advanced surfers. (Imsouane, about an hour's drive further north, is a different village with a long bay wave of its own.)
 
 ## When to Go
 
@@ -1333,11 +1333,11 @@ Taghazout is not only for surfers. Non-surfing partners and companions do well h
 - **Yoga** — several studios run daily classes. Surf-yoga retreats are common.
 - **Argan cooperative visits** — the Souss region is the world's only source of argan oil. Women's cooperatives near Taghazout offer tours and buy-direct pricing.
 - **Agadir day trips** — the rebuilt modern city (much of old Agadir was destroyed in the 1960 earthquake) has a good souk, a marina, and Morocco's best beach promenade.
-- **Paradise Valley** — 35 km south, one of Morocco's most beautiful natural sites.
+- **Paradise Valley** — inland, in the hills behind Agadir and Taghazout, one of Morocco's most beautiful natural sites.
 
 ## Practical Notes
 
-- **Getting there:** 25 minutes by taxi from Agadir Almassira Airport. Taxis from the airport rank: 100–150 MAD to Taghazout. Many surf camps offer airport pick-up.
+- **Getting there:** about 45 km from Agadir Al Massira Airport, 40 to 50 minutes by taxi. The official airport fare is reported at 300 MAD per car: agree it before you get in. Many surf camps offer airport pick-up.
 - **Eating:** Fresh fish tagines, grilled catch-of-the-day, Moroccan breakfast spreads. Café Aftas on the main beach is a reliable favourite. Budget 60–120 MAD per meal.
 - **Respect the lineup:** Surf etiquette applies. The local Moroccan surfers who grew up at these breaks deserve priority. Be friendly, patient, and respectful. The surf community here is welcoming to visitors who show the same courtesy.
     `,
@@ -1355,9 +1355,9 @@ Taghazout is not only for surfers. Non-surfing partners and companions do well h
     category: "trekking",
     readTime: 8,
     publishedAt: "2025-12-01",
-    updatedAt: "2026-11-28",
+    updatedAt: "2026-12-30",
     tags: ["Anti-Atlas", "Tafraoute", "Morocco trekking", "Agadir", "off the beaten path"],
-    seoTitle: "Anti-Atlas Trekking Guide 2026",
+    seoTitle: "Anti-Atlas Trekking Guide 2027",
     seoDescription:
       "Your guide to trekking the Anti-Atlas mountains of Morocco — Tafraoute, the Ameln Valley, painted rocks, almond blossom.",
     relatedTours: ["anti-atlas-trekking-agadir", "mgoun-massif-trek"],
@@ -1401,7 +1401,7 @@ A natural rock formation 3 km from Tafraoute that, from the right angle, perfect
 
 The Anti-Atlas's almond trees bloom in February — typically the last two weeks, though it varies with temperature. When the orchards are in blossom, the Ameln Valley turns white and pink against the rose-coloured granite. It is one of the most beautiful natural events in Morocco and one of the least visited.
 
-The Tafraoute Almond Festival (usually mid-February) celebrates the blossom with music, food, and cultural events in the town centre. Worth planning a trip around.
+The Tafraoute Almond Festival celebrates the blossom with music, food, and cultural events in the town centre. Its date changes every year: the last edition was in April 2026, after the blossom, and 2027 has not been announced yet. For the flowers themselves, plan for early February to early March.
 
 ## Wildlife
 
@@ -1536,7 +1536,7 @@ Whichever way you arrive, give the medina two full days. One is enough to see it
   {
     slug: "is-morocco-safe-tourist-guide",
     author: MET_TEAM,
-    title: "Is Morocco Safe for Tourists? An Honest Guide (2025)",
+    title: "Is Morocco Safe for Tourists? An Honest Guide (2027)",
     excerpt:
       "Morocco is overwhelmingly safe for tourists — but it helps to know what's real and what's theatre. A licensed Berber guide gives you the unvarnished picture: where the risks are, where they aren't, and how to avoid every scam that targets first-time visitors.",
     heroImage:
@@ -1545,7 +1545,7 @@ Whichever way you arrive, give the medina two full days. One is enough to see it
     region: "root",
     readTime: 11,
     publishedAt: "2025-03-10",
-    updatedAt: "2026-08-07",
+    updatedAt: "2026-12-30",
     tags: ["Morocco safety", "Morocco scams", "is Morocco safe", "Morocco travel tips", "Morocco for tourists", "Marrakech safety"],
     seoTitle: "Is Morocco Safe for Tourists?",
     seoDescription:
@@ -1560,7 +1560,7 @@ We run tours in Morocco every week. This is what we tell every guest before they
 
 ## The honest picture on crime
 
-Morocco's violent crime rate is low. Muggings, physical assault, and violent robbery are rare and not a feature of the tourist experience. The US State Department rates Morocco as Level 1 ("Exercise normal precautions") — the same rating as France and Japan. The UK Foreign Office says Morocco is "generally safe for most visitors."
+Morocco's violent crime rate is low. Muggings, physical assault, and violent robbery are rare and not a feature of the tourist experience. Official advice is more cautious than most travel blogs suggest. The [US State Department](https://travel.state.gov/en/international-travel/travel-advisories/morocco.html) puts Morocco at Level 2 of 4, "Exercise increased caution", because of terrorism, and confirmed that level on 4 September 2026. The [UK Foreign Office](https://www.gov.uk/foreign-travel-advice/morocco) warns about petty crime in the medinas, occasional violent crime, bogus guides and the risk of terrorism. Read your own government's page before you book.
 
 What Morocco does have is a persistent **petty scam economy** concentrated in a handful of tourist areas — primarily the medinas of Marrakech and Fes, and to a lesser extent Chefchaouen. The scams are non-violent but they are real, they target first-time visitors specifically, and they can genuinely ruin a day.
 
@@ -1618,7 +1618,7 @@ Night walking alone in the medina — particularly in Marrakech after 10 pm — 
 
 ## Border areas and the Sahara
 
-The borders with Algeria and Western Sahara are off limits to tourists. Southern Morocco (Ouarzazate, Zagora, Merzouga) is perfectly safe and one of the most extraordinary parts of the country to visit. The Sahara routes to Erg Chebbi near Merzouga are among the best-managed tourism experiences in Morocco.
+The land border with Algeria is closed, and trying to cross it is illegal. Western Sahara is a disputed territory with its own travel advice: check your government's page before going that far south. Southern Morocco (Ouarzazate, Zagora, Merzouga) is perfectly safe and one of the most extraordinary parts of the country to visit. The Sahara routes to Erg Chebbi near Merzouga are among the best-managed tourism experiences in Morocco.
 
 Avoid the extreme southeast corner near the Algerian border (roughly east of Figuig). Beyond that, the south is open.
 
@@ -2039,7 +2039,7 @@ If you want to talk through which itinerary fits your fitness and your dates, [g
     region: "atlas-mountains",
     readTime: 9,
     publishedAt: "2026-07-15",
-    updatedAt: "2026-12-07",
+    updatedAt: "2026-12-30",
     tags: ["Toubkal winter", "winter trekking", "crampons", "ice axe", "High Atlas", "Morocco winter"],
     seoTitle: "Mount Toubkal in Winter, Month by Month",
     seoDescription:
@@ -2131,6 +2131,8 @@ Average daytime high and night-time low for each month from 2016 to 2025, from t
 This is the part that matters. Above the refuge, the route climbs a broad slope of scree that, under snow, becomes a firm, uniform incline. It is not steep enough to be climbing. It is absolutely steep enough that an uncontrolled slip carries you a long way into rocks.
 
 That single fact is why an ice axe is not optional. The axe is what stops the slide.
+
+The past year shows why we say this so firmly. On 18 January 2026 an avalanche on Toubkal killed three people, two Moroccan hikers and a local guide. On 14 November 2026 a 25-year-old hiker died after falling on ice about 300 m below the summit. Ask about snow conditions the day before, and turn back if your guide says so.
 
 ### Crampons and an axe
 Both are required in winter. Neither is included in our treks: you rent them in Imlil. If you have never used them, that is fine and expected. What is not fine is arriving without having accepted that you will need to learn.
@@ -3755,7 +3757,7 @@ Ait Benhaddou sits on the Ouarzazate road used by our [4-day Desert Grand Tour](
     region: "atlas-mountains",
     readTime: 8,
     publishedAt: "2026-07-20",
-    updatedAt: "2026-08-07",
+    updatedAt: "2026-12-30",
     tags: ["Berbers", "Amazigh", "Berber culture Morocco", "who are the Berbers", "Atlas Mountains people"],
     seoTitle: "Who Are the Berbers?",
     seoDescription:
@@ -3790,7 +3792,7 @@ Alongside the Moroccan national flag, you will often spot a second flag around t
 
 ## Yennayer: The Amazigh New Year
 
-If you are ever in Morocco in mid-January, you may notice a holiday that has nothing to do with the Islamic or Gregorian calendars: Yennayer, the Amazigh New Year. It marks the start of the Amazigh agricultural calendar, a farming calendar older than the arrival of Islam in North Africa, and it is counted in its own year numbering — January 2026 marked the start of the year 2976 on that calendar, not 2026. In May 2023, King Mohammed VI announced that Yennayer would become an official, paid public holiday, and January 14, 2024 was the first year it was marked as one nationwide, alongside the country's other public holidays. In practice, many Amazigh families and communities begin the celebration a day or two earlier, on the evening of January 12th or 13th, with a special family meal — dishes vary by region, but couscous with seven vegetables and a chicken or lamb tagine are common — before the 14th itself.
+If you are ever in Morocco in mid-January, you may notice a holiday that has nothing to do with the Islamic or Gregorian calendars: Yennayer, the Amazigh New Year. It marks the start of the Amazigh agricultural calendar, a farming calendar older than the arrival of Islam in North Africa, and it is counted in its own year numbering — January 2027 marks the start of the year 2977 on that calendar. In May 2023, King Mohammed VI announced that Yennayer would become an official, paid public holiday, and January 14, 2024 was the first year it was marked as one nationwide, alongside the country's other public holidays. In practice, many Amazigh families and communities begin the celebration a day or two earlier, on the evening of January 12th or 13th, with a special family meal — dishes vary by region, but couscous with seven vegetables and a chicken or lamb tagine are common — before the 14th itself.
 
 It is a genuinely useful thing to know before a trip, not just a cultural footnote: a January visit means you may see Tifinagh banners and Yennayer greetings in Marrakech and mountain villages alike, and if your trip happens to land on the date itself, it is a good excuse to ask your guide how their own family marks it — every valley does it slightly differently.
 
@@ -3969,7 +3971,7 @@ Numbers on a page don't really convey what a dune sea feels like at dawn. For th
     slug: "best-sim-card-morocco-tourists",
     relatedTours: ["sahara-3day-marrakech", "marrakech-medina-cultural-tour"],
     author: MET_TEAM,
-    title: "The Best SIM Card in Morocco for Tourists (2026)",
+    title: "The Best SIM Card in Morocco for Tourists (2027)",
     excerpt:
       "You need working data more in the Atlas and the Sahara than in Marrakech, which changes which network actually matters. Here's what to buy and where.",
     heroImage: "/gallery/blog-best-sim-card-morocco-tourists.jpg",
@@ -3977,9 +3979,9 @@ Numbers on a page don't really convey what a dune sea feels like at dawn. For th
     region: "root",
     readTime: 5,
     publishedAt: "2026-07-20",
-    updatedAt: "2026-08-08",
+    updatedAt: "2026-12-30",
     tags: ["Morocco SIM card", "Morocco eSIM", "Maroc Telecom", "Orange Morocco", "Inwi", "Morocco data plan"],
-    seoTitle: "Best SIM Card in Morocco 2026",
+    seoTitle: "Best SIM Card in Morocco 2027",
     seoDescription:
       "Which Moroccan mobile network to choose as a tourist, why coverage in the Atlas and Sahara matters more than in the cities, and how to buy a SIM on arrival.",
     faq: [
@@ -4003,13 +4005,13 @@ Morocco has three mobile operators: Maroc Telecom (branded IAM), Orange, and Inw
 
 ## What to Actually Buy, and What It Costs
 
-Tourist SIM pricing in Morocco is genuinely cheap by most travellers' home-country standards. A basic package with several gigabytes of data typically runs 30–50 MAD (roughly €3–5); a larger tourist bundle — commonly 20–30 GB valid for a month, with some calling minutes included — runs closer to 150–200 MAD (roughly €14–19). That larger package comfortably covers a typical two-week trip including navigation, messaging, and photo uploads. City phone shops are consistently 20–40% cheaper than the same SIM bought at an airport kiosk, so if convenience isn't essential, waiting until you're in town saves real money.
+Tourist SIM pricing in Morocco is genuinely cheap by most travellers' home-country standards. A basic package with several gigabytes of data typically runs 30–50 MAD (roughly €3–5); a larger bundle — about 20 GB valid for a month — runs around 100 MAD (roughly €9) in recent reports from phone shops. That larger package comfortably covers a typical two-week trip including navigation, messaging, and photo uploads. City phone shops are consistently 20–40% cheaper than the same SIM bought at an airport kiosk, so if convenience isn't essential, waiting until you're in town saves real money.
 
 Buy at an airport kiosk on arrival for convenience (available at Marrakech, Casablanca, Agadir, Fes and Tangier airports) or at a phone shop in any city centre. Either way, bring your passport — registration is mandatory and takes a couple of minutes at the counter.
 
 ## eSIM vs Physical SIM
 
-An eSIM lets you activate data before you land, which is genuinely useful if you want connectivity the moment you step off the plane. It's usually a little more expensive than a local physical SIM for the same data — figure €5–15 for an eSIM bundle roughly comparable to a 150–200 MAD local SIM — and it won't give you a Moroccan phone number, which some taxi apps and hotels want. Many travellers use an eSIM for the first day and switch to a local physical SIM once they've settled in, getting the arrival convenience without paying the eSIM premium for the whole trip.
+An eSIM lets you activate data before you land, which is genuinely useful if you want connectivity the moment you step off the plane. It's usually a little more expensive than a local physical SIM for the same data — figure €5–15 for an eSIM bundle with less data than a 100 MAD local SIM — and it won't give you a Moroccan phone number, which some taxi apps and hotels want. [Maroc Telecom](https://www.iam.ma/) also sells its own visitor eSIM online before you fly: 20 GB for 120 MAD (about €11) when we checked in December 2026. Many travellers use an eSIM for the first day and switch to a local physical SIM once they've settled in, getting the arrival convenience without paying the eSIM premium for the whole trip.
 
 ## Coverage on Trek and in the Desert
 
@@ -4099,17 +4101,17 @@ What you need depends enormously on the month. [Sahara weather month by month](/
     author: MET_TEAM,
     title: "Visiting Morocco During Ramadan: What Actually Changes",
     excerpt:
-      "Ramadan 2026 runs mid-February to mid-March. Here's what genuinely changes for a visitor — restaurant hours, pace of life, and how to be a considerate guest — and what doesn't.",
+      "Ramadan 2027 runs from about 8 February to 9 March. Here's what genuinely changes for a visitor — restaurant hours, pace of life, and how to be a considerate guest — and what doesn't.",
     heroImage: "/gallery/blog-visiting-morocco-during-ramadan.jpg",
     category: "culture",
     region: "root",
     readTime: 7,
     publishedAt: "2026-07-20",
-    updatedAt: "2026-08-07",
-    tags: ["Ramadan Morocco", "Morocco Ramadan 2026", "visiting Morocco during Ramadan", "Morocco travel etiquette"],
-    seoTitle: "Visiting Morocco During Ramadan 2026",
+    updatedAt: "2026-12-30",
+    tags: ["Ramadan Morocco", "Morocco Ramadan 2027", "visiting Morocco during Ramadan", "Morocco travel etiquette"],
+    seoTitle: "Visiting Morocco During Ramadan 2027",
     seoDescription:
-      "What changes in Morocco during Ramadan (18 February – 19 March 2026): restaurant hours, daytime eating as a visitor.",
+      "What changes in Morocco during Ramadan (about 8 February – 9 March 2027): restaurant hours, daytime eating as a visitor.",
     faq: [
       { q: "Can tourists eat and drink in public during Ramadan?", a: "There's no law against it, and hotels and tourist restaurants generally serve food throughout the day. The expectation is discretion, not abstinence: eating openly on a café terrace in a small town is more likely to draw notice than eating inside a restaurant or your riad. In Marrakech's tourist areas this is rarely an issue at all." },
       { q: "Are restaurants open during the day in Ramadan?", a: "Many local, everyday restaurants close during daylight hours and reopen after sunset. International hotels and restaurants aimed at tourists usually stay open throughout, though with a quieter atmosphere. Expect a lull in service right around sunset (iftar), when staff pause to break their own fast." },
@@ -4117,9 +4119,9 @@ What you need depends enormously on the month. [Sahara weather month by month](/
       { q: "Is Ramadan a good or bad time to visit?", a: "Both, depending what you want. Fewer crowds at major sites, and evenings come alive in a way they don't the rest of the year, with street food and a genuinely festive atmosphere after sunset. The trade-off is a slower daytime pace, shorter opening hours for some shops and local restaurants, and slightly less spontaneous energy in the souks before iftar." },
     ],
     content: `
-## When Ramadan Falls in 2026
+## When Ramadan Falls in 2027
 
-Ramadan 2026 runs from approximately 18 February to 19 March, though the exact start and end dates are confirmed only the evening before by the sighting of the new moon, so treat these as close estimates rather than fixed. During this month, most of Morocco's Muslim population fasts from dawn to sunset — no food, water or smoking during daylight hours — which does change the rhythm of the country, though less than many first-time visitors expect.
+Ramadan 2027 is expected from about 8 February to 9 March, with Eid al-Fitr around 10 March, though the exact start and end dates are confirmed only the evening before by the sighting of the new moon, so treat these as close estimates rather than fixed. During this month, most of Morocco's Muslim population fasts from dawn to sunset — no food, water or smoking during daylight hours — which does change the rhythm of the country, though less than many first-time visitors expect. One thing is simpler than before: Morocco now stays on GMT all year, so the clocks no longer change for Ramadan.
 
 ## What Actually Changes
 
@@ -4165,14 +4167,14 @@ Practically: tours run as normal through Ramadan. On our [desert tours from Marr
     region: "root",
     readTime: 5,
     publishedAt: "2026-07-20",
-    updatedAt: "2026-12-24",
+    updatedAt: "2026-12-30",
     tags: ["alcohol in Morocco", "Morocco drinking laws", "can you drink in Morocco", "Morocco bars"],
     seoTitle: "Is Alcohol Legal in Morocco? Drinking Age",
     seoDescription:
-      "Morocco's 1967 alcohol law sets the minimum age at 16, not the 18 often quoted. Where to buy (Carrefour, Marjane, licensed bars) and where drinking is banned.",
-    answer: { text: "Yes. Alcohol is legal in Morocco for visitors, but it is sold only in licensed places: hotel bars and restaurants, some bars and beach clubs, supermarkets such as Carrefour and Marjane, and liquor shops in the cities. The legal minimum age is 16: Morocco's 1967 alcohol law forbids licensed venues to sell or give alcohol to anyone under 16, and the 18 often quoted is the age of majority, not an alcohol rule. The same law bars sales to Moroccan Muslims, though it is loosely enforced. Drinking in public is an offence, so drink in licensed venues or your accommodation. Villages on desert and mountain routes usually sell none, and many shops stop selling during Ramadan.", source: "Arrêté n° 3-177-66 of 17 July 1967 regulating the alcohol trade (BO n° 2856, 26 July 1967), articles 28 to 31." },
+      "Morocco's 1967 alcohol law sets the minimum age at 16, not the 18 often quoted. Where to buy (Carrefour, licensed bars) and where drinking is banned.",
+    answer: { text: "Yes. Alcohol is legal in Morocco for visitors, but it is sold only in licensed places: hotel bars and restaurants, some bars and beach clubs, some Carrefour supermarkets, and liquor shops in the cities. The legal minimum age is 16: Morocco's 1967 alcohol law forbids licensed venues to sell or give alcohol to anyone under 16, and the 18 often quoted is the age of majority, not an alcohol rule. The same law bars sales to Moroccan Muslims, though it is loosely enforced. Drinking in public is an offence, so drink in licensed venues or your accommodation. Villages on desert and mountain routes usually sell none, and many shops stop selling during Ramadan.", source: "Arrêté n° 3-177-66 of 17 July 1967 regulating the alcohol trade (BO n° 2856, 26 July 1967), articles 28 to 31." },
     faq: [
-      { q: "Is alcohol legal in Morocco?", a: "Yes. Morocco is a Muslim-majority country and most Moroccans don't drink, but alcohol is legal for visitors, sold and served in licensed venues: hotel bars and restaurants, some standalone bars and beach clubs, larger supermarkets like Carrefour and Marjane, and dedicated liquor shops in cities." },
+      { q: "Is alcohol legal in Morocco?", a: "Yes. Morocco is a Muslim-majority country and most Moroccans don't drink, but alcohol is legal for visitors, sold and served in licensed venues: hotel bars and restaurants, some standalone bars and beach clubs, many of the larger Carrefour supermarkets, and dedicated liquor shops in cities." },
       { q: "What is the legal drinking age in Morocco?", a: "16, in law. Morocco's alcohol law, Arrêté n° 3-177-66 of 17 July 1967, forbids licensed bars, restaurants and hotels to sell or give alcohol to anyone under 16, and to admit under-16s who are not with a parent or responsible adult. No Moroccan text sets 18 for alcohol: 18 is the age of majority, which is why many travel sites quote it. The same law also forbids licensed venues to sell alcohol to Moroccan Muslims." },
       { q: "Can I drink in public in Morocco?", a: "No — public drinking is a criminal offence, and visible public intoxication can lead to a fine or a short spell in a holding cell. Drink inside licensed venues, hotel rooms or private settings, and carry alcohol discreetly rather than visibly through the medina." },
       { q: "Will alcohol be available on a desert or mountain trip?", a: "Rarely, and don't plan around it. Small towns and villages along desert and trekking routes typically have no licensed venues, and most rural areas have none at all. If it matters to your trip, buy what you want in Marrakech or Agadir before departing, and drink it responsibly and discreetly at your accommodation." },
@@ -4191,7 +4193,7 @@ Morocco has produced wine for over 2,000 years, predating the arrival of Islam i
 
 ## Where You Can Buy and Drink It
 
-Licensed hotel bars and restaurants are the most reliable option in any city, and most mid-range and upmarket riads and hotels serve alcohol to guests even if the building looks traditional from outside. Standalone bars exist in Marrakech, Casablanca, Agadir and other larger cities, along with beach clubs on the coast. For buying to take away, large supermarket chains — Carrefour and Marjane are the two you'll see most — have alcohol sections, and dedicated liquor shops operate in most cities with their own opening hours, commonly something like 10am–8pm, closed Sundays.
+Licensed hotel bars and restaurants are the most reliable option in any city, and most mid-range and upmarket riads and hotels serve alcohol to guests even if the building looks traditional from outside. Standalone bars exist in Marrakech, Casablanca, Agadir and other larger cities, along with beach clubs on the coast. For buying to take away, Carrefour is the supermarket chain to look for: many of its larger stores have an alcohol section, while Marjane stopped selling alcohol years ago, and dedicated liquor shops operate in most cities with their own opening hours, commonly something like 10am–8pm, closed Sundays. Buy sealed bottles from licensed places only: the [UK government](https://www.gov.uk/foreign-travel-advice/morocco/health) reports deaths and serious illness in Morocco from drinks containing methanol, which you cannot taste or smell.
 
 ## What's Actually Restricted
 
@@ -4207,7 +4209,7 @@ This applies to our own trips too, and guests ask often enough that it is worth 
 
 ## Ramadan Changes This
 
-During Ramadan, many liquor shops and some bars stop selling alcohol for the month, or restrict service to hotel guests. If your trip falls during Ramadan — see [Visiting Morocco During Ramadan](/en/blog/visiting-morocco-during-ramadan) for the 2026 dates — plan ahead rather than assuming normal availability. This is also the month where the visibility rule matters most: eating and drinking in public during fasting hours is broadly discouraged for everyone, tourists included, and that extends naturally to alcohol.
+During Ramadan, many liquor shops and some bars stop selling alcohol for the month, or restrict service to hotel guests. If your trip falls during Ramadan — see [Visiting Morocco During Ramadan](/en/blog/visiting-morocco-during-ramadan) for the 2027 dates — plan ahead rather than assuming normal availability. This is also the month where the visibility rule matters most: eating and drinking in public during fasting hours is broadly discouraged for everyone, tourists included, and that extends naturally to alcohol.
 
 ## A Practical Summary
 
@@ -5955,7 +5957,7 @@ day-by-day.`,
     relatedTours: ["chegaga-camel-trek-8day", "sahara-3day-marrakech", "merzouga-stargazing-desert-tour"],
     answer: { text: "A camel trek in Morocco means one of two things. On most Sahara tours, such as our 3-day Merzouga trip, it is a short ride at sunset into the desert camp. A caravan trek is a walking journey: the camels carry the camp and you walk beside them. Ours covers about 83 km on foot over five trekking days, from the Draa Valley over the Abbes pass into Erg Chegaga and out at M'Hamid, with nights in a moving bivouac and no other groups. It runs from October to April and needs moderate fitness: you walk most of each day in soft sand." },
     author: MET_TEAM,
-    title: "Camel Trekking in the Sahara: What It Is Actually Like (2026)",
+    title: "Camel Trekking in the Sahara: What It Is Actually Like (2027)",
     excerpt:
       "Most Morocco camel treks are a ninety-minute ride into the dunes at sunset. A real caravan trek is something else: you walk, the camels carry the camp, and you cover about 17 km a day. Here is the difference, and the welfare question nobody puts on a booking page.",
     heroImage: "/gallery/camel-caravan-dune-ridge-backlit.jpg",
@@ -5963,7 +5965,7 @@ day-by-day.`,
     region: "sahara-south",
     readTime: 9,
     publishedAt: "2026-08-10",
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-30",
     tags: ["camel trek Morocco", "Erg Chegaga camel trek", "Sahara caravan trek", "camel welfare Morocco", "M'hamid desert trek"],
     seoTitle: "Camel Trekking in Morocco: What Is It Like?",
     seoDescription:
@@ -5971,7 +5973,7 @@ day-by-day.`,
     faq: [
       { q: "Do you ride the camel the whole way on a multi-day trek?", a: "No, and any operator promising that is describing a different trip. On a caravan trek the camels carry the camp — tents, water, food, cooking kit — and the group walks alongside. On our [8-day Chegaga camel trek](/en/tours/chegaga-camel-trek-8day) you walk five to seven hours a day for six consecutive days, roughly 17 km daily. Short rides are usually possible, but the walking is the trip. The one-to-two-hour sunset ride most people picture is a different product entirely, and it is the one included in our [3-day Sahara tour](/en/tours/sahara-3day-marrakech)." },
       { q: "How far do you actually cover on a Sahara caravan trek?", a: "Ours runs about 83 km on foot across five trekking days: Draa Valley to the Hamada du Draa, over the Abbes pass into Erg Chegaga, then Bougarne, Oued Naam and out at M'hamid. That is a little under 17 km a day. It sounds modest until you do it in sand — flat ground with no altitude, but the repetition is the difficulty rather than any single hard day." },
-      { q: "Is camel trekking in Morocco ethical?", a: "It depends entirely on the operator, and the concern is legitimate. Morocco has no national animal welfare legislation, and PETA has documented camels at tourist ride sites being beaten, tethered on short ropes without shade, and sold for meat once they stop earning. The practices that separate a responsible trek are specific: camels owned by the nomad families who work them rather than by a ride concession, animals carrying equipment instead of people, enough camels that no animal is overloaded, rest between departures, and soft head ropes rather than nose pegs. Ask any operator those questions directly — the ones doing it properly answer without hesitating." },
+      { q: "Is camel trekking in Morocco ethical?", a: "It depends entirely on the operator, and the concern is legitimate. We found no Moroccan law that protects working animals such as camels, and PETA has documented camels at tourist ride sites being beaten, tethered on short ropes without shade, and sold for meat once they stop earning. The practices that separate a responsible trek are specific: camels owned by the nomad families who work them rather than by a ride concession, animals carrying equipment instead of people, enough camels that no animal is overloaded, rest between departures, and soft head ropes rather than nose pegs. Ask any operator those questions directly — the ones doing it properly answer without hesitating." },
       { q: "How fit do you need to be?", a: "Moderately. There is no altitude and no technical ground, so it is not a mountain trek, but you are walking most of a working day in soft sand for six days running. Anyone who has completed a multi-day walking route will manage. The genuine difficulties are heat, sun exposure and sleeping outdoors, not the terrain." },
       { q: "When is the best time for a camel trek?", a: "October to April. Midday temperatures in the Draa and around Chegaga become dangerous from May onward and the caravan schedule stops making sense. Winter is the strongest window: the days are clear and walkable, though desert nights drop close to freezing and a proper sleeping bag matters more than people expect." },
       { q: "Where do you sleep on a caravan trek?", a: "In a moving bivouac the caravan carries and pitches — not a fixed camp with a restaurant. That is the trade: no plumbing, no generator, no other groups, and no light within 50 km of the Chegaga dunes. If you want a shower and a bed, the fixed-camp trips from Merzouga are the better fit and we run those too." }
@@ -6028,7 +6030,7 @@ trip**, and it is worth explaining why.
 
 This deserves a straight answer rather than a paragraph of reassurance.
 
-Morocco has **no national animal welfare law**. PETA's investigations at
+We found **no Moroccan law that protects working animals such as camels**. A new law published in August 2026 (no. 19.25) covers stray animals. PETA's investigations at
 Moroccan tourist ride sites documented camels beaten, tethered on ropes a few
 feet long without shade in extreme heat, and sold for slaughter once they stop
 being profitable — often after around five years of ride work. That reporting
@@ -7618,7 +7620,7 @@ mountain guide.
     region: "atlas-mountains",
     readTime: 11,
     publishedAt: "2026-08-11",
-    updatedAt: "2026-08-11",
+    updatedAt: "2026-12-30",
     tags: [
       "Morocco with kids",
       "family travel Morocco",
@@ -7636,7 +7638,7 @@ mountain guide.
       },
       {
         q: "Are car seats available in Morocco?",
-        a: "Morocco does not require them by law and hire cars rarely include one that fits well. If your child needs a seat, bring your own — it is the one piece of bulky luggage genuinely worth carrying. Tell us in advance and we will make sure the vehicle can fit it properly.",
+        a: "We found no clear legal duty to use one, though children under 10 may not ride in the front. Hire cars rarely include one that fits well. If your child needs a seat, bring your own — it is the one piece of bulky luggage genuinely worth carrying. Tell us in advance and we will make sure the vehicle can fit it properly.",
       },
       {
         q: "How long will a child sit in a 4x4?",
@@ -7711,7 +7713,7 @@ not.
 
 ## Car seats, plainly
 
-Morocco has no legal requirement for child car seats and most vehicles here will not
+We found no clear legal duty in Morocco to use a child car seat, though children under 10 may not ride in the front. Most vehicles here will not
 have one that fits your child properly.
 
 If your child needs a seat, **bring it from home.** It is bulky and annoying to fly with
@@ -8517,9 +8519,9 @@ For what to order once you are eating out on your own, the [Morocco food guide](
     region: "root",
     readTime: 11,
     publishedAt: "2026-08-26",
-    updatedAt: "2026-08-26",
+    updatedAt: "2026-12-30",
     tags: ["Morocco festivals", "Gnaoua festival", "Rose Festival Morocco", "Imilchil moussem", "Morocco events calendar"],
-    seoTitle: "Morocco Festivals by Month",
+    seoTitle: "Morocco Festivals 2027 by Month",
     seoDescription:
       "A month-by-month guide to Moroccan festivals: Gnaoua in Essaouira, the Kelaat M'Gouna rose harvest, the Imilchil moussem, Ramadan.",
     relatedTours: ["shared-essaouira-day-trip", "shared-merzouga-3day-marrakech", "atlas-mountains-3day-trek", "marrakech-medina-cultural-tour"],
@@ -8541,18 +8543,20 @@ trip around any of them means knowing which kind you are dealing with.
 | --- | --- | --- |
 | Marrakech Marathon | Late January | **Confirmed** far ahead |
 | Almond blossom, Anti-Atlas | February–March | A season, not a date |
-| Ramadan and Eid al-Fitr | Moves ~11 days earlier each year | Moon sighting |
+| Ramadan and Eid al-Fitr | 2027: about 8 February – 9 March, Eid around 10 March | Moon sighting |
 | Rose Festival, Kelaat M'Gouna | First half of May | Follows the harvest |
+| Eid al-Adha | 2027: around 17 May | Moon sighting |
 | Gnaoua, Essaouira | Late June | **Confirmed**: 24–26 June 2027 |
+| Jazzablanca, Casablanca | Early July | **Confirmed**: 1–10 July 2027 |
 | Imilchil moussem | September | Set locally, often weeks ahead |
 
 ## January — the marathon, and the clearest air of the year
 
 The [Marrakech International Marathon](/en/events/marrakech-international-marathon)
-is the one genuinely fixed date on this list: the 37th edition runs on
+is one of the few genuinely fixed dates on this list: the 37th edition runs on
 **Sunday 31 January 2027**, announced well in advance on the organisers' own
 site. A full and half marathon through the old city walls, the Palmeraie and
-the avenues of Gueliz, with around 15,000 runners.
+the avenues of Gueliz, with around 15,000 runners. New for 2027 is a 5 km race for everyone on Saturday 30 January.
 
 January is also, unexpectedly, one of the best months to be here. The air is
 clear, the Atlas is under snow, and the desert days are pleasant even as the
@@ -8603,6 +8607,10 @@ why a [day trip from Marrakech](/en/tours/shared-essaouira-day-trip) is often
 the more realistic way to see it: three hours each way, and you sleep in a city
 that still has rooms.
 
+## July — Jazzablanca in Casablanca
+
+Casablanca's big summer music festival turns 20 in 2027. The [organisers](https://www.jazzablanca.com/) have announced it for **1 to 10 July 2027**. It is easy to add at the start or end of a trip, because most long-haul flights land in Casablanca.
+
 ## September — the Imilchil moussem
 
 Held on a plateau at around 2,200 m in the High Atlas, this is first a
@@ -8637,7 +8645,7 @@ plainly how confident the date is before you book anything.`,
     region: "root",
     readTime: 12,
     publishedAt: "2026-08-26",
-    updatedAt: "2026-11-17",
+    updatedAt: "2026-12-30",
     tags: ["Morocco transport", "Morocco trains", "ONCF", "Al Boraq", "getting around Morocco"],
     seoTitle: "Transportation in Morocco: Getting Around",
     seoDescription:
@@ -8688,7 +8696,7 @@ months ahead.** First class gets you a six-seat air-conditioned compartment and
 is worth the small premium in summer.
 
 An extension of the high-speed line towards Marrakech is under construction,
-which will eventually cut the Casablanca run substantially. It is not open yet.
+which will eventually cut the Casablanca run substantially. It is not open yet. Because of the works, train times changed on 14 September 2026: check yours on [oncf-voyages.ma](https://www.oncf-voyages.ma/) instead of trusting an older guide. In Casablanca and Marrakech, Uber has been back since November 2025 for short city rides.
 
 ## Where the trains do not go
 
@@ -8728,7 +8736,7 @@ fixed and locals will tell you what they are.
 ## Hiring a car
 
 Sensible if you want to explore the Atlantic coast or the Anti-Atlas at your
-own pace. Less sensible than it looks for the mountain and desert routes.
+own pace. Less sensible than it looks for the mountain and desert routes. UK licence holders need a 1968 International Driving Permit as well as their licence.
 
 The **Tizi n'Tichka** — the pass every Marrakech-to-Sahara journey crosses — is
 a long climb of tight switchbacks with drops, slow lorries and, in winter,
@@ -10384,6 +10392,7 @@ If you would rather see it from Marrakech, our [imperial cities tour](/en/tours/
     category: "culture",
     readTime: 8,
     publishedAt: "2026-09-03",
+    updatedAt: "2026-12-30",
     tags: ["Meknes", "Moulay Idriss", "Bab Mansour", "imperial cities", "Morocco culture"],
     seoTitle: "Meknes & Moulay Idriss: What to See",
     seoDescription:
@@ -10394,7 +10403,7 @@ If you would rather see it from Marrakech, our [imperial cities tour](/en/tours/
       { q: "How long do you need in Meknes?", a: "Half a day covers it properly: Bab Mansour and Place el-Hedim, the granaries at Heri es-Souani, the mausoleum of Moulay Ismail, and a walk through the medina. Ninety minutes — which is what most tours allow — gets you the gate, a photograph, and back in the vehicle. The granaries are the thing people skip when rushed and the thing they remember afterwards." },
       { q: "Can non-Muslims visit Moulay Idriss?", a: "Yes. The town is open to all visitors and has been for decades; you can walk the streets, climb to the terrace viewpoints, and look down on the shrine from above. What is not open to non-Muslims is the shrine itself and the mausoleum at its centre. That boundary is clearly marked and locally observed — a low wooden bar across the lane tells you where to stop." },
       { q: "How far is Moulay Idriss from Volubilis?", a: "About five kilometres — you can see the white town on its twin hills from the Roman site, and the drive takes ten minutes. Volubilis, Moulay Idriss and Meknes are usually done as one loop, and the geography makes it natural: the Roman city, the holy town founded partly from its stones, and the imperial capital that came a thousand years later, all within forty minutes." },
-      { q: "What is Heri es-Souani and is it worth the entry?", a: "The royal granaries: a vast vaulted store Moulay Ismail built inside his kasbah to hold grain and feed the city and its horses through a siege. Entry is around 10 dirhams, cash only, and hours run roughly 9-12 and 3-6:30. It is worth it — the scale is the point. Enormous arched halls with walls thick enough to keep grain cool through a Moroccan summer, and a roof that has partly fallen in, which makes it better rather than worse." },
+      { q: "What is Heri es-Souani and is it worth the entry?", a: "The royal granaries: a vast vaulted store Moulay Ismail built inside his kasbah to hold grain and feed the city and its horses through a siege. Reported entry fees range from 10 to 70 dirhams, so carry cash, and hours run roughly 9-12 and 3-6:30. It is worth it — the scale is the point. Enormous arched halls with walls thick enough to keep grain cool through a Moroccan summer, and a roof that has partly fallen in, which makes it better rather than worse." },
     ],
     content: `
 ## The city that stopped being the capital
@@ -10417,7 +10426,7 @@ Place el-Hedim in front of it is a working square, smaller and calmer than Jemaa
 
 Part of the roof has collapsed over the centuries, so light falls in shafts through the arches into rooms that were designed to be dark. The result is one of the most photogenic interiors in Morocco, and it is nearly always quiet.
 
-Entry is about 10 dirhams, cash only. Opening hours run roughly 9am to noon and 3pm to 6:30pm — the midday closure catches people out, and it is the single most common reason visitors miss it.
+Recent visitors report very different entry fees, from 10 to 70 dirhams, so ask at the gate and carry cash. Opening hours run roughly 9am to noon and 3pm to 6:30pm — the midday closure catches people out, and it is the single most common reason visitors miss it.
 
 Next door are the ruins of the royal stables, built for a cavalry numbered in the thousands.
 
@@ -10803,9 +10812,9 @@ compares trains, buses and private transfers by route.
     category: "culture",
     readTime: 8,
     publishedAt: "2026-09-07",
-    updatedAt: "2026-10-05",
+    updatedAt: "2026-12-30",
     tags: ["Casablanca", "Hassan II Mosque", "Morocco arrival", "Art Deco", "Morocco cities"],
-    seoTitle: "Casablanca Travel Guide 2026",
+    seoTitle: "Casablanca Travel Guide 2027",
     seoDescription:
       "What to see in Casablanca: the Hassan II Mosque, ticket prices and tour times, the Habous quarter, and whether the city is worth a day of your trip.",
     relatedTours: ["casablanca-fes-sahara-marrakech-5day", "marrakech-imperial-cities-5day"],
@@ -10848,15 +10857,13 @@ Non-Muslims may enter **only on a paid guided tour**. You cannot wander in.
 
   Foreign adults      140 MAD
   Students with ID     70 MAD
-  Children over 6      30 MAD
-  Children under 6     free
+  Children over 4      30 MAD
+  Children under 4     free
   Museum (separate)    30 MAD
 
-Tours run **Saturday to Thursday at 09:00, 10:00, 11:00, 12:00, 15:00 and
-16:00**. On **Friday** the schedule drops to 09:00, 10:00, 15:00 and 16:00,
+The [mosque foundation's timetable](https://www.fmh2.ma/), checked in December 2026, gives tours **Saturday to Thursday at 08:00, 09:00, 10:00, 11:00 and 14:00**. On **Friday** it drops to 08:00, 09:00, 10:00 and 14:00,
 and the morning tours are frequently cancelled — if Friday is your only day,
-plan for the afternoon. During **Ramadan** visits are mornings only, roughly
-09:00 to 11:00.
+plan for the afternoon. The timetable is different during **Ramadan**: check it before you go. Older guides show times an hour later, from before Morocco returned to GMT in September 2026.
 
 The interior tour lasts about 45 minutes. Allow 1.5 to 2.5 hours in total once
 you account for the ticket queue, security and time outside — the exterior and
@@ -10954,9 +10961,9 @@ Starting from Marrakech instead? The [5-day imperial cities tour](/en/tours/marr
     category: "culture",
     readTime: 8,
     publishedAt: "2026-09-07",
-    updatedAt: "2026-10-01",
+    updatedAt: "2026-12-30",
     tags: ["Essaouira", "Mogador", "Atlantic coast", "UNESCO Morocco", "kitesurfing Morocco", "Gnaoua festival"],
-    seoTitle: "Essaouira Travel Guide 2026",
+    seoTitle: "Essaouira Travel Guide 2027",
     seoDescription:
       "Essaouira's medina, ramparts and port, the wind that defines the town, when to visit, and whether a day trip is enough or you should stay.",
     relatedTours: ["shared-essaouira-day-trip", "agadir-to-essaouira-day-trip"],
@@ -11001,8 +11008,7 @@ The sea wall along the northern edge of the medina, lined with bronze cannons
 still pointing out at the Atlantic.
 
 This is the postcard, and it earns it: waves hitting the ramparts below,
-gun barrels going green with salt, and the Îles Purpuraires offshore. Entry is
-around **10 MAD** and it is open roughly **9:00 to 17:30**. Go in the late
+gun barrels going green with salt, and the Îles Purpuraires offshore. Walking this rampart is **free**. The Skala du Port, the fortified tower by the harbour, is a separate site and costs about **60 MAD** for foreign adults. Go in the late
 afternoon — the light comes off the water and the whole wall turns gold.
 
 Underneath the ramparts are the woodworking workshops, where thuya wood from
@@ -11042,8 +11048,7 @@ in August dressed for the Sahara and spend the first evening buying a jumper.
 ## The Gnaoua Festival
 
 Essaouira's other identity is musical. The **Gnaoua World Music Festival**
-fills the town for four days every June — **25 to 27 June in 2026**, its 27th
-edition — with Gnaoua maâlems playing alongside jazz, funk and world musicians
+fills the town for three days every June — **24 to 26 June in 2027**, its 28th edition — with Gnaoua maâlems playing alongside jazz, funk and world musicians
 on open stages.
 
 It is very good, and the town is completely full. The stages were ticketed in 2026 (the main stage cost 400–600 MAD a night). If you want to be
@@ -11886,7 +11891,7 @@ For a longer trip around the country, see [how many days you need in Morocco](/e
     region: "root",
     readTime: 6,
     publishedAt: "2026-11-15",
-    updatedAt: "2026-11-15",
+    updatedAt: "2026-12-30",
     tags: ["money in Morocco", "Moroccan dirham", "tipping in Morocco", "ATMs in Morocco", "Morocco travel tips"],
     seoTitle: "Money in Morocco: Cash, ATMs and Tipping",
     seoDescription: "The dirham can't leave Morocco, the souks run on cash and tipping is your choice: how to bring, get, spend and change back money, from the 2026 rules.",
@@ -11915,7 +11920,7 @@ Foreign banknotes can be brought into Morocco freely. If the cash you carry is w
 
 ## Getting dirhams
 
-- **ATMs** are the simplest way. Your own bank may charge for withdrawals abroad and the machine may add a fee of its own, so check before you travel and take out larger amounts less often rather than a little every day.
+- **ATMs** are the simplest way. Your own bank may charge for withdrawals abroad and most machines add a fee of their own, about 35 MAD per withdrawal in recent reports, with a usual limit of around 2,000 MAD each time. So check before you travel and take out larger amounts less often rather than a little every day.
 - **Choose dirhams.** Some ATMs and card machines offer to charge you in euros or pounds instead of dirhams. Say no: the conversion is then made at a rate chosen by the machine's bank, which is often worse than your own bank's.
 - **Banks and exchange offices** change foreign banknotes into dirhams. Keep the receipt they give you, the *bordereau de change*: you need it to change dirhams back when you leave.
 

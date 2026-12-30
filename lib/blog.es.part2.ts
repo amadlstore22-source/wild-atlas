@@ -1343,7 +1343,7 @@ Ait Benhaddou está en la carretera hacia Ouarzazate que usan nuestro [Gran Tour
     region: "atlas-mountains",
     readTime: 8,
     publishedAt: "2026-07-20",
-    updatedAt: "2026-07-20",
+    updatedAt: "2026-12-30",
     tags: ["bereberes", "amazigh", "cultura bereber marroquí", "quiénes son los bereberes", "pueblos del Atlas"],
     seoTitle: "¿Quiénes son los bereberes?",
     seoDescription:
@@ -1378,7 +1378,7 @@ Junto a la bandera nacional marroquí, verás a menudo una segunda bandera por e
 
 ## Yennayer: el año nuevo amazigh
 
-Si alguna vez estás en Marruecos a mediados de enero, puede que notes una festividad que no tiene nada que ver con los calendarios islámico o gregoriano: Yennayer, el año nuevo amazigh. Marca el comienzo del calendario agrícola amazigh, un calendario de labranza anterior a la llegada del islam al norte de África, y se cuenta con su propia numeración de años: enero de 2026 marcó el comienzo del año 2976 en ese calendario, no 2026. En mayo de 2023, el rey Mohammed VI anunció que Yennayer pasaría a ser festivo oficial y pagado, y el 14 de enero de 2024 fue el primer año en que se celebró como tal a nivel nacional, junto al resto de festivos del país. En la práctica, muchas familias y comunidades amazigh comienzan la celebración uno o dos días antes, la noche del 12 o 13 de enero, con una comida familiar especial —los platos varían según la región, pero el cuscús de siete verduras y un tayín de pollo o cordero son habituales— antes del propio día 14.
+Si alguna vez estás en Marruecos a mediados de enero, puede que notes una festividad que no tiene nada que ver con los calendarios islámico o gregoriano: Yennayer, el año nuevo amazigh. Marca el comienzo del calendario agrícola amazigh, un calendario de labranza anterior a la llegada del islam al norte de África, y se cuenta con su propia numeración de años: enero de 2027 marca el comienzo del año 2977 en ese calendario. En mayo de 2023, el rey Mohammed VI anunció que Yennayer pasaría a ser festivo oficial y pagado, y el 14 de enero de 2024 fue el primer año en que se celebró como tal a nivel nacional, junto al resto de festivos del país. En la práctica, muchas familias y comunidades amazigh comienzan la celebración uno o dos días antes, la noche del 12 o 13 de enero, con una comida familiar especial —los platos varían según la región, pero el cuscús de siete verduras y un tayín de pollo o cordero son habituales— antes del propio día 14.
 
 Es algo genuinamente útil de saber antes de un viaje, no solo una curiosidad cultural: una visita en enero puede significar ver pancartas en tifinagh y saludos de Yennayer tanto en Marrakech como en pueblos de montaña, y si tu viaje coincide con la fecha misma, es una buena excusa para preguntarle a tu guía cómo lo celebra su propia familia; cada valle lo hace de forma ligeramente distinta.
 
@@ -1561,7 +1561,7 @@ Los números sobre el papel no transmiten realmente lo que se siente un mar de d
     slug: "best-sim-card-morocco-tourists",
     relatedTours: ["sahara-3day-marrakech", "marrakech-medina-cultural-tour"],
     author: MET_TEAM,
-    title: "La mejor tarjeta SIM en Marruecos para turistas (2026)",
+    title: "La mejor tarjeta SIM en Marruecos para turistas (2027)",
     excerpt:
       "Necesitas datos que funcionen más en el Atlas y el Sahara que en Marrakech, lo cual cambia qué operadora importa de verdad. Qué comprar y dónde.",
     heroImage: "/gallery/blog-best-sim-card-morocco-tourists.jpg",
@@ -1569,9 +1569,9 @@ Los números sobre el papel no transmiten realmente lo que se siente un mar de d
     region: "root",
     readTime: 5,
     publishedAt: "2026-07-20",
-    updatedAt: "2026-07-20",
+    updatedAt: "2026-12-30",
     tags: ["tarjeta SIM Marruecos", "eSIM Marruecos", "Maroc Telecom", "Orange Marruecos", "Inwi", "plan de datos Marruecos"],
-    seoTitle: "Mejor tarjeta SIM en Marruecos 2026",
+    seoTitle: "Mejor tarjeta SIM en Marruecos 2027",
     seoDescription:
       "Qué operadora móvil marroquí elegir como turista, por qué la cobertura en el Atlas y el Sahara importa más que en las ciudades.",
     faq: [
@@ -1595,13 +1595,13 @@ Marruecos tiene tres operadoras móviles: Maroc Telecom (con la marca IAM), Oran
 
 ## Qué comprar realmente, y cuánto cuesta
 
-Los precios de las SIM para turistas en Marruecos son genuinamente baratos según los estándares de la mayoría de los países de origen de los viajeros. Un paquete básico con varios gigabytes de datos suele costar entre 30 y 50 MAD (unos 3-5 €); un paquete turístico más grande —normalmente 20-30 GB válidos durante un mes, con algunos minutos de llamada incluidos— ronda los 150-200 MAD (unos 15-20 $). Ese paquete mayor cubre cómodamente un viaje típico de dos semanas incluyendo navegación, mensajería y subida de fotos. Las tiendas de teléfonos en las ciudades son de forma constante entre un 20 y un 40 % más baratas que la misma SIM comprada en un quiosco de aeropuerto, así que si la comodidad no es esencial, esperar a llegar a la ciudad ahorra dinero real.
+Los precios de las SIM para turistas en Marruecos son genuinamente baratos según los estándares de la mayoría de los países de origen de los viajeros. Un paquete básico con varios gigabytes de datos suele costar entre 30 y 50 MAD (unos 3-5 €); un paquete más grande —unos 20 GB válidos durante un mes— ronda los 100 MAD (unos 9 €) en tiendas de telefonía, según testimonios recientes. Ese paquete mayor cubre cómodamente un viaje típico de dos semanas incluyendo navegación, mensajería y subida de fotos. Las tiendas de teléfonos en las ciudades son de forma constante entre un 20 y un 40 % más baratas que la misma SIM comprada en un quiosco de aeropuerto, así que si la comodidad no es esencial, esperar a llegar a la ciudad ahorra dinero real.
 
 Compra en un quiosco del aeropuerto al llegar por comodidad (disponible en los aeropuertos de Marrakech, Casablanca, Agadir, Fez y Tánger) o en una tienda de teléfonos en cualquier centro urbano. En cualquier caso, lleva tu pasaporte; el registro es obligatorio y tarda un par de minutos en el mostrador.
 
 ## eSIM frente a SIM física
 
-Una eSIM te permite activar datos antes de aterrizar, lo cual es genuinamente útil si quieres conectividad en cuanto bajas del avión. Suele ser un poco más cara que una SIM física local para la misma cantidad de datos; cuenta con unos 5-15 € por un paquete eSIM comparable a una SIM local de 150-200 MAD, y no te dará un número de teléfono marroquí, que algunas apps de taxi y hoteles requieren. Muchos viajeros usan una eSIM el primer día y cambian a una SIM física local en cuanto se instalan, obteniendo la comodidad de la llegada sin pagar la prima de la eSIM durante todo el viaje.
+Una eSIM te permite activar datos antes de aterrizar, lo cual es genuinamente útil si quieres conectividad en cuanto bajas del avión. Suele ser un poco más cara que una SIM física local para la misma cantidad de datos; cuenta con unos 5-15 € por un paquete eSIM con menos datos que una SIM local de 100 MAD, y no te dará un número de teléfono marroquí, que algunas apps de taxi y hoteles requieren. [Maroc Telecom](https://www.iam.ma/) también vende en su web, antes de volar, su propia eSIM para visitantes: 20 GB por 120 MAD (unos 11 €) cuando lo comprobamos en diciembre de 2026. Muchos viajeros usan una eSIM el primer día y cambian a una SIM física local en cuanto se instalan, obteniendo la comodidad de la llegada sin pagar la prima de la eSIM durante todo el viaje.
 
 ## Cobertura en trekking y en el desierto
 
@@ -1688,17 +1688,17 @@ Algunos de nuestros itinerarios —el [Gran Tour del Desierto de 4 días](/es/to
     author: MET_TEAM,
     title: "Visitar Marruecos durante el Ramadán: qué cambia de verdad",
     excerpt:
-      "El Ramadán de 2026 va de mediados de febrero a mediados de marzo. Esto es lo que realmente cambia para un visitante: horarios de restaurantes, ritmo de vida, y cómo ser un invitado considerado, y lo que no cambia.",
+      "El Ramadán de 2027 va aproximadamente del 8 de febrero al 9 de marzo. Esto es lo que realmente cambia para un visitante: horarios de restaurantes, ritmo de vida, y cómo ser un invitado considerado, y lo que no cambia.",
     heroImage: "/gallery/blog-visiting-morocco-during-ramadan.jpg",
     category: "culture",
     region: "root",
     readTime: 7,
     publishedAt: "2026-07-20",
-    updatedAt: "2026-07-20",
-    tags: ["Ramadán en Marruecos", "Ramadán Marruecos 2026", "visitar Marruecos durante el Ramadán", "etiqueta de viaje en Marruecos"],
-    seoTitle: "Visitar Marruecos durante el Ramadán 2026",
+    updatedAt: "2026-12-30",
+    tags: ["Ramadán en Marruecos", "Ramadán Marruecos 2027", "visitar Marruecos durante el Ramadán", "etiqueta de viaje en Marruecos"],
+    seoTitle: "Visitar Marruecos durante el Ramadán 2027",
     seoDescription:
-      "Qué cambia en Marruecos durante el Ramadán (18 de febrero – 19 de marzo de 2026): horarios de restaurantes, comer de día como visitante.",
+      "Qué cambia en Marruecos durante el Ramadán (hacia el 8 de febrero – 9 de marzo de 2027): horarios de restaurantes, comer de día como visitante.",
     faq: [
       { q: "¿Pueden los turistas comer y beber en público durante el Ramadán?", a: "No hay ninguna ley que lo prohíba, y los hoteles y restaurantes turísticos generalmente sirven comida durante todo el día. Lo que se espera es discreción, no abstinencia: comer abiertamente en la terraza de un café en un pueblo pequeño llama más la atención que comer dentro de un restaurante o en tu riad. En las zonas turísticas de Marrakech esto rara vez es un problema." },
       { q: "¿Están abiertos los restaurantes de día durante el Ramadán?", a: "Muchos restaurantes locales del día a día cierran durante las horas de luz y reabren después de la puesta de sol. Los hoteles y restaurantes internacionales orientados al turismo suelen permanecer abiertos todo el día, aunque con un ambiente más tranquilo. Espera una pausa en el servicio justo al ponerse el sol (iftar), cuando el personal se detiene para romper su propio ayuno." },
@@ -1706,9 +1706,9 @@ Algunos de nuestros itinerarios —el [Gran Tour del Desierto de 4 días](/es/to
       { q: "¿Es el Ramadán un buen o mal momento para visitar?", a: "Ambas cosas, según lo que busques. Menos aglomeración en los principales monumentos, y las tardes cobran vida de un modo que no ocurre el resto del año, con comida callejera y un ambiente genuinamente festivo tras la puesta de sol. La contrapartida es un ritmo diurno más lento, horarios más cortos en algunas tiendas y restaurantes locales, y algo menos de energía espontánea en los zocos antes del iftar." },
     ],
     content: `
-## Cuándo cae el Ramadán en 2026
+## Cuándo cae el Ramadán en 2027
 
-El Ramadán 2026 va aproximadamente del 18 de febrero al 19 de marzo, aunque las fechas exactas de inicio y fin solo se confirman la noche anterior con el avistamiento de la luna nueva, así que trátalas como estimaciones cercanas más que fijas. Durante este mes, la mayor parte de la población musulmana de Marruecos ayuna desde el amanecer hasta la puesta de sol —sin comida, agua ni tabaco durante las horas de luz—, lo cual sí cambia el ritmo del país, aunque menos de lo que muchos primerizos esperan.
+El Ramadán 2027 se espera aproximadamente del 8 de febrero al 9 de marzo, con el Eid al-Fitr hacia el 10 de marzo, aunque las fechas exactas de inicio y fin solo se confirman la noche anterior con el avistamiento de la luna nueva, así que trátalas como estimaciones cercanas más que fijas. Durante este mes, la mayor parte de la población musulmana de Marruecos ayuna desde el amanecer hasta la puesta de sol —sin comida, agua ni tabaco durante las horas de luz—, lo cual sí cambia el ritmo del país, aunque menos de lo que muchos primerizos esperan. Una cosa es más sencilla que antes: Marruecos mantiene ahora el horario GMT todo el año, así que ya no hay cambio de hora por Ramadán.
 
 ## Qué cambia realmente
 
@@ -1749,14 +1749,14 @@ Genuinamente, depende de lo que busques. Los principales monumentos y treks est�
     region: "root",
     readTime: 5,
     publishedAt: "2026-07-20",
-    updatedAt: "2026-12-24",
+    updatedAt: "2026-12-30",
     tags: ["alcohol en Marruecos", "leyes de bebida en Marruecos", "se puede beber en Marruecos", "bares en Marruecos"],
     seoTitle: "¿Se puede beber alcohol en Marruecos? Sí",
     seoDescription:
       "El alcohol es legal en Marruecos para los visitantes, vendido en bares con licencia, hoteles y tiendas específicas.",
-    answer: { text: "Sí. El alcohol es legal en Marruecos para los visitantes, pero solo se vende en lugares con licencia: bares y restaurantes de hotel, algunos bares y clubes de playa, supermercados como Carrefour y Marjane, y tiendas de licores en las ciudades. La edad mínima legal es de 16 años: la ley marroquí del alcohol de 1967 prohíbe a los locales con licencia vender u ofrecer alcohol a menores de 16, y los 18 que se citan a menudo son la mayoría de edad, no una norma sobre el alcohol. La misma ley prohíbe la venta a marroquíes musulmanes, aunque se aplica de forma laxa. Beber en público es un delito, así que bebe en locales con licencia o en tu alojamiento. Los pueblos de las rutas de desierto y montaña no suelen vender alcohol, y muchas tiendas dejan de venderlo durante el Ramadán.", source: "Arrêté n° 3-177-66 del 17 de julio de 1967 que regula el comercio de bebidas alcohólicas (BO n° 2856, 26 de julio de 1967), artículos 28 a 31." },
+    answer: { text: "Sí. El alcohol es legal en Marruecos para los visitantes, pero solo se vende en lugares con licencia: bares y restaurantes de hotel, algunos bares y clubes de playa, algunos supermercados Carrefour, y tiendas de licores en las ciudades. La edad mínima legal es de 16 años: la ley marroquí del alcohol de 1967 prohíbe a los locales con licencia vender u ofrecer alcohol a menores de 16, y los 18 que se citan a menudo son la mayoría de edad, no una norma sobre el alcohol. La misma ley prohíbe la venta a marroquíes musulmanes, aunque se aplica de forma laxa. Beber en público es un delito, así que bebe en locales con licencia o en tu alojamiento. Los pueblos de las rutas de desierto y montaña no suelen vender alcohol, y muchas tiendas dejan de venderlo durante el Ramadán.", source: "Arrêté n° 3-177-66 del 17 de julio de 1967 que regula el comercio de bebidas alcohólicas (BO n° 2856, 26 de julio de 1967), artículos 28 a 31." },
     faq: [
-      { q: "¿Es legal el alcohol en Marruecos?", a: "Sí. Marruecos es un país de mayoría musulmana y la mayoría de los marroquíes no beben, pero el alcohol es legal para los visitantes, vendido y servido en locales con licencia: bares y restaurantes de hotel, algunos bares independientes y clubes de playa, grandes supermercados como Carrefour y Marjane, y tiendas de licores dedicadas en las ciudades." },
+      { q: "¿Es legal el alcohol en Marruecos?", a: "Sí. Marruecos es un país de mayoría musulmana y la mayoría de los marroquíes no beben, pero el alcohol es legal para los visitantes, vendido y servido en locales con licencia: bares y restaurantes de hotel, algunos bares independientes y clubes de playa, muchos de los supermercados Carrefour más grandes, y tiendas de licores dedicadas en las ciudades." },
       { q: "¿Cuál es la edad legal para beber alcohol en Marruecos?", a: "16 años, según la ley. El Arrêté n° 3-177-66 del 17 de julio de 1967, que regula el comercio del alcohol, prohíbe a los bares, restaurantes y hoteles con licencia vender u ofrecer alcohol a menores de 16 años, y admitir a menores de 16 que no vayan acompañados de un padre o un adulto responsable. Ningún texto marroquí fija los 18 años para el alcohol: 18 es la mayoría de edad, y por eso muchas webs de viajes la citan. La misma norma prohíbe también a los locales con licencia vender alcohol a marroquíes musulmanes." },
       { q: "¿Puedo beber en público en Marruecos?", a: "No: beber en público es un delito penal, y la embriaguez visible en público puede acarrear una multa o una breve estancia en una celda hasta serenarse. Bebe dentro de locales con licencia, habitaciones de hotel o entornos privados, y lleva el alcohol con discreción en lugar de visiblemente por la medina." },
       { q: "¿Habrá alcohol disponible en un viaje al desierto o a la montaña?", a: "Rara vez, y no cuentes con ello. Los pueblos pequeños a lo largo de las rutas de desierto y trekking normalmente no tienen locales con licencia, y la mayoría de las zonas rurales no tienen ninguno en absoluto. Si te importa para tu viaje, compra lo que quieras en Marrakech o Agadir antes de salir, y bébelo con responsabilidad y discreción en tu alojamiento." },
@@ -1775,7 +1775,7 @@ Marruecos ha producido vino durante más de 2.000 años, anterior a la llegada d
 
 ## Dónde se puede comprar y beber
 
-Los bares y restaurantes de hotel con licencia son la opción más fiable en cualquier ciudad, y la mayoría de los riads y hoteles de gama media y alta sirven alcohol a los huéspedes aunque el edificio parezca tradicional desde fuera. Hay bares independientes en Marrakech, Casablanca, Agadir y otras ciudades grandes, junto con clubes de playa en la costa. Para comprar para llevar, las grandes cadenas de supermercados —Carrefour y Marjane son las dos más habituales— tienen secciones de alcohol, y en la mayoría de las ciudades operan tiendas de licores dedicadas con sus propios horarios, comúnmente algo como 10:00-20:00, cerradas los domingos.
+Los bares y restaurantes de hotel con licencia son la opción más fiable en cualquier ciudad, y la mayoría de los riads y hoteles de gama media y alta sirven alcohol a los huéspedes aunque el edificio parezca tradicional desde fuera. Hay bares independientes en Marrakech, Casablanca, Agadir y otras ciudades grandes, junto con clubes de playa en la costa. Para comprar para llevar, Carrefour es la cadena de supermercados que hay que buscar: muchas de sus tiendas grandes tienen sección de alcohol, mientras que Marjane dejó de venderlo hace años, y en la mayoría de las ciudades operan tiendas de licores dedicadas con sus propios horarios, comúnmente algo como 10:00-20:00, cerradas los domingos. Compra solo botellas precintadas en locales con licencia: el [gobierno británico](https://www.gov.uk/foreign-travel-advice/morocco/health) informa de muertes e intoxicaciones graves en Marruecos por bebidas con metanol, que no se nota ni por el sabor ni por el olor.
 
 ## Qué está realmente restringido
 
@@ -1789,7 +1789,7 @@ Una vez fuera de las grandes ciudades —en los pequeños pueblos a lo largo de 
 
 ## El Ramadán cambia esto
 
-Durante el Ramadán, muchas tiendas de licores y algunos bares dejan de vender alcohol durante el mes, o restringen el servicio a huéspedes del hotel. Si tu viaje cae en Ramadán —ver [Visitar Marruecos durante el Ramadán](/es/blog/visiting-morocco-during-ramadan) para las fechas de 2026— planifica con antelación en lugar de asumir la disponibilidad normal. Este es también el mes en el que más importa la norma de visibilidad: comer y beber en público durante las horas de ayuno está ampliamente desaconsejado para todos, turistas incluidos, y eso se extiende de forma natural al alcohol.
+Durante el Ramadán, muchas tiendas de licores y algunos bares dejan de vender alcohol durante el mes, o restringen el servicio a huéspedes del hotel. Si tu viaje cae en Ramadán —ver [Visitar Marruecos durante el Ramadán](/es/blog/visiting-morocco-during-ramadan) para las fechas de 2027— planifica con antelación en lugar de asumir la disponibilidad normal. Este es también el mes en el que más importa la norma de visibilidad: comer y beber en público durante las horas de ayuno está ampliamente desaconsejado para todos, turistas incluidos, y eso se extiende de forma natural al alcohol.
 
 ## Un resumen práctico
 
@@ -3539,7 +3539,7 @@ Chefchaouen no es el único camino hacia el norte. La alternativa pasa por Casab
     relatedTours: ["chegaga-camel-trek-8day", "sahara-3day-marrakech", "merzouga-stargazing-desert-tour"],
     answer: { text: "Un trekking en camello en Marruecos puede ser una de dos cosas. En la mayoría de los tours por el Sáhara, como nuestro tour de 3 días a Merzouga, es un paseo corto al atardecer hasta el campamento. Un trekking de caravana es un viaje a pie: los camellos llevan el campamento y tú caminas a su lado. El nuestro recorre unos 83 km a pie en cinco días de marcha, del valle del Draa por el paso de Abbes hasta el Erg Chegaga, con salida en M'Hamid, durmiendo en un vivac itinerante y sin otros grupos. Se hace de octubre a abril y exige una forma física moderada: se camina la mayor parte de cada día por arena blanda." },
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
-    title: "Trekking en camello por el Sáhara: cómo es en realidad (2026)",
+    title: "Trekking en camello por el Sáhara: cómo es en realidad (2027)",
     excerpt:
       "La mayoría de los «trekkings en camello» de Marruecos son un paseo de noventa minutos por las dunas al atardecer. Una caravana de verdad es otra cosa: tú caminas, los camellos cargan el campamento y se recorren unos 17 km al día. Aquí está la diferencia, y la cuestión del bienestar animal que nadie pone en la página de reservas.",
     heroImage: "/gallery/camel-caravan-dune-ridge-backlit.jpg",
@@ -3547,7 +3547,7 @@ Chefchaouen no es el único camino hacia el norte. La alternativa pasa por Casab
     region: "sahara-south",
     readTime: 9,
     publishedAt: "2026-08-10",
-    updatedAt: "2026-12-16",
+    updatedAt: "2026-12-30",
     tags: ["trekking camello Marruecos", "caravana Erg Chegaga", "Sáhara a pie", "bienestar camellos Marruecos", "desierto M'hamid"],
     seoTitle: "Trekking en camello en Marruecos: ¿cómo es?",
     seoDescription:
@@ -3555,7 +3555,7 @@ Chefchaouen no es el único camino hacia el norte. La alternativa pasa por Casab
     faq: [
       { q: "¿Se va montado en camello todo el trayecto?", a: "No, y cualquier operador que lo prometa está describiendo otro viaje. En una caravana los camellos cargan el campamento — tiendas, agua, comida, cocina — y el grupo camina al lado. En nuestro [trekking de 8 días a Chegaga](/es/tours/chegaga-camel-trek-8day) se camina de cinco a siete horas diarias durante seis días seguidos, unos 17 km al día. Se puede montar un rato, pero caminar es el viaje. El paseo de una o dos horas que casi todo el mundo imagina es otro producto, y está incluido en nuestro [circuito Sáhara de 3 días](/es/tours/sahara-3day-marrakech)." },
       { q: "¿Cuánta distancia se recorre realmente?", a: "La nuestra son unos 83 km a pie en cinco jornadas: valle del Draa, hamada del Draa, el paso de Abbes hacia Erg Chegaga, luego Bougarne, Oued Naam y salida en M'hamid. Algo menos de 17 km diarios. Suena poco hasta que se hace sobre arena — terreno llano, sin altitud, pero la dificultad está en la repetición, no en una jornada concreta." },
-      { q: "¿Es ético el trekking en camello en Marruecos?", a: "Depende por completo del operador, y la preocupación es legítima. Marruecos no tiene ley nacional de bienestar animal, y PETA ha documentado en puntos turísticos camellos golpeados, atados con cuerdas muy cortas sin sombra y vendidos para carne cuando dejan de ser rentables. Las prácticas que distinguen a un operador responsable son concretas: animales propiedad de las familias nómadas que los trabajan y no de una concesión de paseos, camellos que cargan material en vez de personas, suficientes animales para que ninguno vaya sobrecargado, descanso entre salidas y cuerdas blandas en lugar de anillas nasales. Pregúntalo directamente: quien lo hace bien responde sin dudar." },
+      { q: "¿Es ético el trekking en camello en Marruecos?", a: "Depende por completo del operador, y la preocupación es legítima. No hemos encontrado ninguna ley marroquí que proteja a los animales de trabajo como los camellos, y PETA ha documentado en puntos turísticos camellos golpeados, atados con cuerdas muy cortas sin sombra y vendidos para carne cuando dejan de ser rentables. Las prácticas que distinguen a un operador responsable son concretas: animales propiedad de las familias nómadas que los trabajan y no de una concesión de paseos, camellos que cargan material en vez de personas, suficientes animales para que ninguno vaya sobrecargado, descanso entre salidas y cuerdas blandas en lugar de anillas nasales. Pregúntalo directamente: quien lo hace bien responde sin dudar." },
       { q: "¿Qué forma física hace falta?", a: "Moderada. No hay altitud ni terreno técnico, así que no es un trekking de montaña, pero se camina casi toda una jornada sobre arena blanda seis días seguidos. Quien haya hecho una ruta de varios días lo llevará bien. Las dificultades reales son el calor, la exposición al sol y dormir a la intemperie, no el terreno." },
       { q: "¿Cuál es la mejor época?", a: "De octubre a abril. A partir de mayo las temperaturas de mediodía en el Draa y en Chegaga se vuelven peligrosas y el calendario de caravanas deja de tener sentido. El invierno es la mejor ventana: días despejados y caminables, aunque las noches rozan el cero y un buen saco de dormir importa más de lo que se cree." },
       { q: "¿Dónde se duerme?", a: "En un vivac móvil que la caravana transporta y monta cada tarde, no en un campamento fijo con restaurante. Ese es el intercambio: sin fontanería, sin generador, sin otros grupos y sin luz artificial en unos 50 km alrededor de las dunas de Chegaga. Si quieres ducha y cama, los campamentos fijos desde Merzouga encajan mejor, y también los operamos." }
@@ -3603,7 +3603,7 @@ viaje**, y merece explicación.
 
 Merece una respuesta directa, no un párrafo tranquilizador.
 
-Marruecos **no tiene ley nacional de bienestar animal**. Las investigaciones de
+No hemos encontrado **ninguna ley marroquí que proteja a los animales de trabajo como los camellos**. Una nueva ley publicada en agosto de 2026 (n.º 19.25) trata de los animales callejeros. Las investigaciones de
 PETA en puntos turísticos marroquíes documentaron camellos golpeados, atados con
 cuerdas de pocos palmos sin sombra con calor extremo y vendidos para sacrificio
 en cuanto dejan de ser rentables, a menudo tras unos cinco años. Es real y
@@ -5182,7 +5182,7 @@ local titulado.
     region: "atlas-mountains",
     readTime: 11,
     publishedAt: "2026-08-11",
-    updatedAt: "2026-08-11",
+    updatedAt: "2026-12-30",
     tags: [
       "Marruecos con niños",
       "viaje familiar Marruecos",
@@ -5200,7 +5200,7 @@ local titulado.
       },
       {
         q: "¿Hay sillitas de coche en Marruecos?",
-        a: "La ley marroquí no las exige y los vehículos de alquiler rara vez llevan una que encaje bien. Si tu hijo la necesita, trae la tuya: es el único bulto voluminoso que de verdad merece la pena. Avísanos al reservar y confirmaremos que el vehículo permite anclarla correctamente.",
+        a: "No hemos encontrado una obligación legal clara, aunque los menores de 10 años no pueden ir delante. Los vehículos de alquiler rara vez llevan una que encaje bien. Si tu hijo la necesita, trae la tuya: es el único bulto voluminoso que de verdad merece la pena. Avísanos al reservar y confirmaremos que el vehículo permite anclarla correctamente.",
       },
       {
         q: "¿Cuánto aguanta un niño en un 4x4?",
@@ -5273,7 +5273,7 @@ pequeños. Las dunas lo valen; la carretera para llegar en tres días, no.
 
 ## Las sillitas, sin rodeos
 
-Marruecos no exige por ley sillas infantiles y la mayoría de vehículos no tendrá una que
+No hemos encontrado una obligación legal clara de usar silla infantil en Marruecos, aunque los menores de 10 años no pueden ir delante. La mayoría de vehículos no tendrá una que
 encaje bien con tu hijo.
 
 Si la necesita, **tráela de casa.** Es voluminosa y molesta de facturar, y aun así es lo
@@ -6049,9 +6049,9 @@ Para saber qué pedir luego por tu cuenta, la [guía gastronómica de Marruecos]
     region: "root",
     readTime: 11,
     publishedAt: "2026-08-26",
-    updatedAt: "2026-08-26",
+    updatedAt: "2026-12-30",
     tags: ["festivales Marruecos", "festival Gnaoua", "festival de las rosas Marruecos", "moussem Imilchil", "calendario eventos Marruecos"],
-    seoTitle: "Festivales de Marruecos mes a mes",
+    seoTitle: "Festivales de Marruecos 2027, mes a mes",
     seoDescription:
       "Gu\u00eda mes a mes de los festivales marroqu\u00edes: Gnaoua en Essaouira, la cosecha de rosas de Kelaat M'Gouna, el moussem de Imilchil, el Ramad\u00e1n.",
     relatedTours: ["shared-essaouira-day-trip", "shared-merzouga-3day-marrakech", "atlas-mountains-3day-trek", "marrakech-medina-cultural-tour"],
@@ -6074,18 +6074,20 @@ cuál estás tratando.
 | --- | --- | --- |
 | Maratón de Marrakech | Finales de enero | **Confirmada** con mucha antelación |
 | Almendros en flor, Anti-Atlas | Febrero–marzo | Una temporada, no una fecha |
-| Ramadán y Eid al-Fitr | ~11 días antes cada año | Avistamiento de la luna |
+| Ramadán y Eid al-Fitr | 2027: hacia el 8 de febrero – 9 de marzo, Eid hacia el 10 de marzo | Avistamiento de la luna |
 | Festival de las Rosas, Kelaat M'Gouna | Primera quincena de mayo | Sigue la cosecha |
+| Eid al-Adha | 2027: hacia el 17 de mayo | Avistamiento de la luna |
 | Gnaoua, Essaouira | Finales de junio | **Confirmado**: 24–26 de junio de 2027 |
+| Jazzablanca, Casablanca | Principios de julio | **Confirmado**: 1–10 de julio de 2027 |
 | Moussem de Imilchil | Septiembre | Fijado localmente, a veces con semanas |
 
 ## Enero — el maratón y el aire más limpio del año
 
 El [Maratón Internacional de Marrakech](/es/events/marrakech-international-marathon)
-es la única fecha realmente fija de esta lista: la 37ª edición se corre el
+es una de las pocas fechas realmente fijas de esta lista: la 37ª edición se corre el
 **domingo 31 de enero de 2027**, anunciada con antelación en la web de los
 organizadores. Maratón y media a través de las murallas de la ciudad vieja, el
-Palmeral y las avenidas de Gueliz, con unos 15.000 corredores.
+Palmeral y las avenidas de Gueliz, con unos 15.000 corredores. Novedad de 2027: una carrera de 5 km para todos, el sábado 30 de enero.
 
 Enero es además, inesperadamente, uno de los mejores meses para estar aquí. El
 aire es limpio, el Atlas está nevado y los días en el desierto son agradables
@@ -6133,6 +6135,10 @@ El problema práctico son las camas. El alojamiento en Essaouira se agotaría co
 [excursión de un día desde Marrakech](/es/tours/excursion-compartida-essaouira)
 suela ser la forma realista de verlo.
 
+## Julio — Jazzablanca en Casablanca
+
+El gran festival de música del verano de Casablanca cumple 20 años en 2027. Los [organizadores](https://www.jazzablanca.com/) lo anuncian **del 1 al 10 de julio de 2027**. Es fácil añadirlo al principio o al final del viaje, porque la mayoría de los vuelos de larga distancia llegan a Casablanca.
+
 ## Septiembre — el moussem de Imilchil
 
 En una meseta a unos 2.200 m en el Alto Atlas, es ante todo una feria de ganado
@@ -6165,7 +6171,7 @@ que sigue siendo una ventana — puedes ver el estado actual de todos en nuestra
     region: "root",
     readTime: 12,
     publishedAt: "2026-08-26",
-    updatedAt: "2026-08-26",
+    updatedAt: "2026-12-30",
     tags: ["transporte Marruecos", "trenes Marruecos", "ONCF", "Al Boraq", "moverse por Marruecos"],
     seoTitle: "C\u00f3mo moverse por Marruecos",
     seoDescription:
@@ -6214,8 +6220,7 @@ segunda, 129 a 292 en primera. **La venta abre tres meses antes.** La primera
 clase ofrece un compartimento climatizado de seis plazas, algo que se agradece
 en verano.
 
-Una extensión de la alta velocidad hacia Marrakech está en construcción. Aún no
-está abierta.
+Una extensión de la alta velocidad hacia Marrakech está en construcción. Aún no está abierta. Por las obras, los horarios de los trenes cambiaron el 14 de septiembre de 2026: comprueba el tuyo en [oncf-voyages.ma](https://www.oncf-voyages.ma/) en lugar de fiarte de una guía antigua. En Casablanca y Marrakech, Uber ha vuelto desde noviembre de 2025 para trayectos cortos por la ciudad.
 
 ## Adonde no llegan los trenes
 
@@ -7390,7 +7395,7 @@ Si prefiere partir de Marrakech, nuestro [circuito de las ciudades imperiales](/
     region: "imperial-cities",
     readTime: 8,
     publishedAt: "2026-09-03",
-    updatedAt: "2026-09-03",
+    updatedAt: "2026-12-30",
     tags: ["Mequinez", "Mulay Idriss", "Bab Mansour", "ciudades imperiales", "cultura Marruecos"],
     seoTitle: "Mequinez y Mulay Idriss: qué ver",
     seoDescription:
@@ -7400,7 +7405,7 @@ Si prefiere partir de Marrakech, nuestro [circuito de las ciudades imperiales](/
       { q: "¿Cuánto tiempo hace falta en Mequinez?", a: "Media jornada la cubre bien: Bab Mansour y la plaza el-Hedim, los graneros de Heri es-Souani, el mausoleo de Mulay Ismail y un paseo por la medina. Noventa minutos —lo que dan la mayoría de los circuitos— le dejan la puerta, una foto y de vuelta al vehículo. Los graneros son lo que se salta cuando hay prisa y lo que se recuerda después." },
       { q: "¿Pueden los no musulmanes visitar Mulay Idriss?", a: "Sí. La ciudad está abierta a todos los visitantes desde hace décadas: puede recorrer las calles, subir a los miradores y contemplar el santuario desde arriba. Lo que no está abierto a no musulmanes es el santuario en sí y el mausoleo de su interior. El límite está claramente señalado y se respeta localmente: una barra de madera atravesada en el callejón indica dónde parar." },
       { q: "¿A qué distancia está Mulay Idriss de Volubilis?", a: "Unos cinco kilómetros: se ve la ciudad blanca sobre sus dos colinas desde el yacimiento romano, y el trayecto dura diez minutos. Volubilis, Mulay Idriss y Mequinez suelen hacerse en un mismo circuito, y la geografía lo facilita: la ciudad romana, la ciudad santa levantada en parte con sus piedras, y la capital imperial que llegó mil años después, todo en cuarenta minutos." },
-      { q: "¿Qué es Heri es-Souani y merece la entrada?", a: "Los graneros reales: un enorme almacén abovedado que Mulay Ismail construyó dentro de su alcazaba para guardar grano y alimentar a la ciudad y a sus caballos durante un asedio. La entrada cuesta unos 10 dirhams, en efectivo, y el horario va aproximadamente de 9:00 a 12:00 y de 15:00 a 18:30. Merece la pena: la escala es el asunto. Enormes salas abovedadas con muros lo bastante gruesos para mantener el grano fresco todo un verano marroquí, y una techumbre parcialmente hundida, lo que mejora el lugar en vez de estropearlo." },
+      { q: "¿Qué es Heri es-Souani y merece la entrada?", a: "Los graneros reales: un enorme almacén abovedado que Mulay Ismail construyó dentro de su alcazaba para guardar grano y alimentar a la ciudad y a sus caballos durante un asedio. Los precios citados van de 10 a 70 dirhams, lleve efectivo, y el horario va aproximadamente de 9:00 a 12:00 y de 15:00 a 18:30. Merece la pena: la escala es el asunto. Enormes salas abovedadas con muros lo bastante gruesos para mantener el grano fresco todo un verano marroquí, y una techumbre parcialmente hundida, lo que mejora el lugar en vez de estropearlo." },
     ],
     content: `
 ## La ciudad que dejó de ser capital
@@ -7423,7 +7428,7 @@ La plaza el-Hedim, delante, es una plaza de barrio, más pequeña y tranquila qu
 
 Parte de la techumbre se ha hundido con los siglos, así que la luz cae en haces entre los arcos, en salas diseñadas para estar a oscuras. El resultado es uno de los interiores más fotogénicos de Marruecos, y casi siempre está tranquilo.
 
-Entrada: unos 10 dirhams, en efectivo. Horario aproximado: de 9:00 a 12:00 y de 15:00 a 18:30. El cierre de mediodía pilla desprevenidos a muchos y es la primera razón por la que los visitantes se lo pierden.
+Los precios que se citan últimamente varían mucho, de 10 a 70 dirhams: pregunte en la entrada y lleve efectivo. Horario aproximado: de 9:00 a 12:00 y de 15:00 a 18:30. El cierre de mediodía pilla desprevenidos a muchos y es la primera razón por la que los visitantes se lo pierden.
 
 Al lado están las ruinas de las caballerizas reales, construidas para una caballería que se contaba por miles.
 
@@ -7811,9 +7816,9 @@ compara trenes, autobuses y traslados privados por ruta.
     category: "culture",
     readTime: 8,
     publishedAt: "2026-09-07",
-    updatedAt: "2026-09-07",
+    updatedAt: "2026-12-30",
     tags: ["Casablanca", "mezquita Hassan II", "llegada a Marruecos", "art déco", "ciudades de Marruecos"],
-    seoTitle: "Guía de Casablanca 2026",
+    seoTitle: "Guía de Casablanca 2027",
     seoDescription:
       "Qué ver en Casablanca: la mezquita Hassan II, precios y horarios de las visitas, el barrio Habous y si la ciudad merece un día.",
     relatedTours: ["casablanca-fes-sahara-marrakech-5day", "marrakech-imperial-cities-5day"],
@@ -7858,15 +7863,13 @@ recorrer por libre.
 
   Adultos extranjeros        140 MAD
   Estudiantes con carné       70 MAD
-  Niños mayores de 6 años     30 MAD
-  Niños menores de 6 años     gratis
+  Niños mayores de 4 años     30 MAD
+  Niños menores de 4 años     gratis
   Museo (aparte)              30 MAD
 
-Las visitas son **de sábado a jueves a las 9:00, 10:00, 11:00, 12:00, 15:00 y
-16:00**. El **viernes** el horario se reduce a 9:00, 10:00, 15:00 y 16:00, y
+El [horario de la fundación de la mezquita](https://www.fmh2.ma/), comprobado en diciembre de 2026, indica visitas **de sábado a jueves a las 8:00, 9:00, 10:00, 11:00 y 14:00**. El **viernes** se reduce a 8:00, 9:00, 10:00 y 14:00, y
 las visitas de la mañana se cancelan a menudo: si el viernes es tu único día,
-cuenta con la tarde. En **Ramadán** las visitas son solo por la mañana,
-aproximadamente de 9:00 a 11:00.
+cuenta con la tarde. En **Ramadán** el horario cambia: compruébalo antes de ir. Las guías antiguas muestran una hora más, porque son anteriores a la vuelta de Marruecos al horario GMT en septiembre de 2026.
 
 La visita interior dura unos 45 minutos. Calcula entre 1,5 y 2,5 horas en
 total contando la cola, el control de seguridad y el tiempo fuera: el exterior
@@ -7965,9 +7968,9 @@ y para lo que cuesta la ruta por tamaño de grupo, nuestra
     category: "culture",
     readTime: 8,
     publishedAt: "2026-09-07",
-    updatedAt: "2026-09-07",
+    updatedAt: "2026-12-30",
     tags: ["Esauira", "Mogador", "costa atlántica", "UNESCO Marruecos", "kitesurf Marruecos", "festival Gnaoua"],
-    seoTitle: "Guía de Esauira 2026 — qué ver y cuándo ir",
+    seoTitle: "Guía de Esauira 2027 — qué ver y cuándo ir",
     seoDescription:
       "La medina, las murallas y el puerto de Esauira, el viento que define la ciudad, cuándo ir y si basta un día o conviene dormir allí.",
     relatedTours: ["shared-essaouira-day-trip", "agadir-to-essaouira-day-trip"],
@@ -8010,8 +8013,7 @@ El muro marino que recorre el borde norte de la medina, erizado de cañones de
 bronce todavía apuntando al Atlántico.
 
 Es la postal, y se la gana: las olas golpeando las murallas abajo, los cañones
-verdes de sal y las islas Purpurarias en el horizonte. La entrada cuesta unos
-**10 MAD** y abre aproximadamente de **9:00 a 17:30**. Ve a última hora de la
+verdes de sal y las islas Purpurarias en el horizonte. Subir a esta muralla es **gratis**. La Skala du Port, la torre fortificada junto al puerto, es otro lugar y cuesta unos **60 MAD** para adultos extranjeros. Ve a última hora de la
 tarde: la luz sube desde el agua y todo el muro se vuelve dorado.
 
 Bajo las murallas están los talleres de marquetería, donde la madera de tuya
@@ -8051,8 +8053,7 @@ un jersey.
 ## El festival Gnaoua
 
 La otra identidad de Esauira es musical. El **Festival Gnaoua y Músicas del
-Mundo** llena la ciudad cuatro días cada junio —**del 25 al 27 de junio de
-2026**, en su 27ª edición— con maâlems gnaoua tocando junto a músicos de jazz,
+Mundo** llena la ciudad tres días cada junio —**del 24 al 26 de junio de 2027**, en su 28ª edición— con maâlems gnaoua tocando junto a músicos de jazz,
 funk y música del mundo en escenarios al aire libre.
 
 Es muy bueno y la ciudad se llena por completo. En 2026 los escenarios fueron de pago (el principal costaba 400–600 MAD por noche). Si quieres estar,
@@ -9396,7 +9397,7 @@ Para un viaje más largo por el país, mira [cuántos días necesitas en Marruec
     region: "root",
     readTime: 6,
     publishedAt: "2026-11-15",
-    updatedAt: "2026-11-15",
+    updatedAt: "2026-12-30",
     tags: ["dinero en Marruecos", "dírham marroquí", "propinas en Marruecos", "cajeros en Marruecos", "consejos viaje Marruecos"],
     seoTitle: "Dinero en Marruecos: efectivo y propinas",
     seoDescription: "El dírham no sale de Marruecos, los zocos pagan en efectivo y la propina es opcional: cómo llevar, sacar, gastar y volver a cambiar el dinero, normas 2026.",
@@ -9425,7 +9426,7 @@ Los billetes extranjeros entran libremente en Marruecos. Si el efectivo que llev
 
 ## Conseguir dírhams
 
-- **Los cajeros** son lo más sencillo. Su banco puede cobrar por sacar dinero en el extranjero y el cajero puede añadir su propia comisión: infórmese antes de viajar y saque cantidades mayores menos veces en lugar de un poco cada día.
+- **Los cajeros** son lo más sencillo. Su banco puede cobrar por sacar dinero en el extranjero y la mayoría de los cajeros añade su propia comisión, unos 35 MAD por retirada según testimonios recientes, con un límite habitual de unos 2.000 MAD cada vez. Infórmese antes de viajar y saque cantidades mayores menos veces en lugar de un poco cada día.
 - **Elija dírhams.** Algunos cajeros y datáfonos ofrecen cobrarle en euros en vez de en dírhams. Diga que no: la conversión se hace entonces al tipo que elige el banco del aparato, a menudo peor que el de su propio banco.
 - **Los bancos y las casas de cambio** cambian billetes extranjeros por dírhams. Guarde el recibo que le dan, el *bordereau de change*: lo necesitará para volver a cambiar los dírhams al marcharse.
 

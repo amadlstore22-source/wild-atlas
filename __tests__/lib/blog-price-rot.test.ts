@@ -61,6 +61,7 @@ const FIXED = [
   { slug: "desert-4day-agadir", stale: 482, people: 2 },
   { slug: "agafay-desert-sunset", stale: 87, people: 2 },
   { slug: "toubkal-summit-sahara-5day", stale: 635, people: 2 },
+  { slug: "merzouga-3day-agadir", stale: 366, people: 2 }, // +25% on 2026-12-30
 ] as const;
 
 describe("blog price rot", () => {

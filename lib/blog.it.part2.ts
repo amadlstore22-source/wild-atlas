@@ -938,18 +938,18 @@ Per come si confrontano i percorsi standard del Toubkal, vedi [Toubkal in 2 Gior
     region: "agadir-region",
     readTime: 7,
     publishedAt: "2026-07-18",
-    updatedAt: "2026-12-24",
+    updatedAt: "2026-12-30",
     tags: ["Sahara da Agadir", "tour deserto Agadir", "Merzouga da Agadir", "Erg Chegaga"],
     seoTitle: "Si Può Visitare il Sahara da Agadir? Sì",
     seoDescription: "Il deserto da Agadir: perché il Sahara non è una gita di un giorno e come si confrontano i percorsi di 2, 3 e 4 giorni verso l'Erg Chegaga e Merzouga.",
     relatedTours: ["sahara-2day-agadir", "merzouga-3day-agadir", "erg-chegaga-3day-agadir", "desert-4day-agadir"],
-    answer: { text: "Sì, ma non come gita di un giorno. Le dune del Sahara si trovano dall'altra parte dell'Anti-Atlante, quindi ogni viaggio nel deserto che organizziamo da Agadir dura almeno due giorni. Il più breve raggiunge l'Erg Chegaga per la strada del sud via Tata e Foum Zguid: circa 8 ore e 450 km per tratta, da 500 € a persona in due. Tre giorni raggiungono le alte dune dell'Erg Chebbi a Merzouga, da 366 € a persona in due, con una notte nella valle del Dades, ma il giorno del ritorno dura circa 12,5 ore. Quattro giorni coprono lo stesso percorso con una notte a Ouarzazate al ritorno, la scelta più dolce con i bambini. Se il tempo conta più del punto di partenza, Marrakech è più vicina a ogni deserto." },
+    answer: { text: "Sì, ma non come gita di un giorno. Le dune del Sahara si trovano dall'altra parte dell'Anti-Atlante, quindi ogni viaggio nel deserto che organizziamo da Agadir dura almeno due giorni. Il più breve raggiunge l'Erg Chegaga per la strada del sud via Tata e Foum Zguid: circa 8 ore e 450 km per tratta, da 500 € a persona in due. Tre giorni raggiungono le alte dune dell'Erg Chebbi a Merzouga, da 458 € a persona in due, con una notte nella valle del Dades, ma il giorno del ritorno dura circa 12,5 ore. Quattro giorni coprono lo stesso percorso con una notte a Ouarzazate al ritorno, la scelta più dolce con i bambini. Se il tempo conta più del punto di partenza, Marrakech è più vicina a ogni deserto." },
     faq: [
       { q: "Si può fare una gita di un giorno nel Sahara da Agadir?", a: "No. Le vere dune sono abbastanza lontane da Agadir che una gita di un giorno sarebbe quasi interamente guida, con pochi minuti a destinazione. Chiunque venda un viaggio di un giorno nel Sahara da Agadir ti sta portando in un posto che non è il Sahara, oppure si aspetta che non ti dispiaccia passare la giornata in un veicolo." },
       { q: "Quanti giorni servono per il deserto da Agadir?", a: "Due come minimo assoluto: il nostro viaggio più breve raggiunge l'Erg Chegaga per la strada del sud, via Tata e Foum Zguid. Tre giorni è la cifra realistica per Merzouga o per la traversata in 4x4 verso l'Erg Chegaga, e quattro ti danno un ritmo più rilassato con più soste lungo il percorso piuttosto che un soggiorno più lungo tra le dune." },
       { q: "È meglio fare il deserto da Marrakech o da Agadir?", a: "Marrakech ha guide più brevi verso ogni destinazione desertica, quindi se scegli puramente in base al tempo di viaggio vince lei. Ma se sei già basato ad Agadir, i viaggi da lì sono reali e ben consolidati: non vale la pena trasferirsi a Marrakech solo per il deserto." },
       { q: "Cosa si vede durante il tragitto da Agadir al deserto?", a: "I percorsi da Agadir attraversano l'entroterra passando per Taroudant e la valle del Souss prima di girare verso il deserto, il che è un territorio diverso rispetto all'approccio da Marrakech sul valico di Tizi n'Tichka. Nessuno dei due è tempo morto, ma mostrano parti diverse del Marocco." },
-      { q: "Agadir si trova nel deserto del Sahara?", a: "No. Agadir è sulla costa atlantica del Marocco, e le dune del Sahara si trovano dall'altra parte dell'Anti-Atlante, a un'intera giornata di strada nell'entroterra. Da Agadir si possono comunque raggiungere: il nostro [viaggio di 2 giorni all'Erg Chegaga](/it/tours/sahara-2day-agadir) è il più breve, da 500 € a persona in due, e il [viaggio di 3 giorni a Merzouga](/it/tours/merzouga-3day-agadir) raggiunge le alte dune dell'Erg Chebbi, da 366 € a persona in due." },
+      { q: "Agadir si trova nel deserto del Sahara?", a: "No. Agadir è sulla costa atlantica del Marocco, e le dune del Sahara si trovano dall'altra parte dell'Anti-Atlante, a un'intera giornata di strada nell'entroterra. Da Agadir si possono comunque raggiungere: il nostro [viaggio di 2 giorni all'Erg Chegaga](/it/tours/sahara-2day-agadir) è il più breve, da 500 € a persona in due, e il [viaggio di 3 giorni a Merzouga](/it/tours/merzouga-3day-agadir) raggiunge le alte dune dell'Erg Chebbi, da 458 € a persona in due." },
       { q: "Quanto dista il deserto del Sahara da Agadir?", a: "Circa 350 km di strada fino a Foum Zguid, poi l'ultimo tratto fino alle dune dell'Erg Chegaga: il nostro [viaggio di 2 giorni](/it/tours/sahara-2day-agadir) prevede circa 8 ore e 450 km per tratta. Merzouga e le dune dell'Erg Chebbi distano circa 650 km di strada, per questo quel [viaggio dura tre giorni](/it/tours/merzouga-3day-agadir), con una notte nella valle del Dades lungo il percorso." },
       { q: "Un viaggio nel deserto da Agadir è adatto ai bambini?", a: "Sì, ma organizzalo in base alla strada più che al deserto. Ogni percorso da Agadir ha giornate lunghe: circa 8 ore per tratta nel viaggio di 2 giorni e un ritorno di circa 12,5 ore in quello di 3 giorni a Merzouga. Il [viaggio di 4 giorni](/it/tours/tour-deserto-4-giorni-agadir) è la scelta più dolce, con la giornata più lunga di circa 9 ore e una notte a Ouarzazate al ritorno. Se puoi partire da Marrakech, il nostro [tour del deserto in famiglia](/it/tours/tour-deserto-famiglia-4-giorni) mantiene ogni giornata di guida intorno alle 5 ore." },
     ],
@@ -8356,21 +8356,21 @@ per sapere com'è la camminata.
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
     title: "Quanto costa un tour di 3 giorni nel deserto di Merzouga?",
     excerpt:
-      "Un tour condiviso di 3 giorni a Merzouga da Marrakech costa 120 € a persona. Uno privato da Agadir costa 366 € a testa in due. Ecco cosa compra davvero la differenza.",
+      "Un tour condiviso di 3 giorni a Merzouga da Marrakech costa 120 € a persona. Uno privato da Agadir costa 458 € a testa in due. Ecco cosa compra davvero la differenza.",
     heroImage: "/gallery/camel-caravan-sunset-riders.jpg",
     category: "desert",
     region: "sahara-south",
     readTime: 8,
     publishedAt: "2026-08-30",
-    updatedAt: "2026-10-03",
+    updatedAt: "2026-12-30",
     tags: ["prezzo tour Merzouga", "prezzo tour deserto 3 giorni", "costo Erg Chebbi", "prezzo Merzouga", "costo tour Sahara"],
     seoTitle: "Tour di 3 giorni a Merzouga: prezzi",
     seoDescription:
-      "Quanto costa un tour di 3 giorni a Merzouga nel 2026: 120 € a persona condiviso da Marrakech, 366 € a testa privato in due. Cosa compra la differenza.",
+      "Quanto costa un tour di 3 giorni a Merzouga nel 2026: 120 € a persona condiviso da Marrakech, 458 € a testa privato in due. Cosa compra la differenza.",
     relatedTours: ["shared-merzouga-3day-marrakech", "merzouga-3day-agadir", "merzouga-stargazing-desert-tour"],
     faq: [
-      { q: "Quanto costa un tour di 3 giorni a Merzouga?", a: "Il nostro tour condiviso di 3 giorni da Marrakech costa 120 € a persona da due in su (160 € per una persona sola, con camera e tenda tutte per sé), il prezzo di mercato realistico per un posto in minibus con itinerario fisso. Un tour privato di 3 giorni da Agadir costa 366 € a persona in due, 225 € in quattro e 170 € in sei: la differenza non è tanto un salto di categoria quanto il costo di non dividere il veicolo con sconosciuti." },
-      { q: "Perché un tour privato a Merzouga costa così tanto di più?", a: "Perché un tour condiviso divide un veicolo e un autista tra dodici-sedici posti paganti, mentre uno privato divide lo stesso costo fisso solo tra il vostro gruppo. In sei, un tour privato costa 170 € a testa, molto più vicino al prezzo condiviso di quanto lasci pensare la tariffa per una persona. La differenza a persona si riduce nettamente man mano che il gruppo cresce." },
+      { q: "Quanto costa un tour di 3 giorni a Merzouga?", a: "Il nostro tour condiviso di 3 giorni da Marrakech costa 120 € a persona da due in su (160 € per una persona sola, con camera e tenda tutte per sé), il prezzo di mercato realistico per un posto in minibus con itinerario fisso. Un tour privato di 3 giorni da Agadir costa 458 € a persona in due, 281 € in quattro e 213 € in sei: la differenza non è tanto un salto di categoria quanto il costo di non dividere il veicolo con sconosciuti." },
+      { q: "Perché un tour privato a Merzouga costa così tanto di più?", a: "Perché un tour condiviso divide un veicolo e un autista tra dodici-sedici posti paganti, mentre uno privato divide lo stesso costo fisso solo tra il vostro gruppo. In sei, un tour privato costa 213 € a testa, molto più vicino al prezzo condiviso di quanto lasci pensare la tariffa per una persona. La differenza a persona si riduce nettamente man mano che il gruppo cresce." },
       { q: "Conviene più un tour di 3 giorni a Merzouga di 2 giorni a Zagora?", a: "Se volete le dune alte, sì. L'Erg Chebbi a Merzouga è un vero mare di sabbia con dune fino a 150 m, e dista una giornata intera di strada da Marrakech per ogni tratta: il terzo giorno esiste per questa distanza. Zagora è più vicina e costa meno, ma le sue dune sono basse e cespugliose al confronto. Vedi il nostro confronto [Merzouga o Zagora](/it/blog/merzouga-vs-zagora-which-desert-tour)." },
       { q: "Cosa non è incluso nel prezzo del tour?", a: "I pranzi lungo la strada sono di solito esclusi in tutto il settore, anche da noi: calcolate 70-120 MAD a pasto. Anche le bevande, le mance per l'autista e lo staff del campo e qualsiasi upgrade a una tenda privata con bagno sono extra. Cena e colazione al campo, la cavalcata in cammello e il letto al campo sono inclusi." },
       { q: "Quanta mancia si lascia in un tour nel deserto?", a: "Circa 100-150 MAD al giorno per l'autista da parte di tutto il gruppo, e 50-100 MAD per lo staff del campo la notte nel deserto. Datela in contanti, in dirham, alla fine. È un'usanza, non un obbligo, e nessuno sarà scortese se non la lasciate." },
@@ -8383,7 +8383,7 @@ Un tour di tre giorni a Merzouga ha due prezzi onesti a seconda di come viaggiat
 - **Condiviso, da Marrakech: 120 € a persona da due in su, 160 € per una persona sola.** Un posto in minibus, giorni di partenza fissi,
   itinerario fisso, da dodici a sedici persone. È il nostro
   [tour condiviso di 3 giorni a Merzouga](/it/tours/deserto-merzouga-3-giorni-condiviso).
-- **Privato, da Agadir: 366 € a persona in due**, 225 € in quattro, 170 € in sei.
+- **Privato, da Agadir: 458 € a persona in due**, 281 € in quattro, 213 € in sei.
   Il vostro veicolo e il vostro autista, i vostri orari. È il nostro
   [tour di 3 giorni a Merzouga da Agadir](/it/tours/merzouga-3-giorni-agadir).
 
@@ -8396,12 +8396,12 @@ venduti. Uno privato divide gli stessi costi fissi solo tra il vostro gruppo. Qu
 
 | Dimensione del gruppo | Privato, a persona | Rispetto ai 120 € condiviso |
 |---|---|---|
-| 1 | 728 € | 6 volte il prezzo condiviso |
-| 2 | 366 € | 3 volte |
-| 4 | 225 € | Poco meno di 2 volte |
-| 6 | 170 € | 1,4 volte |
+| 1 | 910 € | Circa 7,5 volte il prezzo condiviso |
+| 2 | 458 € | 3,8 volte |
+| 4 | 281 € | 2,3 volte |
+| 6 | 213 € | 1,8 volte |
 
-In sei, un tour privato costa 50 € a testa in più di un posto in minibus, e avete il vostro
+In sei, un tour privato costa 93 € a testa in più di un posto in minibus, e avete il vostro
 veicolo, il vostro orario di partenza e nessuna attesa davanti a quattro hotel. È una
 decisione molto diversa da quella che suggerisce la tariffa per una persona.
 
@@ -8432,7 +8432,7 @@ davvero è il cielo notturno.
 
 Due persone con un budget limitato: scegliete il tour condiviso e accettate l'orario fisso.
 Quattro o più, o chi viaggia con bambini o ha un volo con orari stretti: il tour privato vale
-quello che costa, e in sei la differenza è minima.
+quello che costa, e in sei la differenza è la più bassa.
 
 **[Tour condiviso di 3 giorni a Merzouga](/it/tours/deserto-merzouga-3-giorni-condiviso)** ·
 **[Privato da Agadir](/it/tours/merzouga-3-giorni-agadir)**

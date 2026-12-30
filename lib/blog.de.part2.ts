@@ -942,18 +942,18 @@ Wie sich die Standard-Toubkal-Routen vergleichen, sehen Sie in [Toubkal in 2 ode
     region: "agadir-region",
     readTime: 7,
     publishedAt: "2026-07-18",
-    updatedAt: "2026-12-24",
+    updatedAt: "2026-12-30",
     tags: ["Sahara ab Agadir", "Agadir Wüstentour", "Merzouga ab Agadir", "Erg Chegaga"],
     seoTitle: "Sahara von Agadir aus besuchen?",
     seoDescription: "Wüste ab Agadir: warum die Sahara kein Tagesausflug ist und wie sich die Routen mit 2, 3 und 4 Tagen zum Erg Chegaga und nach Merzouga unterscheiden.",
     relatedTours: ["sahara-2day-agadir", "merzouga-3day-agadir", "erg-chegaga-3day-agadir", "desert-4day-agadir"],
-    answer: { text: "Ja, aber nicht als Tagesausflug. Die Dünen der Sahara liegen auf der anderen Seite des Anti-Atlas, deshalb dauert jede Wüstentour, die wir ab Agadir anbieten, mindestens zwei Tage. Die kürzeste erreicht den Erg Chegaga über die Südroute durch Tata und Foum Zguid: etwa 8 Stunden und 450 km pro Strecke, ab 500 € pro Person zu zweit. Drei Tage führen zu den hohen Dünen des Erg Chebbi bei Merzouga, ab 366 € pro Person zu zweit, mit einer Nacht im Dadestal, doch der Rückreisetag dauert etwa 12,5 Stunden. Vier Tage decken dieselbe Strecke mit einer Nacht in Ouarzazate auf dem Rückweg ab, die sanftere Wahl mit Kindern. Wenn Zeit wichtiger ist als der Startort, liegt Marrakech näher an jeder Wüste." },
+    answer: { text: "Ja, aber nicht als Tagesausflug. Die Dünen der Sahara liegen auf der anderen Seite des Anti-Atlas, deshalb dauert jede Wüstentour, die wir ab Agadir anbieten, mindestens zwei Tage. Die kürzeste erreicht den Erg Chegaga über die Südroute durch Tata und Foum Zguid: etwa 8 Stunden und 450 km pro Strecke, ab 500 € pro Person zu zweit. Drei Tage führen zu den hohen Dünen des Erg Chebbi bei Merzouga, ab 458 € pro Person zu zweit, mit einer Nacht im Dadestal, doch der Rückreisetag dauert etwa 12,5 Stunden. Vier Tage decken dieselbe Strecke mit einer Nacht in Ouarzazate auf dem Rückweg ab, die sanftere Wahl mit Kindern. Wenn Zeit wichtiger ist als der Startort, liegt Marrakech näher an jeder Wüste." },
     faq: [
       { q: "Kann man einen Sahara-Tagesausflug ab Agadir machen?", a: "Nein. Die echten Dünen sind so weit von Agadir entfernt, dass ein Tagesausflug fast ausschließlich aus Fahrerei bestünde, mit wenigen Minuten am Ziel. Wer einen Ein-Tages-Sahara-Ausflug ab Agadir verkauft, bringt Sie entweder irgendwohin, das nicht die Sahara ist, oder erwartet, dass es Ihnen nichts ausmacht, den Tag im Fahrzeug zu verbringen." },
       { q: "Wie viele Tage braucht man für die Wüste ab Agadir?", a: "Mindestens zwei: Unsere kürzeste Tour erreicht den Erg Chegaga über die Südroute via Tata und Foum Zguid. Drei Tage sind die realistische Zahl für Merzouga oder die 4x4-Durchquerung zum Erg Chegaga, und vier geben Ihnen ein entspannteres Tempo mit mehr Stopps unterwegs statt eines längeren Aufenthalts in den Dünen." },
       { q: "Ist es besser, die Wüste ab Marrakech oder ab Agadir zu machen?", a: "Marrakech hat kürzere Fahrten zu jedem Wüstenziel, sodass es rein nach Fahrzeit gewinnt. Aber wenn Sie bereits in Agadir stationiert sind, sind die Reisen von dort echt und etabliert – es lohnt sich nicht, allein wegen der Wüste nach Marrakech umzuziehen." },
       { q: "Was sieht man auf der Fahrt von Agadir zur Wüste?", a: "Die Agadir-Routen führen landeinwärts durch Taroudant und das Souss-Tal, bevor sie zur Wüste abbiegen – anderes Land als die Marrakech-Route über den Tizi-n'-Tichka-Pass. Keine der beiden ist tote Zeit, aber sie zeigen unterschiedliche Teile Marokkos." },
-      { q: "Liegt Agadir in der Sahara?", a: "Nein. Agadir liegt an Marokkos Atlantikküste, und die Dünen der Sahara liegen auf der anderen Seite des Anti-Atlas, eine volle Tagesfahrt landeinwärts. Erreichen kann man sie ab Agadir trotzdem: Unsere [2-Tages-Tour zum Erg Chegaga](/de/tours/sahara-2day-agadir) ist die kürzeste, ab 500 € pro Person zu zweit, und die [3-Tages-Tour nach Merzouga](/de/tours/merzouga-3day-agadir) erreicht die hohen Dünen des Erg Chebbi, ab 366 € pro Person zu zweit." },
+      { q: "Liegt Agadir in der Sahara?", a: "Nein. Agadir liegt an Marokkos Atlantikküste, und die Dünen der Sahara liegen auf der anderen Seite des Anti-Atlas, eine volle Tagesfahrt landeinwärts. Erreichen kann man sie ab Agadir trotzdem: Unsere [2-Tages-Tour zum Erg Chegaga](/de/tours/sahara-2day-agadir) ist die kürzeste, ab 500 € pro Person zu zweit, und die [3-Tages-Tour nach Merzouga](/de/tours/merzouga-3day-agadir) erreicht die hohen Dünen des Erg Chebbi, ab 458 € pro Person zu zweit." },
       { q: "Wie weit ist die Sahara von Agadir entfernt?", a: "Etwa 350 km auf der Straße bis Foum Zguid, dann das letzte Stück in die Dünen des Erg Chegaga: Unsere [2-Tages-Tour](/de/tours/sahara-2day-agadir) rechnet mit etwa 8 Stunden und 450 km pro Strecke. Merzouga und die Dünen des Erg Chebbi liegen etwa 650 km entfernt, deshalb dauert diese [Tour drei Tage](/de/tours/merzouga-3day-agadir), mit einer Nacht im Dadestal unterwegs." },
       { q: "Ist eine Wüstentour ab Agadir für Kinder geeignet?", a: "Ja, aber planen Sie nach der Fahrzeit, nicht nach der Wüste. Jede Route ab Agadir hat lange Tage: etwa 8 Stunden pro Strecke bei der 2-Tages-Tour und ein Rückreisetag von etwa 12,5 Stunden bei der 3-Tages-Tour nach Merzouga. Die [4-Tages-Tour](/de/tours/wuestentour-4-tage-agadir) ist die sanftere Wahl, mit einem längsten Tag von etwa 9 Stunden und einer Nacht in Ouarzazate auf dem Rückweg. Wenn Sie in Marrakech starten können, bleibt bei unserer [Familien-Wüstentour](/de/tours/familien-wuestentour-4-tage) jeder Fahrtag bei etwa 5 Stunden." },
     ],
@@ -8517,21 +8517,21 @@ nachlesen, wie die Wanderung selbst ist.
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
     title: "Was kostet eine 3-tägige Wüstentour nach Merzouga?",
     excerpt:
-      "Eine geteilte 3-Tage-Tour nach Merzouga ab Marrakesch kostet 120 € pro Person. Eine private ab Agadir kostet 366 € pro Person zu zweit. Das kauft der Unterschied wirklich.",
+      "Eine geteilte 3-Tage-Tour nach Merzouga ab Marrakesch kostet 120 € pro Person. Eine private ab Agadir kostet 458 € pro Person zu zweit. Das kauft der Unterschied wirklich.",
     heroImage: "/gallery/camel-caravan-sunset-riders.jpg",
     category: "desert",
     region: "sahara-south",
     readTime: 8,
     publishedAt: "2026-08-30",
-    updatedAt: "2026-10-03",
+    updatedAt: "2026-12-30",
     tags: ["Merzouga Tour Kosten", "3 Tage Wüstentour Preis", "Erg Chebbi Kosten", "Merzouga Preis", "Sahara Tour Kosten"],
     seoTitle: "3-Tage-Tour Merzouga: Kosten",
     seoDescription:
-      "Was eine 3-tägige Merzouga-Tour 2026 kostet: 120 € pro Person geteilt ab Marrakesch, 366 € pro Person privat zu zweit. Was der Unterschied bringt.",
+      "Was eine 3-tägige Merzouga-Tour 2026 kostet: 120 € pro Person geteilt ab Marrakesch, 458 € pro Person privat zu zweit. Was der Unterschied bringt.",
     relatedTours: ["shared-merzouga-3day-marrakech", "merzouga-3day-agadir", "merzouga-stargazing-desert-tour"],
     faq: [
-      { q: "Was kostet eine 3-tägige Tour nach Merzouga?", a: "Unsere geteilte 3-Tage-Tour ab Marrakesch kostet 120 € pro Person ab zwei Reisenden (160 € für Alleinreisende, mit Zimmer und Zelt für sich) – der realistische Marktpreis für einen Platz im Minibus mit festem Programm. Eine private 3-Tage-Tour ab Agadir kostet 366 € pro Person zu zweit, 225 € zu viert und 170 € zu sechst – der Unterschied ist weniger ein Komfort-Upgrade als der Preis dafür, das Fahrzeug nicht mit Fremden zu teilen." },
-      { q: "Warum ist eine private Merzouga-Tour so viel teurer?", a: "Weil eine geteilte Tour ein Fahrzeug und einen Fahrer auf zwölf bis sechzehn zahlende Plätze verteilt, eine private Tour dieselben Fixkosten aber nur auf Ihre Gruppe. Zu sechst kostet eine private Tour 170 € pro Person, also viel näher am geteilten Preis, als der Einzelpreis vermuten lässt. Der Unterschied pro Person schrumpft deutlich, je größer Ihre Gruppe ist." },
+      { q: "Was kostet eine 3-tägige Tour nach Merzouga?", a: "Unsere geteilte 3-Tage-Tour ab Marrakesch kostet 120 € pro Person ab zwei Reisenden (160 € für Alleinreisende, mit Zimmer und Zelt für sich) – der realistische Marktpreis für einen Platz im Minibus mit festem Programm. Eine private 3-Tage-Tour ab Agadir kostet 458 € pro Person zu zweit, 281 € zu viert und 213 € zu sechst – der Unterschied ist weniger ein Komfort-Upgrade als der Preis dafür, das Fahrzeug nicht mit Fremden zu teilen." },
+      { q: "Warum ist eine private Merzouga-Tour so viel teurer?", a: "Weil eine geteilte Tour ein Fahrzeug und einen Fahrer auf zwölf bis sechzehn zahlende Plätze verteilt, eine private Tour dieselben Fixkosten aber nur auf Ihre Gruppe. Zu sechst kostet eine private Tour 213 € pro Person, also viel näher am geteilten Preis, als der Einzelpreis vermuten lässt. Der Unterschied pro Person schrumpft deutlich, je größer Ihre Gruppe ist." },
       { q: "Lohnt sich eine 3-Tage-Tour nach Merzouga mehr als 2 Tage Zagora?", a: "Wenn Sie die hohen Dünen wollen, ja. Der Erg Chebbi bei Merzouga ist ein echtes Sandmeer mit Dünen bis 150 m und liegt pro Strecke eine volle Tagesfahrt von Marrakesch entfernt – der dritte Tag existiert wegen dieser Entfernung. Zagora ist näher und günstiger, aber seine Dünen sind im Vergleich niedrig und mit Gestrüpp bewachsen. Siehe unseren Vergleich [Merzouga oder Zagora](/de/blog/merzouga-vs-zagora-which-desert-tour)." },
       { q: "Was ist im Tourpreis nicht enthalten?", a: "Mittagessen unterwegs sind in der ganzen Branche meist ausgeschlossen, bei uns auch – rechnen Sie mit 70–120 MAD pro Mahlzeit. Getränke, Trinkgeld für Fahrer und Camp-Team sowie ein Upgrade auf ein privates Zelt mit eigenem Bad kosten ebenfalls extra. Abendessen und Frühstück im Camp, der Kamelritt und das Bett im Camp sind inbegriffen." },
       { q: "Wie viel Trinkgeld gibt man auf einer Wüstentour?", a: "Etwa 100–150 MAD pro Tag für den Fahrer von der ganzen Gruppe und 50–100 MAD für das Camp-Team in der Wüstennacht. Geben Sie es am Ende bar in Dirham. Es ist üblich, aber nicht Pflicht, und niemand wird unfreundlich, wenn Sie darauf verzichten." },
@@ -8544,7 +8544,7 @@ Eine dreitägige Merzouga-Tour hat zwei ehrliche Preise, je nachdem, wie Sie rei
 - **Geteilt, ab Marrakesch: 120 € pro Person ab zwei Reisenden, 160 € für Alleinreisende.** Ein Platz im Minibus, feste Abfahrtstage,
   festes Programm, zwölf bis sechzehn Personen. Das ist unsere
   [geteilte 3-Tage-Tour nach Merzouga](/de/tours/merzouga-wueste-3-tage-geteilt).
-- **Privat, ab Agadir: 366 € pro Person zu zweit**, 225 € zu viert, 170 € zu sechst.
+- **Privat, ab Agadir: 458 € pro Person zu zweit**, 281 € zu viert, 213 € zu sechst.
   Ihr eigenes Fahrzeug und Ihr eigener Fahrer, Ihre eigenen Zeiten. Das ist unsere
   [3-Tage-Tour nach Merzouga ab Agadir](/de/tours/merzouga-3-tage-agadir).
 
@@ -8557,12 +8557,12 @@ verkauften Plätze. Eine private Tour verteilt dieselben Fixkosten nur auf Ihre 
 
 | Gruppengröße | Privat, pro Person | Im Vergleich zu 120 € geteilt |
 |---|---|---|
-| 1 | 728 € | 6-mal der geteilte Preis |
-| 2 | 366 € | 3-mal |
-| 4 | 225 € | Knapp 2-mal |
-| 6 | 170 € | 1,4-mal |
+| 1 | 910 € | Rund 7,5-mal der geteilte Preis |
+| 2 | 458 € | 3,8-mal |
+| 4 | 281 € | 2,3-mal |
+| 6 | 213 € | 1,8-mal |
 
-Zu sechst kostet eine private Tour 50 € pro Kopf mehr als ein Minibus-Platz, und Sie haben
+Zu sechst kostet eine private Tour 93 € pro Kopf mehr als ein Minibus-Platz, und Sie haben
 Ihr eigenes Fahrzeug, Ihre eigene Abfahrtszeit und kein Warten bei vier Hotelabholungen. Das
 ist eine ganz andere Entscheidung als die, die der Einzelpreis nahelegt.
 
@@ -8593,7 +8593,7 @@ es Ihnen eigentlich um den Nachthimmel geht.
 
 Zwei Personen mit knappem Budget: Nehmen Sie die geteilte Tour und akzeptieren Sie den festen
 Ablauf. Ab vier Personen, mit Kindern oder bei knapper Flugzeit: Die private Tour ist ihr
-Geld wert, und zu sechst ist der Unterschied gering.
+Geld wert, und zu sechst ist der Unterschied am kleinsten.
 
 **[Geteilte 3-Tage-Tour nach Merzouga](/de/tours/merzouga-wueste-3-tage-geteilt)** ·
 **[Privat ab Agadir](/de/tours/merzouga-3-tage-agadir)**

@@ -2248,19 +2248,17 @@ export const TOURS: Tour[] = [
     tourType: "private",
     reviewCount: 52,
     rating: 4.8,
-    // Ladder scaled from the confirmed price, read as the two-person rate.
-    // Curve measured from the tours with operator-confirmed ladders:
-    // vehicle-based. Solo carries the whole guide/vehicle, so it sits ~1.8x above.
+    // Owner, 2026-12-30: every tier +25% (was 728/366/267/225/193/170), nearest euro.
     groupPricing: [
-      { minPeople: 1, price: 728 },
-      { minPeople: 2, price: 366 },
-      { minPeople: 3, price: 267 },
-      { minPeople: 4, price: 225 },
-      { minPeople: 5, price: 193 },
-      { minPeople: 6, price: 170 },
+      { minPeople: 1, price: 910 },
+      { minPeople: 2, price: 458 },
+      { minPeople: 3, price: 334 },
+      { minPeople: 4, price: 281 },
+      { minPeople: 5, price: 241 },
+      { minPeople: 6, price: 213 },
     ],
-    price: 728,
-    depositAmount: 146,
+    price: 910,
+    depositAmount: 182,
     heroImage:
       "/gallery/tours-merzouga-3day-agadir.jpg",
     gallery: [
@@ -2339,7 +2337,7 @@ export const TOURS: Tour[] = [
     featured: false,
     seoTitle: "3-Day Sahara Tour: Agadir to Merzouga",
     seoDescription:
-      "From Agadir's Atlantic coast to the Sahara — via Taroudant, Taliouine, Aït Ben Haddou, and a sunset camel trek on Erg Chebbi. From €170 pp for 6+.",
+      "From Agadir's Atlantic coast to the Sahara — via Taroudant, Taliouine, Aït Ben Haddou, and a sunset camel trek on Erg Chebbi. From €213 pp for 6+.",
   },
   {
     id: "27",

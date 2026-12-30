@@ -1717,8 +1717,8 @@ export const TOURS: Tour[] = [
     groupSize: "1–10 personnes",
     reviewCount: 52,
     rating: 4.8,
-    price: 728,
-    depositAmount: 146,
+    price: 910,
+    depositAmount: 182,
     heroImage:
       "/gallery/tours-merzouga-3day-agadir.jpg",
     gallery: [

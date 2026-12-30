@@ -942,18 +942,18 @@ Pour comparer les itinéraires standards du Toubkal, voir [Le Toubkal en 2 jours
     region: "agadir-region",
     readTime: 7,
     publishedAt: "2026-07-18",
-    updatedAt: "2026-12-24",
+    updatedAt: "2026-12-30",
     tags: ["Sahara depuis Agadir", "circuit désert Agadir", "Merzouga depuis Agadir", "Erg Chegaga"],
     seoTitle: "Peut-on visiter le Sahara depuis Agadir ?",
     seoDescription: "Le désert depuis Agadir : pourquoi le Sahara n'est pas une excursion d'un jour, et les circuits de 2, 3 et 4 jours vers l'Erg Chegaga et Merzouga.",
     relatedTours: ["sahara-2day-agadir", "merzouga-3day-agadir", "erg-chegaga-3day-agadir", "desert-4day-agadir"],
-    answer: { text: "Oui, mais pas en excursion d'une journée. Les dunes du Sahara se trouvent de l'autre côté de l'Anti-Atlas, donc chaque circuit désert que nous proposons depuis Agadir dure au moins deux jours. Le plus court rejoint l'Erg Chegaga par la route du sud via Tata et Foum Zguid : environ 8 heures et 450 km dans chaque sens, à partir de 500 € par personne à deux. Trois jours mènent aux hautes dunes de l'Erg Chebbi à Merzouga, à partir de 366 € par personne à deux, avec une nuit dans la vallée du Dadès, mais le jour du retour dure environ 12,5 heures. Quatre jours couvrent le même parcours avec une nuit à Ouarzazate au retour, le choix le plus doux avec des enfants. Si le temps compte plus que le point de départ, Marrakech est plus proche de tous les déserts." },
+    answer: { text: "Oui, mais pas en excursion d'une journée. Les dunes du Sahara se trouvent de l'autre côté de l'Anti-Atlas, donc chaque circuit désert que nous proposons depuis Agadir dure au moins deux jours. Le plus court rejoint l'Erg Chegaga par la route du sud via Tata et Foum Zguid : environ 8 heures et 450 km dans chaque sens, à partir de 500 € par personne à deux. Trois jours mènent aux hautes dunes de l'Erg Chebbi à Merzouga, à partir de 458 € par personne à deux, avec une nuit dans la vallée du Dadès, mais le jour du retour dure environ 12,5 heures. Quatre jours couvrent le même parcours avec une nuit à Ouarzazate au retour, le choix le plus doux avec des enfants. Si le temps compte plus que le point de départ, Marrakech est plus proche de tous les déserts." },
     faq: [
       { q: "Peut-on faire une excursion d'une journée dans le Sahara depuis Agadir ?", a: "Non. Les vraies dunes sont trop loin d'Agadir pour qu'une excursion d'une journée ne soit pas presque entièrement composée de route, avec quelques minutes sur place. Quiconque vend un circuit d'un jour dans le Sahara depuis Agadir vous emmène soit ailleurs que dans le Sahara, soit s'attend à ce que cela ne vous dérange pas de passer la journée en véhicule." },
       { q: "Combien de jours faut-il pour le désert depuis Agadir ?", a: "Deux jours au strict minimum : notre circuit le plus court atteint l'Erg Chegaga par la route du sud, via Tata et Foum Zguid. Trois jours est le chiffre réaliste pour Merzouga ou pour la traversée en 4x4 vers l'Erg Chegaga, et quatre jours offrent un rythme plus détendu avec davantage d'arrêts en chemin plutôt qu'un plus long séjour dans les dunes." },
       { q: "Vaut-il mieux faire le désert depuis Marrakech ou Agadir ?", a: "Marrakech offre des trajets plus courts vers chaque destination désertique, donc si vous choisissez purement sur le temps de trajet, elle l'emporte. Mais si vous êtes déjà basé à Agadir, les circuits qui en partent sont authentiques et bien établis — cela ne vaut pas la peine de se relocaliser à Marrakech uniquement pour le désert." },
       { q: "Que voit-on sur la route entre Agadir et le désert ?", a: "Les itinéraires depuis Agadir traversent l'intérieur des terres par Taroudant et la vallée du Souss avant de bifurquer vers le désert, ce qui constitue un paysage différent de l'approche par Marrakech via le col du Tizi n'Tichka. Ni l'un ni l'autre n'est du temps mort, mais ils montrent des parties différentes du Maroc." },
-      { q: "Agadir est-elle dans le désert du Sahara ?", a: "Non. Agadir est sur la côte atlantique du Maroc, et les dunes du Sahara se trouvent de l'autre côté de l'Anti-Atlas, à une journée complète de route vers l'intérieur. On peut tout de même les rejoindre depuis Agadir : notre [circuit de 2 jours vers l'Erg Chegaga](/fr/tours/sahara-2day-agadir) est le plus court, à partir de 500 € par personne à deux, et le [circuit de 3 jours vers Merzouga](/fr/tours/merzouga-3day-agadir) atteint les hautes dunes de l'Erg Chebbi, à partir de 366 € par personne à deux." },
+      { q: "Agadir est-elle dans le désert du Sahara ?", a: "Non. Agadir est sur la côte atlantique du Maroc, et les dunes du Sahara se trouvent de l'autre côté de l'Anti-Atlas, à une journée complète de route vers l'intérieur. On peut tout de même les rejoindre depuis Agadir : notre [circuit de 2 jours vers l'Erg Chegaga](/fr/tours/sahara-2day-agadir) est le plus court, à partir de 500 € par personne à deux, et le [circuit de 3 jours vers Merzouga](/fr/tours/merzouga-3day-agadir) atteint les hautes dunes de l'Erg Chebbi, à partir de 458 € par personne à deux." },
       { q: "À quelle distance se trouve le désert du Sahara depuis Agadir ?", a: "Environ 350 km par la route jusqu'à Foum Zguid, puis le dernier tronçon jusqu'aux dunes de l'Erg Chegaga : notre [circuit de 2 jours](/fr/tours/sahara-2day-agadir) compte environ 8 heures et 450 km dans chaque sens. Merzouga et les dunes de l'Erg Chebbi sont à environ 650 km par la route, c'est pourquoi ce [circuit dure trois jours](/fr/tours/merzouga-3day-agadir), avec une nuit dans la vallée du Dadès en chemin." },
       { q: "Un circuit désert depuis Agadir convient-il aux enfants ?", a: "Oui, mais organisez-vous autour de la route plutôt que du désert. Tous les itinéraires depuis Agadir comportent de longues journées : environ 8 heures dans chaque sens pour le circuit de 2 jours, et un retour d'environ 12,5 heures pour le circuit de 3 jours vers Merzouga. Le [circuit de 4 jours](/fr/tours/circuit-desert-4-jours-agadir) est le choix le plus doux, avec une journée la plus longue d'environ 9 heures et une nuit à Ouarzazate au retour. Si vous pouvez partir de Marrakech, notre [circuit désert en famille](/fr/tours/circuit-desert-famille-4-jours) limite chaque journée de route à environ 5 heures." },
     ],
@@ -8564,21 +8564,21 @@ savoir à quoi ressemble la balade elle-même.
     author: { name: "MET Team", role: "Marrakech Eco Tours", isGuest: false },
     title: "Combien coûte un circuit de 3 jours à Merzouga ?",
     excerpt:
-      "Un circuit partagé de 3 jours à Merzouga depuis Marrakech coûte 120 € par personne. Un circuit privé depuis Agadir coûte 366 € chacun à deux. Voici ce que la différence vous apporte vraiment.",
+      "Un circuit partagé de 3 jours à Merzouga depuis Marrakech coûte 120 € par personne. Un circuit privé depuis Agadir coûte 458 € chacun à deux. Voici ce que la différence vous apporte vraiment.",
     heroImage: "/gallery/camel-caravan-sunset-riders.jpg",
     category: "desert",
     region: "sahara-south",
     readTime: 8,
     publishedAt: "2026-08-30",
-    updatedAt: "2026-10-03",
+    updatedAt: "2026-12-30",
     tags: ["prix circuit Merzouga", "prix circuit désert 3 jours", "prix Erg Chebbi", "tarif Merzouga", "prix circuit Sahara"],
     seoTitle: "Circuit Merzouga 3 jours : prix",
     seoDescription:
-      "Le prix d'un circuit de 3 jours à Merzouga en 2026 : 120 € par personne en partagé depuis Marrakech, 366 € chacun en privé à deux. Ce que l'écart apporte.",
+      "Le prix d'un circuit de 3 jours à Merzouga en 2026 : 120 € par personne en partagé depuis Marrakech, 458 € chacun en privé à deux. Ce que l'écart apporte.",
     relatedTours: ["shared-merzouga-3day-marrakech", "merzouga-3day-agadir", "merzouga-stargazing-desert-tour"],
     faq: [
-      { q: "Combien coûte un circuit de 3 jours à Merzouga ?", a: "Notre circuit partagé de 3 jours depuis Marrakech coûte 120 € par personne à partir de deux (160 € pour une personne seule, avec chambre et tente pour elle), ce qui correspond au prix réaliste du marché pour une place en minibus avec un itinéraire fixe. Un circuit privé de 3 jours depuis Agadir coûte 366 € par personne à deux, 225 € à quatre et 170 € à six — l'écart n'est pas tant une montée en gamme que le prix de ne pas partager un véhicule avec des inconnus." },
-      { q: "Pourquoi un circuit privé à Merzouga coûte-t-il tellement plus cher ?", a: "Parce qu'un circuit partagé répartit un véhicule et un chauffeur sur douze à seize places payantes, alors qu'un circuit privé répartit ce même coût fixe sur votre seul groupe. À six personnes, un circuit privé revient à 170 € chacun, bien plus proche du prix partagé que ne le laisse penser le tarif solo affiché. L'écart par personne se réduit fortement à mesure que votre groupe grandit." },
+      { q: "Combien coûte un circuit de 3 jours à Merzouga ?", a: "Notre circuit partagé de 3 jours depuis Marrakech coûte 120 € par personne à partir de deux (160 € pour une personne seule, avec chambre et tente pour elle), ce qui correspond au prix réaliste du marché pour une place en minibus avec un itinéraire fixe. Un circuit privé de 3 jours depuis Agadir coûte 458 € par personne à deux, 281 € à quatre et 213 € à six — l'écart n'est pas tant une montée en gamme que le prix de ne pas partager un véhicule avec des inconnus." },
+      { q: "Pourquoi un circuit privé à Merzouga coûte-t-il tellement plus cher ?", a: "Parce qu'un circuit partagé répartit un véhicule et un chauffeur sur douze à seize places payantes, alors qu'un circuit privé répartit ce même coût fixe sur votre seul groupe. À six personnes, un circuit privé revient à 213 € chacun, bien plus proche du prix partagé que ne le laisse penser le tarif solo affiché. L'écart par personne se réduit fortement à mesure que votre groupe grandit." },
       { q: "Un circuit de 3 jours à Merzouga vaut-il mieux qu'un 2 jours à Zagora ?", a: "Si vous voulez les grandes dunes, oui. L'Erg Chebbi à Merzouga est une véritable mer de sable avec des dunes jusqu'à 150 m, et il se trouve à une journée de route de Marrakech dans chaque sens — le troisième jour existe à cause de cette distance. Zagora est plus proche et moins cher, mais ses dunes sont basses et clairsemées en comparaison. Voir notre comparatif [Merzouga ou Zagora](/fr/blog/merzouga-vs-zagora-which-desert-tour)." },
       { q: "Qu'est-ce qui n'est pas compris dans le prix du circuit ?", a: "Les déjeuners en route sont généralement exclus dans tout le secteur, chez nous aussi — prévoyez 70 à 120 MAD par repas. Les boissons, les pourboires du chauffeur et de l'équipe du camp, et tout surclassement vers une tente privée avec salle de bain sont aussi en supplément. Le dîner et le petit-déjeuner au camp, la balade à dos de dromadaire et le lit au camp sont inclus." },
       { q: "Combien donner de pourboire sur un circuit dans le désert ?", a: "Environ 100 à 150 MAD par jour pour le chauffeur, de la part de l'ensemble du groupe, et 50 à 100 MAD pour l'équipe du camp la nuit dans le désert. Donnez-le en espèces, en dirhams, à la fin. C'est l'usage mais ce n'est pas obligatoire, et personne ne sera désagréable si vous ne le faites pas." },
@@ -8591,7 +8591,7 @@ Un circuit de trois jours à Merzouga a deux prix honnêtes selon votre façon d
 - **Partagé, depuis Marrakech : 120 € par personne à partir de deux, 160 € pour une personne seule.** Une place en minibus, des jours de
   départ fixes, un itinéraire fixe, douze à seize personnes. C'est notre
   [circuit partagé de 3 jours à Merzouga](/fr/tours/desert-merzouga-3-jours-partage).
-- **Privé, depuis Agadir : 366 € par personne à deux**, 225 € à quatre, 170 € à six.
+- **Privé, depuis Agadir : 458 € par personne à deux**, 281 € à quatre, 213 € à six.
   Votre propre véhicule et votre chauffeur, vos propres horaires. C'est notre
   [circuit de 3 jours à Merzouga depuis Agadir](/fr/tours/merzouga-3-jours-agadir).
 
@@ -8606,12 +8606,12 @@ votre groupe. Donc :
 
 | Taille du groupe | Privé, par personne | Face aux 120 € en partagé |
 |---|---|---|
-| 1 | 728 € | 6 fois le prix partagé |
-| 2 | 366 € | 3 fois |
-| 4 | 225 € | Un peu moins de 2 fois |
-| 6 | 170 € | 1,4 fois |
+| 1 | 910 € | Environ 7,5 fois le prix partagé |
+| 2 | 458 € | 3,8 fois |
+| 4 | 281 € | 2,3 fois |
+| 6 | 213 € | 1,8 fois |
 
-À six, un circuit privé coûte 50 € de plus par personne qu'une place en minibus, et vous
+À six, un circuit privé coûte 93 € de plus par personne qu'une place en minibus, et vous
 avez votre propre véhicule, votre propre heure de départ et aucune attente devant quatre
 hôtels. C'est une tout autre décision que celle que suggère le tarif solo affiché.
 
@@ -8644,7 +8644,7 @@ si c'est le ciel nocturne que vous recherchez vraiment.
 
 Deux personnes avec un petit budget : prenez le circuit partagé et acceptez l'horaire fixe.
 Quatre ou plus, ou toute personne voyageant avec des enfants ou avec un horaire de vol
-serré : le circuit privé vaut ce qu'il coûte, et à six la différence est faible.
+serré : le circuit privé vaut ce qu'il coûte, et à six l'écart est au plus bas.
 
 **[Circuit partagé de 3 jours à Merzouga](/fr/tours/desert-merzouga-3-jours-partage)** ·
 **[Privé depuis Agadir](/fr/tours/merzouga-3-jours-agadir)**

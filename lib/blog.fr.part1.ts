@@ -227,6 +227,12 @@ Indépendamment de l'obligation légale, un guide certifié apporte une réelle 
 
 Tous nos guides sont certifiés par le ministère marocain du Tourisme et détiennent des qualifications de premiers secours.
 
+## Après le sommet : quelques jours au bord de la mer
+
+Après le Toubkal, vos jambes réclameront du terrain plat. Agadir est à environ 287 km d'Imlil par la route, un peu plus de quatre heures, et la ville a son aéroport : vous pouvez repartir de la côte au lieu de revenir à Marrakech. Si vous avez trois nuits devant vous, passez-les face à l'océan : dormir, laver les vêtements du trek, nager par mer calme ou prendre un premier cours de surf.
+
+Nous ne proposons pas nous-mêmes d'hébergement sur la côte. Notre partenaire loue des appartements avec cuisine et lave-linge près de la plage de surf d'Anza, juste au nord d'Agadir, et dans le village calme de Tiguert. Son guide pour [se reposer à la mer après un trek](https://surfnstays.com/fr/blog/after-the-mountains-agadir) donne les routes, les bus et les durées de trajet. Demandez-nous si vous souhaitez de l'aide pour un transfert direct depuis Imlil.
+
 ## Questions fréquentes
 
 **Ai-je besoin d'un visa pour le Maroc ?**

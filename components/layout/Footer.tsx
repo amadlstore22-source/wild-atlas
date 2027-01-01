@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { Envelope, Phone, MapPin, PersonSimpleBike, SunHorizon, ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
-import { SITE, SOCIAL, TRIPADVISOR, SISTER_SITE, DESERT_SISTER } from "@/lib/constants";
+import { Envelope, Phone, MapPin, PersonSimpleBike, SunHorizon, Waves, ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
+import { SITE, SOCIAL, TRIPADVISOR, SISTER_SITE, DESERT_SISTER, SEA_PARTNER } from "@/lib/constants";
 import { marketsIn, marketPath } from "@/lib/markets";
 import { STATS } from "@/lib/stats";
 import { tourSlugFor } from "@/lib/tours-i18n";
@@ -48,6 +48,8 @@ const FOOTER_COPY: Record<Locale, {
   sisterLabel: string;
   sisterBlurb: string;
   gosBlurb: string;
+  partnerLabel: string;
+  seaBlurb: string;
   visitSite: string;
   newsletterNote: string;
   flagshipTours: { slug: string; label: string }[];
@@ -64,6 +66,8 @@ const FOOTER_COPY: Record<Locale, {
     sisterLabel: "Sister brand",
     sisterBlurb: SISTER_SITE.blurb,
     gosBlurb: "Private journeys to the Sahara and Morocco's imperial cities",
+    partnerLabel: "Partner",
+    seaBlurb: "Apartments by the sea near Agadir, to rest after the trek",
     visitSite: "Visit site",
     newsletterNote: "No spam. Occasional travel tips and exclusive offers. Unsubscribe anytime.",
     flagshipTours: [
@@ -85,6 +89,8 @@ const FOOTER_COPY: Record<Locale, {
     sisterLabel: "Marque sœur",
     sisterBlurb: "Circuits guidés à VTT, vélo électrique et gravel dans le Haut Atlas",
     gosBlurb: "Voyages privés au Sahara et dans les villes impériales",
+    partnerLabel: "Partenaire",
+    seaBlurb: "Appartements au bord de la mer près d'Agadir, pour se reposer après le trek",
     visitSite: "Visiter le site",
     newsletterNote: "Pas de spam. Conseils de voyage et offres occasionnelles. Désinscription à tout moment.",
     flagshipTours: [
@@ -106,6 +112,8 @@ const FOOTER_COPY: Record<Locale, {
     sisterLabel: "Marca hermana",
     sisterBlurb: "Rutas guiadas en BTT, bicicleta eléctrica y gravel por el Alto Atlas",
     gosBlurb: "Viajes privados al Sáhara y a las ciudades imperiales",
+    partnerLabel: "Socio",
+    seaBlurb: "Apartamentos junto al mar cerca de Agadir, para descansar después del trek",
     visitSite: "Visitar sitio",
     newsletterNote: "Sin spam. Consejos de viaje y ofertas ocasionales. Baja en cualquier momento.",
     flagshipTours: [
@@ -127,6 +135,8 @@ const FOOTER_COPY: Record<Locale, {
     sisterLabel: "Schwestermarke",
     sisterBlurb: "Geführte Mountainbike-, E-Bike- und Gravel-Touren im Hohen Atlas",
     gosBlurb: "Private Reisen in die Sahara und die Königsstädte",
+    partnerLabel: "Partner",
+    seaBlurb: "Apartments am Meer bei Agadir, zum Erholen nach dem Trekking",
     visitSite: "Website besuchen",
     newsletterNote: "Kein Spam. Gelegentliche Reisetipps und Angebote. Jederzeit abmeldbar.",
     flagshipTours: [
@@ -148,6 +158,8 @@ const FOOTER_COPY: Record<Locale, {
     sisterLabel: "Brand gemello",
     sisterBlurb: "Tour guidati in mountain bike, e-bike e gravel nell'Alto Atlante",
     gosBlurb: "Viaggi privati nel Sahara e nelle città imperiali",
+    partnerLabel: "Partner",
+    seaBlurb: "Appartamenti sul mare vicino ad Agadir, per riposare dopo il trek",
     visitSite: "Visita il sito",
     newsletterNote: "Nessuno spam. Consigli di viaggio e offerte occasionali. Disiscrizione in qualsiasi momento.",
     flagshipTours: [
@@ -169,6 +181,8 @@ const FOOTER_COPY: Record<Locale, {
     sisterLabel: "علامة شقيقة",
     sisterBlurb: "جولات موجّهة بالدراجات الجبلية والكهربائية في جبال الأطلس الكبير",
     gosBlurb: "رحلات خاصة إلى الصحراء والمدن الإمبراطورية",
+    partnerLabel: "شريك",
+    seaBlurb: "شقق على البحر قرب أكادير للراحة بعد رحلة الجبل",
     visitSite: "زيارة الموقع",
     newsletterNote: "بلا رسائل مزعجة. نصائح سفر وعروض من حين لآخر. يمكنك إلغاء الاشتراك في أي وقت.",
     flagshipTours: [
@@ -380,12 +394,14 @@ export default function Footer({ lang, dict }: Props) {
         {/* Sister brands, same team (owner, 2026-12-11: link MET, Atlas Pedals
             and The Gates of Sahara to each other). Each link opens the
             visitor's language where that site has it: Atlas Pedals runs
-            en/fr/de/es only, so it/ar go to its English pages. */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-3 mb-4">
+            en/fr/de/es only, so it/ar go to its English pages. The apartments by
+            the sea are a partner (owner, 2027-01-01) and have no Italian. */}
+        <div className="grid grid-cols-1 xl:grid-cols-3 gap-3 mb-4">
           {[
-            { name: SISTER_SITE.name, href: `${SISTER_SITE.url}/${["en", "fr", "de", "es"].includes(lang) ? lang : "en"}`, blurb: copy.sisterBlurb, Icon: PersonSimpleBike },
-            { name: DESERT_SISTER.name, href: `${DESERT_SISTER.url}/${lang}`, blurb: copy.gosBlurb, Icon: SunHorizon },
-          ].map(({ name, href, blurb, Icon }) => (
+            { name: SISTER_SITE.name, href: `${SISTER_SITE.url}/${["en", "fr", "de", "es"].includes(lang) ? lang : "en"}`, blurb: copy.sisterBlurb, label: copy.sisterLabel, Icon: PersonSimpleBike },
+            { name: DESERT_SISTER.name, href: `${DESERT_SISTER.url}/${lang}`, blurb: copy.gosBlurb, label: copy.sisterLabel, Icon: SunHorizon },
+            { name: SEA_PARTNER.name, href: `${SEA_PARTNER.url}/${lang === "it" ? "en" : lang}`, blurb: copy.seaBlurb, label: copy.partnerLabel, Icon: Waves },
+          ].map(({ name, href, blurb, label, Icon }) => (
             <a
               key={name}
               href={href}
@@ -399,7 +415,7 @@ export default function Footer({ lang, dict }: Props) {
               <div className="min-w-0 flex-1">
                 <div className="flex items-center gap-1.5">
                   <span className="text-cream text-sm sm:text-base font-semibold leading-tight">{name}</span>
-                  <span className="text-cream/60 micro-text uppercase tracking-wider border border-cream/20 rounded-[2px] px-1.5 py-0.5 hidden sm:inline">{copy.sisterLabel}</span>
+                  <span className="text-cream/60 micro-text uppercase tracking-wider border border-cream/20 rounded-[2px] px-1.5 py-0.5 hidden sm:inline">{label}</span>
                 </div>
                 <p className="text-cream/60 text-xs sm:text-sm leading-snug mt-0.5">{blurb}</p>
               </div>

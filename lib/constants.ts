@@ -137,6 +137,13 @@ export const DESERT_SISTER = {
   url: "https://thegatesofsahara.com",
 } as const;
 
+/** Holiday apartments by the sea near Agadir. A partner, not a tour brand (owner, 2027-01-01: link Anza, MET,
+ *  The Gates of Sahara and Atlas Pedals to each other). Never name it as the accommodation of a tour. */
+export const SEA_PARTNER = {
+  name: "Anza Surf and Sunsets",
+  url: "https://surfnstays.com",
+} as const;
+
 export const SISTER_SITE = {
   name: "Atlas Pedals",
   url: "https://atlaspedals.com",

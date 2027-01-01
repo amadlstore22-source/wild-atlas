@@ -220,6 +220,12 @@ Unabhängig von der gesetzlichen Vorschrift bringt ein zertifizierter Führer au
 
 Alle unsere Führer sind vom marokkanischen Tourismusministerium zertifiziert und verfügen über Erste-Hilfe-Qualifikationen.
 
+## Nach dem Gipfel: ein paar Tage am Meer
+
+Nach dem Toubkal verlangen die Beine nach flachem Boden. Agadir liegt etwa 287 km auf der Straße von Imlil entfernt, etwas mehr als vier Stunden, und hat einen eigenen Flughafen. Sie können also von der Küste nach Hause fliegen, statt nach Marrakesch zurückzukehren. Wenn Sie drei Nächte übrig haben, verbringen Sie sie am Ozean: schlafen, die Trekkingkleidung waschen, bei ruhiger See schwimmen oder eine erste Surfstunde nehmen.
+
+Wir selbst bieten an der Küste keine Unterkünfte an. Unser Partner vermietet Apartments mit Küche und Waschmaschine nahe dem Surfstrand von Anza, gleich nördlich von Agadir, und im ruhigen Dorf Tiguert. Sein Artikel über [Erholung am Meer nach dem Trekking](https://surfnstays.com/de/blog/after-the-mountains-agadir) nennt Straßen, Busse und Fahrzeiten. Fragen Sie uns, wenn Sie Hilfe bei einem direkten Transfer ab Imlil möchten.
+
 ## Häufig gestellte Fragen
 
 **Brauche ich ein Visum für Marokko?**

@@ -305,7 +305,7 @@ All our guides are certified by the Moroccan Ministry of Tourism and hold first-
 
 After Toubkal your legs will ask for flat ground. Agadir is about 287 km from Imlil by road, a little over four hours, and it has its own airport, so you can fly home from the coast instead of coming back to Marrakech. If you have three nights to spare, spend them by the ocean: sleep, wash the trekking clothes, swim on a calm day or take a first surf lesson.
 
-We do not run accommodation on the coast ourselves. Our partner rents apartments with a kitchen and a washing machine near the surf beach in Anza, just north of Agadir, and in the quiet village of Tiguert. Their guide to [resting by the sea after a trek](https://surfnstays.com/en/blog/after-the-mountains-agadir) lists the roads, the buses and the travel times. Ask us if you would like help with a transfer straight from Imlil.
+We do not run accommodation on the coast ourselves. Our partner rents apartments with a kitchen and a washing machine near the surf beach in Anza, just north of Agadir, and in the quiet village of Tiguert. Their guide to [resting by the sea after a trek](https://surfnstays.com/en/blog/after-the-mountains-agadir) lists the roads, the buses and the travel times. We can arrange a transfer from Imlil straight to the coast, or from Imlil to the bus station in Marrakech: tell us when you enquire.
 
 ## Frequently Asked Questions
 
